@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "created_utc": "2026-12-03T08:13:00Z",
+  "pinned_data_sha256": {
+    "navarre_corpus.json": "30d12780949c29d0993af66d578a6d9b7e14cd526a2da9f98ed70eb797b1d820",
+    "kaphtor_sigla_db.json": "23c609fc858e0d17fc023aa400f6d0c79861b2521f496ef6c92cdc38a2190182"
+  },
+  "split_name": "stratified_70_30",
+  "split_sha256": "73a84675ec069c06a3f303d8110a571897b687f8a5e3dd57432a6bbdf34597e5",
+  "word_source": "sigla",
+  "k": 5,
+  "n_perm": 100000,
+  "seed": 20261203,
+  "decision_thresholds": {
+    "bonferroni_k": 5,
+    "full_win_bonf_p_lt": 0.001,
+    "full_win_raw_p_lt": 0.0002,
+    "partial_win_p1_bonf_p_lt": 0.01,
+    "partial_win_p1_raw_p_lt": 0.002,
+    "survival_requirements": [
+      "Must remain significant under parent_object-clustered permutation (100,000 draws)",
+      "Must survive dropping the single most frequent matched word type",
+      "Must pass physical edge-intactness and unicode_text lacuna audit"
+    ]
+  },
+  "exclusion_and_normalization_rules": {
+    "normalization": "Strip whitespace, map Unicode subscript digits (0-9) to ASCII digits, uppercase all hyphen-separated sign tokens, require >= 2 signs matching ^(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?)$.",
+    "excluded_tokens": "Exclude any token containing '?', '[', ']', '…', or 'unclassified' (case-insensitive), or fewer than 2 valid sign tokens.",
+    "definition_a_strict_edge_intact_sigla": "Primary definition. Extract words from kaphtor_sigla_db.json where every sign position in the word has read=True, certain!=False, and erased=False, AND neither the immediate left neighbor position nor the immediate right neighbor position in the document's ordered positions is unread (read=False) or erased (erased=True).",
+    "definition_b_standard_navarre_sigla": "Baseline verifier definition. Extract rec['words'] from navarre_corpus.json on faces with word_source=='sigla', applying the same normalization and token-exclusion rules without sigla_db position-level edge filtering.",
+    "physical_lacuna_audit": "For every hypothesis achieving raw p < 0.01 on held_out under Definition A or Definition B, audit every positive held-out witness for Linear A lacuna codepoints U+1076B..U+1076F in unicode_text and inspect its lineara.xyz transliteration context."
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "label": "final:-SE -> site_ZA",
+      "rule": "final:-SE",
+      "affix_position": "final",
+      "affix_sign": "SE",
+      "regex": "^(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?)(?:-(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?))*-SE$",
+      "outcome": "site_ZA",
+      "outcome_definition": "Site is Zakros ('ZAKRO' in site.upper() or face_id.startswith('ZA '))",
+      "direction": "greater"
+    },
+    {
+      "id": "H2",
+      "label": "final:-KA -> supp_roundel",
+      "rule": "final:-KA",
+      "affix_position": "final",
+      "affix_sign": "KA",
+      "regex": "^(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?)(?:-(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?))*-KA$",
+      "outcome": "supp_roundel",
+      "outcome_definition": "Support is roundel ('roundel' in str(rec.get('type') or '').lower())",
+      "direction": "greater"
+    },
+    {
+      "id": "H3",
+      "label": "init:DA- -> site_HT",
+      "rule": "init:DA-",
+      "affix_position": "initial",
+      "affix_sign": "DA",
+      "regex": "^DA-(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?)(?:-(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?))*$",
+      "outcome": "site_HT",
+      "outcome_definition": "Site is Haghia Triada ('HAGHIA TRIADA' in site.upper() or 'AGIA TRIADA' in site.upper() or face_id.startswith('HT '))",
+      "direction": "greater"
+    },
+    {
+      "id": "H4",
+      "label": "final:-SI -> site_KH",
+      "rule": "final:-SI",
+      "affix_position": "final",
+      "affix_sign": "SI",
+      "regex": "^(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?)(?:-(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?))*-SI$",
+      "outcome": "site_KH",
+      "outcome_definition": "Site is Khania ('KHANIA' in site.upper() or face_id.startswith('KH '))",
+      "direction": "greater"
+    },
+    {
+      "id": "H5",
+      "label": "init:I- -> site_ZA",
+      "rule": "init:I-",
+      "affix_position": "initial",
+      "affix_sign": "I",
+      "regex": "^I-(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?)(?:-(?:[A-Z]+[0-9]*|\\*[0-9]+[A-Z]?))*$",
+      "outcome": "site_ZA",
+      "outcome_definition": "Site is Zakros ('ZAKRO' in site.upper() or face_id.startswith('ZA '))",
+      "direction": "greater"
+    }
+  ]
+}
