@@ -1,8 +1,8 @@
 # Linear A Research — Live Status Dashboard
 
-- **Updated (UTC):** `2026-12-03T13:50:12Z`
-- **Current Phase:** `branch_3_complete`
-- **Next Command to Resume:** `Begin Branch 4 (Cross-Script Structural Induction) or package Branch 3 Linear-A-Check 2.0 for public release`
+- **Updated (UTC):** `2026-12-03T18:38:48Z`
+- **Current Phase:** `branch_4_complete`
+- **Next Command to Resume:** `Draft public research write-up covering Branches 1-4`
 
 ## Completed Steps
 - [x] **phase_0_init** (2026-12-03T08:00:10Z): Initialized workspace, git repo, README, and atomic checkpoint helper
@@ -13,6 +13,8 @@
 - [x] **parallel_b1b_and_b2v2** (2026-12-03T08:22:46Z): Completed Branch 1B one-shot held-out eval (freeze commit 2a5d03ac; 0/5 passed p1 or Full Win on 30% held-out) AND Branch 2 v2 columnar/multi-face KU-RO audit (45 sections, 13/45 baseline closures, 2/3 strictly preserved fraction-dependent close; 0 p1/p2/p3 wins; 2 unlogged SigLA vs lineara.xyz diffs on HT 123+124a/b)
 - [x] **phase_3_0_vendor_kaphtor** (2026-12-03T13:37:10Z): Pinned Kaphtor v1.3.2 (4bab6316) kernel suite + 12 open LFS lexica/corpora (37 files, 119.64 MB, SHA-256 verified) and reproduced verbatim baselines for Tests D (LL=-19.072), J (LL=-29.187), and I (M=+40.03, LB Greek M=+472.95)
 - [x] **branch_3_linear_a_check_2** (2026-12-03T13:50:12Z): Completed Branch 3 Linear-A-Check 2.0 symmetric audit of Kaphtor v1.3.2 (Tests D, J, K, I) with Linear B->Greek positive controls intact across every fix. Test I omission survives edge-intact filtering (5/5, p_M=0.007) but collapses in plene (0/5 edge-intact); Test K ties under R2_accounting_fair (dLL=+0.027 triad); Test J loses p_concept under equalized synsets, flips to Greek without 3 trade loans, and misclassifies real Linear B Greek + 3 Semitic trade loans as Semitic (p=0.0012)
+- [x] **phase_4_0_pin_aegean** (2026-12-03T18:27:50Z): Pinned 6 epigraphic CH & CM files (AEGEAN_MANIFEST.json): 387 CH records with sign_sequences + 40 CH-LA cognates verified; discovered cypro_minoan_catalogue.json is metadata-only (263 docs: 200 CM1, 8 CM3, 3 CM2) because Kaphtor withholds Valerio 2016 Appendix A sign sequences
+- [x] **branch_4_structural_induction** (2026-12-03T18:38:48Z): Completed Branch 4 (3 parallel subagents, pure Python stdlib, zero semantic leakage): 4A 6-cluster role induction (+8.73 pp CV, p=0.0002) & CMS Seal Atlas (NMI=0.7055, Z=+15.59, p=0.0002); 4B 100% unidirectional 6-slot libation core (35/35, p=0.0002), HT->ZA admin syntax standardization (CE=1.565, JSD=0.064), & Branch 3 Test I pairs resolved as same-site/same-slot variants (p=0.009); 4C CH<->LA positional conservation (pos_r=+0.315, p=0.0085 > CH<->LB p=0.070)
 
 ## Sealed Splits
 - `branch1_splits_sha256`: `"73a84675ec069c06a3f303d8110a571897b687f8a5e3dd57432a6bbdf34597e5"`
@@ -44,6 +46,14 @@
 - **b3_testj_lb_3loans_sem_p:** `0.0012`
 - **b3_testi_omission_intact_pm:** `0.0071`
 - **b3_testi_plene_intact_pass:** `0`
+- **b4_ch_records:** `387`
+- **b4_ch_la_cognates:** `40`
+- **b4_cm_catalogue_docs:** `263`
+- **b4a_masked_slot_cv_acc:** `0.5278`
+- **b4a_cms_seal_nmi:** `0.7055`
+- **b4b_libation_core_monotonicity:** `1.0`
+- **b4b_admin_trigram_z:** `-94.11`
+- **b4c_ch_la_pos_p:** `0.0085`
 
 ## Generated Artifacts
 - `README.md`
@@ -75,3 +85,12 @@
 - `reports/branch3_audit_djk.md`
 - `reports/branch3_audit_i.md`
 - `reports/branch3_linear_a_check_2_summary.md`
+- `branch4_structural/pin_aegean_scripts.py`
+- `data/pinned/aegean_scripts/AEGEAN_MANIFEST.json`
+- `branch4_structural/distributional_roles.py`
+- `branch4_structural/slot_grammar.py`
+- `branch4_structural/cross_script_alignment.py`
+- `reports/branch4a_distributional_roles.md`
+- `reports/branch4b_slot_grammar.md`
+- `reports/branch4c_cross_script.md`
+- `reports/branch4_structural_synthesis.md`

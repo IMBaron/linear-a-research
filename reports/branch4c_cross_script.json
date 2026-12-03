@@ -1,0 +1,6033 @@
+{
+  "meta": {
+    "seed": 20261203,
+    "subsample_reps": 20,
+    "n_permutations": 10000,
+    "stdlib_only": true
+  },
+  "task_4c1_fingerprints": {
+    "corpus_counts": {
+      "CH": {
+        "words_ge2": 598,
+        "standalone_1": 35,
+        "records_used": 330
+      },
+      "LA_sigla_strict": {
+        "words_ge2": 746,
+        "standalone_1": 26
+      },
+      "LA_kaphtor_corpus": {
+        "words_ge2": 1057,
+        "standalone_1": 1400
+      },
+      "LB_damos_clean": {
+        "words_ge2": 7881,
+        "standalone_1": 0
+      },
+      "size_equalized_N": 598
+    },
+    "full_corpus": {
+      "CH": {
+        "n_words": 598,
+        "n_sign_tokens": 1591,
+        "n_distinct_signs": 94,
+        "n_word_types": 357,
+        "word_length": {
+          "mean": 2.6605,
+          "median": 2.0,
+          "pct_2": 53.01,
+          "pct_3": 36.62,
+          "pct_4": 7.19,
+          "pct_5plus": 3.18
+        },
+        "H_sign": 5.4253,
+        "H_init": 4.8777,
+        "H_med": 5.3018,
+        "H_final": 5.0445,
+        "MI_sign_pos": 0.3796,
+        "H_bigram_cond": 2.7183,
+        "TTR": 0.597,
+        "hapax_ratio_types": 0.8852,
+        "hapax_ratio_tokens": 0.5284
+      },
+      "LA_sigla_strict": {
+        "n_words": 746,
+        "n_sign_tokens": 2174,
+        "n_distinct_signs": 110,
+        "n_word_types": 519,
+        "word_length": {
+          "mean": 2.9142,
+          "median": 3.0,
+          "pct_2": 39.01,
+          "pct_3": 40.08,
+          "pct_4": 14.88,
+          "pct_5plus": 6.03
+        },
+        "H_sign": 5.7424,
+        "H_init": 5.1621,
+        "H_med": 5.5206,
+        "H_final": 5.5512,
+        "MI_sign_pos": 0.3343,
+        "H_bigram_cond": 3.5271,
+        "TTR": 0.6957,
+        "hapax_ratio_types": 0.8131,
+        "hapax_ratio_tokens": 0.5657
+      },
+      "LA_kaphtor_corpus": {
+        "n_words": 1057,
+        "n_sign_tokens": 3123,
+        "n_distinct_signs": 122,
+        "n_word_types": 722,
+        "word_length": {
+          "mean": 2.9546,
+          "median": 3.0,
+          "pct_2": 42.48,
+          "pct_3": 34.34,
+          "pct_4": 14.76,
+          "pct_5plus": 8.42
+        },
+        "H_sign": 5.7953,
+        "H_init": 5.3611,
+        "H_med": 5.5338,
+        "H_final": 5.5862,
+        "MI_sign_pos": 0.3022,
+        "H_bigram_cond": 3.7188,
+        "TTR": 0.6831,
+        "hapax_ratio_types": 0.8144,
+        "hapax_ratio_tokens": 0.5563
+      },
+      "LB_damos_clean": {
+        "n_words": 7881,
+        "n_sign_tokens": 25905,
+        "n_distinct_signs": 87,
+        "n_word_types": 2905,
+        "word_length": {
+          "mean": 3.287,
+          "median": 3.0,
+          "pct_2": 23.26,
+          "pct_3": 39.04,
+          "pct_4": 26.29,
+          "pct_5plus": 11.41
+        },
+        "H_sign": 5.6418,
+        "H_init": 5.0883,
+        "H_med": 5.6466,
+        "H_final": 4.8811,
+        "MI_sign_pos": 0.3979,
+        "H_bigram_cond": 4.038,
+        "TTR": 0.3686,
+        "hapax_ratio_types": 0.6816,
+        "hapax_ratio_tokens": 0.2512
+      }
+    },
+    "size_equalized": {
+      "CH": {
+        "target_n": 598,
+        "reps": 1,
+        "note": "corpus_size == target_n (no subsampling needed)",
+        "mean": {
+          "n_words": 598,
+          "n_sign_tokens": 1591,
+          "n_distinct_signs": 94,
+          "n_word_types": 357,
+          "word_length": {
+            "mean": 2.6605,
+            "median": 2.0,
+            "pct_2": 53.01,
+            "pct_3": 36.62,
+            "pct_4": 7.19,
+            "pct_5plus": 3.18
+          },
+          "H_sign": 5.4253,
+          "H_init": 4.8777,
+          "H_med": 5.3018,
+          "H_final": 5.0445,
+          "MI_sign_pos": 0.3796,
+          "H_bigram_cond": 2.7183,
+          "TTR": 0.597,
+          "hapax_ratio_types": 0.8852,
+          "hapax_ratio_tokens": 0.5284
+        },
+        "std": {}
+      },
+      "LA_sigla_strict": {
+        "target_n": 598,
+        "reps": 20,
+        "mean": {
+          "n_words": 598,
+          "word_length": {
+            "mean": 2.9156,
+            "median": 3.0,
+            "pct_2": 38.988,
+            "pct_3": 40.025,
+            "pct_4": 14.9165,
+            "pct_5plus": 6.0705
+          },
+          "n_sign_tokens": 1743.5,
+          "n_distinct_signs": 102.65,
+          "n_word_types": 431.9,
+          "H_sign": 5.7275,
+          "H_init": 5.1412,
+          "H_med": 5.4977,
+          "H_final": 5.5177,
+          "MI_sign_pos": 0.3451,
+          "H_bigram_cond": 3.3913,
+          "TTR": 0.7222,
+          "hapax_ratio_types": 0.8283,
+          "hapax_ratio_tokens": 0.5983
+        },
+        "std": {
+          "word_length": {
+            "mean": 0.0174,
+            "median": 0.0,
+            "pct_2": 0.8615,
+            "pct_3": 0.6337,
+            "pct_4": 0.5708,
+            "pct_5plus": 0.4378
+          },
+          "n_sign_tokens": 10.4353,
+          "n_distinct_signs": 1.927,
+          "n_word_types": 6.3071,
+          "H_sign": 0.0142,
+          "H_init": 0.0391,
+          "H_med": 0.0212,
+          "H_final": 0.0238,
+          "MI_sign_pos": 0.0091,
+          "H_bigram_cond": 0.028,
+          "TTR": 0.0105,
+          "hapax_ratio_types": 0.0095,
+          "hapax_ratio_tokens": 0.0144
+        }
+      },
+      "LA_kaphtor_corpus": {
+        "target_n": 598,
+        "reps": 20,
+        "mean": {
+          "n_words": 598,
+          "word_length": {
+            "mean": 2.9599,
+            "median": 3.0,
+            "pct_2": 42.057,
+            "pct_3": 34.5055,
+            "pct_4": 14.9915,
+            "pct_5plus": 8.4455
+          },
+          "n_sign_tokens": 1770,
+          "n_distinct_signs": 105.3,
+          "n_word_types": 451.1,
+          "H_sign": 5.7664,
+          "H_init": 5.302,
+          "H_med": 5.4678,
+          "H_final": 5.5418,
+          "MI_sign_pos": 0.3295,
+          "H_bigram_cond": 3.3863,
+          "TTR": 0.7543,
+          "hapax_ratio_types": 0.85,
+          "hapax_ratio_tokens": 0.6413
+        },
+        "std": {
+          "word_length": {
+            "mean": 0.0393,
+            "median": 0.0,
+            "pct_2": 1.271,
+            "pct_3": 1.1629,
+            "pct_4": 0.9136,
+            "pct_5plus": 0.8234
+          },
+          "n_sign_tokens": 23.5215,
+          "n_distinct_signs": 3.4198,
+          "n_word_types": 7.0926,
+          "H_sign": 0.0297,
+          "H_init": 0.0496,
+          "H_med": 0.0501,
+          "H_final": 0.0402,
+          "MI_sign_pos": 0.0151,
+          "H_bigram_cond": 0.0359,
+          "TTR": 0.0119,
+          "hapax_ratio_types": 0.0106,
+          "hapax_ratio_tokens": 0.0161
+        }
+      },
+      "LB_damos_clean": {
+        "target_n": 598,
+        "reps": 20,
+        "mean": {
+          "n_words": 598,
+          "word_length": {
+            "mean": 3.2968,
+            "median": 3.0,
+            "pct_2": 22.701,
+            "pct_3": 39.3815,
+            "pct_4": 26.246,
+            "pct_5plus": 11.673
+          },
+          "n_sign_tokens": 1971.45,
+          "n_distinct_signs": 75.75,
+          "n_word_types": 401.95,
+          "H_sign": 5.6092,
+          "H_init": 5.0012,
+          "H_med": 5.5735,
+          "H_final": 4.7999,
+          "MI_sign_pos": 0.444,
+          "H_bigram_cond": 3.28,
+          "TTR": 0.6722,
+          "hapax_ratio_types": 0.839,
+          "hapax_ratio_tokens": 0.564
+        },
+        "std": {
+          "word_length": {
+            "mean": 0.0474,
+            "median": 0.0,
+            "pct_2": 1.6651,
+            "pct_3": 2.2236,
+            "pct_4": 1.6852,
+            "pct_5plus": 1.395
+          },
+          "n_sign_tokens": 28.3205,
+          "n_distinct_signs": 1.8883,
+          "n_word_types": 10.2622,
+          "H_sign": 0.0216,
+          "H_init": 0.0556,
+          "H_med": 0.0345,
+          "H_final": 0.0522,
+          "MI_sign_pos": 0.0227,
+          "H_bigram_cond": 0.0591,
+          "TTR": 0.0172,
+          "hapax_ratio_types": 0.0143,
+          "hapax_ratio_tokens": 0.0204
+        }
+      }
+    }
+  },
+  "task_4c1_sukhotin": {
+    "LB": {
+      "evaluation": {
+        "true_vowels": [
+          "a",
+          "e",
+          "i",
+          "o",
+          "u"
+        ],
+        "n_predicted_total": 40,
+        "tp": [
+          "a",
+          "e",
+          "o"
+        ],
+        "fn": [
+          "i",
+          "u"
+        ],
+        "precision_all_selected": 0.075,
+        "recall_all_selected": 0.6,
+        "f1_all_selected": 0.1333,
+        "top5_predicted": [
+          "to",
+          "e",
+          "o",
+          "ro",
+          "ja"
+        ],
+        "top5_hits": [
+          "e",
+          "o"
+        ],
+        "top5_precision": 0.4,
+        "top5_recall": 0.4,
+        "top10_predicted": [
+          "to",
+          "e",
+          "o",
+          "ro",
+          "ja",
+          "jo",
+          "re",
+          "ra",
+          "a",
+          "me"
+        ],
+        "top10_hits": [
+          "e",
+          "o",
+          "a"
+        ],
+        "top10_precision": 0.3,
+        "top10_recall": 0.6,
+        "true_vowel_ranks": {
+          "a": 9,
+          "e": 2,
+          "i": null,
+          "o": 3,
+          "u": null
+        }
+      },
+      "top15_predicted": [
+        {
+          "rank": 1,
+          "sign": "to",
+          "score_at_selection": 1600,
+          "freq": 1296
+        },
+        {
+          "rank": 2,
+          "sign": "e",
+          "score_at_selection": 1289,
+          "freq": 1101
+        },
+        {
+          "rank": 3,
+          "sign": "o",
+          "score_at_selection": 1085,
+          "freq": 912
+        },
+        {
+          "rank": 4,
+          "sign": "ro",
+          "score_at_selection": 956,
+          "freq": 1003
+        },
+        {
+          "rank": 5,
+          "sign": "ja",
+          "score_at_selection": 907,
+          "freq": 766
+        },
+        {
+          "rank": 6,
+          "sign": "jo",
+          "score_at_selection": 756,
+          "freq": 1034
+        },
+        {
+          "rank": 7,
+          "sign": "re",
+          "score_at_selection": 709,
+          "freq": 577
+        },
+        {
+          "rank": 8,
+          "sign": "ra",
+          "score_at_selection": 681,
+          "freq": 764
+        },
+        {
+          "rank": 9,
+          "sign": "a",
+          "score_at_selection": 546,
+          "freq": 814
+        },
+        {
+          "rank": 10,
+          "sign": "me",
+          "score_at_selection": 520,
+          "freq": 447
+        },
+        {
+          "rank": 11,
+          "sign": "wo",
+          "score_at_selection": 509,
+          "freq": 680
+        },
+        {
+          "rank": 12,
+          "sign": "mo",
+          "score_at_selection": 376,
+          "freq": 469
+        },
+        {
+          "rank": 13,
+          "sign": "we",
+          "score_at_selection": 306,
+          "freq": 619
+        },
+        {
+          "rank": 14,
+          "sign": "wa",
+          "score_at_selection": 234,
+          "freq": 402
+        },
+        {
+          "rank": 15,
+          "sign": "ri",
+          "score_at_selection": 212,
+          "freq": 484
+        }
+      ]
+    },
+    "LA_sigla_strict": {
+      "evaluation": {
+        "true_vowels": [
+          "a",
+          "e",
+          "i",
+          "o",
+          "u"
+        ],
+        "n_predicted_total": 42,
+        "tp": [
+          "a",
+          "e",
+          "i",
+          "o",
+          "u"
+        ],
+        "fn": [],
+        "precision_all_selected": 0.119,
+        "recall_all_selected": 1.0,
+        "f1_all_selected": 0.2128,
+        "top5_predicted": [
+          "ku",
+          "ta",
+          "da",
+          "a",
+          "di"
+        ],
+        "top5_hits": [
+          "a"
+        ],
+        "top5_precision": 0.2,
+        "top5_recall": 0.2,
+        "top10_predicted": [
+          "ku",
+          "ta",
+          "da",
+          "a",
+          "di",
+          "sa",
+          "i",
+          "ki",
+          "tu",
+          "nu"
+        ],
+        "top10_hits": [
+          "a",
+          "i"
+        ],
+        "top10_precision": 0.2,
+        "top10_recall": 0.4,
+        "true_vowel_ranks": {
+          "a": 4,
+          "e": 19,
+          "i": 7,
+          "o": 23,
+          "u": 13
+        }
+      },
+      "top15_predicted": [
+        {
+          "rank": 1,
+          "sign": "ku",
+          "score_at_selection": 131,
+          "freq": 106
+        },
+        {
+          "rank": 2,
+          "sign": "ta",
+          "score_at_selection": 105,
+          "freq": 76
+        },
+        {
+          "rank": 3,
+          "sign": "da",
+          "score_at_selection": 87,
+          "freq": 83
+        },
+        {
+          "rank": 4,
+          "sign": "a",
+          "score_at_selection": 70,
+          "freq": 88
+        },
+        {
+          "rank": 5,
+          "sign": "di",
+          "score_at_selection": 65,
+          "freq": 55
+        },
+        {
+          "rank": 6,
+          "sign": "sa",
+          "score_at_selection": 63,
+          "freq": 64
+        },
+        {
+          "rank": 7,
+          "sign": "i",
+          "score_at_selection": 58,
+          "freq": 74
+        },
+        {
+          "rank": 8,
+          "sign": "ki",
+          "score_at_selection": 49,
+          "freq": 65
+        },
+        {
+          "rank": 9,
+          "sign": "tu",
+          "score_at_selection": 42,
+          "freq": 37
+        },
+        {
+          "rank": 10,
+          "sign": "nu",
+          "score_at_selection": 37,
+          "freq": 29
+        },
+        {
+          "rank": 11,
+          "sign": "ja",
+          "score_at_selection": 31,
+          "freq": 60
+        },
+        {
+          "rank": 12,
+          "sign": "ti",
+          "score_at_selection": 30,
+          "freq": 54
+        },
+        {
+          "rank": 13,
+          "sign": "u",
+          "score_at_selection": 22,
+          "freq": 34
+        },
+        {
+          "rank": 14,
+          "sign": "za",
+          "score_at_selection": 20,
+          "freq": 23
+        },
+        {
+          "rank": 15,
+          "sign": "ri",
+          "score_at_selection": 16,
+          "freq": 49
+        }
+      ]
+    },
+    "LA_kaphtor_corpus": {
+      "evaluation": {
+        "true_vowels": [
+          "a",
+          "e",
+          "i",
+          "o",
+          "u"
+        ],
+        "n_predicted_total": 51,
+        "tp": [
+          "e"
+        ],
+        "fn": [
+          "a",
+          "i",
+          "o",
+          "u"
+        ],
+        "precision_all_selected": 0.0196,
+        "recall_all_selected": 0.2,
+        "f1_all_selected": 0.0357,
+        "top5_predicted": [
+          "ta",
+          "ku",
+          "sa",
+          "si",
+          "na"
+        ],
+        "top5_hits": [],
+        "top5_precision": 0.0,
+        "top5_recall": 0.0,
+        "top10_predicted": [
+          "ta",
+          "ku",
+          "sa",
+          "si",
+          "na",
+          "da",
+          "ki",
+          "ja",
+          "nu",
+          "du"
+        ],
+        "top10_hits": [],
+        "top10_precision": 0.0,
+        "top10_recall": 0.0,
+        "true_vowel_ranks": {
+          "a": null,
+          "e": 37,
+          "i": null,
+          "o": null,
+          "u": null
+        }
+      },
+      "top15_predicted": [
+        {
+          "rank": 1,
+          "sign": "ta",
+          "score_at_selection": 165,
+          "freq": 110
+        },
+        {
+          "rank": 2,
+          "sign": "ku",
+          "score_at_selection": 146,
+          "freq": 122
+        },
+        {
+          "rank": 3,
+          "sign": "sa",
+          "score_at_selection": 124,
+          "freq": 109
+        },
+        {
+          "rank": 4,
+          "sign": "si",
+          "score_at_selection": 116,
+          "freq": 89
+        },
+        {
+          "rank": 5,
+          "sign": "na",
+          "score_at_selection": 96,
+          "freq": 100
+        },
+        {
+          "rank": 6,
+          "sign": "da",
+          "score_at_selection": 88,
+          "freq": 106
+        },
+        {
+          "rank": 7,
+          "sign": "ki",
+          "score_at_selection": 75,
+          "freq": 85
+        },
+        {
+          "rank": 8,
+          "sign": "ja",
+          "score_at_selection": 68,
+          "freq": 111
+        },
+        {
+          "rank": 9,
+          "sign": "nu",
+          "score_at_selection": 55,
+          "freq": 45
+        },
+        {
+          "rank": 10,
+          "sign": "du",
+          "score_at_selection": 48,
+          "freq": 52
+        },
+        {
+          "rank": 11,
+          "sign": "te",
+          "score_at_selection": 40,
+          "freq": 76
+        },
+        {
+          "rank": 12,
+          "sign": "vs",
+          "score_at_selection": 40,
+          "freq": 36
+        },
+        {
+          "rank": 13,
+          "sign": "*301",
+          "score_at_selection": 35,
+          "freq": 31
+        },
+        {
+          "rank": 14,
+          "sign": "di",
+          "score_at_selection": 32,
+          "freq": 77
+        },
+        {
+          "rank": 15,
+          "sign": "za",
+          "score_at_selection": 27,
+          "freq": 26
+        }
+      ]
+    },
+    "CH": {
+      "total_signs": 94,
+      "n_predicted_vowels": 42,
+      "predicted_vowels_crosschecked": [
+        {
+          "rank": 1,
+          "ch_sign": "049",
+          "score": 147,
+          "freq": 134,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB37",
+              "linear_b_value": "ti",
+              "confidence": "HIGH",
+              "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 2,
+          "ch_sign": "031",
+          "score": 88,
+          "freq": 73,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB27",
+              "linear_b_value": "re",
+              "confidence": "HIGH",
+              "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 3,
+          "ch_sign": "038",
+          "score": 79,
+          "freq": 79,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB57",
+              "linear_b_value": "ja",
+              "confidence": "HIGH",
+              "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 4,
+          "ch_sign": "056",
+          "score": 72,
+          "freq": 66,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB51",
+              "linear_b_value": "du",
+              "confidence": "CANDIDATE",
+              "source": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 5,
+          "ch_sign": "019",
+          "score": 65,
+          "freq": 66,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB31",
+              "linear_b_value": "sa",
+              "confidence": "HIGH",
+              "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 6,
+          "ch_sign": "005",
+          "score": 50,
+          "freq": 52,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB79",
+              "linear_b_value": "zu",
+              "confidence": "HIGH",
+              "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 7,
+          "ch_sign": "057",
+          "score": 43,
+          "freq": 44,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 8,
+          "ch_sign": "070",
+          "score": 32,
+          "freq": 70,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB02",
+              "linear_b_value": "ro",
+              "confidence": "HIGH",
+              "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 9,
+          "ch_sign": "054",
+          "score": 25,
+          "freq": 21,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB80",
+              "linear_b_value": "ma",
+              "confidence": "NEAR_MISS_PENDING_PALAEOGRAPHY",
+              "source": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 10,
+          "ch_sign": "036",
+          "score": 24,
+          "freq": 30,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 11,
+          "ch_sign": "041",
+          "score": 12,
+          "freq": 25,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB54",
+              "linear_b_value": "wa",
+              "confidence": "HIGH",
+              "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 12,
+          "ch_sign": "077",
+          "score": 11,
+          "freq": 19,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 13,
+          "ch_sign": "052",
+          "score": 10,
+          "freq": 13,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB24",
+              "linear_b_value": "ne",
+              "confidence": "HIGH",
+              "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 14,
+          "ch_sign": "062",
+          "score": 10,
+          "freq": 12,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB06",
+              "linear_b_value": "na",
+              "confidence": "LOW",
+              "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 15,
+          "ch_sign": "046",
+          "score": 10,
+          "freq": 11,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 16,
+          "ch_sign": "007",
+          "score": 7,
+          "freq": 9,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB09",
+              "linear_b_value": "se",
+              "confidence": "HIGH",
+              "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
+            },
+            {
+              "linear_a_sign": "AB73",
+              "linear_b_value": "mi",
+              "confidence": "MEDIUM",
+              "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 17,
+          "ch_sign": "032",
+          "score": 7,
+          "freq": 8,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 18,
+          "ch_sign": "053",
+          "score": 6,
+          "freq": 12,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 19,
+          "ch_sign": "020",
+          "score": 5,
+          "freq": 9,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB13",
+              "linear_b_value": "me",
+              "confidence": "HIGH",
+              "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 20,
+          "ch_sign": "002",
+          "score": 5,
+          "freq": 7,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB70",
+              "linear_b_value": "ko",
+              "confidence": "HIGH",
+              "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 21,
+          "ch_sign": "033",
+          "score": 5,
+          "freq": 4,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 22,
+          "ch_sign": "060",
+          "score": 3,
+          "freq": 10,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 23,
+          "ch_sign": "066",
+          "score": 3,
+          "freq": 4,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 24,
+          "ch_sign": "068",
+          "score": 2,
+          "freq": 12,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 25,
+          "ch_sign": "088",
+          "score": 2,
+          "freq": 2,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 26,
+          "ch_sign": "065",
+          "score": 2,
+          "freq": 2,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 27,
+          "ch_sign": "064",
+          "score": 2,
+          "freq": 2,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 28,
+          "ch_sign": "037",
+          "score": 2,
+          "freq": 2,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB54",
+              "linear_b_value": "wa",
+              "confidence": "HIGH",
+              "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 29,
+          "ch_sign": "074",
+          "score": 2,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 30,
+          "ch_sign": "017",
+          "score": 1,
+          "freq": 6,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB85",
+              "linear_b_value": "au",
+              "confidence": "HIGH",
+              "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 31,
+          "ch_sign": "076",
+          "score": 1,
+          "freq": 3,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 32,
+          "ch_sign": "091",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 33,
+          "ch_sign": "090",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 34,
+          "ch_sign": "089",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 35,
+          "ch_sign": "085",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 36,
+          "ch_sign": "083",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 37,
+          "ch_sign": "081",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 38,
+          "ch_sign": "030",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 39,
+          "ch_sign": "026",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 40,
+          "ch_sign": "024",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [
+            {
+              "linear_a_sign": "AB30",
+              "linear_b_value": "ni",
+              "confidence": "HIGH",
+              "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
+            }
+          ],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 41,
+          "ch_sign": "004",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        },
+        {
+          "rank": 42,
+          "ch_sign": "001",
+          "score": 1,
+          "freq": 1,
+          "correspondences": [],
+          "maps_to_la_vowel": false
+        }
+      ],
+      "known_ch_vowel_cognates_in_sukhotin": {
+        "CH_008->AB28(i)": {
+          "confidence": "HIGH",
+          "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s",
+          "sukhotin_rank": null,
+          "selected_by_sukhotin": false
+        },
+        "CH_009->AB61(o)": {
+          "confidence": "HIGH",
+          "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s",
+          "sukhotin_rank": null,
+          "selected_by_sukhotin": false
+        },
+        "CH_028->AB38(e)": {
+          "confidence": "HIGH",
+          "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s",
+          "sukhotin_rank": null,
+          "selected_by_sukhotin": false
+        },
+        "CH_042->AB08(a)": {
+          "confidence": "HIGH",
+          "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s",
+          "sukhotin_rank": null,
+          "selected_by_sukhotin": false
+        },
+        "CH_094->AB38(e)": {
+          "confidence": "HIGH",
+          "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)",
+          "sukhotin_rank": null,
+          "selected_by_sukhotin": false
+        }
+      }
+    }
+  },
+  "task_4c2_alignment": {
+    "positive_control_LA_SigLA_vs_LB": {
+      "name": "Positive_Control_LA_SigLA_vs_LB",
+      "n_pairs_input": 55,
+      "n_pairs_active": 51,
+      "min_freq": 3,
+      "n_permutations": 10000,
+      "positional_cosine": {
+        "observed": 0.7973,
+        "null_mean": 0.7044,
+        "null_std": 0.0249,
+        "Z": 3.724,
+        "p_value": 0.0002
+      },
+      "positional_pearson_r": {
+        "observed": 0.3188,
+        "null_mean": -0.0479,
+        "null_std": 0.0925,
+        "Z": 3.965,
+        "p_value": 0.0001
+      },
+      "mantel_transition_r": {
+        "observed": 0.0248,
+        "null_mean": -0.0003,
+        "null_std": 0.0221,
+        "Z": 1.136,
+        "p_value": 0.12699
+      },
+      "nonzero_transitions_1": 558,
+      "nonzero_transitions_2": 1298,
+      "total_off_diag_cells": 2550,
+      "pair_details": [
+        {
+          "sign_1": "a",
+          "sign_2": "a",
+          "freq_1": 88,
+          "freq_2": 814,
+          "prof_1": [
+            0.943,
+            0.023,
+            0.034
+          ],
+          "prof_2": [
+            0.891,
+            0.039,
+            0.07
+          ],
+          "cosine": 0.9989
+        },
+        {
+          "sign_1": "na",
+          "sign_2": "na",
+          "freq_1": 66,
+          "freq_2": 681,
+          "prof_1": [
+            0.061,
+            0.439,
+            0.5
+          ],
+          "prof_2": [
+            0.022,
+            0.507,
+            0.471
+          ],
+          "cosine": 0.9932
+        },
+        {
+          "sign_1": "o",
+          "sign_2": "o",
+          "freq_1": 7,
+          "freq_2": 912,
+          "prof_1": [
+            0.571,
+            0.286,
+            0.143
+          ],
+          "prof_2": [
+            0.591,
+            0.216,
+            0.193
+          ],
+          "cosine": 0.991
+        },
+        {
+          "sign_1": "ku",
+          "sign_2": "ku",
+          "freq_1": 106,
+          "freq_2": 239,
+          "prof_1": [
+            0.67,
+            0.255,
+            0.075
+          ],
+          "prof_2": [
+            0.778,
+            0.201,
+            0.021
+          ],
+          "cosine": 0.9908
+        },
+        {
+          "sign_1": "qa",
+          "sign_2": "qa",
+          "freq_1": 26,
+          "freq_2": 144,
+          "prof_1": [
+            0.692,
+            0.231,
+            0.077
+          ],
+          "prof_2": [
+            0.597,
+            0.243,
+            0.16
+          ],
+          "cosine": 0.9885
+        },
+        {
+          "sign_1": "ta",
+          "sign_2": "ta",
+          "freq_1": 76,
+          "freq_2": 735,
+          "prof_1": [
+            0.25,
+            0.434,
+            0.316
+          ],
+          "prof_2": [
+            0.133,
+            0.469,
+            0.397
+          ],
+          "cosine": 0.973
+        },
+        {
+          "sign_1": "da",
+          "sign_2": "da",
+          "freq_1": 83,
+          "freq_2": 441,
+          "prof_1": [
+            0.518,
+            0.337,
+            0.145
+          ],
+          "prof_2": [
+            0.512,
+            0.46,
+            0.027
+          ],
+          "cosine": 0.9703
+        },
+        {
+          "sign_1": "ta2",
+          "sign_2": "ta2",
+          "freq_1": 10,
+          "freq_2": 11,
+          "prof_1": [
+            0.2,
+            0.0,
+            0.8
+          ],
+          "prof_2": [
+            0.0,
+            0.091,
+            0.909
+          ],
+          "cosine": 0.9653
+        },
+        {
+          "sign_1": "ko",
+          "sign_2": "ko",
+          "freq_1": 9,
+          "freq_2": 1049,
+          "prof_1": [
+            0.444,
+            0.333,
+            0.222
+          ],
+          "prof_2": [
+            0.589,
+            0.284,
+            0.127
+          ],
+          "cosine": 0.9651
+        },
+        {
+          "sign_1": "i",
+          "sign_2": "i",
+          "freq_1": 74,
+          "freq_2": 350,
+          "prof_1": [
+            0.459,
+            0.351,
+            0.189
+          ],
+          "prof_2": [
+            0.337,
+            0.463,
+            0.2
+          ],
+          "cosine": 0.9627
+        },
+        {
+          "sign_1": "ka",
+          "sign_2": "ka",
+          "freq_1": 73,
+          "freq_2": 481,
+          "prof_1": [
+            0.466,
+            0.233,
+            0.301
+          ],
+          "prof_2": [
+            0.428,
+            0.364,
+            0.208
+          ],
+          "cosine": 0.9622
+        },
+        {
+          "sign_1": "ro",
+          "sign_2": "ro",
+          "freq_1": 74,
+          "freq_2": 1003,
+          "prof_1": [
+            0.027,
+            0.095,
+            0.878
+          ],
+          "prof_2": [
+            0.028,
+            0.286,
+            0.686
+          ],
+          "cosine": 0.9589
+        },
+        {
+          "sign_1": "ma",
+          "sign_2": "ma",
+          "freq_1": 64,
+          "freq_2": 253,
+          "prof_1": [
+            0.312,
+            0.406,
+            0.281
+          ],
+          "prof_2": [
+            0.344,
+            0.526,
+            0.13
+          ],
+          "cosine": 0.9537
+        },
+        {
+          "sign_1": "po",
+          "sign_2": "po",
+          "freq_1": 4,
+          "freq_2": 323,
+          "prof_1": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "prof_2": [
+            0.641,
+            0.276,
+            0.084
+          ],
+          "cosine": 0.9535
+        },
+        {
+          "sign_1": "za",
+          "sign_2": "za",
+          "freq_1": 23,
+          "freq_2": 49,
+          "prof_1": [
+            0.0,
+            0.391,
+            0.609
+          ],
+          "prof_2": [
+            0.184,
+            0.245,
+            0.571
+          ],
+          "cosine": 0.9458
+        },
+        {
+          "sign_1": "ri",
+          "sign_2": "ri",
+          "freq_1": 49,
+          "freq_2": 484,
+          "prof_1": [
+            0.102,
+            0.633,
+            0.265
+          ],
+          "prof_2": [
+            0.143,
+            0.822,
+            0.035
+          ],
+          "cosine": 0.9392
+        },
+        {
+          "sign_1": "pa",
+          "sign_2": "pa",
+          "freq_1": 61,
+          "freq_2": 614,
+          "prof_1": [
+            0.525,
+            0.197,
+            0.279
+          ],
+          "prof_2": [
+            0.73,
+            0.199,
+            0.072
+          ],
+          "cosine": 0.9295
+        },
+        {
+          "sign_1": "ra",
+          "sign_2": "ra",
+          "freq_1": 55,
+          "freq_2": 764,
+          "prof_1": [
+            0.109,
+            0.436,
+            0.455
+          ],
+          "prof_2": [
+            0.204,
+            0.538,
+            0.258
+          ],
+          "cosine": 0.9281
+        },
+        {
+          "sign_1": "nu",
+          "sign_2": "nu",
+          "freq_1": 29,
+          "freq_2": 99,
+          "prof_1": [
+            0.069,
+            0.552,
+            0.379
+          ],
+          "prof_2": [
+            0.051,
+            0.778,
+            0.172
+          ],
+          "cosine": 0.9266
+        },
+        {
+          "sign_1": "ke",
+          "sign_2": "ke",
+          "freq_1": 7,
+          "freq_2": 877,
+          "prof_1": [
+            0.143,
+            0.429,
+            0.429
+          ],
+          "prof_2": [
+            0.245,
+            0.539,
+            0.216
+          ],
+          "cosine": 0.9133
+        },
+        {
+          "sign_1": "pu2",
+          "sign_2": "pu2",
+          "freq_1": 4,
+          "freq_2": 30,
+          "prof_1": [
+            0.0,
+            0.75,
+            0.25
+          ],
+          "prof_2": [
+            0.3,
+            0.667,
+            0.033
+          ],
+          "cosine": 0.8786
+        },
+        {
+          "sign_1": "du",
+          "sign_2": "du",
+          "freq_1": 47,
+          "freq_2": 73,
+          "prof_1": [
+            0.34,
+            0.362,
+            0.298
+          ],
+          "prof_2": [
+            0.479,
+            0.493,
+            0.027
+          ],
+          "cosine": 0.8773
+        },
+        {
+          "sign_1": "pu",
+          "sign_2": "pu",
+          "freq_1": 12,
+          "freq_2": 150,
+          "prof_1": [
+            0.583,
+            0.083,
+            0.333
+          ],
+          "prof_2": [
+            0.74,
+            0.24,
+            0.02
+          ],
+          "cosine": 0.87
+        },
+        {
+          "sign_1": "mi",
+          "sign_2": "mi",
+          "freq_1": 40,
+          "freq_2": 174,
+          "prof_1": [
+            0.225,
+            0.45,
+            0.325
+          ],
+          "prof_2": [
+            0.19,
+            0.747,
+            0.063
+          ],
+          "cosine": 0.8622
+        },
+        {
+          "sign_1": "ni",
+          "sign_2": "ni",
+          "freq_1": 38,
+          "freq_2": 247,
+          "prof_1": [
+            0.105,
+            0.553,
+            0.342
+          ],
+          "prof_2": [
+            0.0,
+            0.96,
+            0.04
+          ],
+          "cosine": 0.8605
+        },
+        {
+          "sign_1": "pi",
+          "sign_2": "pi",
+          "freq_1": 19,
+          "freq_2": 379,
+          "prof_1": [
+            0.421,
+            0.368,
+            0.211
+          ],
+          "prof_2": [
+            0.169,
+            0.425,
+            0.406
+          ],
+          "cosine": 0.8565
+        },
+        {
+          "sign_1": "ja",
+          "sign_2": "ja",
+          "freq_1": 60,
+          "freq_2": 766,
+          "prof_1": [
+            0.317,
+            0.25,
+            0.433
+          ],
+          "prof_2": [
+            0.01,
+            0.356,
+            0.633
+          ],
+          "cosine": 0.8525
+        },
+        {
+          "sign_1": "di",
+          "sign_2": "di",
+          "freq_1": 55,
+          "freq_2": 133,
+          "prof_1": [
+            0.309,
+            0.4,
+            0.291
+          ],
+          "prof_2": [
+            0.579,
+            0.398,
+            0.023
+          ],
+          "cosine": 0.841
+        },
+        {
+          "sign_1": "wa",
+          "sign_2": "wa",
+          "freq_1": 14,
+          "freq_2": 402,
+          "prof_1": [
+            0.5,
+            0.143,
+            0.357
+          ],
+          "prof_2": [
+            0.189,
+            0.348,
+            0.463
+          ],
+          "cosine": 0.8054
+        },
+        {
+          "sign_1": "si",
+          "sign_2": "si",
+          "freq_1": 56,
+          "freq_2": 421,
+          "prof_1": [
+            0.393,
+            0.339,
+            0.268
+          ],
+          "prof_2": [
+            0.114,
+            0.67,
+            0.216
+          ],
+          "cosine": 0.7922
+        },
+        {
+          "sign_1": "to",
+          "sign_2": "to",
+          "freq_1": 12,
+          "freq_2": 1296,
+          "prof_1": [
+            0.167,
+            0.583,
+            0.25
+          ],
+          "prof_2": [
+            0.262,
+            0.25,
+            0.488
+          ],
+          "cosine": 0.7813
+        },
+        {
+          "sign_1": "ki",
+          "sign_2": "ki",
+          "freq_1": 65,
+          "freq_2": 288,
+          "prof_1": [
+            0.523,
+            0.277,
+            0.2
+          ],
+          "prof_2": [
+            0.295,
+            0.691,
+            0.014
+          ],
+          "cosine": 0.7423
+        },
+        {
+          "sign_1": "de",
+          "sign_2": "de",
+          "freq_1": 18,
+          "freq_2": 326,
+          "prof_1": [
+            0.111,
+            0.556,
+            0.333
+          ],
+          "prof_2": [
+            0.095,
+            0.202,
+            0.702
+          ],
+          "cosine": 0.7371
+        },
+        {
+          "sign_1": "ti",
+          "sign_2": "ti",
+          "freq_1": 54,
+          "freq_2": 360,
+          "prof_1": [
+            0.111,
+            0.407,
+            0.481
+          ],
+          "prof_2": [
+            0.183,
+            0.75,
+            0.067
+          ],
+          "cosine": 0.7214
+        },
+        {
+          "sign_1": "ne",
+          "sign_2": "ne",
+          "freq_1": 25,
+          "freq_2": 248,
+          "prof_1": [
+            0.0,
+            0.32,
+            0.68
+          ],
+          "prof_2": [
+            0.161,
+            0.597,
+            0.242
+          ],
+          "cosine": 0.7125
+        },
+        {
+          "sign_1": "se",
+          "sign_2": "se",
+          "freq_1": 37,
+          "freq_2": 131,
+          "prof_1": [
+            0.081,
+            0.324,
+            0.595
+          ],
+          "prof_2": [
+            0.183,
+            0.634,
+            0.183
+          ],
+          "cosine": 0.7052
+        },
+        {
+          "sign_1": "te",
+          "sign_2": "te",
+          "freq_1": 41,
+          "freq_2": 709,
+          "prof_1": [
+            0.268,
+            0.171,
+            0.561
+          ],
+          "prof_2": [
+            0.274,
+            0.512,
+            0.214
+          ],
+          "cosine": 0.7044
+        },
+        {
+          "sign_1": "sa",
+          "sign_2": "sa",
+          "freq_1": 64,
+          "freq_2": 189,
+          "prof_1": [
+            0.688,
+            0.266,
+            0.047
+          ],
+          "prof_2": [
+            0.254,
+            0.529,
+            0.217
+          ],
+          "cosine": 0.704
+        },
+        {
+          "sign_1": "su",
+          "sign_2": "su",
+          "freq_1": 27,
+          "freq_2": 95,
+          "prof_1": [
+            0.222,
+            0.37,
+            0.407
+          ],
+          "prof_2": [
+            0.568,
+            0.411,
+            0.021
+          ],
+          "cosine": 0.6889
+        },
+        {
+          "sign_1": "ra2",
+          "sign_2": "ra2",
+          "freq_1": 35,
+          "freq_2": 37,
+          "prof_1": [
+            0.029,
+            0.171,
+            0.8
+          ],
+          "prof_2": [
+            0.0,
+            0.622,
+            0.378
+          ],
+          "cosine": 0.687
+        },
+        {
+          "sign_1": "qi",
+          "sign_2": "qi",
+          "freq_1": 16,
+          "freq_2": 53,
+          "prof_1": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "prof_2": [
+            0.283,
+            0.717,
+            0.0
+          ],
+          "cosine": 0.6795
+        },
+        {
+          "sign_1": "e",
+          "sign_2": "e",
+          "freq_1": 11,
+          "freq_2": 1101,
+          "prof_1": [
+            0.273,
+            0.273,
+            0.455
+          ],
+          "prof_2": [
+            0.694,
+            0.207,
+            0.099
+          ],
+          "cosine": 0.6673
+        },
+        {
+          "sign_1": "tu",
+          "sign_2": "tu",
+          "freq_1": 37,
+          "freq_2": 132,
+          "prof_1": [
+            0.243,
+            0.297,
+            0.459
+          ],
+          "prof_2": [
+            0.614,
+            0.356,
+            0.03
+          ],
+          "cosine": 0.6326
+        },
+        {
+          "sign_1": "re",
+          "sign_2": "re",
+          "freq_1": 60,
+          "freq_2": 577,
+          "prof_1": [
+            0.067,
+            0.35,
+            0.583
+          ],
+          "prof_2": [
+            0.095,
+            0.797,
+            0.107
+          ],
+          "cosine": 0.6286
+        },
+        {
+          "sign_1": "ru",
+          "sign_2": "ru",
+          "freq_1": 51,
+          "freq_2": 216,
+          "prof_1": [
+            0.176,
+            0.314,
+            0.51
+          ],
+          "prof_2": [
+            0.356,
+            0.606,
+            0.037
+          ],
+          "cosine": 0.6188
+        },
+        {
+          "sign_1": "u",
+          "sign_2": "u",
+          "freq_1": 34,
+          "freq_2": 516,
+          "prof_1": [
+            0.647,
+            0.118,
+            0.235
+          ],
+          "prof_2": [
+            0.192,
+            0.496,
+            0.312
+          ],
+          "cosine": 0.5941
+        },
+        {
+          "sign_1": "mu",
+          "sign_2": "mu",
+          "freq_1": 4,
+          "freq_2": 23,
+          "prof_1": [
+            0.25,
+            0.25,
+            0.5
+          ],
+          "prof_2": [
+            0.522,
+            0.478,
+            0.0
+          ],
+          "cosine": 0.5768
+        },
+        {
+          "sign_1": "qe",
+          "sign_2": "qe",
+          "freq_1": 25,
+          "freq_2": 333,
+          "prof_1": [
+            0.64,
+            0.2,
+            0.16
+          ],
+          "prof_2": [
+            0.207,
+            0.138,
+            0.655
+          ],
+          "cosine": 0.5488
+        },
+        {
+          "sign_1": "me",
+          "sign_2": "me",
+          "freq_1": 13,
+          "freq_2": 447,
+          "prof_1": [
+            0.231,
+            0.154,
+            0.615
+          ],
+          "prof_2": [
+            0.383,
+            0.575,
+            0.043
+          ],
+          "cosine": 0.4344
+        },
+        {
+          "sign_1": "wi",
+          "sign_2": "wi",
+          "freq_1": 13,
+          "freq_2": 239,
+          "prof_1": [
+            0.462,
+            0.077,
+            0.462
+          ],
+          "prof_2": [
+            0.272,
+            0.711,
+            0.017
+          ],
+          "cosine": 0.3755
+        },
+        {
+          "sign_1": "je",
+          "sign_2": "je",
+          "freq_1": 7,
+          "freq_2": 103,
+          "prof_1": [
+            0.714,
+            0.0,
+            0.286
+          ],
+          "prof_2": [
+            0.01,
+            0.971,
+            0.019
+          ],
+          "cosine": 0.0167
+        }
+      ]
+    },
+    "positive_control_LA_Kaphtor_vs_LB": {
+      "name": "Positive_Control_LA_Kaphtor_vs_LB",
+      "n_pairs_input": 55,
+      "n_pairs_active": 51,
+      "min_freq": 3,
+      "n_permutations": 10000,
+      "positional_cosine": {
+        "observed": 0.7986,
+        "null_mean": 0.7156,
+        "null_std": 0.0244,
+        "Z": 3.405,
+        "p_value": 0.0001
+      },
+      "positional_pearson_r": {
+        "observed": 0.3105,
+        "null_mean": -0.0244,
+        "null_std": 0.093,
+        "Z": 3.603,
+        "p_value": 0.0001
+      },
+      "mantel_transition_r": {
+        "observed": 0.0492,
+        "null_mean": 0.0002,
+        "null_std": 0.0231,
+        "Z": 2.124,
+        "p_value": 0.0266
+      },
+      "nonzero_transitions_1": 726,
+      "nonzero_transitions_2": 1283,
+      "total_off_diag_cells": 2550,
+      "pair_details": [
+        {
+          "sign_1": "a",
+          "sign_2": "a",
+          "freq_1": 137,
+          "freq_2": 814,
+          "prof_1": [
+            0.905,
+            0.051,
+            0.044
+          ],
+          "prof_2": [
+            0.891,
+            0.039,
+            0.07
+          ],
+          "cosine": 0.9995
+        },
+        {
+          "sign_1": "qa",
+          "sign_2": "qa",
+          "freq_1": 38,
+          "freq_2": 144,
+          "prof_1": [
+            0.605,
+            0.263,
+            0.132
+          ],
+          "prof_2": [
+            0.597,
+            0.243,
+            0.16
+          ],
+          "cosine": 0.9987
+        },
+        {
+          "sign_1": "na",
+          "sign_2": "na",
+          "freq_1": 100,
+          "freq_2": 681,
+          "prof_1": [
+            0.06,
+            0.5,
+            0.44
+          ],
+          "prof_2": [
+            0.022,
+            0.507,
+            0.471
+          ],
+          "cosine": 0.9979
+        },
+        {
+          "sign_1": "ku",
+          "sign_2": "ku",
+          "freq_1": 122,
+          "freq_2": 239,
+          "prof_1": [
+            0.672,
+            0.23,
+            0.098
+          ],
+          "prof_2": [
+            0.778,
+            0.201,
+            0.021
+          ],
+          "cosine": 0.9909
+        },
+        {
+          "sign_1": "o",
+          "sign_2": "o",
+          "freq_1": 9,
+          "freq_2": 912,
+          "prof_1": [
+            0.667,
+            0.222,
+            0.111
+          ],
+          "prof_2": [
+            0.591,
+            0.216,
+            0.193
+          ],
+          "cosine": 0.9897
+        },
+        {
+          "sign_1": "ta2",
+          "sign_2": "ta2",
+          "freq_1": 13,
+          "freq_2": 11,
+          "prof_1": [
+            0.154,
+            0.077,
+            0.769
+          ],
+          "prof_2": [
+            0.0,
+            0.091,
+            0.909
+          ],
+          "cosine": 0.9808
+        },
+        {
+          "sign_1": "ko",
+          "sign_2": "ko",
+          "freq_1": 11,
+          "freq_2": 1049,
+          "prof_1": [
+            0.455,
+            0.364,
+            0.182
+          ],
+          "prof_2": [
+            0.589,
+            0.284,
+            0.127
+          ],
+          "cosine": 0.9701
+        },
+        {
+          "sign_1": "po",
+          "sign_2": "po",
+          "freq_1": 8,
+          "freq_2": 323,
+          "prof_1": [
+            0.5,
+            0.375,
+            0.125
+          ],
+          "prof_2": [
+            0.641,
+            0.276,
+            0.084
+          ],
+          "cosine": 0.9696
+        },
+        {
+          "sign_1": "ta",
+          "sign_2": "ta",
+          "freq_1": 110,
+          "freq_2": 735,
+          "prof_1": [
+            0.227,
+            0.518,
+            0.255
+          ],
+          "prof_2": [
+            0.133,
+            0.469,
+            0.397
+          ],
+          "cosine": 0.9597
+        },
+        {
+          "sign_1": "da",
+          "sign_2": "da",
+          "freq_1": 106,
+          "freq_2": 441,
+          "prof_1": [
+            0.5,
+            0.321,
+            0.179
+          ],
+          "prof_2": [
+            0.512,
+            0.46,
+            0.027
+          ],
+          "cosine": 0.9556
+        },
+        {
+          "sign_1": "ro",
+          "sign_2": "ro",
+          "freq_1": 86,
+          "freq_2": 1003,
+          "prof_1": [
+            0.047,
+            0.081,
+            0.872
+          ],
+          "prof_2": [
+            0.028,
+            0.286,
+            0.686
+          ],
+          "cosine": 0.9547
+        },
+        {
+          "sign_1": "ka",
+          "sign_2": "ka",
+          "freq_1": 93,
+          "freq_2": 481,
+          "prof_1": [
+            0.452,
+            0.226,
+            0.323
+          ],
+          "prof_2": [
+            0.428,
+            0.364,
+            0.208
+          ],
+          "cosine": 0.9544
+        },
+        {
+          "sign_1": "ri",
+          "sign_2": "ri",
+          "freq_1": 60,
+          "freq_2": 484,
+          "prof_1": [
+            0.15,
+            0.617,
+            0.233
+          ],
+          "prof_2": [
+            0.143,
+            0.822,
+            0.035
+          ],
+          "cosine": 0.9502
+        },
+        {
+          "sign_1": "i",
+          "sign_2": "i",
+          "freq_1": 110,
+          "freq_2": 350,
+          "prof_1": [
+            0.5,
+            0.355,
+            0.145
+          ],
+          "prof_2": [
+            0.337,
+            0.463,
+            0.2
+          ],
+          "cosine": 0.9468
+        },
+        {
+          "sign_1": "za",
+          "sign_2": "za",
+          "freq_1": 26,
+          "freq_2": 49,
+          "prof_1": [
+            0.0,
+            0.423,
+            0.577
+          ],
+          "prof_2": [
+            0.184,
+            0.245,
+            0.571
+          ],
+          "cosine": 0.9342
+        },
+        {
+          "sign_1": "ke",
+          "sign_2": "ke",
+          "freq_1": 12,
+          "freq_2": 877,
+          "prof_1": [
+            0.167,
+            0.417,
+            0.417
+          ],
+          "prof_2": [
+            0.245,
+            0.539,
+            0.216
+          ],
+          "cosine": 0.9205
+        },
+        {
+          "sign_1": "ra",
+          "sign_2": "ra",
+          "freq_1": 87,
+          "freq_2": 764,
+          "prof_1": [
+            0.08,
+            0.448,
+            0.471
+          ],
+          "prof_2": [
+            0.204,
+            0.538,
+            0.258
+          ],
+          "cosine": 0.9174
+        },
+        {
+          "sign_1": "sa",
+          "sign_2": "sa",
+          "freq_1": 109,
+          "freq_2": 189,
+          "prof_1": [
+            0.468,
+            0.413,
+            0.119
+          ],
+          "prof_2": [
+            0.254,
+            0.529,
+            0.217
+          ],
+          "cosine": 0.9136
+        },
+        {
+          "sign_1": "ma",
+          "sign_2": "ma",
+          "freq_1": 85,
+          "freq_2": 253,
+          "prof_1": [
+            0.294,
+            0.353,
+            0.353
+          ],
+          "prof_2": [
+            0.344,
+            0.526,
+            0.13
+          ],
+          "cosine": 0.8951
+        },
+        {
+          "sign_1": "pa",
+          "sign_2": "pa",
+          "freq_1": 70,
+          "freq_2": 614,
+          "prof_1": [
+            0.443,
+            0.271,
+            0.286
+          ],
+          "prof_2": [
+            0.73,
+            0.199,
+            0.072
+          ],
+          "cosine": 0.8828
+        },
+        {
+          "sign_1": "ni",
+          "sign_2": "ni",
+          "freq_1": 51,
+          "freq_2": 247,
+          "prof_1": [
+            0.098,
+            0.569,
+            0.333
+          ],
+          "prof_2": [
+            0.0,
+            0.96,
+            0.04
+          ],
+          "cosine": 0.8736
+        },
+        {
+          "sign_1": "pi",
+          "sign_2": "pi",
+          "freq_1": 40,
+          "freq_2": 379,
+          "prof_1": [
+            0.35,
+            0.5,
+            0.15
+          ],
+          "prof_2": [
+            0.169,
+            0.425,
+            0.406
+          ],
+          "cosine": 0.8649
+        },
+        {
+          "sign_1": "mi",
+          "sign_2": "mi",
+          "freq_1": 60,
+          "freq_2": 174,
+          "prof_1": [
+            0.217,
+            0.45,
+            0.333
+          ],
+          "prof_2": [
+            0.19,
+            0.747,
+            0.063
+          ],
+          "cosine": 0.8578
+        },
+        {
+          "sign_1": "nu",
+          "sign_2": "nu",
+          "freq_1": 45,
+          "freq_2": 99,
+          "prof_1": [
+            0.133,
+            0.444,
+            0.422
+          ],
+          "prof_2": [
+            0.051,
+            0.778,
+            0.172
+          ],
+          "cosine": 0.8486
+        },
+        {
+          "sign_1": "du",
+          "sign_2": "du",
+          "freq_1": 52,
+          "freq_2": 73,
+          "prof_1": [
+            0.327,
+            0.346,
+            0.327
+          ],
+          "prof_2": [
+            0.479,
+            0.493,
+            0.027
+          ],
+          "cosine": 0.8462
+        },
+        {
+          "sign_1": "wa",
+          "sign_2": "wa",
+          "freq_1": 32,
+          "freq_2": 402,
+          "prof_1": [
+            0.25,
+            0.562,
+            0.188
+          ],
+          "prof_2": [
+            0.189,
+            0.348,
+            0.463
+          ],
+          "cosine": 0.8416
+        },
+        {
+          "sign_1": "di",
+          "sign_2": "di",
+          "freq_1": 77,
+          "freq_2": 133,
+          "prof_1": [
+            0.312,
+            0.377,
+            0.312
+          ],
+          "prof_2": [
+            0.579,
+            0.398,
+            0.023
+          ],
+          "cosine": 0.828
+        },
+        {
+          "sign_1": "pu",
+          "sign_2": "pu",
+          "freq_1": 13,
+          "freq_2": 150,
+          "prof_1": [
+            0.538,
+            0.077,
+            0.385
+          ],
+          "prof_2": [
+            0.74,
+            0.24,
+            0.02
+          ],
+          "cosine": 0.8191
+        },
+        {
+          "sign_1": "de",
+          "sign_2": "de",
+          "freq_1": 26,
+          "freq_2": 326,
+          "prof_1": [
+            0.115,
+            0.5,
+            0.385
+          ],
+          "prof_2": [
+            0.095,
+            0.202,
+            0.702
+          ],
+          "cosine": 0.8088
+        },
+        {
+          "sign_1": "ki",
+          "sign_2": "ki",
+          "freq_1": 85,
+          "freq_2": 288,
+          "prof_1": [
+            0.482,
+            0.329,
+            0.188
+          ],
+          "prof_2": [
+            0.295,
+            0.691,
+            0.014
+          ],
+          "cosine": 0.8079
+        },
+        {
+          "sign_1": "ja",
+          "sign_2": "ja",
+          "freq_1": 111,
+          "freq_2": 766,
+          "prof_1": [
+            0.378,
+            0.189,
+            0.432
+          ],
+          "prof_2": [
+            0.01,
+            0.356,
+            0.633
+          ],
+          "cosine": 0.7852
+        },
+        {
+          "sign_1": "si",
+          "sign_2": "si",
+          "freq_1": 89,
+          "freq_2": 421,
+          "prof_1": [
+            0.416,
+            0.326,
+            0.258
+          ],
+          "prof_2": [
+            0.114,
+            0.67,
+            0.216
+          ],
+          "cosine": 0.7668
+        },
+        {
+          "sign_1": "tu",
+          "sign_2": "tu",
+          "freq_1": 50,
+          "freq_2": 132,
+          "prof_1": [
+            0.3,
+            0.32,
+            0.38
+          ],
+          "prof_2": [
+            0.614,
+            0.356,
+            0.03
+          ],
+          "cosine": 0.7511
+        },
+        {
+          "sign_1": "to",
+          "sign_2": "to",
+          "freq_1": 13,
+          "freq_2": 1296,
+          "prof_1": [
+            0.154,
+            0.615,
+            0.231
+          ],
+          "prof_2": [
+            0.262,
+            0.25,
+            0.488
+          ],
+          "cosine": 0.748
+        },
+        {
+          "sign_1": "te",
+          "sign_2": "te",
+          "freq_1": 76,
+          "freq_2": 709,
+          "prof_1": [
+            0.197,
+            0.237,
+            0.566
+          ],
+          "prof_2": [
+            0.274,
+            0.512,
+            0.214
+          ],
+          "cosine": 0.7437
+        },
+        {
+          "sign_1": "pu2",
+          "sign_2": "pu2",
+          "freq_1": 9,
+          "freq_2": 30,
+          "prof_1": [
+            0.111,
+            0.444,
+            0.444
+          ],
+          "prof_2": [
+            0.3,
+            0.667,
+            0.033
+          ],
+          "cosine": 0.7374
+        },
+        {
+          "sign_1": "su",
+          "sign_2": "su",
+          "freq_1": 38,
+          "freq_2": 95,
+          "prof_1": [
+            0.211,
+            0.447,
+            0.342
+          ],
+          "prof_2": [
+            0.568,
+            0.411,
+            0.021
+          ],
+          "cosine": 0.7363
+        },
+        {
+          "sign_1": "ru",
+          "sign_2": "ru",
+          "freq_1": 69,
+          "freq_2": 216,
+          "prof_1": [
+            0.188,
+            0.377,
+            0.435
+          ],
+          "prof_2": [
+            0.356,
+            0.606,
+            0.037
+          ],
+          "cosine": 0.7311
+        },
+        {
+          "sign_1": "se",
+          "sign_2": "se",
+          "freq_1": 50,
+          "freq_2": 131,
+          "prof_1": [
+            0.16,
+            0.3,
+            0.54
+          ],
+          "prof_2": [
+            0.183,
+            0.634,
+            0.183
+          ],
+          "cosine": 0.7287
+        },
+        {
+          "sign_1": "ti",
+          "sign_2": "ti",
+          "freq_1": 76,
+          "freq_2": 360,
+          "prof_1": [
+            0.118,
+            0.395,
+            0.487
+          ],
+          "prof_2": [
+            0.183,
+            0.75,
+            0.067
+          ],
+          "cosine": 0.7085
+        },
+        {
+          "sign_1": "u",
+          "sign_2": "u",
+          "freq_1": 50,
+          "freq_2": 516,
+          "prof_1": [
+            0.58,
+            0.2,
+            0.22
+          ],
+          "prof_2": [
+            0.192,
+            0.496,
+            0.312
+          ],
+          "cosine": 0.6945
+        },
+        {
+          "sign_1": "e",
+          "sign_2": "e",
+          "freq_1": 16,
+          "freq_2": 1101,
+          "prof_1": [
+            0.312,
+            0.188,
+            0.5
+          ],
+          "prof_2": [
+            0.694,
+            0.207,
+            0.099
+          ],
+          "cosine": 0.6748
+        },
+        {
+          "sign_1": "ra2",
+          "sign_2": "ra2",
+          "freq_1": 44,
+          "freq_2": 37,
+          "prof_1": [
+            0.023,
+            0.136,
+            0.841
+          ],
+          "prof_2": [
+            0.0,
+            0.622,
+            0.378
+          ],
+          "cosine": 0.6497
+        },
+        {
+          "sign_1": "mu",
+          "sign_2": "mu",
+          "freq_1": 11,
+          "freq_2": 23,
+          "prof_1": [
+            0.273,
+            0.273,
+            0.455
+          ],
+          "prof_2": [
+            0.522,
+            0.478,
+            0.0
+          ],
+          "cosine": 0.6464
+        },
+        {
+          "sign_1": "ne",
+          "sign_2": "ne",
+          "freq_1": 33,
+          "freq_2": 248,
+          "prof_1": [
+            0.03,
+            0.242,
+            0.727
+          ],
+          "prof_2": [
+            0.161,
+            0.597,
+            0.242
+          ],
+          "cosine": 0.6391
+        },
+        {
+          "sign_1": "re",
+          "sign_2": "re",
+          "freq_1": 86,
+          "freq_2": 577,
+          "prof_1": [
+            0.116,
+            0.314,
+            0.57
+          ],
+          "prof_2": [
+            0.095,
+            0.797,
+            0.107
+          ],
+          "cosine": 0.6026
+        },
+        {
+          "sign_1": "qe",
+          "sign_2": "qe",
+          "freq_1": 33,
+          "freq_2": 333,
+          "prof_1": [
+            0.576,
+            0.242,
+            0.182
+          ],
+          "prof_2": [
+            0.207,
+            0.138,
+            0.655
+          ],
+          "cosine": 0.5965
+        },
+        {
+          "sign_1": "au",
+          "sign_2": "au",
+          "freq_1": 3,
+          "freq_2": 28,
+          "prof_1": [
+            0.333,
+            0.667,
+            0.0
+          ],
+          "prof_2": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "cosine": 0.4472
+        },
+        {
+          "sign_1": "wi",
+          "sign_2": "wi",
+          "freq_1": 17,
+          "freq_2": 239,
+          "prof_1": [
+            0.529,
+            0.059,
+            0.412
+          ],
+          "prof_2": [
+            0.272,
+            0.711,
+            0.017
+          ],
+          "cosine": 0.3758
+        },
+        {
+          "sign_1": "me",
+          "sign_2": "me",
+          "freq_1": 24,
+          "freq_2": 447,
+          "prof_1": [
+            0.125,
+            0.167,
+            0.708
+          ],
+          "prof_2": [
+            0.383,
+            0.575,
+            0.043
+          ],
+          "cosine": 0.3401
+        },
+        {
+          "sign_1": "je",
+          "sign_2": "je",
+          "freq_1": 12,
+          "freq_2": 103,
+          "prof_1": [
+            0.417,
+            0.083,
+            0.5
+          ],
+          "prof_2": [
+            0.01,
+            0.971,
+            0.019
+          ],
+          "cosine": 0.1486
+        }
+      ]
+    },
+    "test1_CH_vs_LA_SigLA_FMV2022_HIGH": {
+      "name": "Test1_CH_vs_LA_SigLA_FMV2022_HIGH",
+      "n_pairs_input": 18,
+      "n_pairs_active": 16,
+      "min_freq": 3,
+      "n_permutations": 10000,
+      "positional_cosine": {
+        "observed": 0.8356,
+        "null_mean": 0.7588,
+        "null_std": 0.0434,
+        "Z": 1.772,
+        "p_value": 0.0375
+      },
+      "positional_pearson_r": {
+        "observed": 0.408,
+        "null_mean": 0.0334,
+        "null_std": 0.1888,
+        "Z": 1.984,
+        "p_value": 0.0234
+      },
+      "mantel_transition_r": {
+        "observed": -0.0128,
+        "null_mean": -0.0011,
+        "null_std": 0.0665,
+        "Z": -0.175,
+        "p_value": 0.49435
+      },
+      "nonzero_transitions_1": 42,
+      "nonzero_transitions_2": 72,
+      "total_off_diag_cells": 240,
+      "pair_details": [
+        {
+          "sign_1": "042",
+          "sign_2": "AB08",
+          "freq_1": 74,
+          "freq_2": 88,
+          "prof_1": [
+            0.892,
+            0.054,
+            0.054
+          ],
+          "prof_2": [
+            0.943,
+            0.023,
+            0.034
+          ],
+          "cosine": 0.999
+        },
+        {
+          "sign_1": "034",
+          "sign_2": "AB59",
+          "freq_1": 39,
+          "freq_2": 76,
+          "prof_1": [
+            0.179,
+            0.487,
+            0.333
+          ],
+          "prof_2": [
+            0.25,
+            0.434,
+            0.316
+          ],
+          "cosine": 0.9898
+        },
+        {
+          "sign_1": "010",
+          "sign_2": "AB53",
+          "freq_1": 54,
+          "freq_2": 49,
+          "prof_1": [
+            0.056,
+            0.574,
+            0.37
+          ],
+          "prof_2": [
+            0.102,
+            0.633,
+            0.265
+          ],
+          "cosine": 0.9826
+        },
+        {
+          "sign_1": "031",
+          "sign_2": "AB27",
+          "freq_1": 73,
+          "freq_2": 60,
+          "prof_1": [
+            0.096,
+            0.205,
+            0.699
+          ],
+          "prof_2": [
+            0.067,
+            0.35,
+            0.583
+          ],
+          "cosine": 0.9677
+        },
+        {
+          "sign_1": "020",
+          "sign_2": "AB13",
+          "freq_1": 9,
+          "freq_2": 13,
+          "prof_1": [
+            0.333,
+            0.222,
+            0.444
+          ],
+          "prof_2": [
+            0.231,
+            0.154,
+            0.615
+          ],
+          "cosine": 0.9523
+        },
+        {
+          "sign_1": "043",
+          "sign_2": "AB01",
+          "freq_1": 6,
+          "freq_2": 83,
+          "prof_1": [
+            0.5,
+            0.167,
+            0.333
+          ],
+          "prof_2": [
+            0.518,
+            0.337,
+            0.145
+          ],
+          "cosine": 0.918
+        },
+        {
+          "sign_1": "009",
+          "sign_2": "AB61",
+          "freq_1": 14,
+          "freq_2": 7,
+          "prof_1": [
+            0.357,
+            0.286,
+            0.357
+          ],
+          "prof_2": [
+            0.571,
+            0.286,
+            0.143
+          ],
+          "cosine": 0.8864
+        },
+        {
+          "sign_1": "025",
+          "sign_2": "AB04",
+          "freq_1": 15,
+          "freq_2": 41,
+          "prof_1": [
+            0.333,
+            0.4,
+            0.267
+          ],
+          "prof_2": [
+            0.268,
+            0.171,
+            0.561
+          ],
+          "cosine": 0.8147
+        },
+        {
+          "sign_1": "038",
+          "sign_2": "AB57",
+          "freq_1": 79,
+          "freq_2": 60,
+          "prof_1": [
+            0.646,
+            0.152,
+            0.203
+          ],
+          "prof_2": [
+            0.317,
+            0.25,
+            0.433
+          ],
+          "cosine": 0.8042
+        },
+        {
+          "sign_1": "008",
+          "sign_2": "AB28",
+          "freq_1": 10,
+          "freq_2": 70,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.443,
+            0.371,
+            0.186
+          ],
+          "cosine": 0.7819
+        },
+        {
+          "sign_1": "035",
+          "sign_2": "AB58",
+          "freq_1": 3,
+          "freq_2": 27,
+          "prof_1": [
+            0.333,
+            0.0,
+            0.667
+          ],
+          "prof_2": [
+            0.222,
+            0.37,
+            0.407
+          ],
+          "cosine": 0.7811
+        },
+        {
+          "sign_1": "019",
+          "sign_2": "AB31",
+          "freq_1": 66,
+          "freq_2": 64,
+          "prof_1": [
+            0.333,
+            0.318,
+            0.348
+          ],
+          "prof_2": [
+            0.688,
+            0.266,
+            0.047
+          ],
+          "cosine": 0.7735
+        },
+        {
+          "sign_1": "007",
+          "sign_2": "AB09",
+          "freq_1": 9,
+          "freq_2": 37,
+          "prof_1": [
+            0.111,
+            0.667,
+            0.222
+          ],
+          "prof_2": [
+            0.081,
+            0.324,
+            0.595
+          ],
+          "cosine": 0.7364
+        },
+        {
+          "sign_1": "002",
+          "sign_2": "AB70",
+          "freq_1": 7,
+          "freq_2": 9,
+          "prof_1": [
+            0.143,
+            0.286,
+            0.571
+          ],
+          "prof_2": [
+            0.444,
+            0.333,
+            0.222
+          ],
+          "cosine": 0.7294
+        },
+        {
+          "sign_1": "028",
+          "sign_2": "AB38",
+          "freq_1": 23,
+          "freq_2": 11,
+          "prof_1": [
+            0.696,
+            0.217,
+            0.087
+          ],
+          "prof_2": [
+            0.273,
+            0.273,
+            0.455
+          ],
+          "cosine": 0.6594
+        },
+        {
+          "sign_1": "012",
+          "sign_2": "AB23",
+          "freq_1": 5,
+          "freq_2": 4,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.25,
+            0.25,
+            0.5
+          ],
+          "cosine": 0.5941
+        }
+      ]
+    },
+    "test1_CH_vs_LA_Kaphtor_FMV2022_HIGH": {
+      "name": "Test1_CH_vs_LA_Kaphtor_FMV2022_HIGH",
+      "n_pairs_input": 18,
+      "n_pairs_active": 16,
+      "min_freq": 3,
+      "n_permutations": 10000,
+      "positional_cosine": {
+        "observed": 0.8363,
+        "null_mean": 0.7574,
+        "null_std": 0.0429,
+        "Z": 1.84,
+        "p_value": 0.0341
+      },
+      "positional_pearson_r": {
+        "observed": 0.4063,
+        "null_mean": 0.0281,
+        "null_std": 0.1847,
+        "Z": 2.048,
+        "p_value": 0.0203
+      },
+      "mantel_transition_r": {
+        "observed": -0.0377,
+        "null_mean": 0.0004,
+        "null_std": 0.0683,
+        "Z": -0.559,
+        "p_value": 0.67323
+      },
+      "nonzero_transitions_1": 42,
+      "nonzero_transitions_2": 95,
+      "total_off_diag_cells": 240,
+      "pair_details": [
+        {
+          "sign_1": "042",
+          "sign_2": "a",
+          "freq_1": 74,
+          "freq_2": 137,
+          "prof_1": [
+            0.892,
+            0.054,
+            0.054
+          ],
+          "prof_2": [
+            0.905,
+            0.051,
+            0.044
+          ],
+          "cosine": 0.9999
+        },
+        {
+          "sign_1": "034",
+          "sign_2": "ta",
+          "freq_1": 39,
+          "freq_2": 110,
+          "prof_1": [
+            0.179,
+            0.487,
+            0.333
+          ],
+          "prof_2": [
+            0.227,
+            0.518,
+            0.255
+          ],
+          "cosine": 0.9877
+        },
+        {
+          "sign_1": "031",
+          "sign_2": "re",
+          "freq_1": 73,
+          "freq_2": 86,
+          "prof_1": [
+            0.096,
+            0.205,
+            0.699
+          ],
+          "prof_2": [
+            0.116,
+            0.314,
+            0.57
+          ],
+          "cosine": 0.9759
+        },
+        {
+          "sign_1": "010",
+          "sign_2": "ri",
+          "freq_1": 54,
+          "freq_2": 60,
+          "prof_1": [
+            0.056,
+            0.574,
+            0.37
+          ],
+          "prof_2": [
+            0.15,
+            0.617,
+            0.233
+          ],
+          "cosine": 0.9683
+        },
+        {
+          "sign_1": "043",
+          "sign_2": "da",
+          "freq_1": 6,
+          "freq_2": 106,
+          "prof_1": [
+            0.5,
+            0.167,
+            0.333
+          ],
+          "prof_2": [
+            0.5,
+            0.321,
+            0.179
+          ],
+          "cosine": 0.9387
+        },
+        {
+          "sign_1": "019",
+          "sign_2": "sa",
+          "freq_1": 66,
+          "freq_2": 109,
+          "prof_1": [
+            0.333,
+            0.318,
+            0.348
+          ],
+          "prof_2": [
+            0.468,
+            0.413,
+            0.119
+          ],
+          "cosine": 0.8961
+        },
+        {
+          "sign_1": "020",
+          "sign_2": "me",
+          "freq_1": 9,
+          "freq_2": 24,
+          "prof_1": [
+            0.333,
+            0.222,
+            0.444
+          ],
+          "prof_2": [
+            0.125,
+            0.167,
+            0.708
+          ],
+          "cosine": 0.8907
+        },
+        {
+          "sign_1": "038",
+          "sign_2": "ja",
+          "freq_1": 79,
+          "freq_2": 111,
+          "prof_1": [
+            0.646,
+            0.152,
+            0.203
+          ],
+          "prof_2": [
+            0.378,
+            0.189,
+            0.432
+          ],
+          "cosine": 0.8596
+        },
+        {
+          "sign_1": "009",
+          "sign_2": "o",
+          "freq_1": 14,
+          "freq_2": 9,
+          "prof_1": [
+            0.357,
+            0.286,
+            0.357
+          ],
+          "prof_2": [
+            0.667,
+            0.222,
+            0.111
+          ],
+          "cosine": 0.8266
+        },
+        {
+          "sign_1": "025",
+          "sign_2": "te",
+          "freq_1": 15,
+          "freq_2": 76,
+          "prof_1": [
+            0.333,
+            0.4,
+            0.267
+          ],
+          "prof_2": [
+            0.197,
+            0.237,
+            0.566
+          ],
+          "cosine": 0.8261
+        },
+        {
+          "sign_1": "008",
+          "sign_2": "i",
+          "freq_1": 10,
+          "freq_2": 110,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.5,
+            0.355,
+            0.145
+          ],
+          "cosine": 0.826
+        },
+        {
+          "sign_1": "007",
+          "sign_2": "se",
+          "freq_1": 9,
+          "freq_2": 50,
+          "prof_1": [
+            0.111,
+            0.667,
+            0.222
+          ],
+          "prof_2": [
+            0.16,
+            0.3,
+            0.54
+          ],
+          "cosine": 0.744
+        },
+        {
+          "sign_1": "002",
+          "sign_2": "ko",
+          "freq_1": 7,
+          "freq_2": 11,
+          "prof_1": [
+            0.143,
+            0.286,
+            0.571
+          ],
+          "prof_2": [
+            0.455,
+            0.364,
+            0.182
+          ],
+          "cosine": 0.6831
+        },
+        {
+          "sign_1": "035",
+          "sign_2": "su",
+          "freq_1": 3,
+          "freq_2": 38,
+          "prof_1": [
+            0.333,
+            0.0,
+            0.667
+          ],
+          "prof_2": [
+            0.211,
+            0.447,
+            0.342
+          ],
+          "cosine": 0.6655
+        },
+        {
+          "sign_1": "028",
+          "sign_2": "e",
+          "freq_1": 23,
+          "freq_2": 16,
+          "prof_1": [
+            0.696,
+            0.217,
+            0.087
+          ],
+          "prof_2": [
+            0.312,
+            0.188,
+            0.5
+          ],
+          "cosine": 0.6642
+        },
+        {
+          "sign_1": "012",
+          "sign_2": "mu",
+          "freq_1": 5,
+          "freq_2": 11,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.273,
+            0.273,
+            0.455
+          ],
+          "cosine": 0.6288
+        }
+      ]
+    },
+    "test2_CH_vs_LA_SigLA_Full_1to1": {
+      "name": "Test2_CH_vs_LA_SigLA_Full_1to1",
+      "n_pairs_input": 35,
+      "n_pairs_active": 29,
+      "min_freq": 3,
+      "n_permutations": 10000,
+      "positional_cosine": {
+        "observed": 0.8227,
+        "null_mean": 0.7613,
+        "null_std": 0.0294,
+        "Z": 2.087,
+        "p_value": 0.0217
+      },
+      "positional_pearson_r": {
+        "observed": 0.31,
+        "null_mean": 0.0181,
+        "null_std": 0.1267,
+        "Z": 2.303,
+        "p_value": 0.0115
+      },
+      "mantel_transition_r": {
+        "observed": 0.0432,
+        "null_mean": -0.0002,
+        "null_std": 0.0368,
+        "Z": 1.179,
+        "p_value": 0.12399
+      },
+      "nonzero_transitions_1": 154,
+      "nonzero_transitions_2": 253,
+      "total_off_diag_cells": 812,
+      "pair_details": [
+        {
+          "sign_1": "042",
+          "sign_2": "AB08",
+          "freq_1": 74,
+          "freq_2": 88,
+          "prof_1": [
+            0.892,
+            0.054,
+            0.054
+          ],
+          "prof_2": [
+            0.943,
+            0.023,
+            0.034
+          ],
+          "cosine": 0.999
+        },
+        {
+          "sign_1": "034",
+          "sign_2": "AB59",
+          "freq_1": 39,
+          "freq_2": 76,
+          "prof_1": [
+            0.179,
+            0.487,
+            0.333
+          ],
+          "prof_2": [
+            0.25,
+            0.434,
+            0.316
+          ],
+          "cosine": 0.9898
+        },
+        {
+          "sign_1": "010",
+          "sign_2": "AB53",
+          "freq_1": 54,
+          "freq_2": 49,
+          "prof_1": [
+            0.056,
+            0.574,
+            0.37
+          ],
+          "prof_2": [
+            0.102,
+            0.633,
+            0.265
+          ],
+          "cosine": 0.9826
+        },
+        {
+          "sign_1": "054",
+          "sign_2": "AB80",
+          "freq_1": 21,
+          "freq_2": 64,
+          "prof_1": [
+            0.333,
+            0.476,
+            0.19
+          ],
+          "prof_2": [
+            0.312,
+            0.406,
+            0.281
+          ],
+          "cosine": 0.9821
+        },
+        {
+          "sign_1": "031",
+          "sign_2": "AB27",
+          "freq_1": 73,
+          "freq_2": 60,
+          "prof_1": [
+            0.096,
+            0.205,
+            0.699
+          ],
+          "prof_2": [
+            0.067,
+            0.35,
+            0.583
+          ],
+          "cosine": 0.9677
+        },
+        {
+          "sign_1": "092",
+          "sign_2": "AB26",
+          "freq_1": 37,
+          "freq_2": 51,
+          "prof_1": [
+            0.27,
+            0.351,
+            0.378
+          ],
+          "prof_2": [
+            0.176,
+            0.314,
+            0.51
+          ],
+          "cosine": 0.9646
+        },
+        {
+          "sign_1": "056",
+          "sign_2": "AB51",
+          "freq_1": 66,
+          "freq_2": 47,
+          "prof_1": [
+            0.242,
+            0.333,
+            0.424
+          ],
+          "prof_2": [
+            0.34,
+            0.362,
+            0.298
+          ],
+          "cosine": 0.9617
+        },
+        {
+          "sign_1": "020",
+          "sign_2": "AB13",
+          "freq_1": 9,
+          "freq_2": 13,
+          "prof_1": [
+            0.333,
+            0.222,
+            0.444
+          ],
+          "prof_2": [
+            0.231,
+            0.154,
+            0.615
+          ],
+          "cosine": 0.9523
+        },
+        {
+          "sign_1": "043",
+          "sign_2": "AB01",
+          "freq_1": 6,
+          "freq_2": 83,
+          "prof_1": [
+            0.5,
+            0.167,
+            0.333
+          ],
+          "prof_2": [
+            0.518,
+            0.337,
+            0.145
+          ],
+          "cosine": 0.918
+        },
+        {
+          "sign_1": "011",
+          "sign_2": "AB41",
+          "freq_1": 26,
+          "freq_2": 56,
+          "prof_1": [
+            0.346,
+            0.192,
+            0.462
+          ],
+          "prof_2": [
+            0.393,
+            0.339,
+            0.268
+          ],
+          "cosine": 0.9145
+        },
+        {
+          "sign_1": "047",
+          "sign_2": "AB77",
+          "freq_1": 23,
+          "freq_2": 73,
+          "prof_1": [
+            0.304,
+            0.435,
+            0.261
+          ],
+          "prof_2": [
+            0.466,
+            0.233,
+            0.301
+          ],
+          "cosine": 0.9039
+        },
+        {
+          "sign_1": "052",
+          "sign_2": "AB24",
+          "freq_1": 13,
+          "freq_2": 25,
+          "prof_1": [
+            0.231,
+            0.077,
+            0.692
+          ],
+          "prof_2": [
+            0.0,
+            0.32,
+            0.68
+          ],
+          "cosine": 0.8983
+        },
+        {
+          "sign_1": "069",
+          "sign_2": "AB76",
+          "freq_1": 4,
+          "freq_2": 35,
+          "prof_1": [
+            0.25,
+            0.25,
+            0.5
+          ],
+          "prof_2": [
+            0.029,
+            0.171,
+            0.8
+          ],
+          "cosine": 0.8976
+        },
+        {
+          "sign_1": "009",
+          "sign_2": "AB61",
+          "freq_1": 14,
+          "freq_2": 7,
+          "prof_1": [
+            0.357,
+            0.286,
+            0.357
+          ],
+          "prof_2": [
+            0.571,
+            0.286,
+            0.143
+          ],
+          "cosine": 0.8864
+        },
+        {
+          "sign_1": "049",
+          "sign_2": "AB37",
+          "freq_1": 134,
+          "freq_2": 54,
+          "prof_1": [
+            0.112,
+            0.142,
+            0.746
+          ],
+          "prof_2": [
+            0.111,
+            0.407,
+            0.481
+          ],
+          "cosine": 0.8735
+        },
+        {
+          "sign_1": "025",
+          "sign_2": "AB04",
+          "freq_1": 15,
+          "freq_2": 41,
+          "prof_1": [
+            0.333,
+            0.4,
+            0.267
+          ],
+          "prof_2": [
+            0.268,
+            0.171,
+            0.561
+          ],
+          "cosine": 0.8147
+        },
+        {
+          "sign_1": "038",
+          "sign_2": "AB57",
+          "freq_1": 79,
+          "freq_2": 60,
+          "prof_1": [
+            0.646,
+            0.152,
+            0.203
+          ],
+          "prof_2": [
+            0.317,
+            0.25,
+            0.433
+          ],
+          "cosine": 0.8042
+        },
+        {
+          "sign_1": "008",
+          "sign_2": "AB28",
+          "freq_1": 10,
+          "freq_2": 70,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.443,
+            0.371,
+            0.186
+          ],
+          "cosine": 0.7819
+        },
+        {
+          "sign_1": "035",
+          "sign_2": "AB58",
+          "freq_1": 3,
+          "freq_2": 27,
+          "prof_1": [
+            0.333,
+            0.0,
+            0.667
+          ],
+          "prof_2": [
+            0.222,
+            0.37,
+            0.407
+          ],
+          "cosine": 0.7811
+        },
+        {
+          "sign_1": "019",
+          "sign_2": "AB31",
+          "freq_1": 66,
+          "freq_2": 64,
+          "prof_1": [
+            0.333,
+            0.318,
+            0.348
+          ],
+          "prof_2": [
+            0.688,
+            0.266,
+            0.047
+          ],
+          "cosine": 0.7735
+        },
+        {
+          "sign_1": "095",
+          "sign_2": "AB60",
+          "freq_1": 10,
+          "freq_2": 55,
+          "prof_1": [
+            0.0,
+            0.9,
+            0.1
+          ],
+          "prof_2": [
+            0.109,
+            0.436,
+            0.455
+          ],
+          "cosine": 0.7567
+        },
+        {
+          "sign_1": "007",
+          "sign_2": "AB09",
+          "freq_1": 9,
+          "freq_2": 37,
+          "prof_1": [
+            0.111,
+            0.667,
+            0.222
+          ],
+          "prof_2": [
+            0.081,
+            0.324,
+            0.595
+          ],
+          "cosine": 0.7364
+        },
+        {
+          "sign_1": "002",
+          "sign_2": "AB70",
+          "freq_1": 7,
+          "freq_2": 9,
+          "prof_1": [
+            0.143,
+            0.286,
+            0.571
+          ],
+          "prof_2": [
+            0.444,
+            0.333,
+            0.222
+          ],
+          "cosine": 0.7294
+        },
+        {
+          "sign_1": "070",
+          "sign_2": "AB02",
+          "freq_1": 70,
+          "freq_2": 74,
+          "prof_1": [
+            0.257,
+            0.371,
+            0.371
+          ],
+          "prof_2": [
+            0.027,
+            0.095,
+            0.878
+          ],
+          "cosine": 0.7126
+        },
+        {
+          "sign_1": "028",
+          "sign_2": "AB38",
+          "freq_1": 23,
+          "freq_2": 11,
+          "prof_1": [
+            0.696,
+            0.217,
+            0.087
+          ],
+          "prof_2": [
+            0.273,
+            0.273,
+            0.455
+          ],
+          "cosine": 0.6594
+        },
+        {
+          "sign_1": "062",
+          "sign_2": "AB06",
+          "freq_1": 12,
+          "freq_2": 66,
+          "prof_1": [
+            0.5,
+            0.333,
+            0.167
+          ],
+          "prof_2": [
+            0.061,
+            0.439,
+            0.5
+          ],
+          "cosine": 0.624
+        },
+        {
+          "sign_1": "021",
+          "sign_2": "AB39",
+          "freq_1": 4,
+          "freq_2": 19,
+          "prof_1": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "prof_2": [
+            0.421,
+            0.368,
+            0.211
+          ],
+          "cosine": 0.6163
+        },
+        {
+          "sign_1": "012",
+          "sign_2": "AB23",
+          "freq_1": 5,
+          "freq_2": 4,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.25,
+            0.25,
+            0.5
+          ],
+          "cosine": 0.5941
+        },
+        {
+          "sign_1": "005",
+          "sign_2": "AB79",
+          "freq_1": 52,
+          "freq_2": 19,
+          "prof_1": [
+            0.038,
+            0.115,
+            0.846
+          ],
+          "prof_2": [
+            0.368,
+            0.474,
+            0.158
+          ],
+          "cosine": 0.3816
+        }
+      ]
+    },
+    "test2_CH_vs_LA_Kaphtor_Full_1to1": {
+      "name": "Test2_CH_vs_LA_Kaphtor_Full_1to1",
+      "n_pairs_input": 33,
+      "n_pairs_active": 29,
+      "min_freq": 3,
+      "n_permutations": 10000,
+      "positional_cosine": {
+        "observed": 0.8222,
+        "null_mean": 0.757,
+        "null_std": 0.0295,
+        "Z": 2.206,
+        "p_value": 0.0173
+      },
+      "positional_pearson_r": {
+        "observed": 0.3149,
+        "null_mean": 0.0025,
+        "null_std": 0.1277,
+        "Z": 2.446,
+        "p_value": 0.0085
+      },
+      "mantel_transition_r": {
+        "observed": -0.0047,
+        "null_mean": 0.0001,
+        "null_std": 0.0374,
+        "Z": -0.128,
+        "p_value": 0.49725
+      },
+      "nonzero_transitions_1": 155,
+      "nonzero_transitions_2": 318,
+      "total_off_diag_cells": 812,
+      "pair_details": [
+        {
+          "sign_1": "042",
+          "sign_2": "a",
+          "freq_1": 74,
+          "freq_2": 137,
+          "prof_1": [
+            0.892,
+            0.054,
+            0.054
+          ],
+          "prof_2": [
+            0.905,
+            0.051,
+            0.044
+          ],
+          "cosine": 0.9999
+        },
+        {
+          "sign_1": "034",
+          "sign_2": "ta",
+          "freq_1": 39,
+          "freq_2": 110,
+          "prof_1": [
+            0.179,
+            0.487,
+            0.333
+          ],
+          "prof_2": [
+            0.227,
+            0.518,
+            0.255
+          ],
+          "cosine": 0.9877
+        },
+        {
+          "sign_1": "092",
+          "sign_2": "ru",
+          "freq_1": 37,
+          "freq_2": 69,
+          "prof_1": [
+            0.27,
+            0.351,
+            0.378
+          ],
+          "prof_2": [
+            0.188,
+            0.377,
+            0.435
+          ],
+          "cosine": 0.9858
+        },
+        {
+          "sign_1": "031",
+          "sign_2": "re",
+          "freq_1": 73,
+          "freq_2": 86,
+          "prof_1": [
+            0.096,
+            0.205,
+            0.699
+          ],
+          "prof_2": [
+            0.116,
+            0.314,
+            0.57
+          ],
+          "cosine": 0.9759
+        },
+        {
+          "sign_1": "056",
+          "sign_2": "du",
+          "freq_1": 66,
+          "freq_2": 52,
+          "prof_1": [
+            0.242,
+            0.333,
+            0.424
+          ],
+          "prof_2": [
+            0.327,
+            0.346,
+            0.327
+          ],
+          "cosine": 0.9757
+        },
+        {
+          "sign_1": "010",
+          "sign_2": "ri",
+          "freq_1": 54,
+          "freq_2": 60,
+          "prof_1": [
+            0.056,
+            0.574,
+            0.37
+          ],
+          "prof_2": [
+            0.15,
+            0.617,
+            0.233
+          ],
+          "cosine": 0.9683
+        },
+        {
+          "sign_1": "054",
+          "sign_2": "ma",
+          "freq_1": 21,
+          "freq_2": 85,
+          "prof_1": [
+            0.333,
+            0.476,
+            0.19
+          ],
+          "prof_2": [
+            0.294,
+            0.353,
+            0.353
+          ],
+          "cosine": 0.9406
+        },
+        {
+          "sign_1": "052",
+          "sign_2": "ne",
+          "freq_1": 13,
+          "freq_2": 33,
+          "prof_1": [
+            0.231,
+            0.077,
+            0.692
+          ],
+          "prof_2": [
+            0.03,
+            0.242,
+            0.727
+          ],
+          "cosine": 0.9399
+        },
+        {
+          "sign_1": "043",
+          "sign_2": "da",
+          "freq_1": 6,
+          "freq_2": 106,
+          "prof_1": [
+            0.5,
+            0.167,
+            0.333
+          ],
+          "prof_2": [
+            0.5,
+            0.321,
+            0.179
+          ],
+          "cosine": 0.9387
+        },
+        {
+          "sign_1": "011",
+          "sign_2": "si",
+          "freq_1": 26,
+          "freq_2": 89,
+          "prof_1": [
+            0.346,
+            0.192,
+            0.462
+          ],
+          "prof_2": [
+            0.416,
+            0.326,
+            0.258
+          ],
+          "cosine": 0.9112
+        },
+        {
+          "sign_1": "047",
+          "sign_2": "ka",
+          "freq_1": 23,
+          "freq_2": 93,
+          "prof_1": [
+            0.304,
+            0.435,
+            0.261
+          ],
+          "prof_2": [
+            0.452,
+            0.226,
+            0.323
+          ],
+          "cosine": 0.9025
+        },
+        {
+          "sign_1": "019",
+          "sign_2": "sa",
+          "freq_1": 66,
+          "freq_2": 109,
+          "prof_1": [
+            0.333,
+            0.318,
+            0.348
+          ],
+          "prof_2": [
+            0.468,
+            0.413,
+            0.119
+          ],
+          "cosine": 0.8961
+        },
+        {
+          "sign_1": "020",
+          "sign_2": "me",
+          "freq_1": 9,
+          "freq_2": 24,
+          "prof_1": [
+            0.333,
+            0.222,
+            0.444
+          ],
+          "prof_2": [
+            0.125,
+            0.167,
+            0.708
+          ],
+          "cosine": 0.8907
+        },
+        {
+          "sign_1": "049",
+          "sign_2": "ti",
+          "freq_1": 134,
+          "freq_2": 76,
+          "prof_1": [
+            0.112,
+            0.142,
+            0.746
+          ],
+          "prof_2": [
+            0.118,
+            0.395,
+            0.487
+          ],
+          "cosine": 0.8832
+        },
+        {
+          "sign_1": "038",
+          "sign_2": "ja",
+          "freq_1": 79,
+          "freq_2": 111,
+          "prof_1": [
+            0.646,
+            0.152,
+            0.203
+          ],
+          "prof_2": [
+            0.378,
+            0.189,
+            0.432
+          ],
+          "cosine": 0.8596
+        },
+        {
+          "sign_1": "009",
+          "sign_2": "o",
+          "freq_1": 14,
+          "freq_2": 9,
+          "prof_1": [
+            0.357,
+            0.286,
+            0.357
+          ],
+          "prof_2": [
+            0.667,
+            0.222,
+            0.111
+          ],
+          "cosine": 0.8266
+        },
+        {
+          "sign_1": "025",
+          "sign_2": "te",
+          "freq_1": 15,
+          "freq_2": 76,
+          "prof_1": [
+            0.333,
+            0.4,
+            0.267
+          ],
+          "prof_2": [
+            0.197,
+            0.237,
+            0.566
+          ],
+          "cosine": 0.8261
+        },
+        {
+          "sign_1": "008",
+          "sign_2": "i",
+          "freq_1": 10,
+          "freq_2": 110,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.5,
+            0.355,
+            0.145
+          ],
+          "cosine": 0.826
+        },
+        {
+          "sign_1": "021",
+          "sign_2": "pi",
+          "freq_1": 4,
+          "freq_2": 40,
+          "prof_1": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "prof_2": [
+            0.35,
+            0.5,
+            0.15
+          ],
+          "cosine": 0.7956
+        },
+        {
+          "sign_1": "095",
+          "sign_2": "ra",
+          "freq_1": 10,
+          "freq_2": 87,
+          "prof_1": [
+            0.0,
+            0.9,
+            0.1
+          ],
+          "prof_2": [
+            0.08,
+            0.448,
+            0.471
+          ],
+          "cosine": 0.7592
+        },
+        {
+          "sign_1": "007",
+          "sign_2": "se",
+          "freq_1": 9,
+          "freq_2": 50,
+          "prof_1": [
+            0.111,
+            0.667,
+            0.222
+          ],
+          "prof_2": [
+            0.16,
+            0.3,
+            0.54
+          ],
+          "cosine": 0.744
+        },
+        {
+          "sign_1": "070",
+          "sign_2": "ro",
+          "freq_1": 70,
+          "freq_2": 86,
+          "prof_1": [
+            0.257,
+            0.371,
+            0.371
+          ],
+          "prof_2": [
+            0.047,
+            0.081,
+            0.872
+          ],
+          "cosine": 0.7137
+        },
+        {
+          "sign_1": "002",
+          "sign_2": "ko",
+          "freq_1": 7,
+          "freq_2": 11,
+          "prof_1": [
+            0.143,
+            0.286,
+            0.571
+          ],
+          "prof_2": [
+            0.455,
+            0.364,
+            0.182
+          ],
+          "cosine": 0.6831
+        },
+        {
+          "sign_1": "035",
+          "sign_2": "su",
+          "freq_1": 3,
+          "freq_2": 38,
+          "prof_1": [
+            0.333,
+            0.0,
+            0.667
+          ],
+          "prof_2": [
+            0.211,
+            0.447,
+            0.342
+          ],
+          "cosine": 0.6655
+        },
+        {
+          "sign_1": "028",
+          "sign_2": "e",
+          "freq_1": 23,
+          "freq_2": 16,
+          "prof_1": [
+            0.696,
+            0.217,
+            0.087
+          ],
+          "prof_2": [
+            0.312,
+            0.188,
+            0.5
+          ],
+          "cosine": 0.6642
+        },
+        {
+          "sign_1": "062",
+          "sign_2": "na",
+          "freq_1": 12,
+          "freq_2": 100,
+          "prof_1": [
+            0.5,
+            0.333,
+            0.167
+          ],
+          "prof_2": [
+            0.06,
+            0.5,
+            0.44
+          ],
+          "cosine": 0.6474
+        },
+        {
+          "sign_1": "012",
+          "sign_2": "mu",
+          "freq_1": 5,
+          "freq_2": 11,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.273,
+            0.273,
+            0.455
+          ],
+          "cosine": 0.6288
+        },
+        {
+          "sign_1": "017",
+          "sign_2": "au",
+          "freq_1": 6,
+          "freq_2": 3,
+          "prof_1": [
+            0.5,
+            0.167,
+            0.333
+          ],
+          "prof_2": [
+            0.333,
+            0.667,
+            0.0
+          ],
+          "cosine": 0.5976
+        },
+        {
+          "sign_1": "005",
+          "sign_2": "zu",
+          "freq_1": 52,
+          "freq_2": 23,
+          "prof_1": [
+            0.038,
+            0.115,
+            0.846
+          ],
+          "prof_2": [
+            0.348,
+            0.478,
+            0.174
+          ],
+          "cosine": 0.4094
+        }
+      ]
+    },
+    "bonus_CH_vs_LB_FMV2022_HIGH": {
+      "name": "Bonus_CH_vs_LB_FMV2022_HIGH",
+      "n_pairs_input": 18,
+      "n_pairs_active": 16,
+      "min_freq": 3,
+      "n_permutations": 10000,
+      "positional_cosine": {
+        "observed": 0.7589,
+        "null_mean": 0.6887,
+        "null_std": 0.0466,
+        "Z": 1.509,
+        "p_value": 0.06859
+      },
+      "positional_pearson_r": {
+        "observed": 0.2348,
+        "null_mean": -0.0354,
+        "null_std": 0.1642,
+        "Z": 1.646,
+        "p_value": 0.05269
+      },
+      "mantel_transition_r": {
+        "observed": -0.0026,
+        "null_mean": 0.0004,
+        "null_std": 0.0673,
+        "Z": -0.044,
+        "p_value": 0.45765
+      },
+      "nonzero_transitions_1": 42,
+      "nonzero_transitions_2": 154,
+      "total_off_diag_cells": 240,
+      "pair_details": [
+        {
+          "sign_1": "028",
+          "sign_2": "e",
+          "freq_1": 23,
+          "freq_2": 1101,
+          "prof_1": [
+            0.696,
+            0.217,
+            0.087
+          ],
+          "prof_2": [
+            0.694,
+            0.207,
+            0.099
+          ],
+          "cosine": 0.9998
+        },
+        {
+          "sign_1": "042",
+          "sign_2": "a",
+          "freq_1": 74,
+          "freq_2": 814,
+          "prof_1": [
+            0.892,
+            0.054,
+            0.054
+          ],
+          "prof_2": [
+            0.891,
+            0.039,
+            0.07
+          ],
+          "cosine": 0.9997
+        },
+        {
+          "sign_1": "007",
+          "sign_2": "se",
+          "freq_1": 9,
+          "freq_2": 131,
+          "prof_1": [
+            0.111,
+            0.667,
+            0.222
+          ],
+          "prof_2": [
+            0.183,
+            0.634,
+            0.183
+          ],
+          "cosine": 0.9927
+        },
+        {
+          "sign_1": "034",
+          "sign_2": "ta",
+          "freq_1": 39,
+          "freq_2": 735,
+          "prof_1": [
+            0.179,
+            0.487,
+            0.333
+          ],
+          "prof_2": [
+            0.133,
+            0.469,
+            0.397
+          ],
+          "cosine": 0.9918
+        },
+        {
+          "sign_1": "025",
+          "sign_2": "te",
+          "freq_1": 15,
+          "freq_2": 709,
+          "prof_1": [
+            0.333,
+            0.4,
+            0.267
+          ],
+          "prof_2": [
+            0.274,
+            0.512,
+            0.214
+          ],
+          "cosine": 0.9756
+        },
+        {
+          "sign_1": "019",
+          "sign_2": "sa",
+          "freq_1": 66,
+          "freq_2": 189,
+          "prof_1": [
+            0.333,
+            0.318,
+            0.348
+          ],
+          "prof_2": [
+            0.254,
+            0.529,
+            0.217
+          ],
+          "cosine": 0.909
+        },
+        {
+          "sign_1": "009",
+          "sign_2": "o",
+          "freq_1": 14,
+          "freq_2": 912,
+          "prof_1": [
+            0.357,
+            0.286,
+            0.357
+          ],
+          "prof_2": [
+            0.591,
+            0.216,
+            0.193
+          ],
+          "cosine": 0.8947
+        },
+        {
+          "sign_1": "010",
+          "sign_2": "ri",
+          "freq_1": 54,
+          "freq_2": 484,
+          "prof_1": [
+            0.056,
+            0.574,
+            0.37
+          ],
+          "prof_2": [
+            0.143,
+            0.822,
+            0.035
+          ],
+          "cosine": 0.861
+        },
+        {
+          "sign_1": "043",
+          "sign_2": "da",
+          "freq_1": 6,
+          "freq_2": 441,
+          "prof_1": [
+            0.5,
+            0.167,
+            0.333
+          ],
+          "prof_2": [
+            0.512,
+            0.46,
+            0.027
+          ],
+          "cosine": 0.7956
+        },
+        {
+          "sign_1": "012",
+          "sign_2": "mu",
+          "freq_1": 5,
+          "freq_2": 23,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.522,
+            0.478,
+            0.0
+          ],
+          "cosine": 0.7151
+        },
+        {
+          "sign_1": "020",
+          "sign_2": "me",
+          "freq_1": 9,
+          "freq_2": 447,
+          "prof_1": [
+            0.333,
+            0.222,
+            0.444
+          ],
+          "prof_2": [
+            0.383,
+            0.575,
+            0.043
+          ],
+          "cosine": 0.6623
+        },
+        {
+          "sign_1": "008",
+          "sign_2": "i",
+          "freq_1": 10,
+          "freq_2": 350,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.337,
+            0.463,
+            0.2
+          ],
+          "cosine": 0.6192
+        },
+        {
+          "sign_1": "002",
+          "sign_2": "ko",
+          "freq_1": 7,
+          "freq_2": 1049,
+          "prof_1": [
+            0.143,
+            0.286,
+            0.571
+          ],
+          "prof_2": [
+            0.589,
+            0.284,
+            0.127
+          ],
+          "cosine": 0.5452
+        },
+        {
+          "sign_1": "031",
+          "sign_2": "re",
+          "freq_1": 73,
+          "freq_2": 577,
+          "prof_1": [
+            0.096,
+            0.205,
+            0.699
+          ],
+          "prof_2": [
+            0.095,
+            0.797,
+            0.107
+          ],
+          "cosine": 0.4168
+        },
+        {
+          "sign_1": "035",
+          "sign_2": "su",
+          "freq_1": 3,
+          "freq_2": 95,
+          "prof_1": [
+            0.333,
+            0.0,
+            0.667
+          ],
+          "prof_2": [
+            0.568,
+            0.411,
+            0.021
+          ],
+          "cosine": 0.3892
+        },
+        {
+          "sign_1": "038",
+          "sign_2": "ja",
+          "freq_1": 79,
+          "freq_2": 766,
+          "prof_1": [
+            0.646,
+            0.152,
+            0.203
+          ],
+          "prof_2": [
+            0.01,
+            0.356,
+            0.633
+          ],
+          "cosine": 0.3753
+        }
+      ]
+    },
+    "bonus_CH_vs_LB_Full_1to1": {
+      "name": "Bonus_CH_vs_LB_Full_1to1",
+      "n_pairs_input": 33,
+      "n_pairs_active": 30,
+      "min_freq": 3,
+      "n_permutations": 10000,
+      "positional_cosine": {
+        "observed": 0.7502,
+        "null_mean": 0.7047,
+        "null_std": 0.0319,
+        "Z": 1.424,
+        "p_value": 0.08159
+      },
+      "positional_pearson_r": {
+        "observed": 0.175,
+        "null_mean": -0.0043,
+        "null_std": 0.119,
+        "Z": 1.507,
+        "p_value": 0.07009
+      },
+      "mantel_transition_r": {
+        "observed": 0.0004,
+        "null_mean": 0.0002,
+        "null_std": 0.0385,
+        "Z": 0.004,
+        "p_value": 0.44696
+      },
+      "nonzero_transitions_1": 159,
+      "nonzero_transitions_2": 500,
+      "total_off_diag_cells": 870,
+      "pair_details": [
+        {
+          "sign_1": "028",
+          "sign_2": "e",
+          "freq_1": 23,
+          "freq_2": 1101,
+          "prof_1": [
+            0.696,
+            0.217,
+            0.087
+          ],
+          "prof_2": [
+            0.694,
+            0.207,
+            0.099
+          ],
+          "cosine": 0.9998
+        },
+        {
+          "sign_1": "042",
+          "sign_2": "a",
+          "freq_1": 74,
+          "freq_2": 814,
+          "prof_1": [
+            0.892,
+            0.054,
+            0.054
+          ],
+          "prof_2": [
+            0.891,
+            0.039,
+            0.07
+          ],
+          "cosine": 0.9997
+        },
+        {
+          "sign_1": "054",
+          "sign_2": "ma",
+          "freq_1": 21,
+          "freq_2": 253,
+          "prof_1": [
+            0.333,
+            0.476,
+            0.19
+          ],
+          "prof_2": [
+            0.344,
+            0.526,
+            0.13
+          ],
+          "cosine": 0.9933
+        },
+        {
+          "sign_1": "007",
+          "sign_2": "se",
+          "freq_1": 9,
+          "freq_2": 131,
+          "prof_1": [
+            0.111,
+            0.667,
+            0.222
+          ],
+          "prof_2": [
+            0.183,
+            0.634,
+            0.183
+          ],
+          "cosine": 0.9927
+        },
+        {
+          "sign_1": "034",
+          "sign_2": "ta",
+          "freq_1": 39,
+          "freq_2": 735,
+          "prof_1": [
+            0.179,
+            0.487,
+            0.333
+          ],
+          "prof_2": [
+            0.133,
+            0.469,
+            0.397
+          ],
+          "cosine": 0.9918
+        },
+        {
+          "sign_1": "025",
+          "sign_2": "te",
+          "freq_1": 15,
+          "freq_2": 709,
+          "prof_1": [
+            0.333,
+            0.4,
+            0.267
+          ],
+          "prof_2": [
+            0.274,
+            0.512,
+            0.214
+          ],
+          "cosine": 0.9756
+        },
+        {
+          "sign_1": "047",
+          "sign_2": "ka",
+          "freq_1": 23,
+          "freq_2": 481,
+          "prof_1": [
+            0.304,
+            0.435,
+            0.261
+          ],
+          "prof_2": [
+            0.428,
+            0.364,
+            0.208
+          ],
+          "cosine": 0.9674
+        },
+        {
+          "sign_1": "019",
+          "sign_2": "sa",
+          "freq_1": 66,
+          "freq_2": 189,
+          "prof_1": [
+            0.333,
+            0.318,
+            0.348
+          ],
+          "prof_2": [
+            0.254,
+            0.529,
+            0.217
+          ],
+          "cosine": 0.909
+        },
+        {
+          "sign_1": "045",
+          "sign_2": "ze",
+          "freq_1": 5,
+          "freq_2": 39,
+          "prof_1": [
+            0.0,
+            0.6,
+            0.4
+          ],
+          "prof_2": [
+            0.205,
+            0.615,
+            0.179
+          ],
+          "cosine": 0.9087
+        },
+        {
+          "sign_1": "009",
+          "sign_2": "o",
+          "freq_1": 14,
+          "freq_2": 912,
+          "prof_1": [
+            0.357,
+            0.286,
+            0.357
+          ],
+          "prof_2": [
+            0.591,
+            0.216,
+            0.193
+          ],
+          "cosine": 0.8947
+        },
+        {
+          "sign_1": "095",
+          "sign_2": "ra",
+          "freq_1": 10,
+          "freq_2": 764,
+          "prof_1": [
+            0.0,
+            0.9,
+            0.1
+          ],
+          "prof_2": [
+            0.204,
+            0.538,
+            0.258
+          ],
+          "cosine": 0.8931
+        },
+        {
+          "sign_1": "010",
+          "sign_2": "ri",
+          "freq_1": 54,
+          "freq_2": 484,
+          "prof_1": [
+            0.056,
+            0.574,
+            0.37
+          ],
+          "prof_2": [
+            0.143,
+            0.822,
+            0.035
+          ],
+          "cosine": 0.861
+        },
+        {
+          "sign_1": "070",
+          "sign_2": "ro",
+          "freq_1": 70,
+          "freq_2": 1003,
+          "prof_1": [
+            0.257,
+            0.371,
+            0.371
+          ],
+          "prof_2": [
+            0.028,
+            0.286,
+            0.686
+          ],
+          "cosine": 0.8466
+        },
+        {
+          "sign_1": "017",
+          "sign_2": "au",
+          "freq_1": 6,
+          "freq_2": 28,
+          "prof_1": [
+            0.5,
+            0.167,
+            0.333
+          ],
+          "prof_2": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "cosine": 0.8018
+        },
+        {
+          "sign_1": "043",
+          "sign_2": "da",
+          "freq_1": 6,
+          "freq_2": 441,
+          "prof_1": [
+            0.5,
+            0.167,
+            0.333
+          ],
+          "prof_2": [
+            0.512,
+            0.46,
+            0.027
+          ],
+          "cosine": 0.7956
+        },
+        {
+          "sign_1": "092",
+          "sign_2": "ru",
+          "freq_1": 37,
+          "freq_2": 216,
+          "prof_1": [
+            0.27,
+            0.351,
+            0.378
+          ],
+          "prof_2": [
+            0.356,
+            0.606,
+            0.037
+          ],
+          "cosine": 0.7878
+        },
+        {
+          "sign_1": "006",
+          "sign_2": "nwa",
+          "freq_1": 12,
+          "freq_2": 11,
+          "prof_1": [
+            0.417,
+            0.417,
+            0.167
+          ],
+          "prof_2": [
+            0.0,
+            0.818,
+            0.182
+          ],
+          "cosine": 0.7233
+        },
+        {
+          "sign_1": "056",
+          "sign_2": "du",
+          "freq_1": 66,
+          "freq_2": 73,
+          "prof_1": [
+            0.242,
+            0.333,
+            0.424
+          ],
+          "prof_2": [
+            0.479,
+            0.493,
+            0.027
+          ],
+          "cosine": 0.7178
+        },
+        {
+          "sign_1": "012",
+          "sign_2": "mu",
+          "freq_1": 5,
+          "freq_2": 23,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.522,
+            0.478,
+            0.0
+          ],
+          "cosine": 0.7151
+        },
+        {
+          "sign_1": "021",
+          "sign_2": "pi",
+          "freq_1": 4,
+          "freq_2": 379,
+          "prof_1": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "prof_2": [
+            0.169,
+            0.425,
+            0.406
+          ],
+          "cosine": 0.6946
+        },
+        {
+          "sign_1": "020",
+          "sign_2": "me",
+          "freq_1": 9,
+          "freq_2": 447,
+          "prof_1": [
+            0.333,
+            0.222,
+            0.444
+          ],
+          "prof_2": [
+            0.383,
+            0.575,
+            0.043
+          ],
+          "cosine": 0.6623
+        },
+        {
+          "sign_1": "008",
+          "sign_2": "i",
+          "freq_1": 10,
+          "freq_2": 350,
+          "prof_1": [
+            0.8,
+            0.0,
+            0.2
+          ],
+          "prof_2": [
+            0.337,
+            0.463,
+            0.2
+          ],
+          "cosine": 0.6192
+        },
+        {
+          "sign_1": "011",
+          "sign_2": "si",
+          "freq_1": 26,
+          "freq_2": 421,
+          "prof_1": [
+            0.346,
+            0.192,
+            0.462
+          ],
+          "prof_2": [
+            0.114,
+            0.67,
+            0.216
+          ],
+          "cosine": 0.6182
+        },
+        {
+          "sign_1": "062",
+          "sign_2": "na",
+          "freq_1": 12,
+          "freq_2": 681,
+          "prof_1": [
+            0.5,
+            0.333,
+            0.167
+          ],
+          "prof_2": [
+            0.022,
+            0.507,
+            0.471
+          ],
+          "cosine": 0.5986
+        },
+        {
+          "sign_1": "002",
+          "sign_2": "ko",
+          "freq_1": 7,
+          "freq_2": 1049,
+          "prof_1": [
+            0.143,
+            0.286,
+            0.571
+          ],
+          "prof_2": [
+            0.589,
+            0.284,
+            0.127
+          ],
+          "cosine": 0.5452
+        },
+        {
+          "sign_1": "052",
+          "sign_2": "ne",
+          "freq_1": 13,
+          "freq_2": 248,
+          "prof_1": [
+            0.231,
+            0.077,
+            0.692
+          ],
+          "prof_2": [
+            0.161,
+            0.597,
+            0.242
+          ],
+          "cosine": 0.5145
+        },
+        {
+          "sign_1": "031",
+          "sign_2": "re",
+          "freq_1": 73,
+          "freq_2": 577,
+          "prof_1": [
+            0.096,
+            0.205,
+            0.699
+          ],
+          "prof_2": [
+            0.095,
+            0.797,
+            0.107
+          ],
+          "cosine": 0.4168
+        },
+        {
+          "sign_1": "035",
+          "sign_2": "su",
+          "freq_1": 3,
+          "freq_2": 95,
+          "prof_1": [
+            0.333,
+            0.0,
+            0.667
+          ],
+          "prof_2": [
+            0.568,
+            0.411,
+            0.021
+          ],
+          "cosine": 0.3892
+        },
+        {
+          "sign_1": "038",
+          "sign_2": "ja",
+          "freq_1": 79,
+          "freq_2": 766,
+          "prof_1": [
+            0.646,
+            0.152,
+            0.203
+          ],
+          "prof_2": [
+            0.01,
+            0.356,
+            0.633
+          ],
+          "cosine": 0.3753
+        },
+        {
+          "sign_1": "049",
+          "sign_2": "ti",
+          "freq_1": 134,
+          "freq_2": 360,
+          "prof_1": [
+            0.112,
+            0.142,
+            0.746
+          ],
+          "prof_2": [
+            0.183,
+            0.75,
+            0.067
+          ],
+          "cosine": 0.2968
+        }
+      ]
+    }
+  },
+  "task_4c3_cypro_minoan": {
+    "catalogue": {
+      "total_documents": 263,
+      "by_subcorpus": {
+        "CM 1": 200,
+        "None": 51,
+        "CM 3": 8,
+        "CM 2": 3,
+        "CM 0": 1
+      },
+      "by_script": {
+        "Cypro-Minoan": 256,
+        "None": 4,
+        "Cypro-Greek": 3
+      },
+      "by_inclusion_status": {
+        "inscription": 248,
+        "None": 9,
+        "rejected_by_valerio": 4,
+        "unepigraphic": 2
+      },
+      "top_sites": [
+        {
+          "site": "Enkomi (Famagusta)",
+          "count": 130
+        },
+        {
+          "site": "Kition (Larnaca)",
+          "count": 28
+        },
+        {
+          "site": "Cyprus",
+          "count": 13
+        },
+        {
+          "site": "Kalavasos-Ayios Dhimitrios (Larnaca)",
+          "count": 11
+        },
+        {
+          "site": "Unknown/None",
+          "count": 10
+        },
+        {
+          "site": "Palaeopaphos-Skales (Paphos)",
+          "count": 9
+        },
+        {
+          "site": "Ras Shamra / Ugarit (Syria)",
+          "count": 9
+        },
+        {
+          "site": "Kourion (Limassol)",
+          "count": 8
+        },
+        {
+          "site": "Idalion (Nicosia)",
+          "count": 5
+        },
+        {
+          "site": "Maa-Palaeokastro (Paphos)",
+          "count": 5
+        },
+        {
+          "site": "Hala Sultan Tekke (Larnaca)",
+          "count": 4
+        },
+        {
+          "site": "Maroni (Larnaca)",
+          "count": 4
+        }
+      ],
+      "top_object_types": [
+        {
+          "object_type": "Clay ball (or boule)",
+          "count": 92
+        },
+        {
+          "object_type": "Pottery (complete or fragmentary)",
+          "count": 74
+        },
+        {
+          "object_type": "Stone seal",
+          "count": 23
+        },
+        {
+          "object_type": "Metal base",
+          "count": 12
+        },
+        {
+          "object_type": "Metal tool",
+          "count": 9
+        },
+        {
+          "object_type": "Clay tablet",
+          "count": 8
+        },
+        {
+          "object_type": "Unknown/None",
+          "count": 8
+        },
+        {
+          "object_type": "Clay cylinder",
+          "count": 6
+        },
+        {
+          "object_type": "Metal ingot",
+          "count": 5
+        },
+        {
+          "object_type": "Stone block",
+          "count": 5
+        },
+        {
+          "object_type": "Clay weight",
+          "count": 3
+        },
+        {
+          "object_type": "Metal jewelry",
+          "count": 3
+        }
+      ],
+      "by_material": {
+        "clay": 190,
+        "stone": 31,
+        "metal": 30,
+        "Unknown/None": 8,
+        "ivory": 3,
+        "glass": 1
+      },
+      "date_midpoint_bce_overall": {
+        "count": 246,
+        "earliest_bce": 1590.0,
+        "latest_bce": 615.0,
+        "mean_bce": 1217.4,
+        "median_bce": 1210.0
+      },
+      "date_midpoint_bce_by_subcorpus": {
+        "CM 0": {
+          "count": 1,
+          "earliest_bce": 1475.0,
+          "latest_bce": 1475.0,
+          "mean_bce": 1475.0,
+          "median_bce": 1475.0
+        },
+        "CM 1": {
+          "count": 196,
+          "earliest_bce": 1512.5,
+          "latest_bce": 615.0,
+          "mean_bce": 1215.9,
+          "median_bce": 1210.0
+        },
+        "CM 2": {
+          "count": 3,
+          "earliest_bce": 1145.0,
+          "latest_bce": 1075.0,
+          "mean_bce": 1113.3,
+          "median_bce": 1120.0
+        },
+        "CM 3": {
+          "count": 8,
+          "earliest_bce": 1325.0,
+          "latest_bce": 1210.0,
+          "mean_bce": 1235.6,
+          "median_bce": 1210.0
+        },
+        "None": {
+          "count": 38,
+          "earliest_bce": 1590.0,
+          "latest_bce": 900.0,
+          "mean_bce": 1222.8,
+          "median_bce": 1232.5
+        }
+      },
+      "cm2_records": [
+        {
+          "siglum": "ENKO Atab 002",
+          "site": "Enkomi (Famagusta)",
+          "object_type": "Clay tablet",
+          "date_range_bce": [
+            1100,
+            1050
+          ],
+          "date_midpoint_bce": 1075,
+          "text_status": "edition"
+        },
+        {
+          "siglum": "ENKO Atab 003",
+          "site": "Enkomi (Famagusta)",
+          "object_type": "Clay tablet",
+          "date_range_bce": [
+            1190,
+            1100
+          ],
+          "date_midpoint_bce": 1145,
+          "text_status": "edition"
+        },
+        {
+          "siglum": "ENKO Atab 004",
+          "site": "Enkomi (Famagusta)",
+          "object_type": "Clay tablet",
+          "date_range_bce": [
+            1190,
+            1050
+          ],
+          "date_midpoint_bce": 1120,
+          "text_status": "edition"
+        }
+      ]
+    },
+    "valerio_grid": {
+      "ruled_sign_count": 72,
+      "unvalued_sign_count": 28,
+      "n_allograph_pairs": 14,
+      "allograph_pairs": [
+        {
+          "cm1_signs": [
+            "102",
+            "101"
+          ],
+          "cm2_signs": [
+            "102"
+          ],
+          "cm3_signs": [
+            "102"
+          ],
+          "split_evidence": "Complementary CM 1/2/3 variants of Linear A *08 / CS a (Valério 2016, 440, 656).",
+          "valerio_grapheme": "102/101",
+          "value": "a"
+        },
+        {
+          "cm1_signs": [
+            "019"
+          ],
+          "cm2_signs": [
+            "079"
+          ],
+          "cm3_signs": [
+            "019"
+          ],
+          "split_evidence": "CM 2 uses 079 where CM 1/CM 3 use 019; both ~65%+ word-initial.",
+          "valerio_grapheme": "19/79",
+          "value": "u"
+        },
+        {
+          "cm1_signs": [
+            "064"
+          ],
+          "cm2_signs": [
+            "065"
+          ],
+          "cm3_signs": [],
+          "split_evidence": "Valério §2.3.13 splits HoChyMin 064 into CM 1 064=o (63.6% initial) vs CM 2 065=ni (0/16 initial).",
+          "valerio_grapheme": "64 vs 65/67/99/100",
+          "value": "o / ni"
+        },
+        {
+          "cm1_signs": [
+            "013"
+          ],
+          "cm2_signs": [
+            "008",
+            "078"
+          ],
+          "cm3_signs": [
+            "008"
+          ],
+          "split_evidence": "Valério emends CM 2 HoChyMin 013→008 (na) while keeping CM 1 013=to (allograph of CM 2 078=to); rival Davis 2026b Table 11.3 keeps HoChyMin 013=na, 008=to.",
+          "valerio_grapheme": "13/78 vs 08",
+          "value": "to / na"
+        },
+        {
+          "cm1_signs": [
+            "053"
+          ],
+          "cm2_signs": [
+            "054"
+          ],
+          "cm3_signs": [
+            "055"
+          ],
+          "split_evidence": "Three subcorpus allographs of ma across CM 1 (053), CM 2 (054), CM 3 (055) (Valério 2016, 434, 654).",
+          "valerio_grapheme": "53/54/55",
+          "value": "ma"
+        },
+        {
+          "cm1_signs": [
+            "067",
+            "099"
+          ],
+          "cm2_signs": [
+            "065"
+          ],
+          "cm3_signs": [
+            "100"
+          ],
+          "split_evidence": "Four subcorpus allographs of ni (Valério 2016, 435, 654).",
+          "valerio_grapheme": "65/67/99/100",
+          "value": "ni"
+        },
+        {
+          "cm1_signs": [
+            "085",
+            "096",
+            "114"
+          ],
+          "cm2_signs": [
+            "096"
+          ],
+          "cm3_signs": [
+            "096"
+          ],
+          "split_evidence": "085=ri confirmed 4/4 before palatal glide 088=jo and #1 cosine neighbor 096=ri (0.86).",
+          "valerio_grapheme": "85/96/114",
+          "value": "ri"
+        },
+        {
+          "cm1_signs": [
+            "015",
+            "021"
+          ],
+          "cm2_signs": [
+            "021"
+          ],
+          "cm3_signs": [
+            "021"
+          ],
+          "split_evidence": "Unanimous across 8 proposals; #1/#2 cosine neighbor of 021=ko (0.67).",
+          "valerio_grapheme": "21/15",
+          "value": "ko"
+        },
+        {
+          "cm1_signs": [
+            "069",
+            "071"
+          ],
+          "cm2_signs": [
+            "069",
+            "072"
+          ],
+          "cm3_signs": [
+            "069"
+          ],
+          "split_evidence": "CM 2 allograph 072=ja beside pan-corpus 069=ja.",
+          "valerio_grapheme": "69/72",
+          "value": "ja"
+        },
+        {
+          "cm1_signs": [
+            "088",
+            "089"
+          ],
+          "cm2_signs": [
+            "090",
+            "089"
+          ],
+          "cm3_signs": [],
+          "split_evidence": "Palatal glide series; 089=jo follows Ci 4/5 times.",
+          "valerio_grapheme": "88/89/90",
+          "value": "jo"
+        },
+        {
+          "cm1_signs": [
+            "034",
+            "056"
+          ],
+          "cm2_signs": [
+            "056"
+          ],
+          "cm3_signs": [
+            "056"
+          ],
+          "split_evidence": "CM 1 allograph 034=ne beside 056=ne.",
+          "valerio_grapheme": "34/56",
+          "value": "ne"
+        },
+        {
+          "cm1_signs": [
+            "046"
+          ],
+          "cm2_signs": [
+            "047"
+          ],
+          "cm3_signs": [],
+          "split_evidence": "CM 1 046=su beside CM 2 047=su (CS su < LA du, Davis 2026b, 123).",
+          "valerio_grapheme": "46/47",
+          "value": "su"
+        },
+        {
+          "cm1_signs": [
+            "050",
+            "051"
+          ],
+          "cm2_signs": [
+            "051"
+          ],
+          "cm3_signs": [
+            "051"
+          ],
+          "split_evidence": "CM 1 allograph 050=pi beside pan-corpus 051=pi.",
+          "valerio_grapheme": "50/51",
+          "value": "pi"
+        },
+        {
+          "cm1_signs": [
+            "039"
+          ],
+          "cm2_signs": [
+            "049",
+            "074"
+          ],
+          "cm3_signs": [
+            "074"
+          ],
+          "split_evidence": "CM 1 039=mu (CS mu), CM 2 049=mu, CM 3/2 074=mu (RASH Atab 004 ʿAmmurapi).",
+          "valerio_grapheme": "39 / 49 / 74",
+          "value": "mu"
+        }
+      ],
+      "global_empty_cells_count": 14,
+      "global_empty_cells": [
+        "tu",
+        "ke",
+        "so",
+        "za",
+        "ze",
+        "zo",
+        "zu",
+        "me",
+        "lu",
+        "ru",
+        "wi",
+        "wu",
+        "je",
+        "ju"
+      ],
+      "subcorpus_grids": {
+        "CM 1": {
+          "attested_ruled_signs": 57,
+          "filled_cells": 44,
+          "empty_cells": 16,
+          "grid_coverage_pct": 73.33
+        },
+        "CM 2": {
+          "attested_ruled_signs": 47,
+          "filled_cells": 41,
+          "empty_cells": 19,
+          "grid_coverage_pct": 68.33
+        },
+        "CM 3": {
+          "attested_ruled_signs": 47,
+          "filled_cells": 38,
+          "empty_cells": 22,
+          "grid_coverage_pct": 63.33
+        }
+      }
+    },
+    "p3_sequence_blocker": {
+      "status": "BLOCKED_NO_OPEN_SEQUENCES",
+      "cm2_metadata_records_count": 3,
+      "reason": "No Cypro-Minoan text ships beyond the sign groups of the words translations.json reads (and ruled-sign HoChyMin/Valério reading variants of those translated words in grammar_hypotheses.json and lexicon.json). Valério 2016, whose Appendix A transcribes the corpus, is a doctoral thesis whose terms allow private research and teaching use only; edition names the edition of record and the Appendix A pages, for a reader with the thesis in hand.",
+      "implication": "Full Cypro-Minoan sign sequences (including CM 2 tablets ENKO Atab 001-003) cannot be redistributed openly because Valerio 2016 Appendix A is a doctoral thesis restricted to private research and teaching use only. Therefore V3R1T4S cypro-minoan-signary-crossscript.md p3 (sequence-level CM2/LA/LB structural test) is formally data-blocked in open-corpus replication."
+    }
+  }
+}

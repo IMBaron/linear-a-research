@@ -1,5 +1,5 @@
 {
-  "phase": "branch_3_complete",
+  "phase": "branch_4_complete",
   "completed_steps": [
     {
       "id": "phase_0_init",
@@ -40,6 +40,16 @@
       "id": "branch_3_linear_a_check_2",
       "summary": "Completed Branch 3 Linear-A-Check 2.0 symmetric audit of Kaphtor v1.3.2 (Tests D, J, K, I) with Linear B->Greek positive controls intact across every fix. Test I omission survives edge-intact filtering (5/5, p_M=0.007) but collapses in plene (0/5 edge-intact); Test K ties under R2_accounting_fair (dLL=+0.027 triad); Test J loses p_concept under equalized synsets, flips to Greek without 3 trade loans, and misclassifies real Linear B Greek + 3 Semitic trade loans as Semitic (p=0.0012)",
       "utc": "2026-12-03T13:50:12Z"
+    },
+    {
+      "id": "phase_4_0_pin_aegean",
+      "summary": "Pinned 6 epigraphic CH & CM files (AEGEAN_MANIFEST.json): 387 CH records with sign_sequences + 40 CH-LA cognates verified; discovered cypro_minoan_catalogue.json is metadata-only (263 docs: 200 CM1, 8 CM3, 3 CM2) because Kaphtor withholds Valerio 2016 Appendix A sign sequences",
+      "utc": "2026-12-03T18:27:50Z"
+    },
+    {
+      "id": "branch_4_structural_induction",
+      "summary": "Completed Branch 4 (3 parallel subagents, pure Python stdlib, zero semantic leakage): 4A 6-cluster role induction (+8.73 pp CV, p=0.0002) & CMS Seal Atlas (NMI=0.7055, Z=+15.59, p=0.0002); 4B 100% unidirectional 6-slot libation core (35/35, p=0.0002), HT->ZA admin syntax standardization (CE=1.565, JSD=0.064), & Branch 3 Test I pairs resolved as same-site/same-slot variants (p=0.009); 4C CH<->LA positional conservation (pos_r=+0.315, p=0.0085 > CH<->LB p=0.070)",
+      "utc": "2026-12-03T18:38:48Z"
     }
   ],
   "sealed_splits": {
@@ -71,7 +81,15 @@
     "b3_testk_r2_triad_dll": 0.027,
     "b3_testj_lb_3loans_sem_p": 0.0012,
     "b3_testi_omission_intact_pm": 0.0071,
-    "b3_testi_plene_intact_pass": 0
+    "b3_testi_plene_intact_pass": 0,
+    "b4_ch_records": 387,
+    "b4_ch_la_cognates": 40,
+    "b4_cm_catalogue_docs": 263,
+    "b4a_masked_slot_cv_acc": 0.5278,
+    "b4a_cms_seal_nmi": 0.7055,
+    "b4b_libation_core_monotonicity": 1.0,
+    "b4b_admin_trigram_z": -94.11,
+    "b4c_ch_la_pos_p": 0.0085
   },
   "artifacts": [
     "README.md",
@@ -102,9 +120,18 @@
     "branch3_kaphtor_audit/audit_test_i.py",
     "reports/branch3_audit_djk.md",
     "reports/branch3_audit_i.md",
-    "reports/branch3_linear_a_check_2_summary.md"
+    "reports/branch3_linear_a_check_2_summary.md",
+    "branch4_structural/pin_aegean_scripts.py",
+    "data/pinned/aegean_scripts/AEGEAN_MANIFEST.json",
+    "branch4_structural/distributional_roles.py",
+    "branch4_structural/slot_grammar.py",
+    "branch4_structural/cross_script_alignment.py",
+    "reports/branch4a_distributional_roles.md",
+    "reports/branch4b_slot_grammar.md",
+    "reports/branch4c_cross_script.md",
+    "reports/branch4_structural_synthesis.md"
   ],
-  "next_command": "Begin Branch 4 (Cross-Script Structural Induction) or package Branch 3 Linear-A-Check 2.0 for public release",
+  "next_command": "Draft public research write-up covering Branches 1-4",
   "notes": [],
-  "updated_utc": "2026-12-03T13:50:12Z"
+  "updated_utc": "2026-12-03T18:38:48Z"
 }

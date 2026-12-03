@@ -1,0 +1,5504 @@
+{
+  "seed": 20261203,
+  "task_4b1_votive_slot_grammar": {
+    "n_total_votive_records": 193,
+    "n_formula_bearing_inscriptions": 45,
+    "n_multi_slot_inscriptions": 19,
+    "n_rejoined_cross_newline_tokens": 3,
+    "rejoined_tokens": [
+      {
+        "doc_id": "IOZa16",
+        "site": "Iouktas",
+        "left_raw": "JA-SA-SA-RA",
+        "right_raw": "ME",
+        "joined": "JA-SA-SA-RA-ME",
+        "matched_slot": "S3"
+      },
+      {
+        "doc_id": "KNZa10",
+        "site": "Knossos",
+        "left_raw": "JA-SA-SA-RA-MA",
+        "right_raw": "NA",
+        "joined": "JA-SA-SA-RA-MA-NA",
+        "matched_slot": "S3"
+      },
+      {
+        "doc_id": "PKZa11",
+        "site": "Palaikastro",
+        "left_raw": "A",
+        "right_raw": "SA-SA-RA-ME",
+        "joined": "A-SA-SA-RA-ME",
+        "matched_slot": "S3"
+      }
+    ],
+    "n_adjacent_slot_pairs_all_7": 40,
+    "n_adjacent_slot_pairs_core_6": 35,
+    "transition_counts": {
+      "S1": {
+        "S1": 0,
+        "S2": 3,
+        "S3": 3,
+        "S4": 2,
+        "S5": 0,
+        "S6": 0,
+        "S7": 2
+      },
+      "S2": {
+        "S1": 0,
+        "S2": 0,
+        "S3": 4,
+        "S4": 0,
+        "S5": 0,
+        "S6": 0,
+        "S7": 0
+      },
+      "S3": {
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 8,
+        "S5": 0,
+        "S6": 0,
+        "S7": 0
+      },
+      "S4": {
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 6,
+        "S6": 1,
+        "S7": 0
+      },
+      "S5": {
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 0,
+        "S6": 7,
+        "S7": 0
+      },
+      "S6": {
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 0,
+        "S6": 0,
+        "S7": 1
+      },
+      "S7": {
+        "S1": 0,
+        "S2": 0,
+        "S3": 1,
+        "S4": 1,
+        "S5": 0,
+        "S6": 0,
+        "S7": 1
+      }
+    },
+    "transition_probabilities": {
+      "S1": {
+        "S1": 0.0,
+        "S2": 0.3,
+        "S3": 0.3,
+        "S4": 0.2,
+        "S5": 0.0,
+        "S6": 0.0,
+        "S7": 0.2
+      },
+      "S2": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 1.0,
+        "S4": 0.0,
+        "S5": 0.0,
+        "S6": 0.0,
+        "S7": 0.0
+      },
+      "S3": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 0.0,
+        "S4": 1.0,
+        "S5": 0.0,
+        "S6": 0.0,
+        "S7": 0.0
+      },
+      "S4": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 0.0,
+        "S4": 0.0,
+        "S5": 0.8571,
+        "S6": 0.1429,
+        "S7": 0.0
+      },
+      "S5": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 0.0,
+        "S4": 0.0,
+        "S5": 0.0,
+        "S6": 1.0,
+        "S7": 0.0
+      },
+      "S6": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 0.0,
+        "S4": 0.0,
+        "S5": 0.0,
+        "S6": 0.0,
+        "S7": 1.0
+      },
+      "S7": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 0.3333,
+        "S4": 0.3333,
+        "S5": 0.0,
+        "S6": 0.0,
+        "S7": 0.3333
+      }
+    },
+    "conditional_entropy_bits": 0.7152,
+    "unigram_next_slot_entropy_bits": 2.464,
+    "entropy_reduction_bits": 1.7488,
+    "monotonicity_all_7_slots": {
+      "strict_forward_count": 37,
+      "total_pairs": 40,
+      "rate": 0.925,
+      "violations": [
+        {
+          "doc_id": "IOZa2",
+          "from_slot": "S7",
+          "to_slot": "S7"
+        },
+        {
+          "doc_id": "KOZa1",
+          "from_slot": "S7",
+          "to_slot": "S4"
+        },
+        {
+          "doc_id": "PRZa1",
+          "from_slot": "S7",
+          "to_slot": "S3"
+        }
+      ],
+      "vs_slot_label_permutation_5000": {
+        "observed": 0.925,
+        "null_mean": 0.486195,
+        "null_sd": 0.1381513553136559,
+        "z_score": 3.1762627228936444,
+        "p_value": 0.0011997600479904018,
+        "n_permutations": 5000
+      },
+      "vs_within_doc_shuffle_5000": {
+        "observed": 0.925,
+        "null_mean": 0.49528999999999995,
+        "null_sd": 0.06342764302731105,
+        "z_score": 6.774806369755424,
+        "p_value": 0.0001999600079984003,
+        "n_permutations": 5000
+      }
+    },
+    "monotonicity_core_6_slots_S1_to_S6": {
+      "strict_forward_count": 35,
+      "total_pairs": 35,
+      "rate": 1.0,
+      "vs_slot_label_permutation_5000": {
+        "observed": 1.0,
+        "null_mean": 0.4986,
+        "null_sd": 0.1566089605693501,
+        "z_score": 3.2016048007544784,
+        "p_value": 0.0015996800639872025,
+        "n_permutations": 5000
+      },
+      "vs_within_doc_shuffle_5000": {
+        "observed": 1.0,
+        "null_mean": 0.49973142857142855,
+        "null_sd": 0.06924379668672015,
+        "z_score": 7.2247420760582735,
+        "p_value": 0.0001999600079984003,
+        "n_permutations": 5000
+      }
+    },
+    "slot_counts": {
+      "S1": 18,
+      "S2": 5,
+      "S3": 19,
+      "S4": 13,
+      "S5": 9,
+      "S6": 9,
+      "S7": 12
+    },
+    "paradigm_atlas": {
+      "S1": [
+        {
+          "variant": "A-TA-I-*301-WA-JA",
+          "raw_forms": [
+            "A-TA-I-*301-WA-JA"
+          ],
+          "prefix": "A",
+          "stem": "TA-I-*301",
+          "suffix": "WA-JA",
+          "count": 10,
+          "sites": [
+            "Iouktas",
+            "Kophinas",
+            "Palaikastro",
+            "Syme",
+            "Troullos"
+          ],
+          "witnesses": [
+            "IOZa2",
+            "IOZa3",
+            "IOZa7",
+            "KOZa1",
+            "PKZa12",
+            "SYZa1",
+            "SYZa2",
+            "SYZa4",
+            "SYZa8",
+            "TLZa1"
+          ]
+        },
+        {
+          "variant": "*301-WA",
+          "raw_forms": [
+            "]*301-WA["
+          ],
+          "prefix": "",
+          "stem": "*301",
+          "suffix": "WA",
+          "count": 1,
+          "sites": [
+            "Iouktas"
+          ],
+          "witnesses": [
+            "IOZa4"
+          ]
+        },
+        {
+          "variant": "A-NA-TI-*301-WA-JA",
+          "raw_forms": [
+            "A-NA-TI-*301-WA-JA"
+          ],
+          "prefix": "A",
+          "stem": "NA-TI-*301",
+          "suffix": "WA-JA",
+          "count": 1,
+          "sites": [
+            "Iouktas"
+          ],
+          "witnesses": [
+            "IOZa8"
+          ]
+        },
+        {
+          "variant": "A-TA-I-*301-DE-KA",
+          "raw_forms": [
+            "A-TA-I-*301-DE-KA"
+          ],
+          "prefix": "A",
+          "stem": "TA-I-*301",
+          "suffix": "DE-KA",
+          "count": 1,
+          "sites": [
+            "Zakros"
+          ],
+          "witnesses": [
+            "ZAZb3"
+          ]
+        },
+        {
+          "variant": "A-TA-I-*301-WA",
+          "raw_forms": [
+            "A-TA-I-*301-WA-["
+          ],
+          "prefix": "A",
+          "stem": "TA-I-*301",
+          "suffix": "WA",
+          "count": 1,
+          "sites": [
+            "Syme"
+          ],
+          "witnesses": [
+            "SYZa3"
+          ]
+        },
+        {
+          "variant": "A-TA-I-*301-WA-E",
+          "raw_forms": [
+            "A-TA-I-*301-WA-E"
+          ],
+          "prefix": "A",
+          "stem": "TA-I-*301",
+          "suffix": "WA-E",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa11"
+          ]
+        },
+        {
+          "variant": "JA-TA-I-*301-U-JA",
+          "raw_forms": [
+            "JA-TA-I-*301-U-JA"
+          ],
+          "prefix": "JA",
+          "stem": "TA-I-*301",
+          "suffix": "U-JA",
+          "count": 1,
+          "sites": [
+            "Apodoulou"
+          ],
+          "witnesses": [
+            "APZa1"
+          ]
+        },
+        {
+          "variant": "TA-NA-I-*301-(TI/E)",
+          "raw_forms": [
+            "TA-NA-I-*301-(TI/E)"
+          ],
+          "prefix": "TA-NA",
+          "stem": "I-*301",
+          "suffix": "(TI/E)",
+          "count": 1,
+          "sites": [
+            "Psykhro"
+          ],
+          "witnesses": [
+            "PSZa2"
+          ]
+        },
+        {
+          "variant": "TA-NA-I-*301-U-TI-NU",
+          "raw_forms": [
+            "TA-NA-I-*301-U-TI-NU"
+          ],
+          "prefix": "TA-NA",
+          "stem": "I-*301",
+          "suffix": "U-TI-NU",
+          "count": 1,
+          "sites": [
+            "Iouktas"
+          ],
+          "witnesses": [
+            "IOZa6"
+          ]
+        }
+      ],
+      "S2": [
+        {
+          "variant": "A-DI-KI-TE",
+          "raw_forms": [
+            "A-DI-KI-TE-["
+          ],
+          "prefix": "A",
+          "stem": "DI-KI",
+          "suffix": "TE",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa12"
+          ]
+        },
+        {
+          "variant": "A-DI-KI-TE-TE",
+          "raw_forms": [
+            "A-DI-KI-TE-TE-[?]"
+          ],
+          "prefix": "A",
+          "stem": "DI-KI",
+          "suffix": "TE-TE",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa11"
+          ]
+        },
+        {
+          "variant": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+          "raw_forms": [
+            "JA-DI-KI-TE-TE-*307-PU₂-RE"
+          ],
+          "prefix": "JA",
+          "stem": "DI-KI",
+          "suffix": "TE-TE-*307-PU₂-RE",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa8"
+          ]
+        },
+        {
+          "variant": "JA-DI-KI-TE-TE-DU-PU₂-RE",
+          "raw_forms": [
+            "JA-DI-KI-TE-TE-DU-PU₂-RE"
+          ],
+          "prefix": "JA",
+          "stem": "DI-KI",
+          "suffix": "TE-TE-DU-PU₂-RE",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa15"
+          ]
+        },
+        {
+          "variant": "JA-DI-KI-TU",
+          "raw_forms": [
+            "JA-DI-KI-TU"
+          ],
+          "prefix": "JA",
+          "stem": "DI-KI",
+          "suffix": "TU",
+          "count": 1,
+          "sites": [
+            "Iouktas"
+          ],
+          "witnesses": [
+            "IOZa2"
+          ]
+        }
+      ],
+      "S3": [
+        {
+          "variant": "JA-SA-SA-RA-ME",
+          "raw_forms": [
+            "JA-SA-SA-RA-ME",
+            "JA-SA-SA-RA-[ME?]",
+            "JA-SA-SA-RA-[ME]",
+            "JA-SA-SA-[RA-ME]"
+          ],
+          "prefix": "JA",
+          "stem": "SA-SA-RA",
+          "suffix": "ME",
+          "count": 9,
+          "sites": [
+            "Iouktas",
+            "Palaikastro",
+            "Platanos",
+            "Psykhro",
+            "Troullos"
+          ],
+          "witnesses": [
+            "IOZa12",
+            "IOZa16",
+            "IOZa2",
+            "IOZa6",
+            "IOZa9",
+            "PKZa27",
+            "PLZf1",
+            "PSZa2",
+            "TLZa1"
+          ]
+        },
+        {
+          "variant": "A-SA-SA-RA-ME",
+          "raw_forms": [
+            "A-SA-SA-RA-ME"
+          ],
+          "prefix": "A",
+          "stem": "SA-SA-RA",
+          "suffix": "ME",
+          "count": 3,
+          "sites": [
+            "Iouktas",
+            "Palaikastro",
+            "Prassa"
+          ],
+          "witnesses": [
+            "IOZb10",
+            "PKZa11",
+            "PRZa1"
+          ]
+        },
+        {
+          "variant": "A-SA-SA-RA",
+          "raw_forms": [
+            "A-SA-SA-RA"
+          ],
+          "prefix": "A",
+          "stem": "SA-SA-RA",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa4"
+          ]
+        },
+        {
+          "variant": "JA-SA",
+          "raw_forms": [
+            "JA-SA["
+          ],
+          "prefix": "JA",
+          "stem": "SA",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa8"
+          ]
+        },
+        {
+          "variant": "JA-SA-SA",
+          "raw_forms": [
+            "JA-SA-SA-["
+          ],
+          "prefix": "JA",
+          "stem": "SA-SA",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa14"
+          ]
+        },
+        {
+          "variant": "JA-SA-SA-RA-MA-NA",
+          "raw_forms": [
+            "JA-SA-SA-RA-MA-NA"
+          ],
+          "prefix": "JA",
+          "stem": "SA-SA-RA",
+          "suffix": "MA-NA",
+          "count": 1,
+          "sites": [
+            "Knossos"
+          ],
+          "witnesses": [
+            "KNZa10"
+          ]
+        },
+        {
+          "variant": "RA-ME",
+          "raw_forms": [
+            "]RA-ME["
+          ],
+          "prefix": "",
+          "stem": "RA-ME",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa12"
+          ]
+        },
+        {
+          "variant": "RI-QE-TI-A-SA-SA-RA",
+          "raw_forms": [
+            "RI-QE-TI-A-SA-SA-RA-[·]"
+          ],
+          "prefix": "RI-QE-TI-A",
+          "stem": "SA-SA-RA",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Poros Herakleiou"
+          ],
+          "witnesses": [
+            "POZc1"
+          ]
+        },
+        {
+          "variant": "SA-SA-RA-MI",
+          "raw_forms": [
+            "]-SA-SA-RA-MI"
+          ],
+          "prefix": "",
+          "stem": "SA-SA-RA",
+          "suffix": "MI",
+          "count": 1,
+          "sites": [
+            "Khania"
+          ],
+          "witnesses": [
+            "KHZc106"
+          ]
+        }
+      ],
+      "S4": [
+        {
+          "variant": "U-NA-KA-NA-SI",
+          "raw_forms": [
+            "U-NA-KA-NA-SI",
+            "U-NA-KA-NA-SI[",
+            "U-NA-KA-NA-SI[…]",
+            "U-NA-KA-[NA-SI]",
+            "[U-NA-KA-NA]-SI"
+          ],
+          "prefix": "U-NA",
+          "stem": "KA-NA",
+          "suffix": "SI",
+          "count": 5,
+          "sites": [
+            "Iouktas",
+            "Kophinas",
+            "Palaikastro",
+            "Troullos"
+          ],
+          "witnesses": [
+            "IOZa2",
+            "IOZa9",
+            "KOZa1",
+            "PKZa8",
+            "TLZa1"
+          ]
+        },
+        {
+          "variant": "U-NA-KA",
+          "raw_forms": [
+            "U-NA-KA-[",
+            "Ụ-NA-KA-["
+          ],
+          "prefix": "U-NA",
+          "stem": "KA",
+          "suffix": "",
+          "count": 2,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa20",
+            "PKZa27"
+          ]
+        },
+        {
+          "variant": "KA-NA",
+          "raw_forms": [
+            "]-KA-NA-["
+          ],
+          "prefix": "",
+          "stem": "KA-NA",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Syme"
+          ],
+          "witnesses": [
+            "SYZa3"
+          ]
+        },
+        {
+          "variant": "NA-SI",
+          "raw_forms": [
+            "]NA-SI"
+          ],
+          "prefix": "",
+          "stem": "NA",
+          "suffix": "SI",
+          "count": 1,
+          "sites": [
+            "Apodoulou"
+          ],
+          "witnesses": [
+            "APZa2"
+          ]
+        },
+        {
+          "variant": "U-NA-KA-NA-SI-OLE",
+          "raw_forms": [
+            "U-NA-KA-NA-SI-OLE"
+          ],
+          "prefix": "U-NA",
+          "stem": "KA-NA",
+          "suffix": "SI",
+          "count": 1,
+          "sites": [
+            "Syme"
+          ],
+          "witnesses": [
+            "SYZa2"
+          ]
+        },
+        {
+          "variant": "U-NA-RU-KA",
+          "raw_forms": [
+            "U-NA-RU-KA["
+          ],
+          "prefix": "U-NA-RU",
+          "stem": "KA",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Iouktas"
+          ],
+          "witnesses": [
+            "IOZa16"
+          ]
+        },
+        {
+          "variant": "U-NA-RU-KA-JA-SI",
+          "raw_forms": [
+            "U-NA-RU-KA-[?]-JA-SI"
+          ],
+          "prefix": "U-NA-RU",
+          "stem": "KA",
+          "suffix": "JA-SI",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa12"
+          ]
+        },
+        {
+          "variant": "U-NA-RU-KA-NA-TI",
+          "raw_forms": [
+            "U-NA-RU-KA-NA-TI"
+          ],
+          "prefix": "U-NA-RU",
+          "stem": "KA-NA",
+          "suffix": "TI",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa11"
+          ]
+        }
+      ],
+      "S5": [
+        {
+          "variant": "I-PI-NA-MA",
+          "raw_forms": [
+            "I-PI-NA-MA",
+            "I-PI-NA-MA["
+          ],
+          "prefix": "I-PI",
+          "stem": "NA",
+          "suffix": "MA",
+          "count": 5,
+          "sites": [
+            "Apodoulou",
+            "Iouktas",
+            "Kophinas",
+            "Vrysinas"
+          ],
+          "witnesses": [
+            "APZa2",
+            "IOZa15",
+            "IOZa2",
+            "KOZa1",
+            "VRYZa1"
+          ]
+        },
+        {
+          "variant": "I-PI-NA-MI-NA",
+          "raw_forms": [
+            "I-PI-NA-MI-NA"
+          ],
+          "prefix": "I-PI",
+          "stem": "NA",
+          "suffix": "MI-NA",
+          "count": 2,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa10",
+            "PKZa11"
+          ]
+        },
+        {
+          "variant": "I-PI",
+          "raw_forms": [
+            "I-PI["
+          ],
+          "prefix": "",
+          "stem": "I-PI",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa8"
+          ]
+        },
+        {
+          "variant": "NA-MA",
+          "raw_forms": [
+            "[…]NA-MA"
+          ],
+          "prefix": "",
+          "stem": "NA",
+          "suffix": "MA",
+          "count": 1,
+          "sites": [
+            "Troullos"
+          ],
+          "witnesses": [
+            "TLZa1"
+          ]
+        }
+      ],
+      "S6": [
+        {
+          "variant": "SI-RU-TE",
+          "raw_forms": [
+            "SI-RU-TE"
+          ],
+          "prefix": "",
+          "stem": "SI-RU",
+          "suffix": "TE",
+          "count": 6,
+          "sites": [
+            "Iouktas",
+            "Kophinas",
+            "Syme",
+            "Vrysinas"
+          ],
+          "witnesses": [
+            "IOZa14",
+            "IOZa15",
+            "IOZa2",
+            "KOZa1",
+            "SYZa3",
+            "VRYZa1"
+          ]
+        },
+        {
+          "variant": "SI-RU",
+          "raw_forms": [
+            "SI-RU-[?]",
+            "SI-RU[…]"
+          ],
+          "prefix": "",
+          "stem": "SI-RU",
+          "suffix": "",
+          "count": 2,
+          "sites": [
+            "Palaikastro",
+            "Troullos"
+          ],
+          "witnesses": [
+            "PKZa11",
+            "TLZa1"
+          ]
+        },
+        {
+          "variant": "SI",
+          "raw_forms": [
+            "SI-["
+          ],
+          "prefix": "",
+          "stem": "SI",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "PKZa10"
+          ]
+        }
+      ],
+      "S7": [
+        {
+          "variant": "I-DA",
+          "raw_forms": [
+            "I-DA",
+            "I-DA-[?]",
+            "]I-DA"
+          ],
+          "prefix": "",
+          "stem": "I-DA",
+          "suffix": "",
+          "count": 4,
+          "sites": [
+            "Iouktas",
+            "Nerokurou",
+            "Palaikastro"
+          ],
+          "witnesses": [
+            "IOZa2",
+            "NEZa1",
+            "PKZa17",
+            "PKZa18"
+          ]
+        },
+        {
+          "variant": "I-DA-MA-TE",
+          "raw_forms": [
+            "I-DA-MA-TE",
+            "I-DA-MA-TE["
+          ],
+          "prefix": "",
+          "stem": "I-DA",
+          "suffix": "MA-TE",
+          "count": 2,
+          "sites": [
+            "Arkhalkhori"
+          ],
+          "witnesses": [
+            "ARZf1",
+            "ARZf2"
+          ]
+        },
+        {
+          "variant": "I-DA-A",
+          "raw_forms": [
+            "I-DA-A"
+          ],
+          "prefix": "",
+          "stem": "I-DA",
+          "suffix": "A",
+          "count": 1,
+          "sites": [
+            "Kophinas"
+          ],
+          "witnesses": [
+            "KOZa1"
+          ]
+        },
+        {
+          "variant": "I-DA-DA",
+          "raw_forms": [
+            "I-DA-DA"
+          ],
+          "prefix": "",
+          "stem": "I-DA",
+          "suffix": "DA",
+          "count": 1,
+          "sites": [
+            "Crete"
+          ],
+          "witnesses": [
+            "CRZg4"
+          ]
+        },
+        {
+          "variant": "I-DA-MI",
+          "raw_forms": [
+            "I-DA-MI"
+          ],
+          "prefix": "",
+          "stem": "I-DA",
+          "suffix": "MI",
+          "count": 1,
+          "sites": [
+            "Syme"
+          ],
+          "witnesses": [
+            "SYZa1"
+          ]
+        },
+        {
+          "variant": "I-NA-I-DA",
+          "raw_forms": [
+            "I-NA-I-DA-["
+          ],
+          "prefix": "I-NA",
+          "stem": "I-DA",
+          "suffix": "",
+          "count": 1,
+          "sites": [
+            "Iouktas"
+          ],
+          "witnesses": [
+            "IOZa11"
+          ]
+        },
+        {
+          "variant": "TA-NA-RA-TE-U-TI-NU",
+          "raw_forms": [
+            "TA-NA-RA-TE-U-TI-NU"
+          ],
+          "prefix": "",
+          "stem": "TA-NA",
+          "suffix": "RA-TE-U-TI-NU",
+          "count": 1,
+          "sites": [
+            "Iouktas"
+          ],
+          "witnesses": [
+            "IOZa2"
+          ]
+        },
+        {
+          "variant": "TA-NA-SU-TE-KE",
+          "raw_forms": [
+            "TA-NA-SU-TE-[?]-KE"
+          ],
+          "prefix": "",
+          "stem": "TA-NA",
+          "suffix": "SU-TE-KE",
+          "count": 1,
+          "sites": [
+            "Prassa"
+          ],
+          "witnesses": [
+            "PRZa1"
+          ]
+        }
+      ]
+    },
+    "aligned_inscriptions": [
+      {
+        "doc_id": "APZa1",
+        "site": "Apodoulou",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S1"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-TA-I-*301-U-JA",
+            "clean": "JA-TA-I-*301-U-JA",
+            "slot": "S1"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "APZa2",
+        "site": "Apodoulou",
+        "support": "Serpentine cylindrical jar; HM 2479 + HM 2480",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S4",
+          "S5"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "]NA-SI",
+            "clean": "NA-SI",
+            "slot": "S4"
+          },
+          {
+            "token": "I-PI-NA-MA[",
+            "clean": "I-PI-NA-MA",
+            "slot": "S5"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]-KU-PA₃-NA-TU-NA-TE-[",
+          "]PI-MI-NA-TE",
+          "I-NA-JA-RE-TA[",
+          "]QA"
+        ]
+      },
+      {
+        "doc_id": "ARZf1",
+        "site": "Arkhalkhori",
+        "support": "Metal object",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-DA-MA-TE",
+            "clean": "I-DA-MA-TE",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "ARZf2",
+        "site": "Arkhalkhori",
+        "support": "Metal object",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-DA-MA-TE[",
+            "clean": "I-DA-MA-TE",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "CRZg4",
+        "site": "Crete",
+        "support": "Stone object",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-DA-DA",
+            "clean": "I-DA-DA",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "A-RO-TE"
+        ]
+      },
+      {
+        "doc_id": "IOZa11",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-NA-I-DA-[",
+            "clean": "I-NA-I-DA",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "NA-[?]-DA-DA",
+          "]-U-TI-NU"
+        ]
+      },
+      {
+        "doc_id": "IOZa12",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-SA-SA-RA-ME",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "I-TI"
+        ]
+      },
+      {
+        "doc_id": "IOZa14",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S6"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "SI-RU-TE",
+            "clean": "SI-RU-TE",
+            "slot": "S6"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "I-DI"
+        ]
+      },
+      {
+        "doc_id": "IOZa15",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S5",
+          "S6"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-PI-NA-MA",
+            "clean": "I-PI-NA-MA",
+            "slot": "S5"
+          },
+          {
+            "token": "SI-RU-TE",
+            "clean": "SI-RU-TE",
+            "slot": "S6"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "IOZa16",
+        "site": "Iouktas",
+        "support": "Square red-orange serpentine libation table (HM 5317)",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S3",
+          "S4"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-SA-SA-RA-ME",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          },
+          {
+            "token": "U-NA-RU-KA[",
+            "clean": "U-NA-RU-KA",
+            "slot": "S4"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]*123"
+        ]
+      },
+      {
+        "doc_id": "IOZa2",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 8,
+        "slot_sequence": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          },
+          {
+            "token": "JA-DI-KI-TU",
+            "clean": "JA-DI-KI-TU",
+            "slot": "S2"
+          },
+          {
+            "token": "JA-SA-SA-RA-[ME]",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          },
+          {
+            "token": "[U-NA-KA-NA]-SI",
+            "clean": "U-NA-KA-NA-SI",
+            "slot": "S4"
+          },
+          {
+            "token": "I-PI-NA-MA",
+            "clean": "I-PI-NA-MA",
+            "slot": "S5"
+          },
+          {
+            "token": "SI-RU-TE",
+            "clean": "SI-RU-TE",
+            "slot": "S6"
+          },
+          {
+            "token": "TA-NA-RA-TE-U-TI-NU",
+            "clean": "TA-NA-RA-TE-U-TI-NU",
+            "slot": "S7"
+          },
+          {
+            "token": "I-DA-[?]",
+            "clean": "I-DA",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "IOZa3",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S1"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "AU"
+        ]
+      },
+      {
+        "doc_id": "IOZa4",
+        "site": "Iouktas",
+        "support": "Stone-vessel fragment",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S1"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "]*301-WA[",
+            "clean": "*301-WA",
+            "slot": "S1"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "IOZa6",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S1",
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "TA-NA-I-*301-U-TI-NU",
+            "clean": "TA-NA-I-*301-U-TI-NU",
+            "slot": "S1"
+          },
+          {
+            "token": "JA-SA-SA-RA-ME",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "I-NA-TA-I-ZU-DI-SI-KA"
+        ]
+      },
+      {
+        "doc_id": "IOZa7",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S1"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "JA-TI-*321["
+        ]
+      },
+      {
+        "doc_id": "IOZa8",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S1"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-NA-TI-*301-WA-JA",
+            "clean": "A-NA-TI-*301-WA-JA",
+            "slot": "S1"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "IOZa9",
+        "site": "Iouktas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S3",
+          "S4"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-SA-SA-[RA-ME]",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          },
+          {
+            "token": "U-NA-KA-[NA-SI]",
+            "clean": "U-NA-KA-NA-SI",
+            "slot": "S4"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "IOZb10",
+        "site": "Iouktas",
+        "support": "Clay vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-SA-SA-RA-ME",
+            "clean": "A-SA-SA-RA-ME",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "KHZc106",
+        "site": "Khania",
+        "support": "Painted cup",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "]-SA-SA-RA-MI",
+            "clean": "SA-SA-RA-MI",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "KNZa10",
+        "site": "Knossos",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-SA-SA-RA-MA-NA",
+            "clean": "JA-SA-SA-RA-MA-NA",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]TA-NU-MU-TI",
+          "DA-WA-[?]-DU-WA-TO",
+          "I-JA["
+        ]
+      },
+      {
+        "doc_id": "KOZa1",
+        "site": "Kophinas",
+        "support": "Stone vessel",
+        "n_aligned_slots": 5,
+        "slot_sequence": [
+          "S1",
+          "S7",
+          "S4",
+          "S5",
+          "S6"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          },
+          {
+            "token": "I-DA-A",
+            "clean": "I-DA-A",
+            "slot": "S7"
+          },
+          {
+            "token": "U-NA-KA-NA-SI",
+            "clean": "U-NA-KA-NA-SI",
+            "slot": "S4"
+          },
+          {
+            "token": "I-PI-NA-MA",
+            "clean": "I-PI-NA-MA",
+            "slot": "S5"
+          },
+          {
+            "token": "SI-RU-TE",
+            "clean": "SI-RU-TE",
+            "slot": "S6"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "TU-RU-SA",
+          "DU-*314-RE"
+        ]
+      },
+      {
+        "doc_id": "NEZa1",
+        "site": "Nerokurou",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-DA",
+            "clean": "I-DA",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "PKZa10",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S5",
+          "S6"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-PI-NA-MI-NA",
+            "clean": "I-PI-NA-MI-NA",
+            "slot": "S5"
+          },
+          {
+            "token": "SI-[",
+            "clean": "SI",
+            "slot": "S6"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]SI"
+        ]
+      },
+      {
+        "doc_id": "PKZa11",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 6,
+        "slot_sequence": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-E",
+            "clean": "A-TA-I-*301-WA-E",
+            "slot": "S1"
+          },
+          {
+            "token": "A-DI-KI-TE-TE-[?]",
+            "clean": "A-DI-KI-TE-TE",
+            "slot": "S2"
+          },
+          {
+            "token": "A-SA-SA-RA-ME",
+            "clean": "A-SA-SA-RA-ME",
+            "slot": "S3"
+          },
+          {
+            "token": "U-NA-RU-KA-NA-TI",
+            "clean": "U-NA-RU-KA-NA-TI",
+            "slot": "S4"
+          },
+          {
+            "token": "I-PI-NA-MI-NA",
+            "clean": "I-PI-NA-MI-NA",
+            "slot": "S5"
+          },
+          {
+            "token": "SI-RU-[?]",
+            "clean": "SI-RU",
+            "slot": "S6"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "[?]-RE",
+          "PI-TE-RI",
+          "A-KO-A-NE",
+          "I-NA-JA-PA-QA"
+        ]
+      },
+      {
+        "doc_id": "PKZa12",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 4,
+        "slot_sequence": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          },
+          {
+            "token": "A-DI-KI-TE-[",
+            "clean": "A-DI-KI-TE",
+            "slot": "S2"
+          },
+          {
+            "token": "]RA-ME[",
+            "clean": "RA-ME",
+            "slot": "S3"
+          },
+          {
+            "token": "U-NA-RU-KA-[?]-JA-SI",
+            "clean": "U-NA-RU-KA-JA-SI",
+            "slot": "S4"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]SI-[",
+          "]A-[…]-NE",
+          "A-PA-DU-PA-[…]",
+          "]JA-[…]",
+          "JA-PA-QA"
+        ]
+      },
+      {
+        "doc_id": "PKZa14",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-SA-SA-[",
+            "clean": "JA-SA-SA",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]-TU-ME-I"
+        ]
+      },
+      {
+        "doc_id": "PKZa15",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S2"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-DI-KI-TE-TE-DU-PU₂-RE",
+            "clean": "JA-DI-KI-TE-TE-DU-PU₂-RE",
+            "slot": "S2"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "PKZa17",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "]I-DA",
+            "clean": "I-DA",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "PKZa18",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-DA",
+            "clean": "I-DA",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]-TE",
+          "JA-JA-[…]"
+        ]
+      },
+      {
+        "doc_id": "PKZa20",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S4"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "U-NA-KA-[",
+            "clean": "U-NA-KA",
+            "slot": "S4"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "PKZa27",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S3",
+          "S4"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-SA-SA-RA-ME",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          },
+          {
+            "token": "Ụ-NA-KA-[",
+            "clean": "U-NA-KA",
+            "slot": "S4"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "PKZa4",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-SA-SA-RA",
+            "clean": "A-SA-SA-RA",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "PKZa8",
+        "site": "Palaikastro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 4,
+        "slot_sequence": [
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+            "clean": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+            "slot": "S2"
+          },
+          {
+            "token": "JA-SA[",
+            "clean": "JA-SA",
+            "slot": "S3"
+          },
+          {
+            "token": "U-NA-KA-NA-SI[",
+            "clean": "U-NA-KA-NA-SI",
+            "slot": "S4"
+          },
+          {
+            "token": "I-PI[",
+            "clean": "I-PI",
+            "slot": "S5"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]NU",
+          "PA₃-E",
+          "TU-ME-I"
+        ]
+      },
+      {
+        "doc_id": "PLZf1",
+        "site": "Platanos",
+        "support": "Silver pin",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "JA-SA-SA-RA-[ME?]",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]TA",
+          "WI-TE-JA-MU",
+          "U-QE-TI",
+          "TA-NU-NI-KI-NA",
+          "NI-NU-NI",
+          "[?]-I-[?]"
+        ]
+      },
+      {
+        "doc_id": "POZc1",
+        "site": "Poros Herakleiou",
+        "support": "Terracotta statuette",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "RI-QE-TI-A-SA-SA-RA-[·]",
+            "clean": "RI-QE-TI-A-SA-SA-RA",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "PRZa1",
+        "site": "Prassa",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S7",
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "TA-NA-SU-TE-[?]-KE",
+            "clean": "TA-NA-SU-TE-KE",
+            "slot": "S7"
+          },
+          {
+            "token": "A-SA-SA-RA-ME",
+            "clean": "A-SA-SA-RA-ME",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "SE-TO-I-JA"
+        ]
+      },
+      {
+        "doc_id": "PSZa2",
+        "site": "Psykhro",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S1",
+          "S3"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "TA-NA-I-*301-(TI/E)",
+            "clean": "TA-NA-I-*301-(TI/E)",
+            "slot": "S1"
+          },
+          {
+            "token": "JA-SA-SA-RA-ME",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "]-RE-I-KE",
+          "[…]-JA-(TI/E)"
+        ]
+      },
+      {
+        "doc_id": "SYZa1",
+        "site": "Syme",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S1",
+          "S7"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          },
+          {
+            "token": "I-DA-MI",
+            "clean": "I-DA-MI",
+            "slot": "S7"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "JA"
+        ]
+      },
+      {
+        "doc_id": "SYZa2",
+        "site": "Syme",
+        "support": "Stone vessel",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S1",
+          "S4"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          },
+          {
+            "token": "U-NA-KA-NA-SI-OLE",
+            "clean": "U-NA-KA-NA-SI-OLE",
+            "slot": "S4"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "JA-SU-MA-TU-OLIV",
+          "A-JA"
+        ]
+      },
+      {
+        "doc_id": "SYZa3",
+        "site": "Syme",
+        "support": "Fragmentary circular serpentine libation table",
+        "n_aligned_slots": 3,
+        "slot_sequence": [
+          "S1",
+          "S4",
+          "S6"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-[",
+            "clean": "A-TA-I-*301-WA",
+            "slot": "S1"
+          },
+          {
+            "token": "]-KA-NA-[",
+            "clean": "KA-NA",
+            "slot": "S4"
+          },
+          {
+            "token": "SI-RU-TE",
+            "clean": "SI-RU-TE",
+            "slot": "S6"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "SYZa4",
+        "site": "Syme",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S1"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "JA-I-NWA-RO",
+          "PA₃-NI-WI"
+        ]
+      },
+      {
+        "doc_id": "SYZa8",
+        "site": "Syme",
+        "support": "Stone vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S1"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "JA-JA-[…]"
+        ]
+      },
+      {
+        "doc_id": "TLZa1",
+        "site": "Troullos",
+        "support": "Stone ladle (HM 1545)",
+        "n_aligned_slots": 5,
+        "slot_sequence": [
+          "S1",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-WA-JA",
+            "clean": "A-TA-I-*301-WA-JA",
+            "slot": "S1"
+          },
+          {
+            "token": "JA-SA-SA-RA-ME",
+            "clean": "JA-SA-SA-RA-ME",
+            "slot": "S3"
+          },
+          {
+            "token": "U-NA-KA-NA-SI[…]",
+            "clean": "U-NA-KA-NA-SI",
+            "slot": "S4"
+          },
+          {
+            "token": "[…]NA-MA",
+            "clean": "NA-MA",
+            "slot": "S5"
+          },
+          {
+            "token": "SI-RU[…]",
+            "clean": "SI-RU",
+            "slot": "S6"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "O-SU-QA-RE"
+        ]
+      },
+      {
+        "doc_id": "VRYZa1",
+        "site": "Vrysinas",
+        "support": "Square serpentine libation-table fragment",
+        "n_aligned_slots": 2,
+        "slot_sequence": [
+          "S5",
+          "S6"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "I-PI-NA-MA",
+            "clean": "I-PI-NA-MA",
+            "slot": "S5"
+          },
+          {
+            "token": "SI-RU-TE",
+            "clean": "SI-RU-TE",
+            "slot": "S6"
+          }
+        ],
+        "unaligned_flanking_words": []
+      },
+      {
+        "doc_id": "ZAZb3",
+        "site": "Zakros",
+        "support": "Clay vessel",
+        "n_aligned_slots": 1,
+        "slot_sequence": [
+          "S1"
+        ],
+        "aligned_tokens": [
+          {
+            "token": "A-TA-I-*301-DE-KA",
+            "clean": "A-TA-I-*301-DE-KA",
+            "slot": "S1"
+          }
+        ],
+        "unaligned_flanking_words": [
+          "VIN",
+          "DI-DI-KA-SE",
+          "A-SA-MU-NE",
+          "A-SE",
+          "A-RE-PI-RE-NA",
+          "TI-TI-KU"
+        ]
+      }
+    ]
+  },
+  "task_4b2_admin_syntax_grammar": {
+    "n_admin_docs_ge2_tokens": 421,
+    "n_unique_parent_objects": 330,
+    "total_tokens": 5619,
+    "class_distribution": {
+      "DIVIDER": 1756,
+      "NUMERAL": 1265,
+      "OTHER_LOGO": 625,
+      "BODY_WORD": 589,
+      "AG_LOGO": 511,
+      "FRACTION": 379,
+      "HEADER_WORD": 331,
+      "TRANS_SIGN": 61,
+      "PERS_LOGO": 47,
+      "TOTAL_OP": 39,
+      "DEFICIT_OP": 16
+    },
+    "cv_5fold_object_grouped": {
+      "bigram_add05": {
+        "pooled_ce_bits": 1.7069,
+        "fold_ces": [
+          1.6529,
+          1.6283,
+          1.799,
+          1.7223,
+          1.7348
+        ],
+        "vs_2000_within_doc_shuffles": {
+          "observed": 1.7069079167838468,
+          "null_mean": 4.763317956358228,
+          "null_sd": 0.04311422164059108,
+          "z_score": -70.89099427685919,
+          "p_value": 0.0004997501249375312,
+          "n_permutations": 2000
+        }
+      },
+      "trigram_add05": {
+        "pooled_ce_bits": 1.6671,
+        "fold_ces": [
+          1.5952,
+          1.5632,
+          1.7704,
+          1.708,
+          1.705
+        ],
+        "vs_2000_within_doc_shuffles": {
+          "observed": 1.6671257223008924,
+          "null_mean": 4.04932652321162,
+          "null_sd": 0.02531262073540205,
+          "z_score": -94.11118768824274,
+          "p_value": 0.0004997501249375312,
+          "n_permutations": 2000
+        }
+      },
+      "hmm_5state_baum_welch": {
+        "pooled_ce_bits": 1.7669,
+        "fold_ces": [
+          1.7098,
+          1.6446,
+          1.8573,
+          1.8148,
+          1.818
+        ],
+        "vs_2000_within_doc_shuffles": {
+          "observed": 1.766929523063014,
+          "null_mean": 4.823603433738197,
+          "null_sd": 0.043956923030758474,
+          "z_score": -69.53794078207662,
+          "p_value": 0.0004997501249375312,
+          "n_permutations": 2000
+        }
+      }
+    },
+    "full_corpus_hmm_5state": [
+      {
+        "state": 0,
+        "init_prob": 0.9224,
+        "viterbi_token_count": 537,
+        "top_emissions": [
+          [
+            "HEADER_WORD",
+            0.5284
+          ],
+          [
+            "OTHER_LOGO",
+            0.2705
+          ],
+          [
+            "AG_LOGO",
+            0.0834
+          ],
+          [
+            "TRANS_SIGN",
+            0.0707
+          ],
+          [
+            "NUMERAL",
+            0.014
+          ]
+        ],
+        "transitions": [
+          0.0256,
+          0.0275,
+          0.5279,
+          0.2942,
+          0.1249
+        ]
+      },
+      {
+        "state": 1,
+        "init_prob": 0.0048,
+        "viterbi_token_count": 184,
+        "top_emissions": [
+          [
+            "FRACTION",
+            0.8927
+          ],
+          [
+            "OTHER_LOGO",
+            0.0744
+          ],
+          [
+            "BODY_WORD",
+            0.0323
+          ],
+          [
+            "NUMERAL",
+            0.0004
+          ],
+          [
+            "TRANS_SIGN",
+            0.0001
+          ]
+        ],
+        "transitions": [
+          0.0003,
+          0.0,
+          0.9901,
+          0.0,
+          0.0096
+        ]
+      },
+      {
+        "state": 2,
+        "init_prob": 0.0,
+        "viterbi_token_count": 1759,
+        "top_emissions": [
+          [
+            "DIVIDER",
+            0.9976
+          ],
+          [
+            "NUMERAL",
+            0.0014
+          ],
+          [
+            "FRACTION",
+            0.0006
+          ],
+          [
+            "OTHER_LOGO",
+            0.0003
+          ],
+          [
+            "HEADER_WORD",
+            0.0
+          ]
+        ],
+        "transitions": [
+          0.1267,
+          0.0118,
+          0.0,
+          0.0678,
+          0.7937
+        ]
+      },
+      {
+        "state": 3,
+        "init_prob": 0.069,
+        "viterbi_token_count": 1489,
+        "top_emissions": [
+          [
+            "NUMERAL",
+            0.85
+          ],
+          [
+            "FRACTION",
+            0.139
+          ],
+          [
+            "AG_LOGO",
+            0.0061
+          ],
+          [
+            "OTHER_LOGO",
+            0.0049
+          ],
+          [
+            "HEADER_WORD",
+            0.0
+          ]
+        ],
+        "transitions": [
+          0.0,
+          0.1208,
+          0.8759,
+          0.0018,
+          0.0015
+        ]
+      },
+      {
+        "state": 4,
+        "init_prob": 0.0038,
+        "viterbi_token_count": 1650,
+        "top_emissions": [
+          [
+            "BODY_WORD",
+            0.3714
+          ],
+          [
+            "AG_LOGO",
+            0.2866
+          ],
+          [
+            "OTHER_LOGO",
+            0.2763
+          ],
+          [
+            "PERS_LOGO",
+            0.0249
+          ],
+          [
+            "TOTAL_OP",
+            0.0212
+          ]
+        ],
+        "transitions": [
+          0.0,
+          0.0012,
+          0.1514,
+          0.7834,
+          0.064
+        ]
+      }
+    ],
+    "cross_site_generalization_all_admin": {
+      "subset": "all_admin_supports",
+      "ht_train_docs": 164,
+      "ht_train_objects": 122,
+      "ht_train_tokens": 2812,
+      "targets": {
+        "HT_heldout_20pct": {
+          "n_docs": 40,
+          "n_tokens": 713,
+          "bigram_ce_bits": 1.6314,
+          "trigram_ce_bits": 1.573,
+          "bigram_jsd_bits_vs_ht_train": 0.0261
+        },
+        "Khania_KH": {
+          "n_docs": 82,
+          "n_tokens": 796,
+          "bigram_ce_bits": 2.0492,
+          "trigram_ce_bits": 2.0611,
+          "bigram_jsd_bits_vs_ht_train": 0.1412
+        },
+        "Zakros_ZA": {
+          "n_docs": 37,
+          "n_tokens": 500,
+          "bigram_ce_bits": 1.5737,
+          "trigram_ce_bits": 1.576,
+          "bigram_jsd_bits_vs_ht_train": 0.0681
+        },
+        "Phaistos_PH": {
+          "n_docs": 36,
+          "n_tokens": 233,
+          "bigram_ce_bits": 2.2772,
+          "trigram_ce_bits": 2.2637,
+          "bigram_jsd_bits_vs_ht_train": 0.148
+        },
+        "Malia_MA": {
+          "n_docs": 16,
+          "n_tokens": 99,
+          "bigram_ce_bits": 1.3898,
+          "trigram_ce_bits": 1.4402,
+          "bigram_jsd_bits_vs_ht_train": 0.2802
+        }
+      }
+    },
+    "cross_site_generalization_tablets_only": {
+      "subset": "tablets_and_bars_only",
+      "ht_train_docs": 149,
+      "ht_train_objects": 106,
+      "ht_train_tokens": 2663,
+      "targets": {
+        "HT_heldout_20pct": {
+          "n_docs": 35,
+          "n_tokens": 802,
+          "bigram_ce_bits": 1.6895,
+          "trigram_ce_bits": 1.7063,
+          "bigram_jsd_bits_vs_ht_train": 0.0396
+        },
+        "Khania_KH": {
+          "n_docs": 79,
+          "n_tokens": 789,
+          "bigram_ce_bits": 2.0421,
+          "trigram_ce_bits": 2.07,
+          "bigram_jsd_bits_vs_ht_train": 0.1439
+        },
+        "Zakros_ZA": {
+          "n_docs": 36,
+          "n_tokens": 498,
+          "bigram_ce_bits": 1.5645,
+          "trigram_ce_bits": 1.5875,
+          "bigram_jsd_bits_vs_ht_train": 0.0643
+        },
+        "Phaistos_PH": {
+          "n_docs": 31,
+          "n_tokens": 222,
+          "bigram_ce_bits": 2.2484,
+          "trigram_ce_bits": 2.2572,
+          "bigram_jsd_bits_vs_ht_train": 0.1382
+        },
+        "Malia_MA": {
+          "n_docs": 15,
+          "n_tokens": 95,
+          "bigram_ce_bits": 1.3855,
+          "trigram_ce_bits": 1.4524,
+          "bigram_jsd_bits_vs_ht_train": 0.3097
+        }
+      }
+    }
+  },
+  "task_4b3_stem_containment_mystery": {
+    "n_sigla_edge_intact_types_ge2": 620,
+    "n_sigla_edge_intact_tokens_ge2": 844,
+    "n_1sign_prefix_pairs": 42,
+    "n_1sign_suffix_pairs": 51,
+    "n_alllen_prefix_pairs": 73,
+    "n_alllen_suffix_pairs": 85,
+    "different_site_from_stem_vs_random_pairs": {
+      "observed": 0.42921182795698926,
+      "null_mean": 0.5627845809865164,
+      "null_sd": 0.04973857077579003,
+      "z_score": -2.6854964054283386,
+      "p_value": 0.008998200359928014,
+      "n_permutations": 5000
+    },
+    "strata_tests": {
+      "all_1sign_pairs": {
+        "label": "All 1-sign prefix + suffix pairs",
+        "n_pairs": 93,
+        "mean_different_site_from_stem": 0.4292,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.2488,
+            "mean_affixed": 0.2563,
+            "mean_delta": 0.0074,
+            "z_score": 0.1143,
+            "p_value": 0.91002,
+            "n_nonzero_deltas": 48
+          },
+          "pre_numeral": {
+            "mean_stem": 0.4572,
+            "mean_affixed": 0.4713,
+            "mean_delta": 0.0141,
+            "z_score": 0.2083,
+            "p_value": 0.82603,
+            "n_nonzero_deltas": 61
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.2693,
+            "mean_affixed": 0.2742,
+            "mean_delta": 0.0049,
+            "z_score": 0.0745,
+            "p_value": 0.93981,
+            "n_nonzero_deltas": 53
+          },
+          "votive_support": {
+            "mean_stem": 0.0143,
+            "mean_affixed": 0.0394,
+            "mean_delta": 0.0251,
+            "z_score": 1.5262,
+            "p_value": 0.15657,
+            "n_nonzero_deltas": 5
+          }
+        }
+      },
+      "prefix_1sign": {
+        "label": "1-sign prefix pairs (p+S)",
+        "n_pairs": 42,
+        "mean_different_site_from_stem": 0.3571,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.2712,
+            "mean_affixed": 0.2976,
+            "mean_delta": 0.0264,
+            "z_score": 0.2757,
+            "p_value": 0.76565,
+            "n_nonzero_deltas": 21
+          },
+          "pre_numeral": {
+            "mean_stem": 0.4928,
+            "mean_affixed": 0.4167,
+            "mean_delta": -0.0761,
+            "z_score": -0.6947,
+            "p_value": 0.4861,
+            "n_nonzero_deltas": 30
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.2399,
+            "mean_affixed": 0.3095,
+            "mean_delta": 0.0696,
+            "z_score": 0.7354,
+            "p_value": 0.4765,
+            "n_nonzero_deltas": 24
+          },
+          "votive_support": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.0,
+            "mean_delta": 0.0,
+            "z_score": 0.0,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 0
+          }
+        }
+      },
+      "suffix_1sign": {
+        "label": "1-sign suffix pairs (S+s)",
+        "n_pairs": 51,
+        "mean_different_site_from_stem": 0.4886,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.2304,
+            "mean_affixed": 0.2222,
+            "mean_delta": -0.0082,
+            "z_score": -0.1133,
+            "p_value": 0.90342,
+            "n_nonzero_deltas": 27
+          },
+          "pre_numeral": {
+            "mean_stem": 0.4279,
+            "mean_affixed": 0.5163,
+            "mean_delta": 0.0884,
+            "z_score": 1.0355,
+            "p_value": 0.29654,
+            "n_nonzero_deltas": 31
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.2935,
+            "mean_affixed": 0.2451,
+            "mean_delta": -0.0484,
+            "z_score": -0.6665,
+            "p_value": 0.5049,
+            "n_nonzero_deltas": 29
+          },
+          "votive_support": {
+            "mean_stem": 0.0261,
+            "mean_affixed": 0.0719,
+            "mean_delta": 0.0458,
+            "z_score": 1.4982,
+            "p_value": 0.18356,
+            "n_nonzero_deltas": 5
+          }
+        }
+      },
+      "pure_vowel_prefix_A_I": {
+        "label": "Pure-vowel prefixes A- / I-",
+        "n_pairs": 14,
+        "mean_different_site_from_stem": 0.4286,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.4089,
+            "mean_affixed": 0.25,
+            "mean_delta": -0.1589,
+            "z_score": -0.8895,
+            "p_value": 0.36933,
+            "n_nonzero_deltas": 9
+          },
+          "pre_numeral": {
+            "mean_stem": 0.4321,
+            "mean_affixed": 0.5,
+            "mean_delta": 0.0679,
+            "z_score": 0.3464,
+            "p_value": 0.80484,
+            "n_nonzero_deltas": 11
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.2875,
+            "mean_affixed": 0.381,
+            "mean_delta": 0.0935,
+            "z_score": 0.4525,
+            "p_value": 0.69326,
+            "n_nonzero_deltas": 11
+          },
+          "votive_support": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.0,
+            "mean_delta": 0.0,
+            "z_score": 0.0,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 0
+          }
+        }
+      },
+      "prefix_A_only": {
+        "label": "Prefix A- only",
+        "n_pairs": 9,
+        "mean_different_site_from_stem": 0.4444,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.4694,
+            "mean_affixed": 0.3889,
+            "mean_delta": -0.0806,
+            "z_score": -0.3202,
+            "p_value": 0.74205,
+            "n_nonzero_deltas": 7
+          },
+          "pre_numeral": {
+            "mean_stem": 0.3944,
+            "mean_affixed": 0.5556,
+            "mean_delta": 0.1611,
+            "z_score": 0.6316,
+            "p_value": 0.61288,
+            "n_nonzero_deltas": 7
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.4472,
+            "mean_affixed": 0.1481,
+            "mean_delta": -0.2991,
+            "z_score": -1.3318,
+            "p_value": 0.18356,
+            "n_nonzero_deltas": 7
+          },
+          "votive_support": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.0,
+            "mean_delta": 0.0,
+            "z_score": 0.0,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 0
+          }
+        }
+      },
+      "prefix_I_only": {
+        "label": "Prefix I- only",
+        "n_pairs": 5,
+        "mean_different_site_from_stem": 0.4,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.3,
+            "mean_affixed": 0.0,
+            "mean_delta": -0.3,
+            "z_score": -1.3269,
+            "p_value": 0.4975,
+            "n_nonzero_deltas": 2
+          },
+          "pre_numeral": {
+            "mean_stem": 0.5,
+            "mean_affixed": 0.4,
+            "mean_delta": -0.1,
+            "z_score": -0.2523,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 4
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.8,
+            "mean_delta": 0.8,
+            "z_score": 2.0225,
+            "p_value": 0.11878,
+            "n_nonzero_deltas": 4
+          },
+          "votive_support": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.0,
+            "mean_delta": 0.0,
+            "z_score": 0.0,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 0
+          }
+        }
+      },
+      "prefix_WA_alllen": {
+        "label": "Prefix WA- (all lengths)",
+        "n_pairs": 3,
+        "mean_different_site_from_stem": 0.6667,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.5,
+            "mean_delta": 0.5,
+            "z_score": 1.3376,
+            "p_value": 0.25115,
+            "n_nonzero_deltas": 2
+          },
+          "pre_numeral": {
+            "mean_stem": 0.6667,
+            "mean_affixed": 0.3333,
+            "mean_delta": -0.3333,
+            "z_score": -0.9861,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 1
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.3333,
+            "mean_delta": 0.3333,
+            "z_score": 0.9904,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 1
+          },
+          "votive_support": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.0,
+            "mean_delta": 0.0,
+            "z_score": 0.0,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 0
+          }
+        }
+      },
+      "top_suffixes_SE_RE_RO_TI_TA": {
+        "label": "Top suffixes -SE/-RE/-RO/-TI/-TA",
+        "n_pairs": 17,
+        "mean_different_site_from_stem": 0.4853,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.2745,
+            "mean_affixed": 0.1667,
+            "mean_delta": -0.1078,
+            "z_score": -0.8215,
+            "p_value": 0.43271,
+            "n_nonzero_deltas": 10
+          },
+          "pre_numeral": {
+            "mean_stem": 0.6176,
+            "mean_affixed": 0.6078,
+            "mean_delta": -0.0098,
+            "z_score": -0.0848,
+            "p_value": 0.96221,
+            "n_nonzero_deltas": 8
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.2092,
+            "mean_affixed": 0.3922,
+            "mean_delta": 0.183,
+            "z_score": 1.571,
+            "p_value": 0.12298,
+            "n_nonzero_deltas": 7
+          },
+          "votive_support": {
+            "mean_stem": 0.0,
+            "mean_affixed": 0.0588,
+            "mean_delta": 0.0588,
+            "z_score": 0.9976,
+            "p_value": 1.0,
+            "n_nonzero_deltas": 1
+          }
+        }
+      },
+      "all_length_pairs": {
+        "label": "All-length prefix + suffix pairs (sensitivity)",
+        "n_pairs": 158,
+        "mean_different_site_from_stem": 0.528,
+        "features": {
+          "doc_initial": {
+            "mean_stem": 0.2396,
+            "mean_affixed": 0.2827,
+            "mean_delta": 0.0431,
+            "z_score": 0.9278,
+            "p_value": 0.35793,
+            "n_nonzero_deltas": 84
+          },
+          "pre_numeral": {
+            "mean_stem": 0.4195,
+            "mean_affixed": 0.442,
+            "mean_delta": 0.0225,
+            "z_score": 0.4088,
+            "p_value": 0.69146,
+            "n_nonzero_deltas": 94
+          },
+          "logo_adjacent": {
+            "mean_stem": 0.2961,
+            "mean_affixed": 0.25,
+            "mean_delta": -0.0461,
+            "z_score": -1.0254,
+            "p_value": 0.31234,
+            "n_nonzero_deltas": 94
+          },
+          "votive_support": {
+            "mean_stem": 0.0538,
+            "mean_affixed": 0.0359,
+            "mean_delta": -0.0179,
+            "z_score": -1.0322,
+            "p_value": 0.31674,
+            "n_nonzero_deltas": 18
+          }
+        }
+      }
+    },
+    "pairs_1sign_table": [
+      {
+        "type": "suffix",
+        "affix": "RO",
+        "affix_len": 1,
+        "stem": "A-DA",
+        "affixed_word": "A-DA-RO",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Tylissos"
+        ],
+        "word_sites": [
+          "Arkhanes"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "RE",
+        "affix_len": 1,
+        "stem": "A-DU",
+        "affixed_word": "A-DU-RE",
+        "stem_occs": 9,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Tylissos"
+        ],
+        "word_sites": [
+          "Khania"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.6667,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 0.3333,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.5556,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.4444,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "ZA",
+        "affix_len": 1,
+        "stem": "A-DU",
+        "affixed_word": "A-DU-ZA",
+        "stem_occs": 9,
+        "word_occs": 2,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Tylissos"
+        ],
+        "word_sites": [
+          "Khania",
+          "Palaikastro"
+        ],
+        "different_site_from_stem": 0.5,
+        "stem_doc_initial": 0.6667,
+        "word_doc_initial": 0.5,
+        "delta_doc_initial": -0.1667,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.5,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.5556,
+        "word_logo_adjacent": 0.5,
+        "delta_logo_adjacent": -0.0556,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "KA-RU",
+        "affixed_word": "A-KA-RU",
+        "stem_occs": 2,
+        "word_occs": 3,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.3333,
+        "delta_logo_adjacent": -0.1667,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "KI-RO",
+        "affixed_word": "A-KI-RO",
+        "stem_occs": 16,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Arkhanes"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.125,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.125,
+        "stem_pre_numeral": 0.5,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.125,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.125,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "KU-MI-NA",
+        "affixed_word": "A-KU-MI-NA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "JA",
+        "affix_len": 1,
+        "stem": "A-MA",
+        "affixed_word": "A-MA-JA",
+        "stem_occs": 3,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghios Stephanos",
+          "Malia",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Khania"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.3333,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.3333,
+        "stem_logo_adjacent": 0.3333,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.6667,
+        "stem_votive_support": 0.3333,
+        "word_votive_support": 0.0,
+        "delta_votive_support": -0.3333
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "MI-TA",
+        "affixed_word": "A-MI-TA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "TA",
+        "affix_len": 1,
+        "stem": "A-MI",
+        "affixed_word": "A-MI-TA",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Khania",
+          "Phaistos"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "PA-RA-NE",
+        "affixed_word": "A-PA-RA-NE",
+        "stem_occs": 2,
+        "word_occs": 2,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.5,
+        "delta_doc_initial": 0.5,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "JU",
+        "affix_len": 1,
+        "stem": "A-RA",
+        "affixed_word": "A-RA-JU",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Arkhanes",
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "RA-NA-RE",
+        "affixed_word": "A-RA-NA-RE",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "TU",
+        "affix_len": 1,
+        "stem": "A-RA",
+        "affixed_word": "A-RA-TU",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Arkhanes",
+          "Khania"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "PA",
+        "affix_len": 1,
+        "stem": "A-RI",
+        "affixed_word": "A-RI-PA",
+        "stem_occs": 3,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Phaistos"
+        ],
+        "word_sites": [
+          "Petras"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "SU",
+        "affix_len": 1,
+        "stem": "A-RI",
+        "affixed_word": "A-RI-SU",
+        "stem_occs": 3,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Phaistos"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "SA-RA₂",
+        "affixed_word": "A-SA-RA₂",
+        "stem_occs": 20,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.1,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 0.9,
+        "stem_pre_numeral": 0.05,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.05,
+        "stem_logo_adjacent": 0.9,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.9,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "SI-KI-RA",
+        "affixed_word": "A-SI-KI-RA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Khania"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A",
+        "affix_len": 1,
+        "stem": "TA-NA-TE",
+        "affixed_word": "A-TA-NA-TE",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Zakros"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "JA",
+        "affix_len": 1,
+        "stem": "A306-TU",
+        "affixed_word": "A306-TU-JA",
+        "stem_occs": 4,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "A312",
+        "affix_len": 1,
+        "stem": "TE-TE",
+        "affixed_word": "A312-TE-TE",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "AB56",
+        "affix_len": 1,
+        "stem": "DA-KU-SE-NE",
+        "affixed_word": "AB56-DA-KU-SE-NE",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "NA",
+        "affix_len": 1,
+        "stem": "AB56-NI",
+        "affixed_word": "AB56-NI-NA",
+        "stem_occs": 2,
+        "word_occs": 3,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.3333,
+        "delta_doc_initial": 0.3333,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "WI",
+        "affix_len": 1,
+        "stem": "AB56-NI",
+        "affixed_word": "AB56-NI-WI",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Syme"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 1.0,
+        "delta_votive_support": 1.0
+      },
+      {
+        "type": "suffix",
+        "affix": "TI",
+        "affix_len": 1,
+        "stem": "DA-KU-SE-NE",
+        "affixed_word": "DA-KU-SE-NE-TI",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "KU",
+        "affix_len": 1,
+        "stem": "DA-RE",
+        "affixed_word": "DA-RE-KU",
+        "stem_occs": 7,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Palaikastro"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 0.8571,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.8571,
+        "stem_logo_adjacent": 0.1429,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.1429,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "DA",
+        "affix_len": 1,
+        "stem": "TA-RA",
+        "affixed_word": "DA-TA-RA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "DA",
+        "affix_len": 1,
+        "stem": "U-AB49",
+        "affixed_word": "DA-U-AB49",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "SE",
+        "affix_len": 1,
+        "stem": "DI-KI",
+        "affixed_word": "DI-KI-SE",
+        "stem_occs": 1,
+        "word_occs": 2,
+        "stem_sites": [
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "RO",
+        "affix_len": 1,
+        "stem": "DI-NA",
+        "affixed_word": "DI-NA-RO",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "U",
+        "affix_len": 1,
+        "stem": "DI-NA",
+        "affixed_word": "DI-NA-U",
+        "stem_occs": 2,
+        "word_occs": 6,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada",
+          "Knossos"
+        ],
+        "different_site_from_stem": 0.1667,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.1667,
+        "delta_doc_initial": 0.1667,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.6667,
+        "delta_pre_numeral": -0.3333,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.1667,
+        "delta_logo_adjacent": -0.3333,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.1667,
+        "delta_votive_support": 0.1667
+      },
+      {
+        "type": "prefix",
+        "affix": "DI",
+        "affix_len": 1,
+        "stem": "PA-JA",
+        "affixed_word": "DI-PA-JA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Phaistos"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "RE",
+        "affix_len": 1,
+        "stem": "DU-RA",
+        "affixed_word": "DU-RA-RE",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Malia"
+        ],
+        "word_sites": [
+          "Knossos"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 1.0,
+        "delta_votive_support": 1.0
+      },
+      {
+        "type": "prefix",
+        "affix": "DU",
+        "affix_len": 1,
+        "stem": "RE-ZA",
+        "affixed_word": "DU-RE-ZA",
+        "stem_occs": 3,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania"
+        ],
+        "word_sites": [
+          "Khania"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.3333,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.3333,
+        "stem_pre_numeral": 0.6667,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.6667,
+        "stem_logo_adjacent": 0.3333,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.6667,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "SE",
+        "affix_len": 1,
+        "stem": "DU-RE-ZA",
+        "affixed_word": "DU-RE-ZA-SE",
+        "stem_occs": 1,
+        "word_occs": 3,
+        "stem_sites": [
+          "Khania"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.3333,
+        "delta_doc_initial": 0.3333,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.3333,
+        "delta_pre_numeral": 0.3333,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.6667,
+        "delta_logo_adjacent": -0.3333,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "I",
+        "affix_len": 1,
+        "stem": "KI-RA",
+        "affixed_word": "I-KI-RA",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.5,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.5,
+        "stem_pre_numeral": 0.5,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "I",
+        "affix_len": 1,
+        "stem": "KU-PI",
+        "affixed_word": "I-KU-PI",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Zakros"
+        ],
+        "word_sites": [
+          "Khania"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "I",
+        "affix_len": 1,
+        "stem": "KU-TA",
+        "affixed_word": "I-KU-TA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "I",
+        "affix_len": 1,
+        "stem": "RU-JA",
+        "affixed_word": "I-RU-JA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Knossos"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "I",
+        "affix_len": 1,
+        "stem": "TA-JA",
+        "affixed_word": "I-TA-JA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "TI",
+        "affix_len": 1,
+        "stem": "JA-KU",
+        "affixed_word": "JA-KU-TI",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Malia"
+        ],
+        "word_sites": [
+          "Knossos"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "MI",
+        "affix_len": 1,
+        "stem": "JA-RE",
+        "affixed_word": "JA-RE-MI",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Arkhanes"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "E",
+        "affix_len": 1,
+        "stem": "JA-SI",
+        "affixed_word": "JA-SI-E",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Knossos",
+          "Petras"
+        ],
+        "word_sites": [
+          "Kea"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.5,
+        "stem_votive_support": 1.0,
+        "word_votive_support": 1.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "KA",
+        "affix_len": 1,
+        "stem": "I-KA",
+        "affixed_word": "KA-I-KA",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Knossos"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.5,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 0.5,
+        "stem_pre_numeral": 0.5,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.5,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "KA",
+        "affix_len": 1,
+        "stem": "KU-PA",
+        "affixed_word": "KA-KU-PA",
+        "stem_occs": 5,
+        "word_occs": 3,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 0.6,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.6,
+        "stem_logo_adjacent": 0.6,
+        "word_logo_adjacent": 0.6667,
+        "delta_logo_adjacent": 0.0667,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "PA",
+        "affix_len": 1,
+        "stem": "KA-KU",
+        "affixed_word": "KA-KU-PA",
+        "stem_occs": 1,
+        "word_occs": 3,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.6667,
+        "delta_logo_adjacent": 0.6667,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "QE",
+        "affix_len": 1,
+        "stem": "KA-PA",
+        "affixed_word": "KA-PA-QE",
+        "stem_occs": 6,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.6667,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.6667,
+        "stem_pre_numeral": 0.3333,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.6667,
+        "stem_logo_adjacent": 0.3333,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.3333,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "KA",
+        "affix_len": 1,
+        "stem": "RE-RO",
+        "affixed_word": "KA-RE-RO",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "RO",
+        "affix_len": 1,
+        "stem": "KI-DA",
+        "affixed_word": "KI-DA-RO",
+        "stem_occs": 1,
+        "word_occs": 2,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "TA",
+        "affix_len": 1,
+        "stem": "KI-DA",
+        "affixed_word": "KI-DA-TA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "KI",
+        "affix_len": 1,
+        "stem": "RE-ZA",
+        "affixed_word": "KI-RE-ZA",
+        "stem_occs": 3,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.3333,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.3333,
+        "stem_pre_numeral": 0.6667,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.6667,
+        "stem_logo_adjacent": 0.3333,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.6667,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "KU",
+        "affix_len": 1,
+        "stem": "MI-NA",
+        "affixed_word": "KU-MI-NA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "AB79",
+        "affix_len": 1,
+        "stem": "KU-PA",
+        "affixed_word": "KU-PA-AB79",
+        "stem_occs": 5,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Khania"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.6,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.6,
+        "stem_logo_adjacent": 0.6,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.6,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "KU",
+        "affix_len": 1,
+        "stem": "PA-JA",
+        "affixed_word": "KU-PA-JA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "JA",
+        "affix_len": 1,
+        "stem": "KU-PA",
+        "affixed_word": "KU-PA-JA",
+        "stem_occs": 5,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.6,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.6,
+        "stem_logo_adjacent": 0.6,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.4,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "RI",
+        "affix_len": 1,
+        "stem": "KU-PA",
+        "affixed_word": "KU-PA-RI",
+        "stem_occs": 5,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Petras"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.6,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.6,
+        "stem_logo_adjacent": 0.6,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.4,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "AB131",
+        "affix_len": 1,
+        "stem": "KU-RA",
+        "affixed_word": "KU-RA-AB131",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Arkhanes",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Arkhanes"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.5,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -0.5,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "MU",
+        "affix_len": 1,
+        "stem": "KU-RA",
+        "affixed_word": "KU-RA-MU",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Arkhanes",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.5,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.5,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "KU",
+        "affix_len": 1,
+        "stem": "RU-MA",
+        "affixed_word": "KU-RU-MA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "MA",
+        "affix_len": 1,
+        "stem": "SI-DU",
+        "affixed_word": "MA-SI-DU",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "E",
+        "affix_len": 1,
+        "stem": "MI-DA",
+        "affixed_word": "MI-DA-E",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "NI",
+        "affix_len": 1,
+        "stem": "MI-DA",
+        "affixed_word": "MI-DA-NI",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "NA",
+        "affix_len": 1,
+        "stem": "DA-RE",
+        "affixed_word": "NA-DA-RE",
+        "stem_occs": 7,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Palaikastro"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.8571,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.1429,
+        "stem_logo_adjacent": 0.1429,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.1429,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "NE",
+        "affix_len": 1,
+        "stem": "MI-NA",
+        "affixed_word": "NE-MI-NA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "PA",
+        "affix_len": 1,
+        "stem": "JA-RE",
+        "affixed_word": "PA-JA-RE",
+        "stem_occs": 1,
+        "word_occs": 4,
+        "stem_sites": [
+          "Arkhanes"
+        ],
+        "word_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "RE",
+        "affix_len": 1,
+        "stem": "PA-JA",
+        "affixed_word": "PA-JA-RE",
+        "stem_occs": 1,
+        "word_occs": 4,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "different_site_from_stem": 0.25,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "NE",
+        "affix_len": 1,
+        "stem": "PA-RA",
+        "affixed_word": "PA-RA-NE",
+        "stem_occs": 2,
+        "word_occs": 2,
+        "stem_sites": [
+          "Haghia Triada",
+          "Phaistos"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.5,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.5,
+        "delta_logo_adjacent": 0.5,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "JA",
+        "affix_len": 1,
+        "stem": "PA-SE",
+        "affixed_word": "PA-SE-JA",
+        "stem_occs": 2,
+        "word_occs": 3,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.5,
+        "word_doc_initial": 0.6667,
+        "delta_doc_initial": 0.1667,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.6667,
+        "delta_pre_numeral": 0.6667,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "DA",
+        "affix_len": 1,
+        "stem": "PA-TA",
+        "affixed_word": "PA-TA-DA",
+        "stem_occs": 1,
+        "word_occs": 2,
+        "stem_sites": [
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada",
+          "Phaistos"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.5,
+        "delta_doc_initial": 0.5,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.5,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.5,
+        "delta_votive_support": 0.5
+      },
+      {
+        "type": "suffix",
+        "affix": "NE",
+        "affix_len": 1,
+        "stem": "PA-TA",
+        "affixed_word": "PA-TA-NE",
+        "stem_occs": 1,
+        "word_occs": 3,
+        "stem_sites": [
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.3333,
+        "delta_doc_initial": 0.3333,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.6667,
+        "delta_pre_numeral": 0.6667,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "QE",
+        "affix_len": 1,
+        "stem": "PA-TA",
+        "affixed_word": "PA-TA-QE",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "PI",
+        "affix_len": 1,
+        "stem": "TA-JA",
+        "affixed_word": "PI-TA-JA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "SA",
+        "affix_len": 1,
+        "stem": "QA-AB118",
+        "affixed_word": "QA-AB118-SA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Khania"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "QE",
+        "affix_len": 1,
+        "stem": "SU-PU",
+        "affixed_word": "QE-SU-PU",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "NE",
+        "affix_len": 1,
+        "stem": "QE-TU",
+        "affixed_word": "QE-TU-NE",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "NE",
+        "affix_len": 1,
+        "stem": "QI-TU",
+        "affixed_word": "QI-TU-NE",
+        "stem_occs": 1,
+        "word_occs": 3,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "DE",
+        "affix_len": 1,
+        "stem": "RA-RI",
+        "affixed_word": "RA-RI-DE",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "RI",
+        "affix_len": 1,
+        "stem": "RU-MA",
+        "affixed_word": "RI-RU-MA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "TI",
+        "affix_len": 1,
+        "stem": "RI-RU-MA",
+        "affixed_word": "RI-RU-MA-TI",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Phaistos"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": -1.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "TA",
+        "affix_len": 1,
+        "stem": "RU-MA",
+        "affixed_word": "RU-MA-TA",
+        "stem_occs": 1,
+        "word_occs": 2,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.5,
+        "delta_doc_initial": 0.5,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "SE",
+        "affix_len": 1,
+        "stem": "RU-MA-TA",
+        "affixed_word": "RU-MA-TA-SE",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.5,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.5,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "RO",
+        "affix_len": 1,
+        "stem": "SA-MA",
+        "affixed_word": "SA-MA-RO",
+        "stem_occs": 4,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.25,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.25,
+        "stem_pre_numeral": 0.75,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.25,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "TI",
+        "affix_len": 1,
+        "stem": "SA-MA",
+        "affixed_word": "SA-MA-TI",
+        "stem_occs": 4,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.25,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.25,
+        "stem_pre_numeral": 0.75,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.25,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "SA",
+        "affix_len": 1,
+        "stem": "MI-DA-E",
+        "affixed_word": "SA-MI-DA-E",
+        "stem_occs": 1,
+        "word_occs": 2,
+        "stem_sites": [
+          "Zakros"
+        ],
+        "word_sites": [
+          "Zakros"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.5,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "QE",
+        "affix_len": 1,
+        "stem": "SA-RO",
+        "affixed_word": "SA-RO-QE",
+        "stem_occs": 4,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.25,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.25,
+        "stem_pre_numeral": 0.5,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.25,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.25,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "SI",
+        "affix_len": 1,
+        "stem": "DA-RE",
+        "affixed_word": "SI-DA-RE",
+        "stem_occs": 7,
+        "word_occs": 2,
+        "stem_sites": [
+          "Haghia Triada",
+          "Khania",
+          "Palaikastro"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.8571,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.1429,
+        "stem_logo_adjacent": 0.1429,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -0.1429,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "SI",
+        "affix_len": 1,
+        "stem": "I-SI",
+        "affixed_word": "SI-I-SI",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Khania",
+          "Pyrgos"
+        ],
+        "word_sites": [
+          "Khania"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "SI",
+        "affix_len": 1,
+        "stem": "KI-RA",
+        "affixed_word": "SI-KI-RA",
+        "stem_occs": 2,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.5,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -0.5,
+        "stem_pre_numeral": 0.5,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.5,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "SI",
+        "affix_len": 1,
+        "stem": "MI-TA",
+        "affixed_word": "SI-MI-TA",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 1.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "AB188",
+        "affix_len": 1,
+        "stem": "SU-PU₂",
+        "affixed_word": "SU-PU₂-AB188",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "TE",
+        "affix_len": 1,
+        "stem": "NU-RE",
+        "affixed_word": "TE-NU-RE",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Khania"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 1.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": -1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "TU",
+        "affix_len": 1,
+        "stem": "SU-PU₂",
+        "affixed_word": "TU-SU-PU₂",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Haghia Triada"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 0.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 1.0,
+        "stem_logo_adjacent": 1.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": -1.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "suffix",
+        "affix": "PU₂",
+        "affix_len": 1,
+        "stem": "TU-SU",
+        "affixed_word": "TU-SU-PU₂",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Palaikastro"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 0.0,
+        "delta_doc_initial": 0.0,
+        "stem_pre_numeral": 1.0,
+        "word_pre_numeral": 1.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      },
+      {
+        "type": "prefix",
+        "affix": "WA",
+        "affix_len": 1,
+        "stem": "O-MI",
+        "affixed_word": "WA-O-MI",
+        "stem_occs": 1,
+        "word_occs": 1,
+        "stem_sites": [
+          "Zakros"
+        ],
+        "word_sites": [
+          "Haghia Triada"
+        ],
+        "different_site_from_stem": 1.0,
+        "stem_doc_initial": 0.0,
+        "word_doc_initial": 1.0,
+        "delta_doc_initial": 1.0,
+        "stem_pre_numeral": 0.0,
+        "word_pre_numeral": 0.0,
+        "delta_pre_numeral": 0.0,
+        "stem_logo_adjacent": 0.0,
+        "word_logo_adjacent": 0.0,
+        "delta_logo_adjacent": 0.0,
+        "stem_votive_support": 0.0,
+        "word_votive_support": 0.0,
+        "delta_votive_support": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "kaphtor_commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+  "generated_utc": "2026-12-03T18:27:00Z",
+  "firewall_note": "Strictly epigraphic corpora & paleographic correspondence tables only; zero lexicons or translations.",
+  "files": [
+    {
+      "name": "cretan_hieroglyphic_inscriptions.json",
+      "repo_path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_inscriptions.json",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_inscriptions.json",
+      "bytes": 592229,
+      "sha256": "3b832ad12f3719a030f6ca13f8be84765c3966967ef6b6210bdff1849ac55c47"
+    },
+    {
+      "name": "ch_la_correspondences.json",
+      "repo_path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_ch_la_correspondences.json",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_ch_la_correspondences.json",
+      "bytes": 41092,
+      "sha256": "16a451d13fe92e94073e809c129e6c2a18a2e5f6ef301eb30e8c646cae4d95b5"
+    },
+    {
+      "name": "fmv2021_signlist.json",
+      "repo_path": "data/linear-a/cretan-hieroglyphic/fmv2021_signlist.json",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/linear-a/cretan-hieroglyphic/fmv2021_signlist.json",
+      "bytes": 19617,
+      "sha256": "cdba2615b57da0d01eb240ce4698b01ca6be910e09ba3ff3edd433ebdc3b708f"
+    },
+    {
+      "name": "cypro_minoan_catalogue.json",
+      "repo_path": "data/ane/cypro-minoan/catalogue.json",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/ane/cypro-minoan/catalogue.json",
+      "bytes": 989616,
+      "sha256": "e1ee1d4ffdd2603bb87de7b3fe4a4613ce8c511ea900ea4b73395dbdfcb5cb9d"
+    },
+    {
+      "name": "cypro_minoan_grid.json",
+      "repo_path": "data/ane/cypro-minoan/grid.json",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/ane/cypro-minoan/grid.json",
+      "bytes": 9158,
+      "sha256": "186e3f1fd912cf790efcdcb2d8d8f2b5ce0b75017758f6e37d6e7a0043ba4d78"
+    },
+    {
+      "name": "cypro_minoan_MANIFEST.json",
+      "repo_path": "data/ane/cypro-minoan/MANIFEST.json",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/ane/cypro-minoan/MANIFEST.json",
+      "bytes": 15719,
+      "sha256": "1e7f4188a03538db187f8cc64e6d8774c9e1fa1a628fbbf9c7a8b531ad29594e"
+    }
+  ]
+}

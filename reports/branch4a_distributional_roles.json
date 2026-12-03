@@ -1,0 +1,1913 @@
+{
+  "seed": 20261203,
+  "task_4a1_distributional_roles": {
+    "corpus_summary": {
+      "total_documents": 1719,
+      "unique_parent_objects": 1616,
+      "recurring_clean_word_types_freq_ge_3": 55,
+      "total_occurrences_freq_ge_3": 294,
+      "feature_count": 32,
+      "features": [
+        "sup:tablet",
+        "sup:nodule",
+        "sup:roundel",
+        "sup:stone_vessel",
+        "sup:clay_vessel",
+        "sup:metal",
+        "pos:doc_initial",
+        "pos:medial",
+        "pos:doc_final",
+        "pos:standalone",
+        "L:word",
+        "L:numeral",
+        "L:fraction",
+        "L:personnel_logo",
+        "L:ag_commodity_logo",
+        "L:vessel_logo",
+        "L:transaction_sign",
+        "L:divider",
+        "L:kuro_kiro",
+        "R:word",
+        "R:numeral",
+        "R:fraction",
+        "R:personnel_logo",
+        "R:ag_commodity_logo",
+        "R:vessel_logo",
+        "R:transaction_sign",
+        "R:divider",
+        "R:kuro_kiro",
+        "disp:site_entropy_norm",
+        "disp:site_count_log",
+        "disp:scribe_entropy_norm",
+        "disp:scribe_count_log"
+      ]
+    },
+    "clustering_model_selection": {
+      "4": {
+        "avg_cosine_silhouette": 0.2505,
+        "total_cosine_objective": 37.1336,
+        "cluster_sizes": {
+          "0": 15,
+          "1": 10,
+          "2": 21,
+          "3": 9
+        }
+      },
+      "5": {
+        "avg_cosine_silhouette": 0.2982,
+        "total_cosine_objective": 39.2943,
+        "cluster_sizes": {
+          "0": 4,
+          "1": 16,
+          "2": 20,
+          "3": 7,
+          "4": 8
+        }
+      },
+      "6": {
+        "avg_cosine_silhouette": 0.3177,
+        "total_cosine_objective": 41.0836,
+        "cluster_sizes": {
+          "0": 13,
+          "1": 16,
+          "2": 4,
+          "3": 7,
+          "4": 7,
+          "5": 8
+        }
+      }
+    },
+    "best_k": 6,
+    "best_avg_cosine_silhouette": 0.3177,
+    "clusters": [
+      {
+        "cluster_id": 0,
+        "role_label": "Numeral-Framed Tablet Entries & Totals",
+        "n_words": 13,
+        "total_occurrences": 87,
+        "top_distinguishing_features": [
+          {
+            "feature": "L:numeral",
+            "delta_vs_global": 0.51,
+            "cluster_mean": 0.835
+          },
+          {
+            "feature": "R:numeral",
+            "delta_vs_global": 0.47,
+            "cluster_mean": 0.834
+          },
+          {
+            "feature": "L:word",
+            "delta_vs_global": 0.222,
+            "cluster_mean": 0.49
+          },
+          {
+            "feature": "disp:scribe_entropy_norm",
+            "delta_vs_global": 0.176,
+            "cluster_mean": 0.794
+          },
+          {
+            "feature": "pos:medial",
+            "delta_vs_global": 0.159,
+            "cluster_mean": 0.337
+          },
+          {
+            "feature": "R:fraction",
+            "delta_vs_global": 0.093,
+            "cluster_mean": 0.443
+          }
+        ],
+        "representative_words": [
+          {
+            "word": "KU-RO",
+            "freq": 36,
+            "centroid_cosine": 0.6236
+          },
+          {
+            "word": "KU-PA3-NU",
+            "freq": 8,
+            "centroid_cosine": 0.8208
+          },
+          {
+            "word": "DA-RE",
+            "freq": 7,
+            "centroid_cosine": 0.7583
+          },
+          {
+            "word": "MA-DI",
+            "freq": 6,
+            "centroid_cosine": 0.7307
+          },
+          {
+            "word": "MI-NU-TE",
+            "freq": 4,
+            "centroid_cosine": 0.795
+          },
+          {
+            "word": "QA-*310-I",
+            "freq": 4,
+            "centroid_cosine": 0.6169
+          },
+          {
+            "word": "TA-NA-TI",
+            "freq": 4,
+            "centroid_cosine": 0.4663
+          },
+          {
+            "word": "DI-DE-RU",
+            "freq": 3,
+            "centroid_cosine": 0.9418
+          },
+          {
+            "word": "SI-PI-KI",
+            "freq": 3,
+            "centroid_cosine": 0.9418
+          },
+          {
+            "word": "QA-QA-RU",
+            "freq": 3,
+            "centroid_cosine": 0.903
+          }
+        ]
+      },
+      {
+        "cluster_id": 1,
+        "role_label": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+        "n_words": 16,
+        "total_occurrences": 73,
+        "top_distinguishing_features": [
+          {
+            "feature": "R:word",
+            "delta_vs_global": 1.223,
+            "cluster_mean": 1.725
+          },
+          {
+            "feature": "R:divider",
+            "delta_vs_global": 0.693,
+            "cluster_mean": 1.191
+          },
+          {
+            "feature": "pos:doc_initial",
+            "delta_vs_global": 0.606,
+            "cluster_mean": 1.161
+          },
+          {
+            "feature": "sup:stone_vessel",
+            "delta_vs_global": 0.576,
+            "cluster_mean": 0.936
+          },
+          {
+            "feature": "L:divider",
+            "delta_vs_global": 0.428,
+            "cluster_mean": 0.804
+          },
+          {
+            "feature": "pos:doc_final",
+            "delta_vs_global": 0.29,
+            "cluster_mean": 0.528
+          }
+        ],
+        "representative_words": [
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "freq": 10,
+            "centroid_cosine": 0.776
+          },
+          {
+            "word": "A-DU",
+            "freq": 7,
+            "centroid_cosine": 0.568
+          },
+          {
+            "word": "KA-PA",
+            "freq": 6,
+            "centroid_cosine": 0.5519
+          },
+          {
+            "word": "SI-RU-TE",
+            "freq": 6,
+            "centroid_cosine": 0.431
+          },
+          {
+            "word": "DI-NA-U",
+            "freq": 6,
+            "centroid_cosine": 0.3416
+          },
+          {
+            "word": "JA-SA-SA-RA-ME",
+            "freq": 5,
+            "centroid_cosine": 0.6815
+          },
+          {
+            "word": "I-PI-NA-MA",
+            "freq": 4,
+            "centroid_cosine": 0.8365
+          },
+          {
+            "word": "JE-DI",
+            "freq": 4,
+            "centroid_cosine": 0.8207
+          },
+          {
+            "word": "A-SE",
+            "freq": 4,
+            "centroid_cosine": 0.709
+          },
+          {
+            "word": "U-*34-SI",
+            "freq": 3,
+            "centroid_cosine": 0.7913
+          }
+        ]
+      },
+      {
+        "cluster_id": 2,
+        "role_label": "Nodule Standalone & Sealed Sign-Groups",
+        "n_words": 4,
+        "total_occurrences": 23,
+        "top_distinguishing_features": [
+          {
+            "feature": "pos:standalone",
+            "delta_vs_global": 3.958,
+            "cluster_mean": 4.349
+          },
+          {
+            "feature": "sup:nodule",
+            "delta_vs_global": 3.943,
+            "cluster_mean": 4.349
+          },
+          {
+            "feature": "disp:scribe_entropy_norm",
+            "delta_vs_global": 0.012,
+            "cluster_mean": 0.63
+          },
+          {
+            "feature": "sup:metal",
+            "delta_vs_global": 0.0,
+            "cluster_mean": 0.0
+          },
+          {
+            "feature": "L:personnel_logo",
+            "delta_vs_global": 0.0,
+            "cluster_mean": 0.0
+          },
+          {
+            "feature": "L:vessel_logo",
+            "delta_vs_global": 0.0,
+            "cluster_mean": 0.0
+          }
+        ],
+        "representative_words": [
+          {
+            "word": "I-RA2",
+            "freq": 8,
+            "centroid_cosine": 0.9984
+          },
+          {
+            "word": "SI-KA",
+            "freq": 6,
+            "centroid_cosine": 0.9996
+          },
+          {
+            "word": "DA-KA",
+            "freq": 5,
+            "centroid_cosine": 0.9999
+          },
+          {
+            "word": "*86-RO",
+            "freq": 4,
+            "centroid_cosine": 0.9947
+          }
+        ]
+      },
+      {
+        "cluster_id": 3,
+        "role_label": "Roundel & Initial Transaction-Sign Headers",
+        "n_words": 7,
+        "total_occurrences": 22,
+        "top_distinguishing_features": [
+          {
+            "feature": "R:transaction_sign",
+            "delta_vs_global": 2.672,
+            "cluster_mean": 3.125
+          },
+          {
+            "feature": "sup:roundel",
+            "delta_vs_global": 1.426,
+            "cluster_mean": 1.634
+          },
+          {
+            "feature": "pos:doc_initial",
+            "delta_vs_global": 0.84,
+            "cluster_mean": 1.395
+          },
+          {
+            "feature": "R:divider",
+            "delta_vs_global": 0.436,
+            "cluster_mean": 0.934
+          },
+          {
+            "feature": "sup:stone_vessel",
+            "delta_vs_global": 0.326,
+            "cluster_mean": 0.686
+          },
+          {
+            "feature": "pos:doc_final",
+            "delta_vs_global": 0.257,
+            "cluster_mean": 0.495
+          }
+        ],
+        "representative_words": [
+          {
+            "word": "I-DA",
+            "freq": 4,
+            "centroid_cosine": 0.7797
+          },
+          {
+            "word": "A-MA",
+            "freq": 3,
+            "centroid_cosine": 0.8292
+          },
+          {
+            "word": "DU-RE-ZA-SE",
+            "freq": 3,
+            "centroid_cosine": 0.82
+          },
+          {
+            "word": "DA-QE-RA",
+            "freq": 3,
+            "centroid_cosine": 0.7908
+          },
+          {
+            "word": "*188-DU",
+            "freq": 3,
+            "centroid_cosine": 0.7453
+          },
+          {
+            "word": "KA-KU-PA",
+            "freq": 3,
+            "centroid_cosine": 0.7253
+          },
+          {
+            "word": "TE-RI",
+            "freq": 3,
+            "centroid_cosine": 0.5977
+          }
+        ]
+      },
+      {
+        "cluster_id": 4,
+        "role_label": "Commodity-Linked & Transaction-Framed Headers",
+        "n_words": 7,
+        "total_occurrences": 48,
+        "top_distinguishing_features": [
+          {
+            "feature": "L:transaction_sign",
+            "delta_vs_global": 1.468,
+            "cluster_mean": 1.816
+          },
+          {
+            "feature": "R:ag_commodity_logo",
+            "delta_vs_global": 0.844,
+            "cluster_mean": 1.183
+          },
+          {
+            "feature": "L:ag_commodity_logo",
+            "delta_vs_global": 0.754,
+            "cluster_mean": 0.864
+          },
+          {
+            "feature": "disp:scribe_entropy_norm",
+            "delta_vs_global": 0.203,
+            "cluster_mean": 0.82
+          },
+          {
+            "feature": "pos:medial",
+            "delta_vs_global": 0.169,
+            "cluster_mean": 0.347
+          },
+          {
+            "feature": "L:divider",
+            "delta_vs_global": 0.109,
+            "cluster_mean": 0.485
+          }
+        ],
+        "representative_words": [
+          {
+            "word": "SA-RA2",
+            "freq": 20,
+            "centroid_cosine": 0.7361
+          },
+          {
+            "word": "SA-RU",
+            "freq": 6,
+            "centroid_cosine": 0.9146
+          },
+          {
+            "word": "KU-PA",
+            "freq": 5,
+            "centroid_cosine": 0.6514
+          },
+          {
+            "word": "KU-NI-SU",
+            "freq": 5,
+            "centroid_cosine": 0.5931
+          },
+          {
+            "word": "SA-RO",
+            "freq": 4,
+            "centroid_cosine": 0.8707
+          },
+          {
+            "word": "DA-SI-*118",
+            "freq": 4,
+            "centroid_cosine": 0.8262
+          },
+          {
+            "word": "DA-ME",
+            "freq": 4,
+            "centroid_cosine": 0.6211
+          }
+        ]
+      },
+      {
+        "cluster_id": 5,
+        "role_label": "Fraction-Preceded Accounting & Roster Entries",
+        "n_words": 8,
+        "total_occurrences": 41,
+        "top_distinguishing_features": [
+          {
+            "feature": "L:fraction",
+            "delta_vs_global": 1.596,
+            "cluster_mean": 1.962
+          },
+          {
+            "feature": "R:vessel_logo",
+            "delta_vs_global": 0.505,
+            "cluster_mean": 0.631
+          },
+          {
+            "feature": "R:numeral",
+            "delta_vs_global": 0.364,
+            "cluster_mean": 0.728
+          },
+          {
+            "feature": "R:personnel_logo",
+            "delta_vs_global": 0.34,
+            "cluster_mean": 0.57
+          },
+          {
+            "feature": "R:fraction",
+            "delta_vs_global": 0.275,
+            "cluster_mean": 0.624
+          },
+          {
+            "feature": "pos:medial",
+            "delta_vs_global": 0.109,
+            "cluster_mean": 0.287
+          }
+        ],
+        "representative_words": [
+          {
+            "word": "KI-RO",
+            "freq": 15,
+            "centroid_cosine": 0.7716
+          },
+          {
+            "word": "*306-TU",
+            "freq": 4,
+            "centroid_cosine": 0.9062
+          },
+          {
+            "word": "PA-JA-RE",
+            "freq": 4,
+            "centroid_cosine": 0.9004
+          },
+          {
+            "word": "SA-MA",
+            "freq": 4,
+            "centroid_cosine": 0.8836
+          },
+          {
+            "word": "DA-RI-DA",
+            "freq": 4,
+            "centroid_cosine": 0.5089
+          },
+          {
+            "word": "KI-RE-TA-NA",
+            "freq": 4,
+            "centroid_cosine": 0.4807
+          },
+          {
+            "word": "U-*325-ZA",
+            "freq": 3,
+            "centroid_cosine": 0.9246
+          },
+          {
+            "word": "TA-I-AROM",
+            "freq": 3,
+            "centroid_cosine": 0.8974
+          }
+        ]
+      }
+    ],
+    "anchor_validation": {
+      "n_anchor_words_present_at_freq_ge_3": 13,
+      "anchor_groups_present": {
+        "accounting_ops": [
+          "KI-RO",
+          "KU-RO"
+        ],
+        "transaction_headers": [
+          "A-DU",
+          "KA-PA",
+          "SA-RA2"
+        ],
+        "vessels": [],
+        "libation_formula": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE"
+        ],
+        "vir_roster": [
+          "DA-RE",
+          "DA-RI-DA",
+          "PA3-NI-NA",
+          "QA-QA-RU"
+        ]
+      },
+      "vessels_note": "All 5 vessel anchor words (SU-PU, PA-TA-QE, QA-PA3, KA-RO-PA3, SU-PA3-RA) appear as hapax vessel-ligature labels on HT31 (freq=1), so 0/5 reach freq>=3.",
+      "purity": 0.6154,
+      "nmi": 0.4652,
+      "broad_vir_sensitivity_n": 23,
+      "broad_vir_purity": 0.6522,
+      "broad_vir_nmi": 0.3163,
+      "anchor_cluster_assignments": {
+        "A-DU": {
+          "anchor_group": "transaction_headers",
+          "cluster_id": 1,
+          "role_label": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+          "freq": 7
+        },
+        "A-TA-I-*301-WA-JA": {
+          "anchor_group": "libation_formula",
+          "cluster_id": 1,
+          "role_label": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+          "freq": 10
+        },
+        "DA-RE": {
+          "anchor_group": "vir_roster",
+          "cluster_id": 0,
+          "role_label": "Numeral-Framed Tablet Entries & Totals",
+          "freq": 7
+        },
+        "DA-RI-DA": {
+          "anchor_group": "vir_roster",
+          "cluster_id": 5,
+          "role_label": "Fraction-Preceded Accounting & Roster Entries",
+          "freq": 4
+        },
+        "I-PI-NA-MA": {
+          "anchor_group": "libation_formula",
+          "cluster_id": 1,
+          "role_label": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+          "freq": 4
+        },
+        "JA-SA-SA-RA-ME": {
+          "anchor_group": "libation_formula",
+          "cluster_id": 1,
+          "role_label": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+          "freq": 5
+        },
+        "KA-PA": {
+          "anchor_group": "transaction_headers",
+          "cluster_id": 1,
+          "role_label": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+          "freq": 6
+        },
+        "KI-RO": {
+          "anchor_group": "accounting_ops",
+          "cluster_id": 5,
+          "role_label": "Fraction-Preceded Accounting & Roster Entries",
+          "freq": 15
+        },
+        "KU-RO": {
+          "anchor_group": "accounting_ops",
+          "cluster_id": 0,
+          "role_label": "Numeral-Framed Tablet Entries & Totals",
+          "freq": 36
+        },
+        "PA3-NI-NA": {
+          "anchor_group": "vir_roster",
+          "cluster_id": 1,
+          "role_label": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+          "freq": 3
+        },
+        "QA-QA-RU": {
+          "anchor_group": "vir_roster",
+          "cluster_id": 0,
+          "role_label": "Numeral-Framed Tablet Entries & Totals",
+          "freq": 3
+        },
+        "SA-RA2": {
+          "anchor_group": "transaction_headers",
+          "cluster_id": 4,
+          "role_label": "Commodity-Linked & Transaction-Framed Headers",
+          "freq": 20
+        },
+        "SI-RU-TE": {
+          "anchor_group": "libation_formula",
+          "cluster_id": 1,
+          "role_label": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+          "freq": 6
+        }
+      }
+    },
+    "masked_slot_cv": {
+      "n_folds": 5,
+      "grouping": "parent_object (from navarre_corpus.json)",
+      "target_classes": [
+        "NUMERAL_OR_FRAC",
+        "LOGOGRAM",
+        "WORD",
+        "END_OR_OTHER"
+      ],
+      "target_distribution": {
+        "LOGOGRAM": 235,
+        "WORD": 179,
+        "NUMERAL_OR_FRAC": 461,
+        "END_OR_OTHER": 185
+      },
+      "n_eval_occurrences_all": 1060,
+      "n_eval_occurrences_seen_in_train": 252,
+      "cluster_accuracy_all": 0.4557,
+      "majority_baseline_accuracy_all": 0.4349,
+      "word_length_baseline_accuracy_all": 0.4123,
+      "gain_over_majority_all_pp": 2.08,
+      "gain_over_word_length_all_pp": 4.34,
+      "permutation_draws": 5000,
+      "permutation_null_mean_all": 0.4113,
+      "permutation_p_value_all": 0.0002,
+      "cluster_accuracy_seen": 0.5278,
+      "majority_baseline_accuracy_seen": 0.4405,
+      "word_length_baseline_accuracy_seen": 0.4484,
+      "gain_over_majority_seen_pp": 8.73,
+      "permutation_p_value_seen": 0.0002,
+      "per_fold": [
+        {
+          "fold": 1,
+          "n_test_occurrences": 210,
+          "n_seen_occurrences": 57,
+          "cluster_acc": 0.3952,
+          "majority_acc": 0.3476,
+          "word_length_acc": 0.3476
+        },
+        {
+          "fold": 2,
+          "n_test_occurrences": 191,
+          "n_seen_occurrences": 45,
+          "cluster_acc": 0.4346,
+          "majority_acc": 0.4084,
+          "word_length_acc": 0.4084
+        },
+        {
+          "fold": 3,
+          "n_test_occurrences": 278,
+          "n_seen_occurrences": 65,
+          "cluster_acc": 0.5324,
+          "majority_acc": 0.5432,
+          "word_length_acc": 0.4568
+        },
+        {
+          "fold": 4,
+          "n_test_occurrences": 193,
+          "n_seen_occurrences": 45,
+          "cluster_acc": 0.4404,
+          "majority_acc": 0.4041,
+          "word_length_acc": 0.4041
+        },
+        {
+          "fold": 5,
+          "n_test_occurrences": 188,
+          "n_seen_occurrences": 40,
+          "cluster_acc": 0.4468,
+          "majority_acc": 0.4309,
+          "word_length_acc": 0.4309
+        }
+      ]
+    },
+    "top_25_unclassified_high_centrality": [
+      {
+        "word": "KU-PA3-NU",
+        "cluster_id": 0,
+        "induced_role": "Numeral-Framed Tablet Entries & Totals",
+        "freq": 8,
+        "n_docs": 7,
+        "distinct_sites": 2,
+        "site_entropy_norm": 0.5436,
+        "centroid_cosine": 0.8208,
+        "centrality_score": 10.136,
+        "top_3_features": [
+          "L:word (1.73)",
+          "L:numeral (0.89)",
+          "R:numeral (0.88)"
+        ]
+      },
+      {
+        "word": "I-RA2",
+        "cluster_id": 2,
+        "induced_role": "Nodule Standalone & Sealed Sign-Groups",
+        "freq": 8,
+        "n_docs": 8,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9984,
+        "centrality_score": 7.9869,
+        "top_3_features": [
+          "sup:nodule (4.35)",
+          "pos:standalone (4.35)",
+          "disp:scribe_entropy_norm (0.98)"
+        ]
+      },
+      {
+        "word": "MA-DI",
+        "cluster_id": 0,
+        "induced_role": "Numeral-Framed Tablet Entries & Totals",
+        "freq": 6,
+        "n_docs": 6,
+        "distinct_sites": 2,
+        "site_entropy_norm": 0.65,
+        "centroid_cosine": 0.7307,
+        "centrality_score": 7.2342,
+        "top_3_features": [
+          "R:transaction_sign (1.76)",
+          "disp:scribe_entropy_norm (1.00)",
+          "L:numeral (0.82)"
+        ]
+      },
+      {
+        "word": "PA-JA-RE",
+        "cluster_id": 5,
+        "induced_role": "Fraction-Preceded Accounting & Roster Entries",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 2,
+        "site_entropy_norm": 0.8113,
+        "centroid_cosine": 0.9004,
+        "centrality_score": 6.5235,
+        "top_3_features": [
+          "L:fraction (1.73)",
+          "R:numeral (1.07)",
+          "disp:scribe_entropy_norm (1.00)"
+        ]
+      },
+      {
+        "word": "SA-MA",
+        "cluster_id": 5,
+        "induced_role": "Fraction-Preceded Accounting & Roster Entries",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 2,
+        "site_entropy_norm": 0.8113,
+        "centroid_cosine": 0.8836,
+        "centrality_score": 6.4021,
+        "top_3_features": [
+          "L:fraction (1.82)",
+          "disp:scribe_entropy_norm (1.00)",
+          "L:divider (0.82)"
+        ]
+      },
+      {
+        "word": "KU-PA",
+        "cluster_id": 4,
+        "induced_role": "Commodity-Linked & Transaction-Framed Headers",
+        "freq": 5,
+        "n_docs": 5,
+        "distinct_sites": 3,
+        "site_entropy_norm": 0.9602,
+        "centroid_cosine": 0.6514,
+        "centrality_score": 6.3843,
+        "top_3_features": [
+          "R:fraction (2.56)",
+          "L:transaction_sign (2.14)",
+          "sup:nodule (1.03)"
+        ]
+      },
+      {
+        "word": "I-DA",
+        "cluster_id": 3,
+        "induced_role": "Roundel & Initial Transaction-Sign Headers",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 3,
+        "site_entropy_norm": 0.9464,
+        "centroid_cosine": 0.7797,
+        "centrality_score": 6.0702,
+        "top_3_features": [
+          "R:transaction_sign (2.76)",
+          "sup:stone_vessel (2.61)",
+          "pos:standalone (1.76)"
+        ]
+      },
+      {
+        "word": "SI-KA",
+        "cluster_id": 2,
+        "induced_role": "Nodule Standalone & Sealed Sign-Groups",
+        "freq": 6,
+        "n_docs": 6,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9996,
+        "centrality_score": 5.9973,
+        "top_3_features": [
+          "sup:nodule (4.35)",
+          "pos:standalone (4.35)",
+          "disp:scribe_entropy_norm (0.81)"
+        ]
+      },
+      {
+        "word": "SA-RU",
+        "cluster_id": 4,
+        "induced_role": "Commodity-Linked & Transaction-Framed Headers",
+        "freq": 6,
+        "n_docs": 6,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9146,
+        "centrality_score": 5.4876,
+        "top_3_features": [
+          "L:transaction_sign (1.88)",
+          "disp:scribe_entropy_norm (0.92)",
+          "R:numeral (0.81)"
+        ]
+      },
+      {
+        "word": "A-SE",
+        "cluster_id": 1,
+        "induced_role": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 2,
+        "site_entropy_norm": 0.8113,
+        "centroid_cosine": 0.709,
+        "centrality_score": 5.137,
+        "top_3_features": [
+          "L:word (2.92)",
+          "R:word (2.92)",
+          "L:transaction_sign (2.66)"
+        ]
+      },
+      {
+        "word": "DA-KA",
+        "cluster_id": 2,
+        "induced_role": "Nodule Standalone & Sealed Sign-Groups",
+        "freq": 5,
+        "n_docs": 5,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9999,
+        "centrality_score": 4.9993,
+        "top_3_features": [
+          "sup:nodule (4.35)",
+          "pos:standalone (4.35)",
+          "disp:scribe_entropy_norm (0.72)"
+        ]
+      },
+      {
+        "word": "A-MA",
+        "cluster_id": 3,
+        "induced_role": "Roundel & Initial Transaction-Sign Headers",
+        "freq": 3,
+        "n_docs": 3,
+        "distinct_sites": 3,
+        "site_entropy_norm": 1.0,
+        "centroid_cosine": 0.8292,
+        "centrality_score": 4.9753,
+        "top_3_features": [
+          "R:transaction_sign (3.35)",
+          "pos:standalone (2.35)",
+          "sup:stone_vessel (2.19)"
+        ]
+      },
+      {
+        "word": "*86-RO",
+        "cluster_id": 2,
+        "induced_role": "Nodule Standalone & Sealed Sign-Groups",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9947,
+        "centrality_score": 3.9788,
+        "top_3_features": [
+          "sup:nodule (4.35)",
+          "pos:standalone (4.35)",
+          "disp:site_count_log (0.39)"
+        ]
+      },
+      {
+        "word": "*21F-*118",
+        "cluster_id": 1,
+        "induced_role": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+        "freq": 3,
+        "n_docs": 3,
+        "distinct_sites": 2,
+        "site_entropy_norm": 0.9183,
+        "centroid_cosine": 0.6729,
+        "centrality_score": 3.8722,
+        "top_3_features": [
+          "R:divider (1.46)",
+          "L:divider (1.27)",
+          "disp:scribe_entropy_norm (1.00)"
+        ]
+      },
+      {
+        "word": "*306-TU",
+        "cluster_id": 5,
+        "induced_role": "Fraction-Preceded Accounting & Roster Entries",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9062,
+        "centrality_score": 3.6247,
+        "top_3_features": [
+          "L:fraction (1.73)",
+          "R:numeral (1.07)",
+          "L:numeral (0.67)"
+        ]
+      },
+      {
+        "word": "TE-RI",
+        "cluster_id": 3,
+        "induced_role": "Roundel & Initial Transaction-Sign Headers",
+        "freq": 3,
+        "n_docs": 3,
+        "distinct_sites": 3,
+        "site_entropy_norm": 1.0,
+        "centroid_cosine": 0.5977,
+        "centrality_score": 3.586,
+        "top_3_features": [
+          "pos:doc_final (3.46)",
+          "L:transaction_sign (2.88)",
+          "R:transaction_sign (2.76)"
+        ]
+      },
+      {
+        "word": "SA-RO",
+        "cluster_id": 4,
+        "induced_role": "Commodity-Linked & Transaction-Framed Headers",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.8707,
+        "centrality_score": 3.4828,
+        "top_3_features": [
+          "L:transaction_sign (2.56)",
+          "R:ag_commodity_logo (1.19)",
+          "disp:site_count_log (0.39)"
+        ]
+      },
+      {
+        "word": "DI-NA-U",
+        "cluster_id": 1,
+        "induced_role": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+        "freq": 6,
+        "n_docs": 5,
+        "distinct_sites": 2,
+        "site_entropy_norm": 0.65,
+        "centroid_cosine": 0.3416,
+        "centrality_score": 3.3821,
+        "top_3_features": [
+          "sup:clay_vessel (5.53)",
+          "R:fraction (2.36)",
+          "R:word (2.20)"
+        ]
+      },
+      {
+        "word": "DA-SI-*118",
+        "cluster_id": 4,
+        "induced_role": "Commodity-Linked & Transaction-Framed Headers",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.8262,
+        "centrality_score": 3.3047,
+        "top_3_features": [
+          "L:transaction_sign (2.46)",
+          "R:numeral (1.07)",
+          "disp:scribe_entropy_norm (0.95)"
+        ]
+      },
+      {
+        "word": "JE-DI",
+        "cluster_id": 1,
+        "induced_role": "Stone-Vessel & Divider-Framed Formulaic Sign-Groups",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.8207,
+        "centrality_score": 3.2828,
+        "top_3_features": [
+          "R:word (3.03)",
+          "pos:doc_initial (1.91)",
+          "R:ag_commodity_logo (1.40)"
+        ]
+      },
+      {
+        "word": "MI-NU-TE",
+        "cluster_id": 0,
+        "induced_role": "Numeral-Framed Tablet Entries & Totals",
+        "freq": 4,
+        "n_docs": 4,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.795,
+        "centrality_score": 3.1799,
+        "top_3_features": [
+          "R:ag_commodity_logo (1.19)",
+          "disp:scribe_entropy_norm (0.95)",
+          "L:numeral (0.76)"
+        ]
+      },
+      {
+        "word": "KU-NI-SU",
+        "cluster_id": 4,
+        "induced_role": "Commodity-Linked & Transaction-Framed Headers",
+        "freq": 5,
+        "n_docs": 5,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.5931,
+        "centrality_score": 2.9655,
+        "top_3_features": [
+          "R:ag_commodity_logo (1.85)",
+          "L:divider (1.48)",
+          "disp:scribe_entropy_norm (1.00)"
+        ]
+      },
+      {
+        "word": "DI-DE-RU",
+        "cluster_id": 0,
+        "induced_role": "Numeral-Framed Tablet Entries & Totals",
+        "freq": 3,
+        "n_docs": 3,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9418,
+        "centrality_score": 2.8255,
+        "top_3_features": [
+          "L:numeral (1.08)",
+          "R:numeral (1.07)",
+          "disp:scribe_entropy_norm (0.92)"
+        ]
+      },
+      {
+        "word": "SI-PI-KI",
+        "cluster_id": 0,
+        "induced_role": "Numeral-Framed Tablet Entries & Totals",
+        "freq": 3,
+        "n_docs": 3,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9418,
+        "centrality_score": 2.8255,
+        "top_3_features": [
+          "L:numeral (1.08)",
+          "R:numeral (1.07)",
+          "disp:scribe_entropy_norm (0.92)"
+        ]
+      },
+      {
+        "word": "U-*325-ZA",
+        "cluster_id": 5,
+        "induced_role": "Fraction-Preceded Accounting & Roster Entries",
+        "freq": 3,
+        "n_docs": 2,
+        "distinct_sites": 1,
+        "site_entropy_norm": 0.0,
+        "centroid_cosine": 0.9246,
+        "centrality_score": 2.7739,
+        "top_3_features": [
+          "L:fraction (2.14)",
+          "R:numeral (1.07)",
+          "L:numeral (0.50)"
+        ]
+      }
+    ]
+  },
+  "task_4a2_seal_motif_atlas": {
+    "corpus_summary": {
+      "total_sealed_documents": 305,
+      "readable_incised_sealed_documents": 296,
+      "unreadable_or_empty_sealed_documents": 9,
+      "unique_canonical_cms_seals_all": 78,
+      "unique_canonical_cms_seals_readable": 74,
+      "multi_impression_cms_seals_n_ge_2": 45,
+      "docs_on_multi_impression_seals": 266,
+      "supports": {
+        "Nodule": 161,
+        "Roundel": 132,
+        "Tablet": 6,
+        "Sealing": 6
+      },
+      "sites": {
+        "Haghia Triada": 170,
+        "Khania": 107,
+        "Phaistos": 13,
+        "Knossos": 7,
+        "Mallia": 3,
+        "Gournia": 2,
+        "Kea": 2,
+        "Zakros": 1
+      },
+      "motif_category_counts_all_sealed": {
+        "bull": 25,
+        "lion": 35,
+        "griffin": 12,
+        "human": 100,
+        "goat_agrimi": 22,
+        "bird": 50,
+        "bucranium_animal": 39,
+        "geometric_floral": 12,
+        "other": 10
+      },
+      "motif_category_counts_readable": {
+        "bull": 25,
+        "lion": 34,
+        "griffin": 12,
+        "human": 98,
+        "goat_agrimi": 21,
+        "bird": 50,
+        "bucranium_animal": 39,
+        "geometric_floral": 7,
+        "other": 10
+      }
+    },
+    "exact_match_and_permutation_test": {
+      "n_multi_impression_docs": 266,
+      "within_cms_pairs": 1962,
+      "between_cms_pairs": 33283,
+      "within_cms_exact_match_rate": 0.1814,
+      "between_cms_exact_match_rate": 0.0275,
+      "between_cms_same_stratum_exact_match_rate": 0.0791,
+      "match_rate_ratio_within_vs_between": 6.61,
+      "match_rate_ratio_within_vs_same_stratum": 2.29,
+      "permutation_draws": 5000,
+      "permutation_stratum": "(site, support)",
+      "perm_null_within_match_mean": 0.086,
+      "perm_null_within_match_sd": 0.0098,
+      "within_match_z_score": 9.72,
+      "within_match_p_value": 0.0002,
+      "nmi_cms_primary_token_multi": 0.7055,
+      "nmi_cms_primary_token_all_readable": 0.7308,
+      "perm_null_nmi_mean": 0.5833,
+      "perm_null_nmi_sd": 0.0078,
+      "nmi_z_score": 15.59,
+      "nmi_p_value": 0.0002
+    },
+    "top_high_lift_cms_token_pairs": [
+      {
+        "cms": "CMS V Supp. 1A no. 156",
+        "motif": "cow licking suckling calf",
+        "motif_category": "bull",
+        "site": "Khania",
+        "token": "A606",
+        "cooc_docs": 8,
+        "cms_total_docs": 12,
+        "token_total_docs": 10,
+        "p_token_given_cms": 0.6667,
+        "lift": 19.733,
+        "fisher_p": 1.6354288859961836e-11,
+        "fisher_p_str": "1.635e-11"
+      },
+      {
+        "cms": "CMS II,6 no. 110",
+        "motif": "bird flying right",
+        "motif_category": "bird",
+        "site": "Haghia Triada",
+        "token": "*301",
+        "cooc_docs": 14,
+        "cms_total_docs": 22,
+        "token_total_docs": 30,
+        "p_token_given_cms": 0.6364,
+        "lift": 6.279,
+        "fisher_p": 8.999952571160341e-11,
+        "fisher_p_str": "9.000e-11"
+      },
+      {
+        "cms": "CMS II,6 no. 117",
+        "motif": "waterbird",
+        "motif_category": "bird",
+        "site": "Haghia Triada",
+        "token": "KU",
+        "cooc_docs": 9,
+        "cms_total_docs": 9,
+        "token_total_docs": 32,
+        "p_token_given_cms": 1.0,
+        "lift": 9.25,
+        "fisher_p": 6.597577067216449e-10,
+        "fisher_p_str": "6.598e-10"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 158",
+        "motif": "two goat heads",
+        "motif_category": "goat_agrimi",
+        "site": "Khania",
+        "token": "A411B",
+        "cooc_docs": 6,
+        "cms_total_docs": 19,
+        "token_total_docs": 8,
+        "p_token_given_cms": 0.3158,
+        "lift": 11.684,
+        "fisher_p": 7.912206649394116e-07,
+        "fisher_p_str": "7.912e-07"
+      },
+      {
+        "cms": "CMS V 236; V Supp. 1A no. 144, 163",
+        "motif": "2 lions lying down",
+        "motif_category": "lion",
+        "site": "Khania",
+        "token": "O",
+        "cooc_docs": 5,
+        "cms_total_docs": 8,
+        "token_total_docs": 14,
+        "p_token_given_cms": 0.625,
+        "lift": 13.214,
+        "fisher_p": 5.662741445120831e-06,
+        "fisher_p_str": "5.663e-06"
+      },
+      {
+        "cms": "CMS II,6 no. 101",
+        "motif": "two griffins",
+        "motif_category": "griffin",
+        "site": "Haghia Triada",
+        "token": "KU",
+        "cooc_docs": 6,
+        "cms_total_docs": 7,
+        "token_total_docs": 32,
+        "p_token_given_cms": 0.8571,
+        "lift": 7.929,
+        "fisher_p": 6.596594535739361e-06,
+        "fisher_p_str": "6.597e-06"
+      },
+      {
+        "cms": "CMS II,6 no. 11",
+        "motif": "man in kilt and man in robe walking left",
+        "motif_category": "human",
+        "site": "Haghia Triada",
+        "token": "I-RA2",
+        "cooc_docs": 7,
+        "cms_total_docs": 44,
+        "token_total_docs": 8,
+        "p_token_given_cms": 0.1591,
+        "lift": 5.886,
+        "fisher_p": 7.402033812682339e-06,
+        "fisher_p_str": "7.402e-06"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 168",
+        "motif": "waterbird and nautilus",
+        "motif_category": "bird",
+        "site": "Khania",
+        "token": "AB86",
+        "cooc_docs": 3,
+        "cms_total_docs": 6,
+        "token_total_docs": 4,
+        "p_token_given_cms": 0.5,
+        "lift": 37.0,
+        "fisher_p": 1.8553774885948525e-05,
+        "fisher_p_str": "1.855e-05"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 164",
+        "motif": "griffin lying down",
+        "motif_category": "griffin",
+        "site": "Khania",
+        "token": "A338",
+        "cooc_docs": 2,
+        "cms_total_docs": 2,
+        "token_total_docs": 2,
+        "p_token_given_cms": 1.0,
+        "lift": 148.0,
+        "fisher_p": 2.2904260192395786e-05,
+        "fisher_p_str": "2.290e-05"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 169",
+        "motif": "butterfly",
+        "motif_category": "bucranium_animal",
+        "site": "Khania",
+        "token": "AB164D",
+        "cooc_docs": 4,
+        "cms_total_docs": 16,
+        "token_total_docs": 5,
+        "p_token_given_cms": 0.25,
+        "lift": 14.8,
+        "fisher_p": 2.8080562110805756e-05,
+        "fisher_p_str": "2.808e-05"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 158",
+        "motif": "two goat heads",
+        "motif_category": "goat_agrimi",
+        "site": "Khania",
+        "token": "A568",
+        "cooc_docs": 4,
+        "cms_total_docs": 19,
+        "token_total_docs": 5,
+        "p_token_given_cms": 0.2105,
+        "lift": 12.463,
+        "fisher_p": 5.929410478398514e-05,
+        "fisher_p_str": "5.929e-05"
+      },
+      {
+        "cms": "CMS II,6 no. 11",
+        "motif": "man in kilt and man in robe walking left",
+        "motif_category": "human",
+        "site": "Haghia Triada",
+        "token": "DA-KA",
+        "cooc_docs": 5,
+        "cms_total_docs": 44,
+        "token_total_docs": 5,
+        "p_token_given_cms": 0.1136,
+        "lift": 6.727,
+        "fisher_p": 5.9333878951280895e-05,
+        "fisher_p_str": "5.933e-05"
+      },
+      {
+        "cms": "CMS II,6 no. 11",
+        "motif": "man in kilt and man in robe walking left",
+        "motif_category": "human",
+        "site": "Haghia Triada",
+        "token": "SI-KA",
+        "cooc_docs": 5,
+        "cms_total_docs": 44,
+        "token_total_docs": 5,
+        "p_token_given_cms": 0.1136,
+        "lift": 6.727,
+        "fisher_p": 5.9333878951280895e-05,
+        "fisher_p_str": "5.933e-05"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 165",
+        "motif": "bird flying right",
+        "motif_category": "bird",
+        "site": "Khania",
+        "token": "AB164A",
+        "cooc_docs": 2,
+        "cms_total_docs": 2,
+        "token_total_docs": 3,
+        "p_token_given_cms": 1.0,
+        "lift": 98.667,
+        "fisher_p": 6.871278057718736e-05,
+        "fisher_p_str": "6.871e-05"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 162",
+        "motif": "lion scratching",
+        "motif_category": "lion",
+        "site": "Khania",
+        "token": "A645",
+        "cooc_docs": 2,
+        "cms_total_docs": 3,
+        "token_total_docs": 2,
+        "p_token_given_cms": 0.6667,
+        "lift": 98.667,
+        "fisher_p": 6.871278057718736e-05,
+        "fisher_p_str": "6.871e-05"
+      },
+      {
+        "cms": "CMS II,6 no. 134",
+        "motif": "talismanic fish",
+        "motif_category": "human",
+        "site": "Haghia Triada",
+        "token": "*301",
+        "cooc_docs": 4,
+        "cms_total_docs": 4,
+        "token_total_docs": 30,
+        "p_token_given_cms": 1.0,
+        "lift": 9.867,
+        "fisher_p": 8.744044724839541e-05,
+        "fisher_p_str": "8.744e-05"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 168",
+        "motif": "waterbird and nautilus",
+        "motif_category": "bird",
+        "site": "Khania",
+        "token": "RO",
+        "cooc_docs": 3,
+        "cms_total_docs": 6,
+        "token_total_docs": 6,
+        "p_token_given_cms": 0.5,
+        "lift": 24.667,
+        "fisher_p": 9.134486055988564e-05,
+        "fisher_p_str": "9.134e-05"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 153",
+        "motif": "bull",
+        "motif_category": "bull",
+        "site": "Khania",
+        "token": "AB82",
+        "cooc_docs": 2,
+        "cms_total_docs": 4,
+        "token_total_docs": 2,
+        "p_token_given_cms": 0.5,
+        "lift": 74.0,
+        "fisher_p": 0.00013742556115437472,
+        "fisher_p_str": "0.00014"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 158",
+        "motif": "two goat heads",
+        "motif_category": "goat_agrimi",
+        "site": "Khania",
+        "token": "A411",
+        "cooc_docs": 3,
+        "cms_total_docs": 19,
+        "token_total_docs": 3,
+        "p_token_given_cms": 0.1579,
+        "lift": 15.579,
+        "fisher_p": 0.0002264717155758318,
+        "fisher_p_str": "0.00023"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 169",
+        "motif": "butterfly",
+        "motif_category": "bucranium_animal",
+        "site": "Khania",
+        "token": "ZE",
+        "cooc_docs": 6,
+        "cms_total_docs": 16,
+        "token_total_docs": 20,
+        "p_token_given_cms": 0.375,
+        "lift": 5.55,
+        "fisher_p": 0.00022821067912803827,
+        "fisher_p_str": "0.00023"
+      },
+      {
+        "cms": "CMS II,6 no. 87",
+        "motif": "lion",
+        "motif_category": "lion",
+        "site": "Haghia Triada",
+        "token": "O",
+        "cooc_docs": 3,
+        "cms_total_docs": 4,
+        "token_total_docs": 14,
+        "p_token_given_cms": 0.75,
+        "lift": 15.857,
+        "fisher_p": 0.00033071026881404623,
+        "fisher_p_str": "0.00033"
+      },
+      {
+        "cms": "CMS V no. 236; V Supp. 1A nos. 144, 163",
+        "motif": "two lions couchants",
+        "motif_category": "lion",
+        "site": "Khania",
+        "token": "O",
+        "cooc_docs": 3,
+        "cms_total_docs": 4,
+        "token_total_docs": 14,
+        "p_token_given_cms": 0.75,
+        "lift": 15.857,
+        "fisher_p": 0.00033071026881404623,
+        "fisher_p_str": "0.00033"
+      },
+      {
+        "cms": "CMS II,6 no. 85",
+        "motif": "lion running left",
+        "motif_category": "lion",
+        "site": "Haghia Triada",
+        "token": "A301",
+        "cooc_docs": 2,
+        "cms_total_docs": 6,
+        "token_total_docs": 2,
+        "p_token_given_cms": 0.3333,
+        "lift": 49.333,
+        "fisher_p": 0.00034356390288593677,
+        "fisher_p_str": "0.00034"
+      },
+      {
+        "cms": "CMS V 236; V Supp. 1A no. 144, 163",
+        "motif": "2 lions lying down",
+        "motif_category": "lion",
+        "site": "Khania",
+        "token": "A408",
+        "cooc_docs": 2,
+        "cms_total_docs": 8,
+        "token_total_docs": 2,
+        "p_token_given_cms": 0.25,
+        "lift": 37.0,
+        "fisher_p": 0.000641319285387082,
+        "fisher_p_str": "0.00064"
+      },
+      {
+        "cms": "CMS V Supp. 1A no. 156",
+        "motif": "cow licking suckling calf",
+        "motif_category": "bull",
+        "site": "Khania",
+        "token": "A553",
+        "cooc_docs": 2,
+        "cms_total_docs": 12,
+        "token_total_docs": 2,
+        "p_token_given_cms": 0.1667,
+        "lift": 24.667,
+        "fisher_p": 0.0015116811726981218,
+        "fisher_p_str": "0.00151"
+      }
+    ],
+    "motif_category_crosstab": {
+      "motif_categories": [
+        "bull",
+        "lion",
+        "griffin",
+        "human",
+        "goat_agrimi",
+        "bird",
+        "bucranium_animal",
+        "geometric_floral",
+        "other"
+      ],
+      "top_incised_tokens": [
+        "KU",
+        "*301",
+        "ZE",
+        "O",
+        "SI",
+        "A606",
+        "I-RA2",
+        "A411B",
+        "A707",
+        "RO",
+        "DA-KA",
+        "SI-KA",
+        "A704",
+        "A568",
+        "AB164D",
+        "TE",
+        "KA"
+      ],
+      "matrix": {
+        "bull": {
+          "KU": 1,
+          "*301": 1,
+          "ZE": 0,
+          "O": 0,
+          "SI": 0,
+          "A606": 8,
+          "I-RA2": 0,
+          "A411B": 0,
+          "A707": 2,
+          "RO": 0,
+          "DA-KA": 0,
+          "SI-KA": 0,
+          "A704": 0,
+          "A568": 0,
+          "AB164D": 0,
+          "TE": 0,
+          "KA": 0
+        },
+        "lion": {
+          "KU": 0,
+          "*301": 2,
+          "ZE": 2,
+          "O": 14,
+          "SI": 0,
+          "A606": 0,
+          "I-RA2": 0,
+          "A411B": 0,
+          "A707": 0,
+          "RO": 0,
+          "DA-KA": 0,
+          "SI-KA": 0,
+          "A704": 1,
+          "A568": 0,
+          "AB164D": 0,
+          "TE": 0,
+          "KA": 1
+        },
+        "griffin": {
+          "KU": 6,
+          "*301": 3,
+          "ZE": 1,
+          "O": 0,
+          "SI": 0,
+          "A606": 0,
+          "I-RA2": 0,
+          "A411B": 0,
+          "A707": 0,
+          "RO": 0,
+          "DA-KA": 0,
+          "SI-KA": 0,
+          "A704": 0,
+          "A568": 0,
+          "AB164D": 0,
+          "TE": 0,
+          "KA": 0
+        },
+        "human": {
+          "KU": 13,
+          "*301": 8,
+          "ZE": 4,
+          "O": 0,
+          "SI": 8,
+          "A606": 0,
+          "I-RA2": 8,
+          "A411B": 0,
+          "A707": 1,
+          "RO": 0,
+          "DA-KA": 5,
+          "SI-KA": 5,
+          "A704": 1,
+          "A568": 0,
+          "AB164D": 0,
+          "TE": 0,
+          "KA": 3
+        },
+        "goat_agrimi": {
+          "KU": 0,
+          "*301": 0,
+          "ZE": 1,
+          "O": 0,
+          "SI": 0,
+          "A606": 0,
+          "I-RA2": 0,
+          "A411B": 6,
+          "A707": 0,
+          "RO": 0,
+          "DA-KA": 0,
+          "SI-KA": 0,
+          "A704": 0,
+          "A568": 4,
+          "AB164D": 0,
+          "TE": 0,
+          "KA": 0
+        },
+        "bird": {
+          "KU": 10,
+          "*301": 14,
+          "ZE": 5,
+          "O": 0,
+          "SI": 0,
+          "A606": 0,
+          "I-RA2": 0,
+          "A411B": 0,
+          "A707": 1,
+          "RO": 4,
+          "DA-KA": 0,
+          "SI-KA": 0,
+          "A704": 1,
+          "A568": 0,
+          "AB164D": 0,
+          "TE": 0,
+          "KA": 0
+        },
+        "bucranium_animal": {
+          "KU": 2,
+          "*301": 2,
+          "ZE": 7,
+          "O": 0,
+          "SI": 2,
+          "A606": 2,
+          "I-RA2": 0,
+          "A411B": 2,
+          "A707": 0,
+          "RO": 1,
+          "DA-KA": 0,
+          "SI-KA": 0,
+          "A704": 1,
+          "A568": 1,
+          "AB164D": 4,
+          "TE": 1,
+          "KA": 0
+        },
+        "geometric_floral": {
+          "KU": 0,
+          "*301": 0,
+          "ZE": 0,
+          "O": 0,
+          "SI": 0,
+          "A606": 0,
+          "I-RA2": 0,
+          "A411B": 0,
+          "A707": 1,
+          "RO": 0,
+          "DA-KA": 0,
+          "SI-KA": 0,
+          "A704": 0,
+          "A568": 0,
+          "AB164D": 0,
+          "TE": 0,
+          "KA": 0
+        },
+        "other": {
+          "KU": 0,
+          "*301": 0,
+          "ZE": 0,
+          "O": 0,
+          "SI": 0,
+          "A606": 0,
+          "I-RA2": 0,
+          "A411B": 0,
+          "A707": 1,
+          "RO": 1,
+          "DA-KA": 0,
+          "SI-KA": 0,
+          "A704": 1,
+          "A568": 0,
+          "AB164D": 1,
+          "TE": 0,
+          "KA": 0
+        }
+      },
+      "significant_enrichments_p_lt_0_05": [
+        {
+          "motif_category": "lion",
+          "token": "O",
+          "cooc_docs": 14,
+          "cat_docs": 34,
+          "token_docs": 14,
+          "lift": 8.706,
+          "fisher_p": 4.183594419566761e-15,
+          "fisher_p_str": "4.184e-15"
+        },
+        {
+          "motif_category": "bull",
+          "token": "A606",
+          "cooc_docs": 8,
+          "cat_docs": 25,
+          "token_docs": 10,
+          "lift": 9.472,
+          "fisher_p": 3.2886510856607296e-08,
+          "fisher_p_str": "3.289e-08"
+        },
+        {
+          "motif_category": "goat_agrimi",
+          "token": "A411B",
+          "cooc_docs": 6,
+          "cat_docs": 21,
+          "token_docs": 8,
+          "lift": 10.571,
+          "fisher_p": 1.5630329709090147e-06,
+          "fisher_p_str": "1.563e-06"
+        },
+        {
+          "motif_category": "bird",
+          "token": "*301",
+          "cooc_docs": 14,
+          "cat_docs": 50,
+          "token_docs": 30,
+          "lift": 2.763,
+          "fisher_p": 5.153450215993752e-05,
+          "fisher_p_str": "5.153e-05"
+        },
+        {
+          "motif_category": "goat_agrimi",
+          "token": "A568",
+          "cooc_docs": 4,
+          "cat_docs": 21,
+          "token_docs": 5,
+          "lift": 11.276,
+          "fisher_p": 9.103389028600072e-05,
+          "fisher_p_str": "9.103e-05"
+        },
+        {
+          "motif_category": "human",
+          "token": "I-RA2",
+          "cooc_docs": 8,
+          "cat_docs": 98,
+          "token_docs": 8,
+          "lift": 3.02,
+          "fisher_p": 0.00011844924891550423,
+          "fisher_p_str": "0.00012"
+        },
+        {
+          "motif_category": "griffin",
+          "token": "KU",
+          "cooc_docs": 6,
+          "cat_docs": 12,
+          "token_docs": 32,
+          "lift": 4.625,
+          "fisher_p": 0.0005829224751274114,
+          "fisher_p_str": "0.00058"
+        },
+        {
+          "motif_category": "bucranium_animal",
+          "token": "AB164D",
+          "cooc_docs": 4,
+          "cat_docs": 39,
+          "token_docs": 5,
+          "lift": 6.072,
+          "fisher_p": 0.0011863554519783983,
+          "fisher_p_str": "0.00119"
+        },
+        {
+          "motif_category": "human",
+          "token": "SI",
+          "cooc_docs": 8,
+          "cat_docs": 98,
+          "token_docs": 10,
+          "lift": 2.416,
+          "fisher_p": 0.0027822160252670486,
+          "fisher_p_str": "0.00278"
+        },
+        {
+          "motif_category": "human",
+          "token": "DA-KA",
+          "cooc_docs": 5,
+          "cat_docs": 98,
+          "token_docs": 5,
+          "lift": 3.02,
+          "fisher_p": 0.0037102995411202305,
+          "fisher_p_str": "0.00371"
+        },
+        {
+          "motif_category": "human",
+          "token": "SI-KA",
+          "cooc_docs": 5,
+          "cat_docs": 98,
+          "token_docs": 5,
+          "lift": 3.02,
+          "fisher_p": 0.0037102995411202305,
+          "fisher_p_str": "0.00371"
+        },
+        {
+          "motif_category": "bird",
+          "token": "RO",
+          "cooc_docs": 4,
+          "cat_docs": 50,
+          "token_docs": 6,
+          "lift": 3.947,
+          "fisher_p": 0.008422999064547573,
+          "fisher_p_str": "0.00842"
+        },
+        {
+          "motif_category": "bucranium_animal",
+          "token": "ZE",
+          "cooc_docs": 7,
+          "cat_docs": 39,
+          "token_docs": 20,
+          "lift": 2.656,
+          "fisher_p": 0.008535989821772737,
+          "fisher_p_str": "0.00854"
+        },
+        {
+          "motif_category": "bird",
+          "token": "KU",
+          "cooc_docs": 10,
+          "cat_docs": 50,
+          "token_docs": 32,
+          "lift": 1.85,
+          "fisher_p": 0.0257400816803121,
+          "fisher_p_str": "0.02574"
+        }
+      ]
+    }
+  }
+}
