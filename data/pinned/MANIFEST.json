@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "generated_utc": "2026-12-03T08:00:25Z",
+  "firewall_note": "kaphtor lexicon.json, translations.json, and onomasticon.json are intentionally excluded.",
+  "files": [
+    {
+      "name": "navarre_corpus.json",
+      "repo": "Navarre-AI/linear-a",
+      "branch": "master",
+      "commit_sha": "f787aebaefc328be5ae04bc4f53a538a5e7530b4",
+      "url": "https://raw.githubusercontent.com/Navarre-AI/linear-a/f787aebaefc328be5ae04bc4f53a538a5e7530b4/linear_a/data/corpus.json",
+      "lfs": false,
+      "bytes": 1673414,
+      "sha256": "30d12780949c29d0993af66d578a6d9b7e14cd526a2da9f98ed70eb797b1d820"
+    },
+    {
+      "name": "navarre_corrections.json",
+      "repo": "Navarre-AI/linear-a",
+      "branch": "master",
+      "commit_sha": "f787aebaefc328be5ae04bc4f53a538a5e7530b4",
+      "url": "https://raw.githubusercontent.com/Navarre-AI/linear-a/f787aebaefc328be5ae04bc4f53a538a5e7530b4/linear_a/data/corrections.json",
+      "lfs": false,
+      "bytes": 53352,
+      "sha256": "a6c027dd1fe8af8b367ea646f20a0dade8f0dfbd59b31d26bff349e42a4c337e"
+    },
+    {
+      "name": "navarre_ERRATA.md",
+      "repo": "Navarre-AI/linear-a",
+      "branch": "master",
+      "commit_sha": "f787aebaefc328be5ae04bc4f53a538a5e7530b4",
+      "url": "https://raw.githubusercontent.com/Navarre-AI/linear-a/f787aebaefc328be5ae04bc4f53a538a5e7530b4/ERRATA.md",
+      "lfs": false,
+      "bytes": 4115,
+      "sha256": "e6ddb372034f55aa686023d55b2b376e42d0aa90fbe54244e44a2600c79fd2fc"
+    },
+    {
+      "name": "navarre_physical_objects.json",
+      "repo": "Navarre-AI/linear-a",
+      "branch": "master",
+      "commit_sha": "f787aebaefc328be5ae04bc4f53a538a5e7530b4",
+      "url": "https://raw.githubusercontent.com/Navarre-AI/linear-a/f787aebaefc328be5ae04bc4f53a538a5e7530b4/linear_a/data/sources/intermediate/physical_objects.json",
+      "lfs": false,
+      "bytes": 234841,
+      "sha256": "e3f621d55ffce387bb06e2389cc78f0519c20916a97b6bfe6c6753f871dd33a3"
+    },
+    {
+      "name": "navarre_signs.json",
+      "repo": "Navarre-AI/linear-a",
+      "branch": "master",
+      "commit_sha": "f787aebaefc328be5ae04bc4f53a538a5e7530b4",
+      "url": "https://raw.githubusercontent.com/Navarre-AI/linear-a/f787aebaefc328be5ae04bc4f53a538a5e7530b4/linear_a/data/signs.json",
+      "lfs": false,
+      "bytes": 273181,
+      "sha256": "7af75c6e5ee15e44d749222d6c6cebb09b9f9f0369b3dd5b6430451314a95387"
+    },
+    {
+      "name": "navarre_contested.json",
+      "repo": "Navarre-AI/linear-a",
+      "branch": "master",
+      "commit_sha": "f787aebaefc328be5ae04bc4f53a538a5e7530b4",
+      "url": "https://raw.githubusercontent.com/Navarre-AI/linear-a/f787aebaefc328be5ae04bc4f53a538a5e7530b4/contested.json",
+      "lfs": false,
+      "bytes": 1237045,
+      "sha256": "0201bb7a4c392639f3c49ea5faa08ef599582015b1f87b001f7a697844aa2c38"
+    },
+    {
+      "name": "lineara_inscriptions.js",
+      "repo": "mwenge/lineara.xyz",
+      "branch": "master",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/LinearAInscriptions.js",
+      "lfs": false,
+      "bytes": 1609512,
+      "sha256": "9a14cc300201ac8ed07563c09b92142ab59de91a74e646b2e743ca6aeb695f5e"
+    },
+    {
+      "name": "lineara_imagemaps.js",
+      "repo": "mwenge/lineara.xyz",
+      "branch": "master",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/imagemaps.js",
+      "lfs": false,
+      "bytes": 1035913,
+      "sha256": "15f8c13d8d8703ad74c60af7d68fc7c3720dc15f52ab66b6ddcd90b1d21a668a"
+    },
+    {
+      "name": "lineara_words_in_linearb.js",
+      "repo": "mwenge/lineara.xyz",
+      "branch": "master",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/words_in_linearb.js",
+      "lfs": false,
+      "bytes": 44074,
+      "sha256": "71c00413e3cf1b285b8de013e3542a698b9d337fd966e3e8c157c4be673b52ed"
+    },
+    {
+      "name": "kaphtor_corpus.json",
+      "repo": "plasma-ai/kaphtor",
+      "branch": "main",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/linear-a/corpus.json",
+      "lfs": true,
+      "bytes": 2321070,
+      "sha256": "7aa218173e798a0864055f69662d160c7514e253245449be76c14277830e16d6"
+    },
+    {
+      "name": "kaphtor_sigla_db.json",
+      "repo": "plasma-ai/kaphtor",
+      "branch": "main",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/linear-a/sigla_db.json",
+      "lfs": true,
+      "bytes": 2377945,
+      "sha256": "23c609fc858e0d17fc023aa400f6d0c79861b2521f496ef6c92cdc38a2190182"
+    },
+    {
+      "name": "kaphtor_linear_b_tokens.jsonl",
+      "repo": "plasma-ai/kaphtor",
+      "branch": "main",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/linear-b/linear_b_tokens.jsonl",
+      "lfs": true,
+      "bytes": 2618371,
+      "sha256": "744c905dfd484c447990e63b83cd660b1a90598cd630898cb728c465fcfcb8f4"
+    },
+    {
+      "name": "kaphtor_linear_b_sign_map.json",
+      "repo": "plasma-ai/kaphtor",
+      "branch": "main",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/linear-a/linear-b-sign-map.json",
+      "lfs": false,
+      "bytes": 184596,
+      "sha256": "ef12b06da14aacd362e6effc567cefed1a7791f5c877ff4e50da2fea19db5228"
+    },
+    {
+      "name": "kaphtor_sigla_sign_map.json",
+      "repo": "plasma-ai/kaphtor",
+      "branch": "main",
+      "commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/linear-a/sigla-sign-map.json",
+      "lfs": false,
+      "bytes": 173041,
+      "sha256": "fab22182e0ef5e5207d5f51d969cddbc693680a01dafc1cf1e02afb5d9f7ac93"
+    }
+  ]
+}

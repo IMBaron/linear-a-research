@@ -1,0 +1,1129 @@
+{
+  "schema_version": "1.0.0",
+  "created_utc": "2026-12-03T08:04:29Z",
+  "split_used": "stratified_70_30 (DISCOVERY ONLY; held_out untouched)",
+  "held_out_faces_touched": 0,
+  "edge_filter_counts": {
+    "sigla_raw_words": 957,
+    "sigla_edge_intact_tokens": 595,
+    "lineara_raw_words": 335,
+    "lineara_clean_tokens": 156
+  },
+  "sigla_summary": {
+    "layer": "sigla",
+    "n_tokens": 595,
+    "n_types": 452,
+    "n_objects": 188,
+    "n_rules_tested": 60,
+    "n_candidates_raw_p_lt_001": 23
+  },
+  "lineara_summary": {
+    "layer": "lineara",
+    "n_tokens": 156,
+    "n_types": 136,
+    "n_objects": 98,
+    "n_rules_tested": 17,
+    "n_candidates_raw_p_lt_001": 1
+  },
+  "stem_containment_counts_sigla": {
+    "total_pairs": 50,
+    "prefix_pairs": 20,
+    "suffix_pairs": 30,
+    "top_prefixes": [
+      [
+        "A",
+        5
+      ],
+      [
+        "I",
+        2
+      ],
+      [
+        "SI",
+        2
+      ],
+      [
+        "A312",
+        1
+      ],
+      [
+        "AB56",
+        1
+      ],
+      [
+        "DA",
+        1
+      ],
+      [
+        "DI",
+        1
+      ],
+      [
+        "KA",
+        1
+      ],
+      [
+        "KU",
+        1
+      ],
+      [
+        "MA",
+        1
+      ]
+    ],
+    "top_suffixes": [
+      [
+        "RO",
+        3
+      ],
+      [
+        "RE",
+        3
+      ],
+      [
+        "TI",
+        3
+      ],
+      [
+        "NE",
+        3
+      ],
+      [
+        "JA",
+        2
+      ],
+      [
+        "E",
+        2
+      ],
+      [
+        "QE",
+        2
+      ],
+      [
+        "WI",
+        1
+      ],
+      [
+        "KU",
+        1
+      ],
+      [
+        "U",
+        1
+      ]
+    ]
+  },
+  "sigla_top_candidates": [
+    {
+      "layer": "sigla",
+      "rule": "final:-SE",
+      "kind": "final",
+      "outcome": "site_ZA",
+      "n_rule_tokens": 16,
+      "n_rule_types": 14,
+      "rule_pos_hits": 10,
+      "rule_rate": 0.625,
+      "base_rate": 0.1529,
+      "p_fisher_raw": 1.615e-05,
+      "p_perm_obj_clustered": 0.0001,
+      "top_word_dropped": "DU-RE-ZA-SE",
+      "top_word_freq": 2,
+      "p_fisher_drop_top": 0.0002668,
+      "p_perm_drop_top": 0.0002,
+      "proj_30pct_attainable_floor": 1.201e-06,
+      "top_5_words": [
+        [
+          "DU-RE-ZA-SE",
+          2
+        ],
+        [
+          "I-SE",
+          2
+        ],
+        [
+          "A-SE",
+          1
+        ],
+        [
+          "PI-TA-KA-SE",
+          1
+        ],
+        [
+          "RE-DI-SE",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:I-",
+      "kind": "initial",
+      "outcome": "site_ZA",
+      "n_rule_tokens": 29,
+      "n_rule_types": 21,
+      "rule_pos_hits": 11,
+      "rule_rate": 0.3793,
+      "base_rate": 0.1529,
+      "p_fisher_raw": 0.001919,
+      "p_perm_obj_clustered": 0.0003,
+      "top_word_dropped": "I-RA2",
+      "top_word_freq": 5,
+      "p_fisher_drop_top": 0.0002938,
+      "p_perm_drop_top": 0.0004,
+      "proj_30pct_attainable_floor": 3.223e-11,
+      "top_5_words": [
+        [
+          "I-RA2",
+          5
+        ],
+        [
+          "I-NU-MA-RE",
+          3
+        ],
+        [
+          "I-DA",
+          2
+        ],
+        [
+          "I-SE",
+          2
+        ],
+        [
+          "I-AB47",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-RA2",
+      "kind": "final",
+      "outcome": "supp_nodule",
+      "n_rule_tokens": 20,
+      "n_rule_types": 7,
+      "rule_pos_hits": 5,
+      "rule_rate": 0.25,
+      "base_rate": 0.0319,
+      "p_fisher_raw": 0.0002183,
+      "p_perm_obj_clustered": 0.020698,
+      "top_word_dropped": "SA-RA2",
+      "top_word_freq": 10,
+      "p_fisher_drop_top": 4.716e-06,
+      "p_perm_drop_top": 0.0006,
+      "proj_30pct_attainable_floor": 2.268e-14,
+      "top_5_words": [
+        [
+          "SA-RA2",
+          10
+        ],
+        [
+          "I-RA2",
+          5
+        ],
+        [
+          "PU-RA2",
+          1
+        ],
+        [
+          "KA-RA2",
+          1
+        ],
+        [
+          "MI-RA2",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:DA-",
+      "kind": "initial",
+      "outcome": "site_HT",
+      "n_rule_tokens": 37,
+      "n_rule_types": 23,
+      "rule_pos_hits": 33,
+      "rule_rate": 0.8919,
+      "base_rate": 0.6269,
+      "p_fisher_raw": 0.0002229,
+      "p_perm_obj_clustered": 0.0002,
+      "top_word_dropped": "DA-KA",
+      "top_word_freq": 5,
+      "p_fisher_drop_top": 0.00131,
+      "p_perm_drop_top": 0.0014,
+      "proj_30pct_attainable_floor": 0.0004297,
+      "top_5_words": [
+        [
+          "DA-KA",
+          5
+        ],
+        [
+          "DA-SI-AB118",
+          4
+        ],
+        [
+          "DA-ME",
+          3
+        ],
+        [
+          "DA-RE",
+          3
+        ],
+        [
+          "DA-QE-RA",
+          2
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-KA",
+      "kind": "final",
+      "outcome": "supp_roundel",
+      "n_rule_tokens": 20,
+      "n_rule_types": 13,
+      "rule_pos_hits": 6,
+      "rule_rate": 0.3,
+      "base_rate": 0.0387,
+      "p_fisher_raw": 4.575e-05,
+      "p_perm_obj_clustered": 0.010799,
+      "top_word_dropped": "DA-KA",
+      "top_word_freq": 5,
+      "p_fisher_drop_top": 7.041e-06,
+      "p_perm_drop_top": 0.0024,
+      "proj_30pct_attainable_floor": 9.181e-16,
+      "top_5_words": [
+        [
+          "DA-KA",
+          5
+        ],
+        [
+          "SI-KA",
+          4
+        ],
+        [
+          "I-KA",
+          1
+        ],
+        [
+          "MI-KA",
+          1
+        ],
+        [
+          "QE-KA",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:SA-",
+      "kind": "initial",
+      "outcome": "site_HT",
+      "n_rule_tokens": 29,
+      "n_rule_types": 14,
+      "rule_pos_hits": 26,
+      "rule_rate": 0.8966,
+      "base_rate": 0.6269,
+      "p_fisher_raw": 0.0009793,
+      "p_perm_obj_clustered": 0.0002,
+      "top_word_dropped": "SA-RA2",
+      "top_word_freq": 10,
+      "p_fisher_drop_top": 0.03227,
+      "p_perm_drop_top": 0.006999,
+      "proj_30pct_attainable_floor": 0.003173,
+      "top_5_words": [
+        [
+          "SA-RA2",
+          10
+        ],
+        [
+          "SA-RU",
+          4
+        ],
+        [
+          "SA-RO",
+          3
+        ],
+        [
+          "SA-MA",
+          2
+        ],
+        [
+          "SA-RE-JU",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-SI",
+      "kind": "final",
+      "outcome": "site_KH",
+      "n_rule_tokens": 17,
+      "n_rule_types": 16,
+      "rule_pos_hits": 6,
+      "rule_rate": 0.3529,
+      "base_rate": 0.0824,
+      "p_fisher_raw": 0.001415,
+      "p_perm_obj_clustered": 0.017398,
+      "top_word_dropped": "U-AB34-SI",
+      "top_word_freq": 2,
+      "p_fisher_drop_top": 0.0006631,
+      "p_perm_drop_top": 0.008798,
+      "proj_30pct_attainable_floor": 9.083e-09,
+      "top_5_words": [
+        [
+          "U-AB34-SI",
+          2
+        ],
+        [
+          "RI-MI-SI",
+          1
+        ],
+        [
+          "DA-NA-SI",
+          1
+        ],
+        [
+          "I-DU-NE-SI",
+          1
+        ],
+        [
+          "PI-TA-KE-SI",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-KA",
+      "kind": "final",
+      "outcome": "supp_nodule",
+      "n_rule_tokens": 20,
+      "n_rule_types": 13,
+      "rule_pos_hits": 9,
+      "rule_rate": 0.45,
+      "base_rate": 0.0319,
+      "p_fisher_raw": 5.393e-10,
+      "p_perm_obj_clustered": 0.0001,
+      "top_word_dropped": "DA-KA",
+      "top_word_freq": 5,
+      "p_fisher_drop_top": 0.0002349,
+      "p_perm_drop_top": 0.010598,
+      "proj_30pct_attainable_floor": 2.268e-14,
+      "top_5_words": [
+        [
+          "DA-KA",
+          5
+        ],
+        [
+          "SI-KA",
+          4
+        ],
+        [
+          "I-KA",
+          1
+        ],
+        [
+          "MI-KA",
+          1
+        ],
+        [
+          "QE-KA",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-RO",
+      "kind": "final",
+      "outcome": "supp_tablet",
+      "n_rule_tokens": 46,
+      "n_rule_types": 11,
+      "rule_pos_hits": 46,
+      "rule_rate": 1.0,
+      "base_rate": 0.8958,
+      "p_fisher_raw": 0.005114,
+      "p_perm_obj_clustered": 0.0001,
+      "top_word_dropped": "KU-RO",
+      "top_word_freq": 24,
+      "p_fisher_drop_top": 0.07582,
+      "p_perm_drop_top": 0.010798,
+      "proj_30pct_attainable_floor": 0.09713,
+      "top_5_words": [
+        [
+          "KU-RO",
+          24
+        ],
+        [
+          "KI-RO",
+          11
+        ],
+        [
+          "SA-RO",
+          3
+        ],
+        [
+          "A-KI-RO",
+          1
+        ],
+        [
+          "A-DA-RO",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-RA2",
+      "kind": "final",
+      "outcome": "site_HT",
+      "n_rule_tokens": 20,
+      "n_rule_types": 7,
+      "rule_pos_hits": 19,
+      "rule_rate": 0.95,
+      "base_rate": 0.6269,
+      "p_fisher_raw": 0.0009785,
+      "p_perm_obj_clustered": 0.0003,
+      "top_word_dropped": "SA-RA2",
+      "top_word_freq": 10,
+      "p_fisher_drop_top": 0.05867,
+      "p_perm_drop_top": 0.025195,
+      "proj_30pct_attainable_floor": 0.01383,
+      "top_5_words": [
+        [
+          "SA-RA2",
+          10
+        ],
+        [
+          "I-RA2",
+          5
+        ],
+        [
+          "PU-RA2",
+          1
+        ],
+        [
+          "KA-RA2",
+          1
+        ],
+        [
+          "MI-RA2",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-RO",
+      "kind": "final",
+      "outcome": "site_HT",
+      "n_rule_tokens": 46,
+      "n_rule_types": 11,
+      "rule_pos_hits": 41,
+      "rule_rate": 0.8913,
+      "base_rate": 0.6269,
+      "p_fisher_raw": 3.374e-05,
+      "p_perm_obj_clustered": 0.001,
+      "top_word_dropped": "KU-RO",
+      "top_word_freq": 24,
+      "p_fisher_drop_top": 0.009724,
+      "p_perm_drop_top": 0.029394,
+      "proj_30pct_attainable_floor": 5.568e-05,
+      "top_5_words": [
+        [
+          "KU-RO",
+          24
+        ],
+        [
+          "KI-RO",
+          11
+        ],
+        [
+          "SA-RO",
+          3
+        ],
+        [
+          "A-KI-RO",
+          1
+        ],
+        [
+          "A-DA-RO",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-E",
+      "kind": "final",
+      "outcome": "site_ZA",
+      "n_rule_tokens": 6,
+      "n_rule_types": 5,
+      "rule_pos_hits": 4,
+      "rule_rate": 0.6667,
+      "base_rate": 0.1529,
+      "p_fisher_raw": 0.006039,
+      "p_perm_obj_clustered": 0.0033,
+      "top_word_dropped": "QE-SI-AB79-E",
+      "top_word_freq": 2,
+      "p_fisher_drop_top": 0.109,
+      "p_perm_drop_top": 0.036193,
+      "proj_30pct_attainable_floor": 0.003346,
+      "top_5_words": [
+        [
+          "QE-SI-AB79-E",
+          2
+        ],
+        [
+          "JA-SI-E",
+          1
+        ],
+        [
+          "RO-E",
+          1
+        ],
+        [
+          "MI-DA-E",
+          1
+        ],
+        [
+          "SA-MI-DA-E",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:KU-",
+      "kind": "initial",
+      "outcome": "site_HT",
+      "n_rule_tokens": 56,
+      "n_rule_types": 22,
+      "rule_pos_hits": 46,
+      "rule_rate": 0.8214,
+      "base_rate": 0.6269,
+      "p_fisher_raw": 0.0008238,
+      "p_perm_obj_clustered": 0.002,
+      "top_word_dropped": "KU-RO",
+      "top_word_freq": 24,
+      "p_fisher_drop_top": 0.07355,
+      "p_perm_drop_top": 0.045991,
+      "proj_30pct_attainable_floor": 6.892e-06,
+      "top_5_words": [
+        [
+          "KU-RO",
+          24
+        ],
+        [
+          "KU-AB56-NU",
+          5
+        ],
+        [
+          "KU-PA",
+          4
+        ],
+        [
+          "KU-NI-SU",
+          3
+        ],
+        [
+          "KU-AB56-NA-TU",
+          2
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:A-",
+      "kind": "initial",
+      "outcome": "slot_doc_initial",
+      "n_rule_tokens": 59,
+      "n_rule_types": 49,
+      "rule_pos_hits": 30,
+      "rule_rate": 0.5085,
+      "base_rate": 0.3143,
+      "p_fisher_raw": 0.0008367,
+      "p_perm_obj_clustered": 0.0021,
+      "top_word_dropped": "A-DU",
+      "top_word_freq": 8,
+      "p_fisher_drop_top": 0.01648,
+      "p_perm_drop_top": 0.04979,
+      "proj_30pct_attainable_floor": 1.305e-14,
+      "top_5_words": [
+        [
+          "A-DU",
+          8
+        ],
+        [
+          "A-KA-RU",
+          3
+        ],
+        [
+          "A-MA",
+          2
+        ],
+        [
+          "A-SI-DA-TO-I",
+          1
+        ],
+        [
+          "A-SU-PU-WA",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-NI",
+      "kind": "final",
+      "outcome": "logo_ag_commodity",
+      "n_rule_tokens": 9,
+      "n_rule_types": 7,
+      "rule_pos_hits": 9,
+      "rule_rate": 1.0,
+      "base_rate": 0.4504,
+      "p_fisher_raw": 0.0007079,
+      "p_perm_obj_clustered": 0.108689,
+      "top_word_dropped": "AB56-NI",
+      "top_word_freq": 2,
+      "p_fisher_drop_top": 0.003497,
+      "p_perm_drop_top": 0.104379,
+      "proj_30pct_attainable_floor": 0.04018,
+      "top_5_words": [
+        [
+          "AB56-NI",
+          2
+        ],
+        [
+          "KU-AB79-NI",
+          2
+        ],
+        [
+          "AB86-SI-NI",
+          1
+        ],
+        [
+          "PA-RO-NI",
+          1
+        ],
+        [
+          "KA-U-AB79-NI",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-NI",
+      "kind": "final",
+      "outcome": "logo_personnel",
+      "n_rule_tokens": 9,
+      "n_rule_types": 7,
+      "rule_pos_hits": 5,
+      "rule_rate": 0.5556,
+      "base_rate": 0.0908,
+      "p_fisher_raw": 0.0004896,
+      "p_perm_obj_clustered": 0.053195,
+      "top_word_dropped": "AB56-NI",
+      "top_word_freq": 2,
+      "p_fisher_drop_top": 0.01732,
+      "p_perm_drop_top": 0.110978,
+      "proj_30pct_attainable_floor": 5.146e-05,
+      "top_5_words": [
+        [
+          "AB56-NI",
+          2
+        ],
+        [
+          "KU-AB79-NI",
+          2
+        ],
+        [
+          "AB86-SI-NI",
+          1
+        ],
+        [
+          "PA-RO-NI",
+          1
+        ],
+        [
+          "KA-U-AB79-NI",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:KI-",
+      "kind": "initial",
+      "outcome": "logo_ag_commodity",
+      "n_rule_tokens": 29,
+      "n_rule_types": 16,
+      "rule_pos_hits": 20,
+      "rule_rate": 0.6897,
+      "base_rate": 0.4504,
+      "p_fisher_raw": 0.006807,
+      "p_perm_obj_clustered": 0.145585,
+      "top_word_dropped": "KI-RO",
+      "top_word_freq": 11,
+      "p_fisher_drop_top": 0.004214,
+      "p_perm_drop_top": 0.233553,
+      "proj_30pct_attainable_floor": 5.082e-05,
+      "top_5_words": [
+        [
+          "KI-RO",
+          11
+        ],
+        [
+          "KI-RE-TA-NA",
+          3
+        ],
+        [
+          "KI-RA",
+          2
+        ],
+        [
+          "KI-NU",
+          1
+        ],
+        [
+          "KI-RI-TA2",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-JA",
+      "kind": "final",
+      "outcome": "supp_roundel",
+      "n_rule_tokens": 19,
+      "n_rule_types": 18,
+      "rule_pos_hits": 4,
+      "rule_rate": 0.2105,
+      "base_rate": 0.0387,
+      "p_fisher_raw": 0.004488,
+      "p_perm_obj_clustered": 0.141986,
+      "top_word_dropped": "PA-SE-JA",
+      "top_word_freq": 2,
+      "p_fisher_drop_top": 0.118,
+      "p_perm_drop_top": 0.491102,
+      "proj_30pct_attainable_floor": 1.134e-13,
+      "top_5_words": [
+        [
+          "PA-SE-JA",
+          2
+        ],
+        [
+          "TI-NU-JA",
+          1
+        ],
+        [
+          "A306-TU-JA",
+          1
+        ],
+        [
+          "KU-PA-JA",
+          1
+        ],
+        [
+          "KO-JA",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-KA",
+      "kind": "final",
+      "outcome": "slot_doc_initial",
+      "n_rule_tokens": 20,
+      "n_rule_types": 13,
+      "rule_pos_hits": 16,
+      "rule_rate": 0.8,
+      "base_rate": 0.3143,
+      "p_fisher_raw": 7.553e-06,
+      "p_perm_obj_clustered": 0.553645,
+      "top_word_dropped": "DA-KA",
+      "top_word_freq": 5,
+      "p_fisher_drop_top": 0.0007518,
+      "p_perm_drop_top": 0.545691,
+      "proj_30pct_attainable_floor": 2.129e-05,
+      "top_5_words": [
+        [
+          "DA-KA",
+          5
+        ],
+        [
+          "SI-KA",
+          4
+        ],
+        [
+          "I-KA",
+          1
+        ],
+        [
+          "MI-KA",
+          1
+        ],
+        [
+          "QE-KA",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:SI-",
+      "kind": "initial",
+      "outcome": "supp_nodule",
+      "n_rule_tokens": 17,
+      "n_rule_types": 12,
+      "rule_pos_hits": 5,
+      "rule_rate": 0.2941,
+      "base_rate": 0.0319,
+      "p_fisher_raw": 9.255e-05,
+      "p_perm_obj_clustered": 0.009799,
+      "top_word_dropped": "SI-KA",
+      "top_word_freq": 4,
+      "p_fisher_drop_top": 0.2866,
+      "p_perm_drop_top": 0.638472,
+      "proj_30pct_attainable_floor": 6.249e-13,
+      "top_5_words": [
+        [
+          "SI-KA",
+          4
+        ],
+        [
+          "SI-TU",
+          2
+        ],
+        [
+          "SI-PI-KI",
+          2
+        ],
+        [
+          "SI-DA-TE",
+          1
+        ],
+        [
+          "SI-DU-AB34-KU-MI",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "final:-DU",
+      "kind": "final",
+      "outcome": "slot_doc_initial",
+      "n_rule_tokens": 18,
+      "n_rule_types": 9,
+      "rule_pos_hits": 11,
+      "rule_rate": 0.6111,
+      "base_rate": 0.3143,
+      "p_fisher_raw": 0.008045,
+      "p_perm_obj_clustered": 0.072493,
+      "top_word_dropped": "A-DU",
+      "top_word_freq": 8,
+      "p_fisher_drop_top": 0.3676,
+      "p_perm_drop_top": 0.847031,
+      "proj_30pct_attainable_floor": 7.304e-05,
+      "top_5_words": [
+        [
+          "A-DU",
+          8
+        ],
+        [
+          "AB79-DU",
+          2
+        ],
+        [
+          "AB188-DU",
+          2
+        ],
+        [
+          "SI-DU",
+          1
+        ],
+        [
+          "A-PU2-NA-DU",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:I-",
+      "kind": "initial",
+      "outcome": "supp_nodule",
+      "n_rule_tokens": 29,
+      "n_rule_types": 21,
+      "rule_pos_hits": 5,
+      "rule_rate": 0.1724,
+      "base_rate": 0.0319,
+      "p_fisher_raw": 0.001393,
+      "p_perm_obj_clustered": 0.146585,
+      "top_word_dropped": "I-RA2",
+      "top_word_freq": 5,
+      "p_fisher_drop_top": 1.0,
+      "p_perm_drop_top": 1.0,
+      "proj_30pct_attainable_floor": 1.247e-12,
+      "top_5_words": [
+        [
+          "I-RA2",
+          5
+        ],
+        [
+          "I-NU-MA-RE",
+          3
+        ],
+        [
+          "I-DA",
+          2
+        ],
+        [
+          "I-SE",
+          2
+        ],
+        [
+          "I-AB47",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    },
+    {
+      "layer": "sigla",
+      "rule": "init:DA-",
+      "kind": "initial",
+      "outcome": "supp_nodule",
+      "n_rule_tokens": 37,
+      "n_rule_types": 23,
+      "rule_pos_hits": 5,
+      "rule_rate": 0.1351,
+      "base_rate": 0.0319,
+      "p_fisher_raw": 0.004341,
+      "p_perm_obj_clustered": 0.265073,
+      "top_word_dropped": "DA-KA",
+      "top_word_freq": 5,
+      "p_fisher_drop_top": 1.0,
+      "p_perm_drop_top": 1.0,
+      "proj_30pct_attainable_floor": 3.243e-11,
+      "top_5_words": [
+        [
+          "DA-KA",
+          5
+        ],
+        [
+          "DA-SI-AB118",
+          4
+        ],
+        [
+          "DA-ME",
+          3
+        ],
+        [
+          "DA-RE",
+          3
+        ],
+        [
+          "DA-QE-RA",
+          2
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    }
+  ],
+  "lineara_top_candidates": [
+    {
+      "layer": "lineara",
+      "rule": "init:I-",
+      "kind": "initial",
+      "outcome": "supp_stone_vessel",
+      "n_rule_tokens": 10,
+      "n_rule_types": 9,
+      "rule_pos_hits": 8,
+      "rule_rate": 0.8,
+      "base_rate": 0.3718,
+      "p_fisher_raw": 0.005825,
+      "p_perm_obj_clustered": 0.011299,
+      "top_word_dropped": "I-PI-NA-MA",
+      "top_word_freq": 2,
+      "p_fisher_drop_top": 0.02737,
+      "p_perm_drop_top": 0.030394,
+      "proj_30pct_attainable_floor": 0.0165,
+      "top_5_words": [
+        [
+          "I-PI-NA-MA",
+          2
+        ],
+        [
+          "I-JA",
+          1
+        ],
+        [
+          "I-DA-DA",
+          1
+        ],
+        [
+          "I-DA-A",
+          1
+        ],
+        [
+          "I-JA-TE",
+          1
+        ]
+      ],
+      "replicates_in_other_layer": false,
+      "other_layer_p_perm": null
+    }
+  ]
+}

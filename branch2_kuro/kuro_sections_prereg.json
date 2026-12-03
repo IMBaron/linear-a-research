@@ -1,0 +1,4653 @@
+{
+  "schema_version": "1.0.0",
+  "created_utc": "2026-12-03T08:06:01Z",
+  "counts": {
+    "kuro_docs_found": 35,
+    "total_sections": 39,
+    "fully_preserved_sections": 6,
+    "fully_preserved_fraction_dependent": 1,
+    "fully_preserved_integer_only": 5,
+    "all_fraction_dependent_sections": 8
+  },
+  "baseline_summary": {
+    "corazza_H32_A36": {
+      "all_sections_closing": 9,
+      "fp_all_closing": 3,
+      "fp_frac_closing": 0,
+      "fp_frac_nonclosing": 1,
+      "fp_int_closing": 3
+    },
+    "corazza_H36_A32": {
+      "all_sections_closing": 9,
+      "fp_all_closing": 3,
+      "fp_frac_closing": 0,
+      "fp_frac_nonclosing": 1,
+      "fp_int_closing": 3
+    },
+    "corazza_H16_A24": {
+      "all_sections_closing": 9,
+      "fp_all_closing": 3,
+      "fp_frac_closing": 0,
+      "fp_frac_nonclosing": 1,
+      "fp_int_closing": 3
+    },
+    "bennett_1950": {
+      "all_sections_closing": 9,
+      "fp_all_closing": 3,
+      "fp_frac_closing": 0,
+      "fp_frac_nonclosing": 1,
+      "fp_int_closing": 3
+    }
+  },
+  "sections": [
+    {
+      "section_id": "HT100#sec1",
+      "doc_id": "HT100",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 5,
+      "addends": [
+        {
+          "qty": {
+            "int": 58,
+            "fracs": [],
+            "raw": "𐄔𐄎"
+          },
+          "label": "VIR+KA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 12,
+            "fracs": [],
+            "raw": "𐄐𐄈"
+          },
+          "label": "TI+A",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "KI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 5,
+            "fracs": [],
+            "raw": "𐄋"
+          },
+          "label": "*305",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 16,
+            "fracs": [],
+            "raw": "𐄐𐄌"
+          },
+          "label": "VIR+*313a",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 97,
+        "fracs": [],
+        "raw": "𐄘𐄍"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 176",
+      "navarre_frac_signs": [
+        {
+          "type": "A704",
+          "certain": true,
+          "n": 12
+        },
+        {
+          "type": "A703",
+          "certain": true,
+          "n": 14
+        },
+        {
+          "type": "A703",
+          "certain": true,
+          "n": 15
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 17
+        },
+        {
+          "type": "A706",
+          "certain": true,
+          "n": 19
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 22
+        },
+        {
+          "type": "A704",
+          "certain": true,
+          "n": 23
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 12,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 14,
+          "names": [
+            "D"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 15,
+          "names": [
+            "D"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 17,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 19,
+          "names": [
+            "H"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 22,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 23,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "93",
+          "total": "97",
+          "residual_total_minus_sum": "4"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "93",
+          "total": "97",
+          "residual_total_minus_sum": "4"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "93",
+          "total": "97",
+          "residual_total_minus_sum": "4"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "93",
+          "total": "97",
+          "residual_total_minus_sum": "4"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT102#sec1",
+      "doc_id": "HT102",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 7,
+      "addends": [
+        {
+          "qty": {
+            "int": 976,
+            "fracs": [],
+            "raw": "𐄡𐄖𐄌"
+          },
+          "label": "GRA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 33,
+            "fracs": [],
+            "raw": "𐄒𐄉𐝫"
+          },
+          "label": "GRA+PA",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 33,
+            "fracs": [],
+            "raw": "𐄒𐄉"
+          },
+          "label": "GRA+PA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "DI-RI-NA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 3,
+            "fracs": [],
+            "raw": "𐄉"
+          },
+          "label": "MA-ZU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "WI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 5,
+            "fracs": [],
+            "raw": "𐄋"
+          },
+          "label": "I-KA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 1060,
+        "fracs": [],
+        "raw": "𐄢𐄕"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": true,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 176",
+      "navarre_frac_signs": [
+        {
+          "type": "A705",
+          "certain": true,
+          "n": 9
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 9,
+          "names": [
+            "F"
+          ],
+          "certain": false,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1070",
+          "total": "1060",
+          "residual_total_minus_sum": "-10"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1070",
+          "total": "1060",
+          "residual_total_minus_sum": "-10"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1070",
+          "total": "1060",
+          "residual_total_minus_sum": "-10"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1070",
+          "total": "1060",
+          "residual_total_minus_sum": "-10"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT104#sec1",
+      "doc_id": "HT104",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 3,
+      "addends": [
+        {
+          "qty": {
+            "int": 45,
+            "fracs": [
+              "J"
+            ],
+            "raw": "𐄓𐄋 𐝆"
+          },
+          "label": "DA-KU-SE-NE-TI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 20,
+            "fracs": [
+              "J"
+            ],
+            "raw": "𐄑 𐝆"
+          },
+          "label": "I-DU-TI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 29,
+            "fracs": [],
+            "raw": "𐄑𐄏"
+          },
+          "label": "PA-DA-SU-TI",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 95,
+        "fracs": [],
+        "raw": "𐄘𐄋"
+      },
+      "unique_fractions": [
+        "J"
+      ],
+      "fraction_dependent": true,
+      "has_contested_fraction": false,
+      "integer_only": false,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": false,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 178",
+      "navarre_frac_signs": [
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 9
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 13
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 9,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 13,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "95",
+          "total": "95",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "95",
+          "total": "95",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "95",
+          "total": "95",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "95",
+          "total": "95",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT109#sec1",
+      "doc_id": "HT109",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 2,
+      "addends": [
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊𐝫"
+          },
+          "label": "RE",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊"
+          },
+          "label": "TA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 129,
+        "fracs": [],
+        "raw": "𐄙𐄑𐄏"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 182",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "8",
+          "total": "129",
+          "residual_total_minus_sum": "121"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "8",
+          "total": "129",
+          "residual_total_minus_sum": "121"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "8",
+          "total": "129",
+          "residual_total_minus_sum": "121"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "8",
+          "total": "129",
+          "residual_total_minus_sum": "121"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT110a#sec1",
+      "doc_id": "HT110a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 2,
+      "addends": [
+        {
+          "qty": {
+            "int": 20,
+            "fracs": [],
+            "raw": "𐄑"
+          },
+          "label": "CYP+E",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KU-PA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 100,
+        "fracs": [],
+        "raw": "𐄙𐝫"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 182",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "21",
+          "total": "100",
+          "residual_total_minus_sum": "79"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "21",
+          "total": "100",
+          "residual_total_minus_sum": "79"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "21",
+          "total": "100",
+          "residual_total_minus_sum": "79"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "21",
+          "total": "100",
+          "residual_total_minus_sum": "79"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT116b#sec1",
+      "doc_id": "HT116b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 0,
+      "addends": [],
+      "total": null,
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 192",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H36_A32": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H16_A24": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "bennett_1950": {
+          "status": "missing_total",
+          "closes": false
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT117a#sec1",
+      "doc_id": "HT117a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 10,
+      "addends": [
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "U-SU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "MI-TU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KU-RA-MU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "MA-RU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KU-PA₃-NU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "TU-JU-MA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "U-DI-MI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "MI-RU-TA-RA-RE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "TE-JA-RE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "NA-DA-RE",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 10,
+        "fracs": [],
+        "raw": "𐄐"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": false,
+      "face_has_lacuna_glyph": false,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": true,
+      "gorila_ref": "1, p. 196",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "10",
+          "total": "10",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "10",
+          "total": "10",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "10",
+          "total": "10",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "10",
+          "total": "10",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT118#sec1",
+      "doc_id": "HT118",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 7,
+      "addends": [
+        {
+          "qty": {
+            "int": 15,
+            "fracs": [],
+            "raw": "𐄐𐄋"
+          },
+          "label": "MA-DI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "KI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 6,
+            "fracs": [],
+            "raw": "𐄌"
+          },
+          "label": "QA-QA-RU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊"
+          },
+          "label": "KI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊"
+          },
+          "label": "A-RI-SU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "RI-RU-MA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 30,
+        "fracs": [],
+        "raw": "𐄒"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": false,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": true,
+      "gorila_ref": "1, p. 200",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "50",
+          "total": "30",
+          "residual_total_minus_sum": "-20"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "50",
+          "total": "30",
+          "residual_total_minus_sum": "-20"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "50",
+          "total": "30",
+          "residual_total_minus_sum": "-20"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "50",
+          "total": "30",
+          "residual_total_minus_sum": "-20"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT119#sec1",
+      "doc_id": "HT119",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 9,
+      "addends": [
+        {
+          "qty": {
+            "int": 34,
+            "fracs": [],
+            "raw": "𐄒𐄊"
+          },
+          "label": "*327",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 68,
+            "fracs": [],
+            "raw": "𐄕𐄎"
+          },
+          "label": "VIR+[?]",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 13,
+            "fracs": [],
+            "raw": "𐄐𐄉"
+          },
+          "label": "RI-MI-SI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "KO-JA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 7,
+            "fracs": [],
+            "raw": "𐄍"
+          },
+          "label": "KU-PA₃-NA-TU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 7,
+            "fracs": [],
+            "raw": "𐄍"
+          },
+          "label": "TI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "JA-*345",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "*306-TU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 8,
+            "fracs": [],
+            "raw": "𐄎"
+          },
+          "label": "*327-JU",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 160,
+        "fracs": [],
+        "raw": "𐄙𐄕"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": false,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 202",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "159",
+          "total": "160",
+          "residual_total_minus_sum": "1"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "159",
+          "total": "160",
+          "residual_total_minus_sum": "1"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "159",
+          "total": "160",
+          "residual_total_minus_sum": "1"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "159",
+          "total": "160",
+          "residual_total_minus_sum": "1"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT11a#sec1",
+      "doc_id": "HT11a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 3,
+      "addends": [
+        {
+          "qty": {
+            "int": 3,
+            "fracs": [],
+            "raw": "𐝫𐄉"
+          },
+          "label": "A-RU-RA",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "KA-RO-NA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "*322-RI",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 10,
+        "fracs": [],
+        "raw": "𐄐"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 22",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "6",
+          "total": "10",
+          "residual_total_minus_sum": "4"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "6",
+          "total": "10",
+          "residual_total_minus_sum": "4"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "6",
+          "total": "10",
+          "residual_total_minus_sum": "4"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "6",
+          "total": "10",
+          "residual_total_minus_sum": "4"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT11b#sec1",
+      "doc_id": "HT11b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 5,
+      "addends": [
+        {
+          "qty": {
+            "int": 40,
+            "fracs": [],
+            "raw": "𐄓"
+          },
+          "label": "*86-KA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 30,
+            "fracs": [],
+            "raw": "𐄒"
+          },
+          "label": "KA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 50,
+            "fracs": [],
+            "raw": "𐄔"
+          },
+          "label": "KA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 30,
+            "fracs": [],
+            "raw": "𐄒"
+          },
+          "label": "KA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 30,
+            "fracs": [],
+            "raw": "𐄒"
+          },
+          "label": "KA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 180,
+        "fracs": [],
+        "raw": "𐄙𐄗"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 22",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "180",
+          "total": "180",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "180",
+          "total": "180",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "180",
+          "total": "180",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "180",
+          "total": "180",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT122a#sec1",
+      "doc_id": "HT122a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 16,
+      "addends": [
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈𐝫"
+          },
+          "label": "U-DE-ZA",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐝫𐄈"
+          },
+          "label": null,
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "DA-SI-*118",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "DI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "TE-KI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 3,
+            "fracs": [],
+            "raw": "𐄉"
+          },
+          "label": "QA-*310-I",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "JA-MI-DA-RE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "SI-DA-RE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "*324-DI-RA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "PA-DE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KU-PA₃-NU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "PA-TA-NE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "*306-TU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "DU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KU-PA₃-NU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "DA-RI-DA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 31,
+        "fracs": [],
+        "raw": "𐄒𐄇"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 206",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "22",
+          "total": "31",
+          "residual_total_minus_sum": "9"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "22",
+          "total": "31",
+          "residual_total_minus_sum": "9"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "22",
+          "total": "31",
+          "residual_total_minus_sum": "9"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "22",
+          "total": "31",
+          "residual_total_minus_sum": "9"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT122b#sec1",
+      "doc_id": "HT122b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 5,
+      "addends": [
+        {
+          "qty": {
+            "int": 7,
+            "fracs": [],
+            "raw": "𐄍𐝫"
+          },
+          "label": "*306-KI-TA₂",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "A-RA-JU-U-DE-ZA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "QA-QA-RU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "DI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "DA-RE",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 65,
+        "fracs": [],
+        "raw": "𐄕𐄋"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 206",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "15",
+          "total": "65",
+          "residual_total_minus_sum": "50"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "15",
+          "total": "65",
+          "residual_total_minus_sum": "50"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "15",
+          "total": "65",
+          "residual_total_minus_sum": "50"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "15",
+          "total": "65",
+          "residual_total_minus_sum": "50"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT122b#sec2",
+      "doc_id": "HT122b",
+      "kuro_token": "PO-TO-KU-RO",
+      "is_grand_total": true,
+      "n_addends": 0,
+      "addends": [],
+      "total": {
+        "int": 97,
+        "fracs": [],
+        "raw": "𐄘𐄍"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": false,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 206",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "97",
+          "residual_total_minus_sum": "97"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "97",
+          "residual_total_minus_sum": "97"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "97",
+          "residual_total_minus_sum": "97"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "97",
+          "residual_total_minus_sum": "97"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT123+124a#sec1",
+      "doc_id": "HT123+124a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 12,
+      "addends": [
+        {
+          "qty": {
+            "int": 31,
+            "fracs": [],
+            "raw": "𐄒𐄇"
+          },
+          "label": "OLIV",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 8,
+            "fracs": [
+              "E"
+            ],
+            "raw": "𐄎 𐝃"
+          },
+          "label": "*308",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [
+              "X"
+            ],
+            "raw": "𐄇 𐝎"
+          },
+          "label": "KI-RO",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 31,
+            "fracs": [
+              "J"
+            ],
+            "raw": "𐄒𐄇 𐝆"
+          },
+          "label": "OLIV",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 8,
+            "fracs": [
+              "JE"
+            ],
+            "raw": "𐄎 𐝕"
+          },
+          "label": "*308",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 0,
+            "fracs": [
+              "X"
+            ],
+            "raw": "𐝎"
+          },
+          "label": "KI-RO",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 16,
+            "fracs": [],
+            "raw": "𐄐𐄌"
+          },
+          "label": "OLIV",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [
+              "A"
+            ],
+            "raw": "𐄊 𐝀𐝫"
+          },
+          "label": "*308",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 0,
+            "fracs": [
+              "JE"
+            ],
+            "raw": "𐝕"
+          },
+          "label": "KI-RO",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 15,
+            "fracs": [],
+            "raw": "𐄐𐄋"
+          },
+          "label": "OLIV",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [
+              "E"
+            ],
+            "raw": "𐄊 𐝃"
+          },
+          "label": "*308",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 0,
+            "fracs": [
+              "JE"
+            ],
+            "raw": "𐝕"
+          },
+          "label": "KI-RO",
+          "damaged": false
+        }
+      ],
+      "total": null,
+      "unique_fractions": [
+        "A",
+        "E",
+        "J",
+        "JE",
+        "X"
+      ],
+      "fraction_dependent": true,
+      "has_contested_fraction": true,
+      "integer_only": false,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": null,
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [
+        {
+          "pos": 6,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 10,
+          "names": [
+            "X"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 14,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 16,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 20,
+          "names": [
+            "X"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 26,
+          "names": [
+            "A"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 29,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 30,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 36,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 40,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 41,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 45,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 49,
+          "names": [
+            "H"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H36_A32": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H16_A24": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "bennett_1950": {
+          "status": "missing_total",
+          "closes": false
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT123+124a#sec2",
+      "doc_id": "HT123+124a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 1,
+      "addends": [
+        {
+          "qty": {
+            "int": 93,
+            "fracs": [
+              "J"
+            ],
+            "raw": "𐄘𐄉 𐝆"
+          },
+          "label": "OLIV",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 25,
+        "fracs": [
+          "H"
+        ],
+        "raw": "𐝫𐄑𐄋 𐝅"
+      },
+      "unique_fractions": [
+        "H",
+        "J"
+      ],
+      "fraction_dependent": true,
+      "has_contested_fraction": true,
+      "integer_only": false,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": null,
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [
+        {
+          "pos": 6,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 10,
+          "names": [
+            "X"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 14,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 16,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 20,
+          "names": [
+            "X"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 26,
+          "names": [
+            "A"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 29,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 30,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 36,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 40,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 41,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 45,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 49,
+          "names": [
+            "H"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "187/2",
+          "total": "801/32",
+          "residual_total_minus_sum": "-2191/32"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "187/2",
+          "total": "901/36",
+          "residual_total_minus_sum": "-2465/36"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "187/2",
+          "total": "401/16",
+          "residual_total_minus_sum": "-1095/16"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "187/2",
+          "total": "401/16",
+          "residual_total_minus_sum": "-1095/16"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT123+124b#sec1",
+      "doc_id": "HT123+124b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 8,
+      "addends": [
+        {
+          "qty": {
+            "int": 11,
+            "fracs": [],
+            "raw": "𐄐𐄇"
+          },
+          "label": "*188-*308",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [
+              "JE"
+            ],
+            "raw": "𐄇 𐝕"
+          },
+          "label": "*312",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊"
+          },
+          "label": "PI-SA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "*188",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "*188-DU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 0,
+            "fracs": [
+              "J",
+              "L2"
+            ],
+            "raw": "𐝆𐝉"
+          },
+          "label": "TU-PA-DI-DA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 0,
+            "fracs": [
+              "A"
+            ],
+            "raw": "𐝀"
+          },
+          "label": "SI-DU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 0,
+            "fracs": [
+              "E",
+              "F"
+            ],
+            "raw": "𐝃𐝄"
+          },
+          "label": "DU-MA-I-NA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 20,
+        "fracs": [],
+        "raw": "𐄑"
+      },
+      "unique_fractions": [
+        "A",
+        "E",
+        "F",
+        "J",
+        "JE",
+        "L2"
+      ],
+      "fraction_dependent": true,
+      "has_contested_fraction": true,
+      "integer_only": false,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": null,
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [
+        {
+          "pos": 4,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 5,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 19,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 20,
+          "names": [
+            "L"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 25,
+          "names": [
+            "A"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 30,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 31,
+          "names": [
+            "F"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "10333/360",
+          "total": "20",
+          "residual_total_minus_sum": "-3133/360"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "4593/160",
+          "total": "20",
+          "residual_total_minus_sum": "-1393/160"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1723/60",
+          "total": "20",
+          "residual_total_minus_sum": "-523/60"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "115/4",
+          "total": "20",
+          "residual_total_minus_sum": "-35/4"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT127b#sec1",
+      "doc_id": "HT127b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 1,
+      "addends": [
+        {
+          "qty": {
+            "int": 13,
+            "fracs": [],
+            "raw": "𐄐𐄉𐝫"
+          },
+          "label": "NE",
+          "damaged": true
+        }
+      ],
+      "total": null,
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 218",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H36_A32": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H16_A24": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "bennett_1950": {
+          "status": "missing_total",
+          "closes": false
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT127b#sec2",
+      "doc_id": "HT127b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 6,
+      "addends": [
+        {
+          "qty": {
+            "int": 156,
+            "fracs": [],
+            "raw": "𐄙𐄔𐄌"
+          },
+          "label": "*307",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 72,
+            "fracs": [],
+            "raw": "𐄖𐄈"
+          },
+          "label": "KU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 24,
+            "fracs": [],
+            "raw": "𐄑𐄊"
+          },
+          "label": "VIR+*313c",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 15,
+            "fracs": [],
+            "raw": "𐄐𐄋"
+          },
+          "label": "KI+MU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 11,
+            "fracs": [],
+            "raw": "𐄐𐄇"
+          },
+          "label": "*301",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 14,
+            "fracs": [],
+            "raw": "𐄐𐄊"
+          },
+          "label": "[[KI+MU]]",
+          "damaged": true
+        }
+      ],
+      "total": {
+        "int": 292,
+        "fracs": [],
+        "raw": "𐄚𐄘𐄈"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 218",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "292",
+          "total": "292",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "292",
+          "total": "292",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "292",
+          "total": "292",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "292",
+          "total": "292",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT13#sec1",
+      "doc_id": "HT13",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 6,
+      "addends": [
+        {
+          "qty": {
+            "int": 5,
+            "fracs": [
+              "J"
+            ],
+            "raw": "𐄋𐝫 𐝆𐝫"
+          },
+          "label": "RE-ZA",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 56,
+            "fracs": [],
+            "raw": "𐄔𐄌"
+          },
+          "label": "TE-TU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 27,
+            "fracs": [
+              "J"
+            ],
+            "raw": "𐄑𐄍 𐝆"
+          },
+          "label": "TE-KI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 18,
+            "fracs": [],
+            "raw": "𐄐𐄎"
+          },
+          "label": "KU-ZU-NI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 19,
+            "fracs": [],
+            "raw": "𐄐𐄏"
+          },
+          "label": "DA-SI-*118",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 5,
+            "fracs": [],
+            "raw": "𐄋"
+          },
+          "label": "I-DU-NE-SI",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 130,
+        "fracs": [
+          "J"
+        ],
+        "raw": "𐄙𐄒 𐝆"
+      },
+      "unique_fractions": [
+        "J"
+      ],
+      "fraction_dependent": true,
+      "has_contested_fraction": false,
+      "integer_only": false,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 28",
+      "navarre_frac_signs": [
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 9
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 14
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 27
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 9,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 14,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 27,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "131",
+          "total": "261/2",
+          "residual_total_minus_sum": "-1/2"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "131",
+          "total": "261/2",
+          "residual_total_minus_sum": "-1/2"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "131",
+          "total": "261/2",
+          "residual_total_minus_sum": "-1/2"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "131",
+          "total": "261/2",
+          "residual_total_minus_sum": "-1/2"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT130#sec1",
+      "doc_id": "HT130",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 1,
+      "addends": [
+        {
+          "qty": {
+            "int": 3,
+            "fracs": [],
+            "raw": "𐄉"
+          },
+          "label": "SI",
+          "damaged": false
+        }
+      ],
+      "total": null,
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 224",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H36_A32": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H16_A24": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "bennett_1950": {
+          "status": "missing_total",
+          "closes": false
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT131b#sec1",
+      "doc_id": "HT131b",
+      "kuro_token": "PO-TO-KU-RO",
+      "is_grand_total": true,
+      "n_addends": 2,
+      "addends": [
+        {
+          "qty": {
+            "int": 30,
+            "fracs": [],
+            "raw": "𐄒𐝫"
+          },
+          "label": "NI",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "OLIV",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 452,
+        "fracs": [
+          "J"
+        ],
+        "raw": "𐝫𐄜𐄔𐄈 𐝆𐝫"
+      },
+      "unique_fractions": [
+        "J"
+      ],
+      "fraction_dependent": true,
+      "has_contested_fraction": false,
+      "integer_only": false,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 226",
+      "navarre_frac_signs": [
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 9
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 9,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "32",
+          "total": "905/2",
+          "residual_total_minus_sum": "841/2"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "32",
+          "total": "905/2",
+          "residual_total_minus_sum": "841/2"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "32",
+          "total": "905/2",
+          "residual_total_minus_sum": "841/2"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "32",
+          "total": "905/2",
+          "residual_total_minus_sum": "841/2"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT25b#sec1",
+      "doc_id": "HT25b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 0,
+      "addends": [],
+      "total": {
+        "int": 16,
+        "fracs": [],
+        "raw": "𐄐𐄌"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 52",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "16",
+          "residual_total_minus_sum": "16"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "16",
+          "residual_total_minus_sum": "16"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "16",
+          "residual_total_minus_sum": "16"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "16",
+          "residual_total_minus_sum": "16"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT25b#sec2",
+      "doc_id": "HT25b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 2,
+      "addends": [
+        {
+          "qty": {
+            "int": 28,
+            "fracs": [],
+            "raw": "𐄑𐄎"
+          },
+          "label": "VIR+[?]",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 24,
+            "fracs": [],
+            "raw": "𐄑𐄊"
+          },
+          "label": "VIR+[?]",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 52,
+        "fracs": [],
+        "raw": "𐄔𐄈"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 52",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "52",
+          "total": "52",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "52",
+          "total": "52",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "52",
+          "total": "52",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "52",
+          "total": "52",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT27a#sec1",
+      "doc_id": "HT27a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 8,
+      "addends": [
+        {
+          "qty": {
+            "int": 90,
+            "fracs": [],
+            "raw": "𐄘"
+          },
+          "label": "VIR+[?]",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 50,
+            "fracs": [],
+            "raw": "𐝫𐄔"
+          },
+          "label": null,
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 51,
+            "fracs": [],
+            "raw": "𐄔𐄇"
+          },
+          "label": "*86",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 20,
+            "fracs": [],
+            "raw": "𐄑"
+          },
+          "label": "RE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 43,
+            "fracs": [],
+            "raw": "𐄓𐄉"
+          },
+          "label": "I-MI-SA-RA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 21,
+            "fracs": [],
+            "raw": "𐄑𐄇"
+          },
+          "label": "QE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 5,
+            "fracs": [],
+            "raw": "𐄋"
+          },
+          "label": "SA-RA-DI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 42,
+            "fracs": [],
+            "raw": "𐄓𐄈"
+          },
+          "label": "VIR+[?]",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 335,
+        "fracs": [],
+        "raw": "𐄛𐄒𐄋"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 56",
+      "navarre_frac_signs": [
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 26
+        },
+        {
+          "type": "A704",
+          "certain": true,
+          "n": 27
+        },
+        {
+          "type": "A702",
+          "certain": true,
+          "n": 28
+        },
+        {
+          "type": "A702",
+          "certain": true,
+          "n": 30
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 26,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 27,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 28,
+          "names": [
+            "B"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 30,
+          "names": [
+            "B"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "322",
+          "total": "335",
+          "residual_total_minus_sum": "13"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "322",
+          "total": "335",
+          "residual_total_minus_sum": "13"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "322",
+          "total": "335",
+          "residual_total_minus_sum": "13"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "322",
+          "total": "335",
+          "residual_total_minus_sum": "13"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT39#sec1",
+      "doc_id": "HT39",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 3,
+      "addends": [
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐𐝫"
+          },
+          "label": "TA-I-AROM",
+          "damaged": true
+        },
+        {
+          "qty": {
+            "int": 8,
+            "fracs": [],
+            "raw": "𐄎"
+          },
+          "label": "KU-RE-JU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "SA-MA-TI",
+          "damaged": false
+        }
+      ],
+      "total": null,
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 80",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H36_A32": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H16_A24": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "bennett_1950": {
+          "status": "missing_total",
+          "closes": false
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT40#sec1",
+      "doc_id": "HT40",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 2,
+      "addends": [
+        {
+          "qty": {
+            "int": 207,
+            "fracs": [],
+            "raw": "𐄚𐄍"
+          },
+          "label": "GRA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 134,
+            "fracs": [],
+            "raw": "𐄙𐄒𐄊"
+          },
+          "label": "GRA",
+          "damaged": false
+        }
+      ],
+      "total": null,
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 82",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H36_A32": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H16_A24": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "bennett_1950": {
+          "status": "missing_total",
+          "closes": false
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT46a#sec1",
+      "doc_id": "HT46a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 1,
+      "addends": [
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇𐝫"
+          },
+          "label": "MU-RU",
+          "damaged": true
+        }
+      ],
+      "total": {
+        "int": 43,
+        "fracs": [
+          "J"
+        ],
+        "raw": "𐄓𐄉 𐝆"
+      },
+      "unique_fractions": [
+        "J"
+      ],
+      "fraction_dependent": true,
+      "has_contested_fraction": false,
+      "integer_only": false,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 94",
+      "navarre_frac_signs": [
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 6
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 6,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1",
+          "total": "87/2",
+          "residual_total_minus_sum": "85/2"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1",
+          "total": "87/2",
+          "residual_total_minus_sum": "85/2"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1",
+          "total": "87/2",
+          "residual_total_minus_sum": "85/2"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "1",
+          "total": "87/2",
+          "residual_total_minus_sum": "85/2"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT67#sec1",
+      "doc_id": "HT67",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 0,
+      "addends": [],
+      "total": {
+        "int": 420,
+        "fracs": [],
+        "raw": "𐄜𐄑𐝫"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 130",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "420",
+          "residual_total_minus_sum": "420"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "420",
+          "residual_total_minus_sum": "420"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "420",
+          "residual_total_minus_sum": "420"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "420",
+          "residual_total_minus_sum": "420"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT74#sec1",
+      "doc_id": "HT74",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 0,
+      "addends": [],
+      "total": {
+        "int": 20,
+        "fracs": [],
+        "raw": "𐄑𐝫"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 136",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "20",
+          "residual_total_minus_sum": "20"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "20",
+          "residual_total_minus_sum": "20"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "20",
+          "residual_total_minus_sum": "20"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "0",
+          "total": "20",
+          "residual_total_minus_sum": "20"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT85a#sec1",
+      "doc_id": "HT85a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 7,
+      "addends": [
+        {
+          "qty": {
+            "int": 12,
+            "fracs": [],
+            "raw": "𐄐𐄈"
+          },
+          "label": "DA-RI-DA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 12,
+            "fracs": [],
+            "raw": "𐄐𐄈"
+          },
+          "label": "PA₃-NI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 6,
+            "fracs": [],
+            "raw": "𐄌"
+          },
+          "label": "U-*325-ZA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 24,
+            "fracs": [],
+            "raw": "𐄑𐄊"
+          },
+          "label": "DA-SI-*118",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 5,
+            "fracs": [],
+            "raw": "𐄋"
+          },
+          "label": "KU-ZU-NI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 3,
+            "fracs": [],
+            "raw": "𐄉"
+          },
+          "label": "TE-KE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊"
+          },
+          "label": "DA-RE",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 66,
+        "fracs": [],
+        "raw": "𐝫𐄕𐄌"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 146",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "66",
+          "total": "66",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "66",
+          "total": "66",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "66",
+          "total": "66",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "66",
+          "total": "66",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT88#sec1",
+      "doc_id": "HT88",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 9,
+      "addends": [
+        {
+          "qty": {
+            "int": 20,
+            "fracs": [],
+            "raw": "𐄑"
+          },
+          "label": "VIR+KA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 6,
+            "fracs": [],
+            "raw": "𐄌"
+          },
+          "label": "RE-ZA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 7,
+            "fracs": [],
+            "raw": "𐄍"
+          },
+          "label": "KI-KI-NA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KU-PA₃-PA₃",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KA-JU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KU-PA₃-NU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "PA-JA-RE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "SA-MA-RO",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "DA-TA-RE",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 6,
+        "fracs": [],
+        "raw": "𐄌"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": false,
+      "face_has_lacuna_glyph": false,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": true,
+      "gorila_ref": "1, p. 152",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "39",
+          "total": "6",
+          "residual_total_minus_sum": "-33"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "39",
+          "total": "6",
+          "residual_total_minus_sum": "-33"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "39",
+          "total": "6",
+          "residual_total_minus_sum": "-33"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "39",
+          "total": "6",
+          "residual_total_minus_sum": "-33"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT89#sec1",
+      "doc_id": "HT89",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 5,
+      "addends": [
+        {
+          "qty": {
+            "int": 23,
+            "fracs": [],
+            "raw": "𐄑𐄉"
+          },
+          "label": "*305",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 22,
+            "fracs": [],
+            "raw": "𐄑𐄈"
+          },
+          "label": "JU+*317+QE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 24,
+            "fracs": [],
+            "raw": "𐄑𐄊"
+          },
+          "label": "MA-I-MI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 13,
+            "fracs": [],
+            "raw": "𐄐𐄉"
+          },
+          "label": "VIR+*313a",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 5,
+            "fracs": [],
+            "raw": "𐄋"
+          },
+          "label": "TA-RA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 87,
+        "fracs": [],
+        "raw": "𐄗𐄍"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": false,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": true,
+      "gorila_ref": "1, p. 154",
+      "navarre_frac_signs": [
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 17
+        },
+        {
+          "type": "A704",
+          "certain": true,
+          "n": 18
+        },
+        {
+          "type": "A704",
+          "certain": true,
+          "n": 20
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 17,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 18,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 20,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "87",
+          "total": "87",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "87",
+          "total": "87",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "87",
+          "total": "87",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "87",
+          "total": "87",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT94a#sec1",
+      "doc_id": "HT94a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 5,
+      "addends": [
+        {
+          "qty": {
+            "int": 62,
+            "fracs": [],
+            "raw": "𐄕𐄈"
+          },
+          "label": "VIR+[?]",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 20,
+            "fracs": [],
+            "raw": "𐄑"
+          },
+          "label": "*86",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 7,
+            "fracs": [],
+            "raw": "𐄍"
+          },
+          "label": "TI+A",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 18,
+            "fracs": [],
+            "raw": "𐄐𐄎"
+          },
+          "label": "VIR+*313b",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊"
+          },
+          "label": "TA",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 110,
+        "fracs": [],
+        "raw": "𐄙𐄐"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 164",
+      "navarre_frac_signs": [
+        {
+          "type": "A706",
+          "certain": true,
+          "n": 15
+        },
+        {
+          "type": "A703",
+          "certain": true,
+          "n": 19
+        },
+        {
+          "type": "A703",
+          "certain": true,
+          "n": 20
+        },
+        {
+          "type": "A703",
+          "certain": true,
+          "n": 22
+        },
+        {
+          "type": "A703",
+          "certain": true,
+          "n": 23
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 25
+        },
+        {
+          "type": "A703",
+          "certain": true,
+          "n": 27
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 15,
+          "names": [
+            "H"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 19,
+          "names": [
+            "D"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 20,
+          "names": [
+            "D"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 22,
+          "names": [
+            "D"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 23,
+          "names": [
+            "D"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 25,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 27,
+          "names": [
+            "D"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "111",
+          "total": "110",
+          "residual_total_minus_sum": "-1"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "111",
+          "total": "110",
+          "residual_total_minus_sum": "-1"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "111",
+          "total": "110",
+          "residual_total_minus_sum": "-1"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "111",
+          "total": "110",
+          "residual_total_minus_sum": "-1"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT94b#sec1",
+      "doc_id": "HT94b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 5,
+      "addends": [
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "TU-MA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "PA-TA-NE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "DE-DI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "KE-KI-RU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "SA-RU",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 5,
+        "fracs": [],
+        "raw": "𐄋"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": false,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": true,
+      "gorila_ref": "1, p. 164",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "5",
+          "total": "5",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "5",
+          "total": "5",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "5",
+          "total": "5",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "5",
+          "total": "5",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT9a#sec1",
+      "doc_id": "HT9a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 7,
+      "addends": [
+        {
+          "qty": {
+            "int": 5,
+            "fracs": [
+              "JE"
+            ],
+            "raw": "𐄋 𐝕"
+          },
+          "label": "PA-DE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 10,
+            "fracs": [],
+            "raw": "𐄐"
+          },
+          "label": "*306-TU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊"
+          },
+          "label": "DI-NA-U",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "QE-PU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [
+              "J"
+            ],
+            "raw": "𐄈 𐝆"
+          },
+          "label": "*324-DI-RA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [
+              "J"
+            ],
+            "raw": "𐄈 𐝆"
+          },
+          "label": "TA-I-AROM",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [
+              "E"
+            ],
+            "raw": "𐄊 𐝃"
+          },
+          "label": "A-RU",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 31,
+        "fracs": [
+          "JE"
+        ],
+        "raw": "𐄒𐄇 𐝕"
+      },
+      "unique_fractions": [
+        "E",
+        "J",
+        "JE"
+      ],
+      "fraction_dependent": true,
+      "has_contested_fraction": true,
+      "integer_only": false,
+      "section_damaged_in_text": false,
+      "face_has_lacuna_glyph": false,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": true,
+      "gorila_ref": "1, p. 18",
+      "navarre_frac_signs": [
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 7
+        },
+        {
+          "type": "A704",
+          "certain": true,
+          "n": 8
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 19
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 23
+        },
+        {
+          "type": "A704",
+          "certain": true,
+          "n": 26
+        },
+        {
+          "type": "A707",
+          "certain": true,
+          "n": 29
+        },
+        {
+          "type": "A704",
+          "certain": true,
+          "n": 30
+        }
+      ],
+      "sigla_frac_signs": [
+        {
+          "pos": 7,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 8,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 19,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 23,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 26,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 29,
+          "names": [
+            "J"
+          ],
+          "certain": true,
+          "erased": false
+        },
+        {
+          "pos": 30,
+          "names": [
+            "E"
+          ],
+          "certain": true,
+          "erased": false
+        }
+      ],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "31",
+          "total": "127/4",
+          "residual_total_minus_sum": "3/4"
+        },
+        "corazza_H36_A32": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "31",
+          "total": "127/4",
+          "residual_total_minus_sum": "3/4"
+        },
+        "corazza_H16_A24": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "31",
+          "total": "127/4",
+          "residual_total_minus_sum": "3/4"
+        },
+        "bennett_1950": {
+          "status": "mismatch",
+          "closes": false,
+          "sum": "31",
+          "total": "127/4",
+          "residual_total_minus_sum": "3/4"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "HT9b#sec1",
+      "doc_id": "HT9b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 7,
+      "addends": [
+        {
+          "qty": {
+            "int": 3,
+            "fracs": [],
+            "raw": "𐄉"
+          },
+          "label": "PA-DE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 3,
+            "fracs": [],
+            "raw": "𐄉"
+          },
+          "label": "A-SI",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 8,
+            "fracs": [],
+            "raw": "𐄎"
+          },
+          "label": "*306-TU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "*324-DI-RA",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "QE-PU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 2,
+            "fracs": [],
+            "raw": "𐄈"
+          },
+          "label": "TA-I-AROM",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 4,
+            "fracs": [],
+            "raw": "𐄊"
+          },
+          "label": "DI-NA-U",
+          "damaged": false
+        }
+      ],
+      "total": {
+        "int": 24,
+        "fracs": [],
+        "raw": "𐄑𐄊"
+      },
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 18",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "24",
+          "total": "24",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H36_A32": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "24",
+          "total": "24",
+          "residual_total_minus_sum": "0"
+        },
+        "corazza_H16_A24": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "24",
+          "total": "24",
+          "residual_total_minus_sum": "0"
+        },
+        "bennett_1950": {
+          "status": "exact_close",
+          "closes": true,
+          "sum": "24",
+          "total": "24",
+          "residual_total_minus_sum": "0"
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "PH(?)31a#sec1",
+      "doc_id": "PH(?)31a",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 5,
+      "addends": [
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "CAPm+KU",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "*21M",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "NE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐄇"
+          },
+          "label": "AU-SI-RE",
+          "damaged": false
+        },
+        {
+          "qty": {
+            "int": 1,
+            "fracs": [],
+            "raw": "𐝫𐄇"
+          },
+          "label": "PA-TA-DA",
+          "damaged": true
+        }
+      ],
+      "total": null,
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": true,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "1, p. 318",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H36_A32": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H16_A24": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "bennett_1950": {
+          "status": "missing_total",
+          "closes": false
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    },
+    {
+      "section_id": "ZA15b#sec1",
+      "doc_id": "ZA15b",
+      "kuro_token": "KU-RO",
+      "is_grand_total": false,
+      "n_addends": 1,
+      "addends": [
+        {
+          "qty": {
+            "int": 3,
+            "fracs": [],
+            "raw": "𐄉"
+          },
+          "label": "VIN",
+          "damaged": false
+        }
+      ],
+      "total": null,
+      "unique_fractions": [],
+      "fraction_dependent": false,
+      "has_contested_fraction": false,
+      "integer_only": true,
+      "section_damaged_in_text": true,
+      "face_has_lacuna_glyph": false,
+      "navarre_frac_uncertain": false,
+      "sigla_frac_uncertain": false,
+      "fully_preserved": false,
+      "gorila_ref": "3, p. 182",
+      "navarre_frac_signs": [],
+      "sigla_frac_signs": [],
+      "baseline_evals": {
+        "corazza_H32_A36": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H36_A32": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "corazza_H16_A24": {
+          "status": "missing_total",
+          "closes": false
+        },
+        "bennett_1950": {
+          "status": "missing_total",
+          "closes": false
+        }
+      },
+      "primary_source": "lineara.xyz",
+      "also_in_kaphtor": true,
+      "also_in_lineara": true
+    }
+  ]
+}

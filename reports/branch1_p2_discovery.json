@@ -1,0 +1,578 @@
+{
+  "schema_version": "1.0.0",
+  "created_utc": "2026-12-03T08:02:31Z",
+  "split_used": "stratified_70_30 (DISCOVERY ONLY; held_out untouched)",
+  "discovery_faces_scanned": 1324,
+  "held_out_faces_touched": 0,
+  "sigla_edge_intact_occurrences": 522,
+  "sigla_edge_intact_types": 398,
+  "lineara_clean_occurrences": 156,
+  "lineara_kn_shared_occurrences": {
+    "kn_onomastic_series": 0,
+    "kn_all_clean": 1,
+    "mwenge_kn_identical": 0
+  },
+  "top_20_discovery_logograms": [
+    [
+      "AB30|AB30/FIC",
+      44
+    ],
+    [
+      "A303|A303",
+      41
+    ],
+    [
+      "AB120|AB120/GRA",
+      37
+    ],
+    [
+      "AB131a|AB131/VIN",
+      30
+    ],
+    [
+      "A301|A301",
+      28
+    ],
+    [
+      "None|",
+      27
+    ],
+    [
+      "AB81|AB81",
+      25
+    ],
+    [
+      "AB122|AB122/OLIV",
+      19
+    ],
+    [
+      "A624|A624",
+      18
+    ],
+    [
+      "AB100|AB100/VIR",
+      16
+    ],
+    [
+      "A304|A304",
+      16
+    ],
+    [
+      "A610|A610",
+      15
+    ],
+    [
+      "A574|A574",
+      14
+    ],
+    [
+      "AB41|AB41",
+      14
+    ],
+    [
+      "A622|A622",
+      12
+    ],
+    [
+      "AB21f|AB21/OVIS",
+      12
+    ],
+    [
+      "A618|A618",
+      12
+    ],
+    [
+      "AB61|AB61",
+      11
+    ],
+    [
+      "A626|A626",
+      10
+    ],
+    [
+      "AB77|AB77",
+      10
+    ]
+  ],
+  "results": {
+    "kn_onomastic_series": {
+      "shared_edge_intact_occurrences": 8,
+      "shared_edge_intact_types": 5,
+      "underpowered_flag_lt10_occs": true,
+      "top_shared_word_dropped": "MA-DI",
+      "type_level_doc_personnel": {
+        "n_shared_types": 5,
+        "shared_positive_types": 0,
+        "shared_rate": 0.0,
+        "n_ctrl_types": 285,
+        "ctrl_positive_types": 29,
+        "ctrl_rate": 0.1018,
+        "p_fisher_pooled": 1.0,
+        "p_perm_stratified": 1.0,
+        "min_attainable_p_exact": 1.596e-05
+      },
+      "type_level_doc_personnel_drop_top": {
+        "n_shared_types": 4,
+        "shared_positive_types": 0,
+        "shared_rate": 0.0,
+        "n_ctrl_types": 267,
+        "ctrl_positive_types": 26,
+        "ctrl_rate": 0.0974,
+        "p_fisher_pooled": 1.0,
+        "p_perm_stratified": 1.0,
+        "min_attainable_p_exact": 0.0001011
+      },
+      "type_level_adj_personnel": {
+        "n_shared_types": 5,
+        "shared_positive_types": 0,
+        "shared_rate": 0.0,
+        "n_ctrl_types": 285,
+        "ctrl_positive_types": 10,
+        "ctrl_rate": 0.0351,
+        "p_fisher_pooled": 1.0,
+        "p_perm_stratified": 1.0,
+        "min_attainable_p_exact": 1.754e-08
+      },
+      "type_level_adj_personnel_drop_top": {
+        "n_shared_types": 4,
+        "shared_positive_types": 0,
+        "shared_rate": 0.0,
+        "n_ctrl_types": 267,
+        "ctrl_positive_types": 9,
+        "ctrl_rate": 0.0337,
+        "p_fisher_pooled": 1.0,
+        "p_perm_stratified": 1.0,
+        "min_attainable_p_exact": 3.332e-07
+      },
+      "token_level_summary": {
+        "shared_tokens": 8,
+        "shared_doc_pers": 0,
+        "ctrl_tokens": 514,
+        "ctrl_doc_pers": 45,
+        "p_fisher_doc_tok": 1.0,
+        "shared_adj_pers": 0,
+        "ctrl_adj_pers": 13,
+        "p_fisher_adj_tok": 1.0
+      },
+      "shared_words": [
+        {
+          "word": "MA-DI",
+          "freq": 3,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 3",
+            "HT 85b",
+            "PH 31a"
+          ]
+        },
+        {
+          "word": "PA-I-TO",
+          "freq": 2,
+          "len": 3,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 120",
+            "HT 97a"
+          ]
+        },
+        {
+          "word": "A-TI-KA",
+          "freq": 1,
+          "len": 3,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "ZA Wc 2"
+          ]
+        },
+        {
+          "word": "DU-RI",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "PH 31b"
+          ]
+        },
+        {
+          "word": "RU-NA",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "KN 2"
+          ]
+        }
+      ]
+    },
+    "kn_all_clean": {
+      "shared_edge_intact_occurrences": 21,
+      "shared_edge_intact_types": 11,
+      "underpowered_flag_lt10_occs": false,
+      "top_shared_word_dropped": "KA-PA",
+      "type_level_doc_personnel": {
+        "n_shared_types": 11,
+        "shared_positive_types": 1,
+        "shared_rate": 0.0909,
+        "n_ctrl_types": 284,
+        "ctrl_positive_types": 29,
+        "ctrl_rate": 0.1021,
+        "p_fisher_pooled": 0.699213,
+        "p_perm_stratified": 0.814619,
+        "min_attainable_p_exact": 4.622e-10
+      },
+      "type_level_doc_personnel_drop_top": {
+        "n_shared_types": 10,
+        "shared_positive_types": 0,
+        "shared_rate": 0.0,
+        "n_ctrl_types": 284,
+        "ctrl_positive_types": 29,
+        "ctrl_rate": 0.1021,
+        "p_fisher_pooled": 1.0,
+        "p_perm_stratified": 1.0,
+        "min_attainable_p_exact": 2.196e-09
+      },
+      "type_level_adj_personnel": {
+        "n_shared_types": 11,
+        "shared_positive_types": 1,
+        "shared_rate": 0.0909,
+        "n_ctrl_types": 284,
+        "ctrl_positive_types": 10,
+        "ctrl_rate": 0.0352,
+        "p_fisher_pooled": 0.3465,
+        "p_perm_stratified": 0.484552,
+        "min_attainable_p_exact": 8.417e-08
+      },
+      "type_level_adj_personnel_drop_top": {
+        "n_shared_types": 10,
+        "shared_positive_types": 0,
+        "shared_rate": 0.0,
+        "n_ctrl_types": 284,
+        "ctrl_positive_types": 10,
+        "ctrl_rate": 0.0352,
+        "p_fisher_pooled": 1.0,
+        "p_perm_stratified": 1.0,
+        "min_attainable_p_exact": 3.998e-07
+      },
+      "token_level_summary": {
+        "shared_tokens": 21,
+        "shared_doc_pers": 2,
+        "ctrl_tokens": 501,
+        "ctrl_doc_pers": 43,
+        "p_fisher_doc_tok": 0.555688,
+        "shared_adj_pers": 1,
+        "ctrl_adj_pers": 12,
+        "p_fisher_adj_tok": 0.417349
+      },
+      "shared_words": [
+        {
+          "word": "KA-PA",
+          "freq": 3,
+          "len": 2,
+          "doc_personnel_hits": 2,
+          "adj_personnel_hits": 1,
+          "faces": [
+            "HT 102",
+            "HT 140",
+            "HT 94a"
+          ]
+        },
+        {
+          "word": "MA-DI",
+          "freq": 3,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 3",
+            "HT 85b",
+            "PH 31a"
+          ]
+        },
+        {
+          "word": "PA-DE",
+          "freq": 3,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 122a",
+            "HT 9a",
+            "HT 9b"
+          ]
+        },
+        {
+          "word": "A-MA",
+          "freq": 2,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "MA 1b",
+            "ZA 7b"
+          ]
+        },
+        {
+          "word": "DA-I-PI-TA",
+          "freq": 2,
+          "len": 4,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "ZA 10a",
+            "ZA 8"
+          ]
+        },
+        {
+          "word": "PA-I-TO",
+          "freq": 2,
+          "len": 3,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 120",
+            "HT 97a"
+          ]
+        },
+        {
+          "word": "PA-RA-NE",
+          "freq": 2,
+          "len": 3,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 115a",
+            "HT 115b"
+          ]
+        },
+        {
+          "word": "A-TI-KA",
+          "freq": 1,
+          "len": 3,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "ZA Wc 2"
+          ]
+        },
+        {
+          "word": "DU-RI",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "PH 31b"
+          ]
+        },
+        {
+          "word": "PA-RE",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 4"
+          ]
+        },
+        {
+          "word": "RU-NA",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "KN 2"
+          ]
+        }
+      ]
+    },
+    "mwenge_kn_identical": {
+      "shared_edge_intact_occurrences": 21,
+      "shared_edge_intact_types": 11,
+      "underpowered_flag_lt10_occs": false,
+      "top_shared_word_dropped": "KA-PA",
+      "type_level_doc_personnel": {
+        "n_shared_types": 11,
+        "shared_positive_types": 1,
+        "shared_rate": 0.0909,
+        "n_ctrl_types": 149,
+        "ctrl_positive_types": 19,
+        "ctrl_rate": 0.1275,
+        "p_fisher_pooled": 0.781372,
+        "p_perm_stratified": 0.822618,
+        "min_attainable_p_exact": 6.075e-10
+      },
+      "type_level_doc_personnel_drop_top": {
+        "n_shared_types": 10,
+        "shared_positive_types": 0,
+        "shared_rate": 0.0,
+        "n_ctrl_types": 149,
+        "ctrl_positive_types": 19,
+        "ctrl_rate": 0.1275,
+        "p_fisher_pooled": 1.0,
+        "p_perm_stratified": 1.0,
+        "min_attainable_p_exact": 2.885e-09
+      },
+      "type_level_adj_personnel": {
+        "n_shared_types": 11,
+        "shared_positive_types": 1,
+        "shared_rate": 0.0909,
+        "n_ctrl_types": 149,
+        "ctrl_positive_types": 4,
+        "ctrl_rate": 0.0268,
+        "p_fisher_pooled": 0.302912,
+        "p_perm_stratified": 0.472953,
+        "min_attainable_p_exact": 3.788e-06
+      },
+      "type_level_adj_personnel_drop_top": {
+        "n_shared_types": 10,
+        "shared_positive_types": 0,
+        "shared_rate": 0.0,
+        "n_ctrl_types": 149,
+        "ctrl_positive_types": 4,
+        "ctrl_rate": 0.0268,
+        "p_fisher_pooled": 1.0,
+        "p_perm_stratified": 1.0,
+        "min_attainable_p_exact": 1.799e-05
+      },
+      "token_level_summary": {
+        "shared_tokens": 21,
+        "shared_doc_pers": 2,
+        "ctrl_tokens": 501,
+        "ctrl_doc_pers": 43,
+        "p_fisher_doc_tok": 0.555688,
+        "shared_adj_pers": 1,
+        "ctrl_adj_pers": 12,
+        "p_fisher_adj_tok": 0.417349
+      },
+      "shared_words": [
+        {
+          "word": "KA-PA",
+          "freq": 3,
+          "len": 2,
+          "doc_personnel_hits": 2,
+          "adj_personnel_hits": 1,
+          "faces": [
+            "HT 102",
+            "HT 140",
+            "HT 94a"
+          ]
+        },
+        {
+          "word": "MA-DI",
+          "freq": 3,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 3",
+            "HT 85b",
+            "PH 31a"
+          ]
+        },
+        {
+          "word": "PA-DE",
+          "freq": 3,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 122a",
+            "HT 9a",
+            "HT 9b"
+          ]
+        },
+        {
+          "word": "A-MA",
+          "freq": 2,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "MA 1b",
+            "ZA 7b"
+          ]
+        },
+        {
+          "word": "DA-I-PI-TA",
+          "freq": 2,
+          "len": 4,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "ZA 10a",
+            "ZA 8"
+          ]
+        },
+        {
+          "word": "PA-I-TO",
+          "freq": 2,
+          "len": 3,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 120",
+            "HT 97a"
+          ]
+        },
+        {
+          "word": "PA-RA-NE",
+          "freq": 2,
+          "len": 3,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 115a",
+            "HT 115b"
+          ]
+        },
+        {
+          "word": "DU-RI",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "PH 31b"
+          ]
+        },
+        {
+          "word": "PA-RE",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 4"
+          ]
+        },
+        {
+          "word": "RU-NA",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "KN 2"
+          ]
+        },
+        {
+          "word": "TA-RA",
+          "freq": 1,
+          "len": 2,
+          "doc_personnel_hits": 0,
+          "adj_personnel_hits": 0,
+          "faces": [
+            "HT 89"
+          ]
+        }
+      ]
+    }
+  }
+}

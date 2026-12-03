@@ -1,0 +1,3144 @@
+{
+  "schema_version": "2.0.0",
+  "created_utc": "2026-12-03T08:21:00Z",
+  "v2_counts": {
+    "kuro_docs_found": 35,
+    "total_sections": 45,
+    "strictly_preserved_sections": 15,
+    "strictly_preserved_fraction_dependent": 3,
+    "strictly_preserved_integer_only": 12,
+    "all_fraction_dependent_sections": 10,
+    "header_word_only_damage_sections": 5
+  },
+  "v2_baseline_summary": {
+    "corazza_H32_A36": {
+      "all_sections_closing": 13,
+      "fp_all_closing": 9,
+      "fp_frac_closing": 2,
+      "fp_frac_nonclosing": 1,
+      "fp_int_closing": 7
+    },
+    "corazza_H36_A32": {
+      "all_sections_closing": 13,
+      "fp_all_closing": 9,
+      "fp_frac_closing": 2,
+      "fp_frac_nonclosing": 1,
+      "fp_int_closing": 7
+    },
+    "corazza_H16_A24": {
+      "all_sections_closing": 13,
+      "fp_all_closing": 9,
+      "fp_frac_closing": 2,
+      "fp_frac_nonclosing": 1,
+      "fp_int_closing": 7
+    },
+    "bennett_1950": {
+      "all_sections_closing": 13,
+      "fp_all_closing": 9,
+      "fp_frac_closing": 2,
+      "fp_frac_nonclosing": 1,
+      "fp_int_closing": 7
+    }
+  },
+  "p1_audit": {
+    "total_audited": 36,
+    "non_closing_audited": 32,
+    "genuine_cross_source_or_contested_diffs": 13,
+    "exact_single_glyph_or_stroke_residuals": 7,
+    "alternative_source_closures_under_baseline": 0,
+    "audits": [
+      {
+        "section_id": "HT100#sec1",
+        "doc_id": "HT100",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "4",
+        "residual_H32_A36": "4",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": true,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": true,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "58",
+          "12",
+          "2",
+          "5",
+          "16",
+          "97",
+          "5",
+          "0+E",
+          "2",
+          "0+D+D",
+          "2",
+          "0+J",
+          "2",
+          "0+H",
+          "3",
+          "0+JE"
+        ],
+        "kaphtor_nums": [
+          "58",
+          "12",
+          "2",
+          "5",
+          "16",
+          "97",
+          "5",
+          "0+E",
+          "2",
+          "0+D+D",
+          "2",
+          "0+J",
+          "2",
+          "0+H",
+          "3",
+          "0+JE"
+        ],
+        "lineara_fracs": [
+          "E",
+          "DD",
+          "J",
+          "H",
+          "JE"
+        ],
+        "navarre_unicode_fracs": [
+          "E",
+          "DD",
+          "J",
+          "H",
+          "JE"
+        ],
+        "sigla_fracs": [
+          "E",
+          "D",
+          "D",
+          "J",
+          "H",
+          "J",
+          "E"
+        ],
+        "lineara_fracs_atomic": [
+          "E",
+          "D",
+          "D",
+          "J",
+          "H",
+          "J",
+          "E"
+        ],
+        "sigla_fracs_atomic": [
+          "E",
+          "D",
+          "D",
+          "J",
+          "H",
+          "J",
+          "E"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT100-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT100-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=200",
+        "gorila_ref": "1, p. 176",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT102#sec1",
+        "doc_id": "HT102",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "-10",
+        "residual_H32_A36": "-10",
+        "residual_diagnostic": "exact_single_stroke_integer_delta (-10)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "976",
+          "33",
+          "33",
+          "10",
+          "3",
+          "10",
+          "5",
+          "1060"
+        ],
+        "kaphtor_nums": [
+          "976",
+          "33",
+          "33",
+          "10",
+          "3",
+          "10",
+          "5",
+          "1060"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [
+          "F"
+        ],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [
+          "F"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT102-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT102-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=204",
+        "gorila_ref": "1, p. 176",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT104#sec1",
+        "doc_id": "HT104",
+        "section_type": "flat",
+        "strictly_preserved": true,
+        "fraction_dependent": true,
+        "closes_baseline": true,
+        "high_priority": true,
+        "residual_H16_A24": "0",
+        "residual_H32_A36": "0",
+        "residual_diagnostic": "exact_close (0)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "45",
+          "0+J",
+          "20",
+          "0+J",
+          "29",
+          "95"
+        ],
+        "kaphtor_nums": [
+          "45",
+          "0+J",
+          "20",
+          "0+J",
+          "29",
+          "95"
+        ],
+        "lineara_fracs": [
+          "J",
+          "J"
+        ],
+        "navarre_unicode_fracs": [
+          "J",
+          "J"
+        ],
+        "sigla_fracs": [
+          "J",
+          "J"
+        ],
+        "lineara_fracs_atomic": [
+          "J",
+          "J"
+        ],
+        "sigla_fracs_atomic": [
+          "J",
+          "J"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT104-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT104-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=206",
+        "gorila_ref": "1, p. 178",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT109#sec1",
+        "doc_id": "HT109",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "121",
+        "residual_H32_A36": "121",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "4",
+          "4",
+          "129",
+          "123"
+        ],
+        "kaphtor_nums": [
+          "4",
+          "4",
+          "129",
+          "123"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT109-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT109-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=212",
+        "gorila_ref": "1, p. 182",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT110a#sec1",
+        "doc_id": "HT110a",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "79",
+        "residual_H32_A36": "79",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "20",
+          "1",
+          "100",
+          "15",
+          "60"
+        ],
+        "kaphtor_nums": [
+          "20",
+          "1",
+          "100",
+          "15",
+          "60"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT110a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT110a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=214",
+        "gorila_ref": "1, p. 182",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 3,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-110a-lacuna-1",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "]NI 15[ > NI 15; KU-RO 100[ > 100; ]60 [ > 60",
+              "G I p. 179: ]NI 15[, KU-RO 100[, ]60 [; GRA[, ]RO.",
+              "line 1: AB041(si) AB051(du) AB034(*34) AB081(ku) AB073(mi) / line 2: A626(cyp+e) N:twenty AB081(ku) AB003(pa) N:one / line 3: AB081(ku) AB002(ro) N:one hundred # / line 4: # AB030(ni) N:ten N:five # / line 5: # N:sixty"
+            ]
+          },
+          {
+            "id": "HT-110a-lacuna-2",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "Page read; reading not transcribed.",
+              "line 5: # N:sixty"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT116a+b#col_GRA",
+        "doc_id": "HT116b",
+        "section_type": "multi_face_columnar",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "-9",
+        "residual_H32_A36": "-9",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "100",
+          "15",
+          "17"
+        ],
+        "kaphtor_nums": [
+          "100",
+          "15",
+          "17"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT116b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT116b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=230",
+        "gorila_ref": "1, p. 192",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-116b-lacuna-1",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "100[ ] > 100",
+              "G I p. 195: 100[ ].",
+              "line 1: AB081(ku) AB002(ro) AB120(gra) N:one hundred # A304(*304) N:ten N:five / line 2: A302(ole) N:ten N:seven"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT116a+b#col_*304",
+        "doc_id": "HT116b",
+        "section_type": "multi_face_columnar",
+        "strictly_preserved": true,
+        "fraction_dependent": false,
+        "closes_baseline": true,
+        "high_priority": true,
+        "residual_H16_A24": "0",
+        "residual_H32_A36": "0",
+        "residual_diagnostic": "exact_close (0)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "100",
+          "15",
+          "17"
+        ],
+        "kaphtor_nums": [
+          "100",
+          "15",
+          "17"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT116b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT116b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=230",
+        "gorila_ref": "1, p. 192",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-116b-lacuna-1",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "100[ ] > 100",
+              "G I p. 195: 100[ ].",
+              "line 1: AB081(ku) AB002(ro) AB120(gra) N:one hundred # A304(*304) N:ten N:five / line 2: A302(ole) N:ten N:seven"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT116a+b#col_OLE",
+        "doc_id": "HT116b",
+        "section_type": "multi_face_columnar",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "-1",
+        "residual_H32_A36": "-1",
+        "residual_diagnostic": "exact_single_stroke_integer_delta (-1)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "100",
+          "15",
+          "17"
+        ],
+        "kaphtor_nums": [
+          "100",
+          "15",
+          "17"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT116b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT116b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=230",
+        "gorila_ref": "1, p. 192",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-116b-lacuna-1",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "100[ ] > 100",
+              "G I p. 195: 100[ ].",
+              "line 1: AB081(ku) AB002(ro) AB120(gra) N:one hundred # A304(*304) N:ten N:five / line 2: A302(ole) N:ten N:seven"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT118#col_main",
+        "doc_id": "HT118",
+        "section_type": "columnar",
+        "strictly_preserved": true,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "-5",
+        "residual_H32_A36": "-5",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "15",
+          "10",
+          "6",
+          "4",
+          "4",
+          "1",
+          "10",
+          "30",
+          "15"
+        ],
+        "kaphtor_nums": [
+          "15",
+          "10",
+          "6",
+          "4",
+          "4",
+          "1",
+          "10",
+          "30",
+          "15"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT118-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT118-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=236",
+        "gorila_ref": "1, p. 200",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT119#sec1",
+        "doc_id": "HT119",
+        "section_type": "flat",
+        "strictly_preserved": true,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "1",
+        "residual_H32_A36": "1",
+        "residual_diagnostic": "exact_single_stroke_integer_delta (1)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "34",
+          "68",
+          "13",
+          "10",
+          "7",
+          "7",
+          "10",
+          "2",
+          "8",
+          "160"
+        ],
+        "kaphtor_nums": [
+          "34",
+          "68",
+          "13",
+          "10",
+          "7",
+          "7",
+          "10",
+          "2",
+          "8",
+          "160"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT119-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT119-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=238",
+        "gorila_ref": "1, p. 202",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT11a#sec1",
+        "doc_id": "HT11a",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "4",
+        "residual_H32_A36": "4",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "3",
+          "2",
+          "1",
+          "10",
+          "1",
+          "3",
+          "15"
+        ],
+        "kaphtor_nums": [
+          "3",
+          "2",
+          "1",
+          "10",
+          "1",
+          "3",
+          "15"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT11a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT11a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=58",
+        "gorila_ref": "1, p. 22",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-11a-divider-1",
+            "kind": "divider",
+            "status": "open",
+            "readings": [
+              "AB026(ru) AB060(ra) # | # (lacuna, word divider, lacuna, with two items either side)"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT122a#sec1",
+        "doc_id": "HT122a",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "9",
+        "residual_H32_A36": "9",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "31",
+          "1"
+        ],
+        "kaphtor_nums": [
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "31",
+          "1"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT122a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT122a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=242",
+        "gorila_ref": "1, p. 206",
+        "navarre_conflicts": [
+          {
+            "field": "w",
+            "ours": "pa-ri-ne",
+            "theirs": "pa-ta-ne",
+            "ours_layer": "words (w): SigLA, through our own import",
+            "theirs_layer": "unicode_text (u): lineara.xyz glyph string",
+            "difference": "position 2: word layer AB053 (ri), glyph layer AB059 (ta)",
+            "our_source": "SigLA, through our own import; the same reading stands in the SigLA document page of 2026-08-14 (references/inbox/sigla-refresh-2026-08-13/sigla-live-2026-08-14.json)",
+            "their_source": "lineara.xyz, the unicode_text of this record, decoded by Unicode 16.0 character name: U+10602 AB003 pa, U+10633 AB059 ta, U+10617 AB024 ne",
+            "note": "Found by the cross-layer check of 2026-09-18 (word 13 of the record). The two layers of this one record read a different sign at the same position. No reading is chosen. The drawing decides."
+          }
+        ],
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 2,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-122a-divider-1",
+            "kind": "divider",
+            "status": "open",
+            "readings": [
+              "# | # AB007(di) N:one (lacuna, word divider, lacuna, with two items either side)"
+            ]
+          },
+          {
+            "id": "HT-122a-layer-conflict-1",
+            "kind": "layer-conflict",
+            "status": "open",
+            "readings": [
+              "pa-ri-ne (position 2: word layer AB053 (ri), glyph layer AB059 (ta))",
+              "pa-ta-ne: AB003 pa, AB059 ta, AB024 ne"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT122b#sec1",
+        "doc_id": "HT122b",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "50",
+        "residual_H32_A36": "50",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "7",
+          "2",
+          "2",
+          "2",
+          "2",
+          "65",
+          "97"
+        ],
+        "kaphtor_nums": [
+          "7",
+          "2",
+          "2",
+          "2",
+          "2",
+          "65",
+          "97"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT122b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT122b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=244",
+        "gorila_ref": "1, p. 206",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT122b#sec2",
+        "doc_id": "HT122b",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "97",
+        "residual_H32_A36": "97",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "7",
+          "2",
+          "2",
+          "2",
+          "2",
+          "65",
+          "97"
+        ],
+        "kaphtor_nums": [
+          "7",
+          "2",
+          "2",
+          "2",
+          "2",
+          "65",
+          "97"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT122b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT122b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=244",
+        "gorila_ref": "1, p. 206",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT123+124a#col_OLIV",
+        "doc_id": "HT123+124a",
+        "section_type": "columnar",
+        "strictly_preserved": true,
+        "fraction_dependent": true,
+        "closes_baseline": true,
+        "high_priority": true,
+        "residual_H16_A24": "0",
+        "residual_H32_A36": "0",
+        "residual_diagnostic": "exact_close (0)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": true,
+        "atomic_frac_diff_across_sources": true,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "31",
+          "8",
+          "0+E",
+          "1",
+          "0+X",
+          "31",
+          "0+J",
+          "8",
+          "0+JE",
+          "0+X",
+          "16",
+          "4",
+          "0+A",
+          "0+JE",
+          "15",
+          "4",
+          "0+E",
+          "0+JE",
+          "93",
+          "0+J",
+          "25",
+          "0+H",
+          "6"
+        ],
+        "kaphtor_nums": [
+          "31",
+          "8",
+          "0+E",
+          "1",
+          "0+X",
+          "31",
+          "0+J",
+          "8",
+          "0+JE",
+          "0+X",
+          "16",
+          "4",
+          "0+A",
+          "0+JE",
+          "15",
+          "4",
+          "0+E",
+          "0+JE",
+          "93",
+          "0+J",
+          "25",
+          "0+H",
+          "6"
+        ],
+        "lineara_fracs": [
+          "E",
+          "X",
+          "J",
+          "JE",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "JE",
+          "J",
+          "H"
+        ],
+        "navarre_unicode_fracs": [
+          "E",
+          "X",
+          "J",
+          "JE",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "JE",
+          "J",
+          "H"
+        ],
+        "sigla_fracs": [
+          "E",
+          "X",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "lineara_fracs_atomic": [
+          "E",
+          "X",
+          "J",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "sigla_fracs_atomic": [
+          "E",
+          "X",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT123+124a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT123+124a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=246",
+        "gorila_ref": null,
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT123+124a#col_*308",
+        "doc_id": "HT123+124a",
+        "section_type": "columnar",
+        "strictly_preserved": false,
+        "fraction_dependent": true,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "-11/48",
+        "residual_H32_A36": "-71/288",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": true,
+        "atomic_frac_diff_across_sources": true,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "31",
+          "8",
+          "0+E",
+          "1",
+          "0+X",
+          "31",
+          "0+J",
+          "8",
+          "0+JE",
+          "0+X",
+          "16",
+          "4",
+          "0+A",
+          "0+JE",
+          "15",
+          "4",
+          "0+E",
+          "0+JE",
+          "93",
+          "0+J",
+          "25",
+          "0+H",
+          "6"
+        ],
+        "kaphtor_nums": [
+          "31",
+          "8",
+          "0+E",
+          "1",
+          "0+X",
+          "31",
+          "0+J",
+          "8",
+          "0+JE",
+          "0+X",
+          "16",
+          "4",
+          "0+A",
+          "0+JE",
+          "15",
+          "4",
+          "0+E",
+          "0+JE",
+          "93",
+          "0+J",
+          "25",
+          "0+H",
+          "6"
+        ],
+        "lineara_fracs": [
+          "E",
+          "X",
+          "J",
+          "JE",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "JE",
+          "J",
+          "H"
+        ],
+        "navarre_unicode_fracs": [
+          "E",
+          "X",
+          "J",
+          "JE",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "JE",
+          "J",
+          "H"
+        ],
+        "sigla_fracs": [
+          "E",
+          "X",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "lineara_fracs_atomic": [
+          "E",
+          "X",
+          "J",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "sigla_fracs_atomic": [
+          "E",
+          "X",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT123+124a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT123+124a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=246",
+        "gorila_ref": null,
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT123+124a#col_KI-RO",
+        "doc_id": "HT123+124a",
+        "section_type": "columnar",
+        "strictly_preserved": false,
+        "fraction_dependent": true,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "10/3",
+        "residual_H32_A36": "10/3",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": true,
+        "atomic_frac_diff_across_sources": true,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "31",
+          "8",
+          "0+E",
+          "1",
+          "0+X",
+          "31",
+          "0+J",
+          "8",
+          "0+JE",
+          "0+X",
+          "16",
+          "4",
+          "0+A",
+          "0+JE",
+          "15",
+          "4",
+          "0+E",
+          "0+JE",
+          "93",
+          "0+J",
+          "25",
+          "0+H",
+          "6"
+        ],
+        "kaphtor_nums": [
+          "31",
+          "8",
+          "0+E",
+          "1",
+          "0+X",
+          "31",
+          "0+J",
+          "8",
+          "0+JE",
+          "0+X",
+          "16",
+          "4",
+          "0+A",
+          "0+JE",
+          "15",
+          "4",
+          "0+E",
+          "0+JE",
+          "93",
+          "0+J",
+          "25",
+          "0+H",
+          "6"
+        ],
+        "lineara_fracs": [
+          "E",
+          "X",
+          "J",
+          "JE",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "JE",
+          "J",
+          "H"
+        ],
+        "navarre_unicode_fracs": [
+          "E",
+          "X",
+          "J",
+          "JE",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "JE",
+          "J",
+          "H"
+        ],
+        "sigla_fracs": [
+          "E",
+          "X",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "lineara_fracs_atomic": [
+          "E",
+          "X",
+          "J",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "sigla_fracs_atomic": [
+          "E",
+          "X",
+          "J",
+          "E",
+          "X",
+          "A",
+          "J",
+          "E",
+          "E",
+          "J",
+          "E",
+          "J",
+          "H"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT123+124a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT123+124a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=246",
+        "gorila_ref": null,
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT123+124b#sec1",
+        "doc_id": "HT123+124b",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": true,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "-523/60",
+        "residual_H32_A36": "-3133/360",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": true,
+        "atomic_frac_diff_across_sources": true,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "11",
+          "1",
+          "0+JE",
+          "4",
+          "1",
+          "10",
+          "0+J+L2",
+          "0+A",
+          "0+E+F",
+          "20",
+          "5"
+        ],
+        "kaphtor_nums": [
+          "11",
+          "1",
+          "0+JE",
+          "4",
+          "1",
+          "10",
+          "0+J+L2",
+          "0+A",
+          "0+E+F",
+          "20",
+          "5"
+        ],
+        "lineara_fracs": [
+          "JE",
+          "J",
+          "L2",
+          "A",
+          "E",
+          "F"
+        ],
+        "navarre_unicode_fracs": [
+          "JE",
+          "J",
+          "L2",
+          "A",
+          "E",
+          "F"
+        ],
+        "sigla_fracs": [
+          "J",
+          "E",
+          "J",
+          "L",
+          "A",
+          "E",
+          "F"
+        ],
+        "lineara_fracs_atomic": [
+          "J",
+          "E",
+          "J",
+          "L2",
+          "A",
+          "E",
+          "F"
+        ],
+        "sigla_fracs_atomic": [
+          "J",
+          "E",
+          "J",
+          "L",
+          "A",
+          "E",
+          "F"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT123+124b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT123+124b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=248",
+        "gorila_ref": null,
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT127b#sec1",
+        "doc_id": "HT127b",
+        "section_type": "flat_commodity_tagged",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "143",
+        "residual_H32_A36": "143",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "13",
+          "156",
+          "72",
+          "24",
+          "15",
+          "11",
+          "14",
+          "292"
+        ],
+        "kaphtor_nums": [
+          "13",
+          "156",
+          "72",
+          "24",
+          "15",
+          "11",
+          "14",
+          "292"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT127b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT127b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=254",
+        "gorila_ref": "1, p. 218",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-127b-line-1",
+            "kind": "line",
+            "status": "open",
+            "readings": [
+              "edition (sup. mut.): .1 ]vest.[ ; .2 ]NE 13[ ; .3 ]vacat ; .4 KU RO *307 156 KU ; .5 72 VIR+*313c 24 KI+MU 15 ; .6 *301 11 [[KI+MU 14]] ; .7 KU RO 292",
+              "line 3: # AB024(ne) N:ten N:three #"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT13#sec1",
+        "doc_id": "HT13",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": true,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "-1/2",
+        "residual_H32_A36": "-1/2",
+        "residual_diagnostic": "exact_single_fraction_delta (-J=-1/2)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "5",
+          "0+J",
+          "56",
+          "27",
+          "0+J",
+          "18",
+          "19",
+          "5",
+          "130",
+          "0+J"
+        ],
+        "kaphtor_nums": [
+          "5",
+          "0+J",
+          "56",
+          "27",
+          "0+J",
+          "18",
+          "19",
+          "5",
+          "130",
+          "0+J"
+        ],
+        "lineara_fracs": [
+          "J",
+          "J",
+          "J"
+        ],
+        "navarre_unicode_fracs": [
+          "J",
+          "J",
+          "J"
+        ],
+        "sigla_fracs": [
+          "J",
+          "J",
+          "J"
+        ],
+        "lineara_fracs_atomic": [
+          "J",
+          "J",
+          "J"
+        ],
+        "sigla_fracs_atomic": [
+          "J",
+          "J",
+          "J"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT13-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT13-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=62",
+        "gorila_ref": "1, p. 28",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT130#sec1",
+        "doc_id": "HT130",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": null,
+        "residual_H32_A36": null,
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "3",
+          "8",
+          "6",
+          "3"
+        ],
+        "kaphtor_nums": [
+          "3",
+          "8",
+          "6",
+          "3"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT130-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT130-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=260",
+        "gorila_ref": "1, p. 224",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT131b#sec1",
+        "doc_id": "HT131b",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": true,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "841/2",
+        "residual_H32_A36": "841/2",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "30",
+          "2",
+          "452",
+          "0+J"
+        ],
+        "kaphtor_nums": [
+          "30",
+          "2",
+          "452",
+          "0+J"
+        ],
+        "lineara_fracs": [
+          "J"
+        ],
+        "navarre_unicode_fracs": [
+          "J"
+        ],
+        "sigla_fracs": [
+          "J"
+        ],
+        "lineara_fracs_atomic": [
+          "J"
+        ],
+        "sigla_fracs_atomic": [
+          "J"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT131b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT131b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=262",
+        "gorila_ref": "1, p. 226",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 3,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-131b-lacuna-1",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "]NI 30[ > NI 30; brackets of PO-TO-KU-RO removed",
+              "]NI 30[ confirmed. In part: GORILA's brackets are on the number, `[ ]452 J[`, not on PO-TO-KU-RO; and GORILA prints 452 where lineara has 451 (a numeral difference he did not list; crop `crop-gorila-I-p227-HT131b.jpg`).",
+              "line 1: # / line 2: # / line 3: # AB030(ni) N:thirty # / line 4: # AB122(oliv) N:two A589(vin+sa) # / line 5: EM DASH / line 6: AB011(po) AB005(to) AB081(ku) AB002(ro) # N:four hundred / line 7: N:fifty N:two A707(*905) #"
+            ]
+          },
+          {
+            "id": "HT-131b-lacuna-2",
+            "kind": "lacuna",
+            "status": "copies differ",
+            "readings": [
+              "both copies: sup. mut.; .1 ]vest.[; .2 ]NI 30[; .3 ]OLIV 2 VIN+SA[; a ruled line; .4 PO TO KU RO 400[ (facsimile) / .4-5 PO-TO-KU-RO [ ] 452 J-fraction[ (normalized, lines .4 and .5 written as one); .5 50 2 J-fraction[ (facsimile)",
+              "line 6: AB011(po) AB005(to) AB081(ku) AB002(ro) # N:four hundred"
+            ]
+          },
+          {
+            "id": "HT-131b-lacuna-3",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "both copies: sup. mut.; .1 ]vest.[; .2 ]NI 30[; .3 ]OLIV 2 VIN+SA[; a ruled line; .4 PO TO KU RO 400[ (facsimile) / .4-5 PO-TO-KU-RO [ ] 452 J-fraction[ (normalized, lines .4 and .5 written as one); .5 50 2 J-fraction[ (facsimile)",
+              "line 6: AB011(po) AB005(to) AB081(ku) AB002(ro) # N:four hundred"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT25b#sec1",
+        "doc_id": "HT25b",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "16",
+        "residual_H32_A36": "16",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "16",
+          "28",
+          "24",
+          "52"
+        ],
+        "kaphtor_nums": [
+          "16",
+          "28",
+          "24",
+          "52"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT25b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT25b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=80",
+        "gorila_ref": "1, p. 52",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT27a#sec1",
+        "doc_id": "HT27a",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "13",
+        "residual_H32_A36": "13",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": true,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": true,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "90",
+          "50",
+          "51",
+          "20",
+          "43",
+          "21",
+          "5",
+          "42",
+          "335",
+          "9",
+          "0+JE+B",
+          "10",
+          "0+B",
+          "7"
+        ],
+        "kaphtor_nums": [
+          "90",
+          "50",
+          "51",
+          "20",
+          "43",
+          "21",
+          "5",
+          "42",
+          "335",
+          "9",
+          "0+JE+B",
+          "10",
+          "0+B",
+          "7"
+        ],
+        "lineara_fracs": [
+          "J",
+          "E",
+          "B",
+          "B"
+        ],
+        "navarre_unicode_fracs": [
+          "J",
+          "E",
+          "B",
+          "B"
+        ],
+        "sigla_fracs": [
+          "J",
+          "E",
+          "B",
+          "B"
+        ],
+        "lineara_fracs_atomic": [
+          "J",
+          "E",
+          "B",
+          "B"
+        ],
+        "sigla_fracs_atomic": [
+          "J",
+          "E",
+          "B",
+          "B"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT27a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT27a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=84",
+        "gorila_ref": "1, p. 56",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 5,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-27a-lacuna-1",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "Brackets removed (90[, 20[, ]I-MI-SA-RA 43[, KI-DA[, KU-*305[)",
+              "90[, 20[, ]I-MI-SA-RA 43[, KI-DA-[, KU-*305[.",
+              "line 1: AB037(ti) AB030(ni) AB059(ta) | A307(*307) | A100-102(vir+[?]) N:ninety / line 2: # N:fifty AB086(*86) N:fifty N:one AB027(re) N:twenty # / line 3: AB028(i) AB073(mi) AB031(sa) AB060(ra) N:forty N:three # / line 4: AB078(qe) N:twenty N:one AB067(ki) AB001(da) # AB067(ki) / line 5: A310(*310) | AB081(ku) A305(*305) # AB031(sa) AB060(ra) AB007(di) N:five / line 6: A100-102(vir+[?]) N:forty N:two / line 7: AB081(ku) AB002(ro) N:three hundred N:thirty N:five / line 8: A303(cyp) N:nine A707(*905) A704(e) A702(b) AB030(ni) N:ten A702(b) AB131A(vin) N:seven"
+            ]
+          },
+          {
+            "id": "HT-27a-lacuna-2",
+            "kind": "lacuna",
+            "status": "copies differ",
+            "readings": [
+              "edition facsimile: .1 TI NI TA . *307 . VIR+[?] 90[; .2 50 *86 51 RE 20[; .3 I MI SA RA 43[; .4 QE 21 KI DA -[ ]KI; .5 *310 . KU *305[ ]SA RA DI 5; .6 VIR+[?] 42; .7 KU RO 3 hundreds, tens '- [-] -' over '- [-]', 5 units; .8 CYP 9 (one fraction drawn as a connected L-over-stroke sign) B-fraction NI 10 B-fraction VIN 7",
+              "line 1: AB037(ti) AB030(ni) AB059(ta) | A307(*307) | A100-102(vir+[?]) N:ninety / line 2: # N:fifty AB086(*86) N:fifty N:one AB027(re) N:twenty # / line 3: AB028(i) AB073(mi) AB031(sa) AB060(ra) N:forty N:three # / line 4: AB078(qe) N:twenty N:one AB067(ki) AB001(da) # AB067(ki) / line 5: A310(*310) | AB081(ku) A305(*305) # AB031(sa) AB060(ra) AB007(di) N:five / line 7: AB081(ku) AB002(ro) N:three hundred N:thirty N:five / line 8: A303(cyp) N:nine A707(*905) A704(e) A702(b) AB030(ni) N:ten A702(b) AB131A(vin) N:seven"
+            ]
+          },
+          {
+            "id": "HT-27a-lacuna-3",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "edition facsimile: .1 TI NI TA . *307 . VIR+[?] 90[; .2 50 *86 51 RE 20[; .3 I MI SA RA 43[; .4 QE 21 KI DA -[ ]KI; .5 *310 . KU *305[ ]SA RA DI 5; .6 VIR+[?] 42; .7 KU RO 3 hundreds, tens '- [-] -' over '- [-]', 5 units; .8 CYP 9 (one fraction drawn as a connected L-over-stroke sign) B-fraction NI 10 B-fraction VIN 7",
+              "line 1: AB037(ti) AB030(ni) AB059(ta) | A307(*307) | A100-102(vir+[?]) N:ninety / line 2: # N:fifty AB086(*86) N:fifty N:one AB027(re) N:twenty # / line 3: AB028(i) AB073(mi) AB031(sa) AB060(ra) N:forty N:three # / line 4: AB078(qe) N:twenty N:one AB067(ki) AB001(da) # AB067(ki) / line 5: A310(*310) | AB081(ku) A305(*305) # AB031(sa) AB060(ra) AB007(di) N:five / line 7: AB081(ku) AB002(ro) N:three hundred N:thirty N:five / line 8: A303(cyp) N:nine A707(*905) A704(e) A702(b) AB030(ni) N:ten A702(b) AB131A(vin) N:seven"
+            ]
+          },
+          {
+            "id": "HT-27a-numeral-1",
+            "kind": "numeral",
+            "status": "open",
+            "readings": [
+              "edition facsimile: .1 TI NI TA . *307 . VIR+[?] 90[; .2 50 *86 51 RE 20[; .3 I MI SA RA 43[; .4 QE 21 KI DA -[ ]KI; .5 *310 . KU *305[ ]SA RA DI 5; .6 VIR+[?] 42; .7 KU RO 3 hundreds, tens '- [-] -' over '- [-]', 5 units; .8 CYP 9 (one fraction drawn as a connected L-over-stroke sign) B-fraction NI 10 B-fraction VIN 7",
+              "line 1: AB037(ti) AB030(ni) AB059(ta) | A307(*307) | A100-102(vir+[?]) N:ninety / line 2: # N:fifty AB086(*86) N:fifty N:one AB027(re) N:twenty # / line 3: AB028(i) AB073(mi) AB031(sa) AB060(ra) N:forty N:three # / line 4: AB078(qe) N:twenty N:one AB067(ki) AB001(da) # AB067(ki) / line 5: A310(*310) | AB081(ku) A305(*305) # AB031(sa) AB060(ra) AB007(di) N:five / line 7: AB081(ku) AB002(ro) N:three hundred N:thirty N:five / line 8: A303(cyp) N:nine A707(*905) A704(e) A702(b) AB030(ni) N:ten A702(b) AB131A(vin) N:seven"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT39#sec1",
+        "doc_id": "HT39",
+        "section_type": "flat_commodity_tagged",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "72",
+        "residual_H32_A36": "72",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "10",
+          "8",
+          "10",
+          "100",
+          "2"
+        ],
+        "kaphtor_nums": [
+          "10",
+          "8",
+          "10",
+          "100",
+          "2"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT39-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT39-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=110",
+        "gorila_ref": "1, p. 80",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT40#sec1",
+        "doc_id": "HT40",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": null,
+        "residual_H32_A36": null,
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "207",
+          "134"
+        ],
+        "kaphtor_nums": [
+          "207",
+          "134"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT40-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT40-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=112",
+        "gorila_ref": "1, p. 82",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT46a#sec1",
+        "doc_id": "HT46a",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": true,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "85/2",
+        "residual_H32_A36": "85/2",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "1",
+          "43",
+          "0+J"
+        ],
+        "kaphtor_nums": [
+          "1",
+          "43",
+          "0+J"
+        ],
+        "lineara_fracs": [
+          "J"
+        ],
+        "navarre_unicode_fracs": [
+          "J"
+        ],
+        "sigla_fracs": [
+          "J"
+        ],
+        "lineara_fracs_atomic": [
+          "J"
+        ],
+        "sigla_fracs_atomic": [
+          "J"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT46a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT46a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=124",
+        "gorila_ref": "1, p. 94",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT67#sec1",
+        "doc_id": "HT67",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "420",
+        "residual_H32_A36": "420",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "420",
+          "400"
+        ],
+        "kaphtor_nums": [
+          "420",
+          "400"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT67-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT67-Facsimile.jpg"
+        ],
+        "sigla_edition_url": null,
+        "gorila_ref": "1, p. 130",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT74#sec1",
+        "doc_id": "HT74",
+        "section_type": "flat",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "20",
+        "residual_H32_A36": "20",
+        "residual_diagnostic": "exact_single_stroke_integer_delta (20)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "20"
+        ],
+        "kaphtor_nums": [
+          "20"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT74-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT74-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=160",
+        "gorila_ref": "1, p. 136",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT88#sec1",
+        "doc_id": "HT88",
+        "section_type": "flat",
+        "strictly_preserved": true,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "-33",
+        "residual_H32_A36": "-33",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "20",
+          "6",
+          "7",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "6"
+        ],
+        "kaphtor_nums": [
+          "20",
+          "6",
+          "7",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "6"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT88-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT88-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=174",
+        "gorila_ref": "1, p. 152",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 2,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-88-sign-1",
+            "kind": "sign",
+            "status": "open",
+            "readings": [
+              "Page read; reading not transcribed.",
+              "line 4: AB081(ku) AB056(pa3) AB055(nu) N:one AB003(pa) AB057(ja) AB027(re) N:one AB031(sa) AB080(ma)"
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "HT94a#sec1",
+        "doc_id": "HT94a",
+        "section_type": "flat",
+        "strictly_preserved": true,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "-1",
+        "residual_H32_A36": "-1",
+        "residual_diagnostic": "exact_single_stroke_integer_delta (-1)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": true,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": true,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "62",
+          "20",
+          "7",
+          "18",
+          "4",
+          "110",
+          "5",
+          "3",
+          "0+H",
+          "2",
+          "11",
+          "0+D+D",
+          "0+D+D",
+          "14",
+          "0+J",
+          "0+D"
+        ],
+        "kaphtor_nums": [
+          "62",
+          "20",
+          "7",
+          "18",
+          "4",
+          "110",
+          "5",
+          "3",
+          "0+H",
+          "2",
+          "11",
+          "0+D+D",
+          "0+D+D",
+          "14",
+          "0+J",
+          "0+D"
+        ],
+        "lineara_fracs": [
+          "H",
+          "DD",
+          "DD",
+          "J",
+          "D"
+        ],
+        "navarre_unicode_fracs": [
+          "H",
+          "DD",
+          "DD",
+          "J",
+          "D"
+        ],
+        "sigla_fracs": [
+          "H",
+          "D",
+          "D",
+          "D",
+          "D",
+          "J",
+          "D"
+        ],
+        "lineara_fracs_atomic": [
+          "H",
+          "D",
+          "D",
+          "D",
+          "D",
+          "J",
+          "D"
+        ],
+        "sigla_fracs_atomic": [
+          "H",
+          "D",
+          "D",
+          "D",
+          "D",
+          "J",
+          "D"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT94a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT94a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=186",
+        "gorila_ref": "1, p. 164",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 1,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT9a#sec1",
+        "doc_id": "HT9a",
+        "section_type": "flat",
+        "strictly_preserved": true,
+        "fraction_dependent": true,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "3/4",
+        "residual_H32_A36": "3/4",
+        "residual_diagnostic": "exact_single_fraction_delta (+JE=3/4)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": true,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": true,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "5",
+          "0+JE",
+          "10",
+          "4",
+          "2",
+          "2",
+          "0+J",
+          "2",
+          "0+J",
+          "4",
+          "0+E",
+          "31",
+          "0+JE"
+        ],
+        "kaphtor_nums": [
+          "5",
+          "0+JE",
+          "10",
+          "4",
+          "2",
+          "2",
+          "0+J",
+          "2",
+          "0+J",
+          "4",
+          "0+E",
+          "31",
+          "0+JE"
+        ],
+        "lineara_fracs": [
+          "JE",
+          "J",
+          "J",
+          "E",
+          "J",
+          "E"
+        ],
+        "navarre_unicode_fracs": [
+          "JE",
+          "J",
+          "J",
+          "E",
+          "J",
+          "E"
+        ],
+        "sigla_fracs": [
+          "J",
+          "E",
+          "J",
+          "J",
+          "E",
+          "J",
+          "E"
+        ],
+        "lineara_fracs_atomic": [
+          "J",
+          "E",
+          "J",
+          "J",
+          "E",
+          "J",
+          "E"
+        ],
+        "sigla_fracs_atomic": [
+          "J",
+          "E",
+          "J",
+          "J",
+          "E",
+          "J",
+          "E"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT9a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT9a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=54",
+        "gorila_ref": "1, p. 18",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "PH(?)31a#sec1",
+        "doc_id": "PH(?)31a",
+        "section_type": "flat_commodity_tagged",
+        "strictly_preserved": false,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "-4",
+        "residual_H32_A36": "-4",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "5",
+          "3"
+        ],
+        "kaphtor_nums": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "5",
+          "3"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/PH(?)31a-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/PH(?)31a-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=354",
+        "gorila_ref": "1, p. 318",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "ZA15b#sec1",
+        "doc_id": "ZA15b",
+        "section_type": "flat_commodity_tagged",
+        "strictly_preserved": true,
+        "fraction_dependent": false,
+        "closes_baseline": false,
+        "high_priority": false,
+        "residual_H16_A24": "75",
+        "residual_H32_A36": "75",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "3",
+          "78",
+          "17"
+        ],
+        "kaphtor_nums": [
+          "3",
+          "78",
+          "17"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/ZA15b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/ZA15b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&sp=208",
+        "gorila_ref": "3, p. 182",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT122#grand_total",
+        "doc_id": "HT122b",
+        "section_type": "multi_face_grand_total",
+        "strictly_preserved": true,
+        "fraction_dependent": false,
+        "closes_baseline": true,
+        "high_priority": true,
+        "residual_H16_A24": "0",
+        "residual_H32_A36": "0",
+        "residual_diagnostic": "exact_close (0)",
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": true,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "7",
+          "2",
+          "2",
+          "2",
+          "2",
+          "65",
+          "97"
+        ],
+        "kaphtor_nums": [
+          "7",
+          "2",
+          "2",
+          "2",
+          "2",
+          "65",
+          "97"
+        ],
+        "lineara_fracs": [],
+        "navarre_unicode_fracs": [],
+        "sigla_fracs": [],
+        "lineara_fracs_atomic": [],
+        "sigla_fracs_atomic": [],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT122b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT122b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=244",
+        "gorila_ref": "1, p. 206",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 0,
+        "navarre_contested_substantive": []
+      },
+      {
+        "section_id": "HT131#grand_total",
+        "doc_id": "HT131b",
+        "section_type": "multi_face_grand_total",
+        "strictly_preserved": false,
+        "fraction_dependent": true,
+        "closes_baseline": false,
+        "high_priority": true,
+        "residual_H16_A24": "-311/4",
+        "residual_H32_A36": "-311/4",
+        "residual_diagnostic": null,
+        "num_diff_lineara_vs_kaphtor": false,
+        "tw_diff_lineara_vs_kaphtor": false,
+        "raw_frac_diff_across_sources": false,
+        "atomic_frac_diff_across_sources": false,
+        "encoding_only_compound_split": false,
+        "kaphtor_closes_H16": false,
+        "lineara_nums": [
+          "30",
+          "2",
+          "452",
+          "0+J"
+        ],
+        "kaphtor_nums": [
+          "30",
+          "2",
+          "452",
+          "0+J"
+        ],
+        "lineara_fracs": [
+          "J"
+        ],
+        "navarre_unicode_fracs": [
+          "J"
+        ],
+        "sigla_fracs": [
+          "J"
+        ],
+        "lineara_fracs_atomic": [
+          "J"
+        ],
+        "sigla_fracs_atomic": [
+          "J"
+        ],
+        "lineara_comments": null,
+        "lineara_images": [
+          "images/HT131b-Inscription.jpg"
+        ],
+        "lineara_facsimile_images": [
+          "images/HT131b-Facsimile.jpg"
+        ],
+        "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=262",
+        "gorila_ref": "1, p. 226",
+        "navarre_conflicts": null,
+        "already_in_navarre_errata": false,
+        "navarre_corrections_count": 0,
+        "navarre_contested_total": 3,
+        "navarre_contested_substantive": [
+          {
+            "id": "HT-131b-lacuna-1",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "]NI 30[ > NI 30; brackets of PO-TO-KU-RO removed",
+              "]NI 30[ confirmed. In part: GORILA's brackets are on the number, `[ ]452 J[`, not on PO-TO-KU-RO; and GORILA prints 452 where lineara has 451 (a numeral difference he did not list; crop `crop-gorila-I-p227-HT131b.jpg`).",
+              "line 1: # / line 2: # / line 3: # AB030(ni) N:thirty # / line 4: # AB122(oliv) N:two A589(vin+sa) # / line 5: EM DASH / line 6: AB011(po) AB005(to) AB081(ku) AB002(ro) # N:four hundred / line 7: N:fifty N:two A707(*905) #"
+            ]
+          },
+          {
+            "id": "HT-131b-lacuna-2",
+            "kind": "lacuna",
+            "status": "copies differ",
+            "readings": [
+              "both copies: sup. mut.; .1 ]vest.[; .2 ]NI 30[; .3 ]OLIV 2 VIN+SA[; a ruled line; .4 PO TO KU RO 400[ (facsimile) / .4-5 PO-TO-KU-RO [ ] 452 J-fraction[ (normalized, lines .4 and .5 written as one); .5 50 2 J-fraction[ (facsimile)",
+              "line 6: AB011(po) AB005(to) AB081(ku) AB002(ro) # N:four hundred"
+            ]
+          },
+          {
+            "id": "HT-131b-lacuna-3",
+            "kind": "lacuna",
+            "status": "open",
+            "readings": [
+              "both copies: sup. mut.; .1 ]vest.[; .2 ]NI 30[; .3 ]OLIV 2 VIN+SA[; a ruled line; .4 PO TO KU RO 400[ (facsimile) / .4-5 PO-TO-KU-RO [ ] 452 J-fraction[ (normalized, lines .4 and .5 written as one); .5 50 2 J-fraction[ (facsimile)",
+              "line 6: AB011(po) AB005(to) AB081(ku) AB002(ro) # N:four hundred"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "p2_ha_equations": [
+    {
+      "section_id": "HT123+124a#col_*308",
+      "section_type": "columnar",
+      "strictly_preserved": false,
+      "equation": "-1*H + 1*A == -1/4",
+      "c_H": -1,
+      "c_A": 1,
+      "rhs": "-1/4",
+      "closing_ha_variants": [],
+      "closing_funit_pairs": [
+        "H=1/2,A=1/4",
+        "H=1/3,A=1/12"
+      ],
+      "n_closing_funit_pairs": 2,
+      "is_unique_discriminant": false
+    },
+    {
+      "section_id": "HT123+124b#sec1",
+      "section_type": "flat",
+      "strictly_preserved": false,
+      "equation": "0*H + 1*A == -347/40",
+      "c_H": 0,
+      "c_A": 1,
+      "rhs": "-347/40",
+      "closing_ha_variants": [],
+      "closing_funit_pairs": [],
+      "n_closing_funit_pairs": 0,
+      "is_unique_discriminant": false
+    }
+  ],
+  "p3_exact_rational_solver": {
+    "f_unit_size": 20,
+    "contested_signs_tested": [
+      "H",
+      "A",
+      "B",
+      "D",
+      "K",
+      "L2",
+      "L3",
+      "L4",
+      "L6",
+      "X",
+      "W",
+      "JE",
+      "DD",
+      "BB",
+      "L"
+    ],
+    "active_signs_in_nonclosing_frac_sections": [
+      "H",
+      "A",
+      "L2",
+      "X",
+      "JE"
+    ],
+    "single_sign_space_tested": 300,
+    "pair_sign_space_tested": 3994,
+    "single_sign_zero_regression_gains": [],
+    "single_sign_sp_frac_gains": [],
+    "pair_sign_zero_regression_gains": [
+      {
+        "assignment": {
+          "H": "1/2",
+          "A": "1/4"
+        },
+        "old_vals": {
+          "H": "1/16",
+          "A": "1/24"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "gained_sp_frac": [],
+        "n_gained_all": 1,
+        "n_gained_sp_frac": 0,
+        "broken": []
+      },
+      {
+        "assignment": {
+          "H": "1/3",
+          "A": "1/12"
+        },
+        "old_vals": {
+          "H": "1/16",
+          "A": "1/24"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "gained_sp_frac": [],
+        "n_gained_all": 1,
+        "n_gained_sp_frac": 0,
+        "broken": []
+      },
+      {
+        "assignment": {
+          "H": "1/24",
+          "JE": "1/2"
+        },
+        "old_vals": {
+          "H": "1/16",
+          "JE": "3/4"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "gained_sp_frac": [],
+        "n_gained_all": 1,
+        "n_gained_sp_frac": 0,
+        "broken": []
+      },
+      {
+        "assignment": {
+          "A": "1/2",
+          "JE": "1/16"
+        },
+        "old_vals": {
+          "A": "1/24",
+          "JE": "3/4"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "gained_sp_frac": [],
+        "n_gained_all": 1,
+        "n_gained_sp_frac": 0,
+        "broken": []
+      },
+      {
+        "assignment": {
+          "A": "1/16",
+          "JE": "1/2"
+        },
+        "old_vals": {
+          "A": "1/24",
+          "JE": "3/4"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "gained_sp_frac": [],
+        "n_gained_all": 1,
+        "n_gained_sp_frac": 0,
+        "broken": []
+      }
+    ],
+    "pair_sign_zero_regression_gains_count": 5,
+    "pair_sign_sp_frac_gains": [],
+    "pair_sign_sp_frac_gains_count": 0,
+    "loto_validation": [
+      {
+        "assignment": {
+          "H": "1/2",
+          "A": "1/4"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "n_gained_docs": 1,
+        "loto_replicated_docs": 0
+      },
+      {
+        "assignment": {
+          "H": "1/3",
+          "A": "1/12"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "n_gained_docs": 1,
+        "loto_replicated_docs": 0
+      },
+      {
+        "assignment": {
+          "H": "1/24",
+          "JE": "1/2"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "n_gained_docs": 1,
+        "loto_replicated_docs": 0
+      },
+      {
+        "assignment": {
+          "A": "1/2",
+          "JE": "1/16"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "n_gained_docs": 1,
+        "loto_replicated_docs": 0
+      },
+      {
+        "assignment": {
+          "A": "1/16",
+          "JE": "1/2"
+        },
+        "gained_all": [
+          "HT123+124a#col_*308"
+        ],
+        "n_gained_docs": 1,
+        "loto_replicated_docs": 0
+      }
+    ],
+    "exact_permutation_distribution": null
+  },
+  "class_b_accounting_rules": [
+    {
+      "rule": "drop_first_addend_as_header",
+      "total_closing": 0,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT104#sec1",
+        "HT116a+b#col_*304",
+        "HT117a#sec1",
+        "HT118#col_KI",
+        "HT11b#sec1",
+        "HT122#grand_total",
+        "HT123+124a#col_OLIV",
+        "HT127b#sec2",
+        "HT25b#sec2",
+        "HT85a#sec1",
+        "HT89#sec1",
+        "HT94b#sec1",
+        "HT9b#sec1"
+      ]
+    },
+    {
+      "rule": "exclude_KI_RO_entries",
+      "total_closing": 13,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": []
+    },
+    {
+      "rule": "trailing_contiguous_suffix_sum",
+      "total_closing": 14,
+      "gained": [
+        "HT88#sec1"
+      ],
+      "gained_sp_frac": [],
+      "broken": []
+    },
+    {
+      "rule": "exclude_label:GRA",
+      "total_closing": 13,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": []
+    },
+    {
+      "rule": "exclude_label:VIR+[?]",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT25b#sec2"
+      ]
+    },
+    {
+      "rule": "exclude_label:OLIV",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT123+124a#col_OLIV"
+      ]
+    },
+    {
+      "rule": "exclude_label:KI",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT118#col_KI"
+      ]
+    },
+    {
+      "rule": "exclude_label:KU-PA₃-NU",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT117a#sec1"
+      ]
+    },
+    {
+      "rule": "exclude_label:*306-TU",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT9b#sec1"
+      ]
+    },
+    {
+      "rule": "exclude_label:KA",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT11b#sec1"
+      ]
+    },
+    {
+      "rule": "exclude_label:*308",
+      "total_closing": 13,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": []
+    },
+    {
+      "rule": "exclude_label:KI-RO",
+      "total_closing": 13,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": []
+    },
+    {
+      "rule": "exclude_label:DA-SI-*118",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT85a#sec1"
+      ]
+    },
+    {
+      "rule": "exclude_label:*324-DI-RA",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT9b#sec1"
+      ]
+    },
+    {
+      "rule": "exclude_label:PA-DE",
+      "total_closing": 12,
+      "gained": [],
+      "gained_sp_frac": [],
+      "broken": [
+        "HT9b#sec1"
+      ]
+    }
+  ]
+}
