@@ -5,3 +5,5 @@ __pycache__/
 *.tmp
 .DS_Store
 Thumbs.db
+branch3_kaphtor_audit/vendor_kaphtor/data/
+

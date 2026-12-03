@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0.0",
+  "kaphtor_commit_sha": "4bab6316c2955a9bab967d970425eaf7aa7e5aa0",
+  "generated_utc": "2026-12-03T13:36:04Z",
+  "firewall_note": "lexicon.json, translations.json, and onomasticon.json intentionally excluded.",
+  "file_count": 37,
+  "total_bytes": 119636059,
+  "files": [
+    {
+      "rel_path": "models/language-id-kernel/SIGNATURE.txt",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/SIGNATURE.txt",
+      "bytes": 1721,
+      "sha256": "19ced99c5e05a0a93ec943b50d92dc501433b17f3d36dbe27021c730c53ee5c6"
+    },
+    {
+      "rel_path": "models/language-id-kernel/lid.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/lid.py",
+      "bytes": 25570,
+      "sha256": "7b17e907e97b243bd10a68f80377d64e3a275f5656dff483215b0487d0e8ced0"
+    },
+    {
+      "rel_path": "models/language-id-kernel/pilot.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/pilot.py",
+      "bytes": 12779,
+      "sha256": "a4266c2315df49c9396eb41e5888c05c452585846bcc1b7d9548b44f38c481fc"
+    },
+    {
+      "rel_path": "models/language-id-kernel/pilot_fix1.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/pilot_fix1.py",
+      "bytes": 9900,
+      "sha256": "fe691a1d099251422c90c59a34932443c3bceabda29a6b10ca98f9a9f552116e"
+    },
+    {
+      "rel_path": "models/language-id-kernel/kaphtor_kernel.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/kaphtor_kernel.py",
+      "bytes": 14844,
+      "sha256": "fe7ff310908189a40e8707bb4337b6f2b67142e7dd459300bb8256ec16347383"
+    },
+    {
+      "rel_path": "models/language-id-kernel/anchors_d.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/anchors_d.py",
+      "bytes": 18087,
+      "sha256": "4a716c8ceb5bea5ddd12653e2f8ea36d7b18ba9844e1648f99904f647d60faa3"
+    },
+    {
+      "rel_path": "models/language-id-kernel/auto_anchors_j.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/auto_anchors_j.py",
+      "bytes": 23395,
+      "sha256": "71194e18517053021f708f7ec2dd16f895b94b0bb87d6112420a7907d4e5ef52"
+    },
+    {
+      "rel_path": "models/language-id-kernel/fractions_k.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/fractions_k.py",
+      "bytes": 16308,
+      "sha256": "a7c20db0b10476ac62b2fd37680300ea70bdf7887c6aff730eaeb769111eb481"
+    },
+    {
+      "rel_path": "models/language-id-kernel/morphology_i.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/morphology_i.py",
+      "bytes": 19495,
+      "sha256": "aade3a09141e6532ac858ae3e2a9a66e726e88bd9c584de588c65ed8c8429d00"
+    },
+    {
+      "rel_path": "models/language-id-kernel/kober_b.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/kober_b.py",
+      "bytes": 12428,
+      "sha256": "39468f7abd9c72460bbd821a979f643df981be05babf4f5624ce0006f778d684"
+    },
+    {
+      "rel_path": "models/language-id-kernel/liturgy_c.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/liturgy_c.py",
+      "bytes": 14455,
+      "sha256": "4ff3ac408f66e3a3529960d24520ff786405861d9f425287281e277fc5a5b6ad"
+    },
+    {
+      "rel_path": "models/language-id-kernel/homomorph_l.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/homomorph_l.py",
+      "bytes": 19185,
+      "sha256": "6254b63e51697e0d19ea12271e20f1a8ca4421ef13c7be4894ef00cfe73b2104"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/c_align.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/c_align.py",
+      "bytes": 8062,
+      "sha256": "c05f30a5874e63dd96e9483781b02194b91966c9d5bcb4ae879f2b83917a2255"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/c_render.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/c_render.py",
+      "bytes": 7971,
+      "sha256": "63f7c768dd03e9a66d2ef174859d2715c7269f3f201c217b292ded6c282d5bc4"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/c_texts.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/c_texts.py",
+      "bytes": 8031,
+      "sha256": "ccadbd9ec116f66905eaa73f51efa5cab88522ae33fbec8c1d4d37dddab2788a"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/c_pseudo.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/c_pseudo.py",
+      "bytes": 2662,
+      "sha256": "f0c86c1c6a9720f4b1043f2a368e32fa3e3b7cfacda2630828e8e416dde029e5"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/null_r.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/null_r.py",
+      "bytes": 3833,
+      "sha256": "ceef7561ccdf62fd34ef200ada23bb280a44a3df0d8b855c287ee93a9e3fa192"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/pointed.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/pointed.py",
+      "bytes": 5787,
+      "sha256": "ab5398fd1f890762cc183e13fe00f821c8b4775590e760692ce643afa56612d4"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/series.json",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/series.json",
+      "bytes": 3765,
+      "sha256": "29a1e67c543e7f6ba9c23268aa6f2d21ade7036f5bd316258852b6babbd8d331"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/series-a5-proposed.json",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/series-a5-proposed.json",
+      "bytes": 2909,
+      "sha256": "ce2d18c429418887abc09deabb98124031e888e3d3caa9c82eab89785ed56ae3"
+    },
+    {
+      "rel_path": "models/language-id-kernel/render/signs-a5-proposed.json",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/models/language-id-kernel/render/signs-a5-proposed.json",
+      "bytes": 1693,
+      "sha256": "ce14a3848b547feebba6ac183b3d2dedce469da4fced650477f5cedb51bf4b87"
+    },
+    {
+      "rel_path": "tools/core/greek_spelling.py",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/tools/core/greek_spelling.py",
+      "bytes": 7592,
+      "sha256": "65304895263adfa8b3ad635fd4495a90b3e5d369b80d285dd9de377eb9ef0290"
+    },
+    {
+      "rel_path": "data/linear-a/corpus.json",
+      "kind": "reused_pinned",
+      "source": "data/pinned/kaphtor_corpus.json",
+      "bytes": 2321070,
+      "sha256": "7aa218173e798a0864055f69662d160c7514e253245449be76c14277830e16d6"
+    },
+    {
+      "rel_path": "data/linear-a/sigla_db.json",
+      "kind": "reused_pinned",
+      "source": "data/pinned/kaphtor_sigla_db.json",
+      "bytes": 2377945,
+      "sha256": "23c609fc858e0d17fc023aa400f6d0c79861b2521f496ef6c92cdc38a2190182"
+    },
+    {
+      "rel_path": "data/share-alike/linear-b/linear_b_tokens.jsonl",
+      "kind": "reused_pinned",
+      "source": "data/pinned/kaphtor_linear_b_tokens.jsonl",
+      "bytes": 2618371,
+      "sha256": "744c905dfd484c447990e63b83cd660b1a90598cd630898cb728c465fcfcb8f4"
+    },
+    {
+      "rel_path": "data/contact/akkadian_lexicon.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/contact/akkadian_lexicon.jsonl",
+      "bytes": 2947319,
+      "sha256": "29b08ffdbe9dff4eb042ed0f6be3621ea22bf534ebd17c957744ae0f077cb6f2"
+    },
+    {
+      "rel_path": "data/contact/hebrew_lexicon.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/contact/hebrew_lexicon.jsonl",
+      "bytes": 4097829,
+      "sha256": "05f4a37c94845c9a449282b8879e42e45349801dc4436cb43f3c4d8ff5bff8c0"
+    },
+    {
+      "rel_path": "data/share-alike/greek/lsj_glosses.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/greek/lsj_glosses.jsonl",
+      "bytes": 12052549,
+      "sha256": "2cb56f1a613088faa0cace25854e5299d0ddc5674bca93a771e8793e74b69239"
+    },
+    {
+      "rel_path": "data/share-alike/greek/lsj_lb_keys.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/greek/lsj_lb_keys.jsonl",
+      "bytes": 10069015,
+      "sha256": "390cf0053e32201395f862fb515b5657f8a0889caf079be6e84cbabfcef00150"
+    },
+    {
+      "rel_path": "data/share-alike/greek/diodorus_1_5.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/greek/diodorus_1_5.jsonl",
+      "bytes": 1680605,
+      "sha256": "943ae9d2cf95300c7d6c9c64cb023ca094f0596efae53d1350969521b856a885"
+    },
+    {
+      "rel_path": "data/share-alike/cuneiform/sumerian_epsd2_lexicon.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/cuneiform/sumerian_epsd2_lexicon.jsonl",
+      "bytes": 168052,
+      "sha256": "5b4ad689afd53f7df2d9f238ebbbae835a6e4917f64285f446211af1c14194b2"
+    },
+    {
+      "rel_path": "data/share-alike/cuneiform/oracc_akkadian.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/cuneiform/oracc_akkadian.jsonl",
+      "bytes": 3697469,
+      "sha256": "72aebd6e5d20bbb8abbeb887b72f9a28fa206684c34885927d5517bd6eab4a7f"
+    },
+    {
+      "rel_path": "data/share-alike/cuneiform/oracc_sumerian.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/cuneiform/oracc_sumerian.jsonl",
+      "bytes": 1037319,
+      "sha256": "cc241d73b7fd3a3a5e6e3e093801d4cd69cce515551093bfad57a092f0d86e48"
+    },
+    {
+      "rel_path": "data/share-alike/hebrew/oshb_words.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/hebrew/oshb_words.jsonl",
+      "bytes": 25622390,
+      "sha256": "20f550d9a1e0ca444cb254f2f620263459fcdc5a5b5f1e9b1a0fc55d589f78e3"
+    },
+    {
+      "rel_path": "data/share-alike/ugaritic/eupt_tokens.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/ugaritic/eupt_tokens.jsonl",
+      "bytes": 180998,
+      "sha256": "07b8f673c45acc63d0aa8657b47d4845ca8a5336b4ef7cfb04cb8b3a55ccbcb3"
+    },
+    {
+      "rel_path": "data/share-alike/anatolian/tlhdig_docs.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/anatolian/tlhdig_docs.jsonl",
+      "bytes": 7496381,
+      "sha256": "65c3f1af918a3e4313d12af2926d73259f28a91484f61b4b90b2c38024e9707e"
+    },
+    {
+      "rel_path": "data/share-alike/latin/latinf_forms.jsonl",
+      "kind": "lfs",
+      "url": "https://media.githubusercontent.com/media/plasma-ai/kaphtor/4bab6316c2955a9bab967d970425eaf7aa7e5aa0/data/share-alike/latin/latinf_forms.jsonl",
+      "bytes": 43028275,
+      "sha256": "b86c99225a477957bda58cacb31b8c69096a28efc9c1a30366563aabc4669344"
+    }
+  ]
+}

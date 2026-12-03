@@ -1,8 +1,8 @@
 # Linear A Research — Live Status Dashboard
 
-- **Updated (UTC):** `2026-12-03T08:22:46Z`
-- **Current Phase:** `branches_1_and_2_complete`
-- **Next Command to Resume:** `Choose next research branch (e.g., Branch 3 Kaphtor 12-Test Adversarial Audit or Branch 4 Cross-Script Structural Induction)`
+- **Updated (UTC):** `2026-12-03T13:50:12Z`
+- **Current Phase:** `branch_3_complete`
+- **Next Command to Resume:** `Begin Branch 4 (Cross-Script Structural Induction) or package Branch 3 Linear-A-Check 2.0 for public release`
 
 ## Completed Steps
 - [x] **phase_0_init** (2026-12-03T08:00:10Z): Initialized workspace, git repo, README, and atomic checkpoint helper
@@ -11,6 +11,8 @@
 - [x] **phase_2_3_morphology_discovery** (2026-12-03T08:06:01Z): Completed Branch 1B edge-intact morphology discovery on stratified_70_30 discovery split (0 held-out touched): 23 SigLA raw p<0.01 candidates; top hits final:-SE->site_ZA (p_perm=0.0001, p_drop=0.0002), init:I-->site_ZA (p_perm=0.0003, p_drop=0.0004), init:DA-->site_HT (p_perm=0.0002, p_drop=0.0014)
 - [x] **phase_3_branch2_kuro** (2026-12-03T08:06:46Z): Completed Branch 2 KU-RO pre-registration (35 docs, 39 sections, 9 baseline closures, 1 strictly preserved fraction-dependent non-closing: HT9a#sec1 with residual +3/4), p1 cross-edition audit (7 cross-source diffs), and p2/p3 rational solver
 - [x] **parallel_b1b_and_b2v2** (2026-12-03T08:22:46Z): Completed Branch 1B one-shot held-out eval (freeze commit 2a5d03ac; 0/5 passed p1 or Full Win on 30% held-out) AND Branch 2 v2 columnar/multi-face KU-RO audit (45 sections, 13/45 baseline closures, 2/3 strictly preserved fraction-dependent close; 0 p1/p2/p3 wins; 2 unlogged SigLA vs lineara.xyz diffs on HT 123+124a/b)
+- [x] **phase_3_0_vendor_kaphtor** (2026-12-03T13:37:10Z): Pinned Kaphtor v1.3.2 (4bab6316) kernel suite + 12 open LFS lexica/corpora (37 files, 119.64 MB, SHA-256 verified) and reproduced verbatim baselines for Tests D (LL=-19.072), J (LL=-29.187), and I (M=+40.03, LB Greek M=+472.95)
+- [x] **branch_3_linear_a_check_2** (2026-12-03T13:50:12Z): Completed Branch 3 Linear-A-Check 2.0 symmetric audit of Kaphtor v1.3.2 (Tests D, J, K, I) with Linear B->Greek positive controls intact across every fix. Test I omission survives edge-intact filtering (5/5, p_M=0.007) but collapses in plene (0/5 edge-intact); Test K ties under R2_accounting_fair (dLL=+0.027 triad); Test J loses p_concept under equalized synsets, flips to Greek without 3 trade loans, and misclassifies real Linear B Greek + 3 Semitic trade loans as Semitic (p=0.0012)
 
 ## Sealed Splits
 - `branch1_splits_sha256`: `"73a84675ec069c06a3f303d8110a571897b687f8a5e3dd57432a6bbdf34597e5"`
@@ -36,6 +38,12 @@
 - **b2v2_baseline_closures:** `13`
 - **b2v2_sp_frac_closures:** `2`
 - **b2v2_unlogged_diffs:** `2`
+- **b3_vendored_files:** `37`
+- **b3_vendored_mb:** `119.64`
+- **b3_testk_r2_triad_dll:** `0.027`
+- **b3_testj_lb_3loans_sem_p:** `0.0012`
+- **b3_testi_omission_intact_pm:** `0.0071`
+- **b3_testi_plene_intact_pass:** `0`
 
 ## Generated Artifacts
 - `README.md`
@@ -60,3 +68,10 @@
 - `branch2_kuro/audit_and_solve_v2.py`
 - `reports/branch2_v2_baseline.md`
 - `reports/branch2_v2_audit_and_solver.md`
+- `branch3_kaphtor_audit/pin_kaphtor_suite.py`
+- `branch3_kaphtor_audit/VENDOR_MANIFEST.json`
+- `branch3_kaphtor_audit/audit_tests_djk.py`
+- `branch3_kaphtor_audit/audit_test_i.py`
+- `reports/branch3_audit_djk.md`
+- `reports/branch3_audit_i.md`
+- `reports/branch3_linear_a_check_2_summary.md`
