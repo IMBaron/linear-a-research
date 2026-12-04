@@ -1,5 +1,5 @@
 {
-  "phase": "branches_5_6_complete",
+  "phase": "branches_7_8_complete",
   "completed_steps": [
     {
       "id": "phase_0_init",
@@ -60,6 +60,11 @@
       "id": "branches_5_6_admin_and_ligatures",
       "summary": "Completed Branches 5 & 6 in parallel (pure Python stdlib, zero semantic leakage): 5.1 Scribe<->CMS NMI=0.7714 (Z=+14.85, p=0.0002), 58.3% multi-scribe CMS bureaus; 5.2 HT multi-room scribe commodity portfolio beats room findspot (Jaccard 0.2764 vs 0.1796, p=0.0134), Casa Room 7 A-DU OR=28.96 (q=0.0162); 5.3 KU-RO tablets 41.87 cm^2 (p=0.0002), ligature rate drops Proto->LM IB (15.64%->8.93%, p=0.0013) as KU-RO emerges (0%->8.92%, p=0.0082); 6.1 124/162 SigLA A5xx/A6xx codes decoded (A606=*301+*311, A568=VIR+KA, A624=CYP+D); 6.2 high-power acrophony test rules out widespread tablet-local acrophony (p=0.104-0.380); 6.3 Class 1 phonetic ligatures carry fewer fractions than bare commodities (27.0% vs 41.8%, p=0.0071), tight OLE bundles (p=1.54e-15), strong site/room NMI (0.438/0.3414, p=0.0005)",
       "utc": "2026-12-04T05:34:05Z"
+    },
+    {
+      "id": "branches_7_8_testi_and_chla",
+      "summary": "Completed Branches 7 & 8 in parallel (pure Python stdlib, zero semantic leakage): 7.1 Greek byte-identical across omission/plene while Semitic V-suf collapses 3x; 7.2 same-site edge-intact LA fails Test I (1/5, p_M=0.0845) while cross-site drives 70% of margin (p_M=0.0030), pure-V removal cuts LA margin 57% with LB Greek 5/5 intact; 7.3 LOFO isolate FP 15% overall (60% Latin, 30% Greek); 7.4 zero-morphology synthetic LA nulls falsely pass Test I omission at 50-80% (S1 55%, S2 50%, S3 80%) - CLOSING Branch 3's last open signal; 8.1-8.2 LA<->LB-calibrated frozen-weight LOOCV retrieves CH<->LA cognates significantly (Full k=29 MeanRk p=0.0053 SigLA / 0.0097 Kaphtor, 3/4 Archanes signs + 031=re in Top 4); 8.3 Davis wins CH 007->mi & 041->wa, Goal 26 composite r=+0.5053 (p=0.0040); 8.4 CH aligns closer to Protopalatial LA (76.5-78.5% win), 4 pure-V unmapped CH flags",
+      "utc": "2026-12-04T06:32:55Z"
     }
   ],
   "sealed_splits": {
@@ -111,7 +116,16 @@
     "b6_sigla_decoded": 124,
     "b6_acrophony_tablet_p": 0.10439,
     "b6_class1_vs_bare_frac_p": 0.00708,
-    "b6_ligature_site_nmi": 0.438
+    "b6_ligature_site_nmi": 0.438,
+    "b7_lofo_om_fp_pct": 15.0,
+    "b7_lofo_latin_fp_pct": 60.0,
+    "b7_synth_s3_fp_pct": 80.0,
+    "b7_samesite_pm": 0.08446,
+    "b7_crosssite_pm": 0.003,
+    "b8_lalb_mrr": 0.2176,
+    "b8_chla_full_meanrk_p": 0.0053,
+    "b8_goal26_r": 0.5053,
+    "b8_proto_win_pct": 78.5
   },
   "artifacts": [
     "README.md",
@@ -160,9 +174,16 @@
     "reports/branch5_admin_network.json",
     "reports/branch6_ligatures.md",
     "reports/branch6_ligatures.json",
-    "reports/branch5_6_synthesis.md"
+    "reports/branch5_6_synthesis.md",
+    "branch7_test_i_diagnostic/diagnose_test_i.py",
+    "branch8_ch_la_alignment/ch_la_loocv.py",
+    "reports/branch7_test_i_diagnostic.md",
+    "reports/branch7_test_i_diagnostic.json",
+    "reports/branch8_ch_la_alignment.md",
+    "reports/branch8_ch_la_alignment.json",
+    "reports/branch7_8_synthesis.md"
   ],
-  "next_command": "Choose next sprint: Branch 7 (Test I omission-vs-plene benchmark), Branch 8 (CH<->LA LOOCV cognate alignment), Branch 9 (GORILA plate autopsy), or Issue #373 update for Branches 5-6",
+  "next_command": "Draft Issue #373 Part 2 public write-up covering Branches 5-8 + Back-Applicability Addendum (closing Test I omission), or run Branch 9 GORILA plate autopsy",
   "notes": [],
-  "updated_utc": "2026-12-04T05:34:05Z"
+  "updated_utc": "2026-12-04T06:32:55Z"
 }

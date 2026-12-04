@@ -1,8 +1,8 @@
 # Linear A Research — Live Status Dashboard
 
-- **Updated (UTC):** `2026-12-04T05:34:05Z`
-- **Current Phase:** `branches_5_6_complete`
-- **Next Command to Resume:** `Choose next sprint: Branch 7 (Test I omission-vs-plene benchmark), Branch 8 (CH<->LA LOOCV cognate alignment), Branch 9 (GORILA plate autopsy), or Issue #373 update for Branches 5-6`
+- **Updated (UTC):** `2026-12-04T06:32:55Z`
+- **Current Phase:** `branches_7_8_complete`
+- **Next Command to Resume:** `Draft Issue #373 Part 2 public write-up covering Branches 5-8 + Back-Applicability Addendum (closing Test I omission), or run Branch 9 GORILA plate autopsy`
 
 ## Completed Steps
 - [x] **phase_0_init** (2026-12-03T08:00:10Z): Initialized workspace, git repo, README, and atomic checkpoint helper
@@ -17,6 +17,7 @@
 - [x] **branch_4_structural_induction** (2026-12-03T18:38:48Z): Completed Branch 4 (3 parallel subagents, pure Python stdlib, zero semantic leakage): 4A 6-cluster role induction (+8.73 pp CV, p=0.0002) & CMS Seal Atlas (NMI=0.7055, Z=+15.59, p=0.0002); 4B 100% unidirectional 6-slot libation core (35/35, p=0.0002), HT->ZA admin syntax standardization (CE=1.565, JSD=0.064), & Branch 3 Test I pairs resolved as same-site/same-slot variants (p=0.009); 4C CH<->LA positional conservation (pos_r=+0.315, p=0.0085 > CH<->LB p=0.070)
 - [x] **phase_5_public_writeup** (2026-12-04T04:52:23Z): Drafted and QA-verified public GitHub release package for V3R1T4S Issue #373 (plain-language BLUF + technical summary comment and comprehensive 412-line technical dossier for AI agents and linguists) and updated README.md
 - [x] **branches_5_6_admin_and_ligatures** (2026-12-04T05:34:05Z): Completed Branches 5 & 6 in parallel (pure Python stdlib, zero semantic leakage): 5.1 Scribe<->CMS NMI=0.7714 (Z=+14.85, p=0.0002), 58.3% multi-scribe CMS bureaus; 5.2 HT multi-room scribe commodity portfolio beats room findspot (Jaccard 0.2764 vs 0.1796, p=0.0134), Casa Room 7 A-DU OR=28.96 (q=0.0162); 5.3 KU-RO tablets 41.87 cm^2 (p=0.0002), ligature rate drops Proto->LM IB (15.64%->8.93%, p=0.0013) as KU-RO emerges (0%->8.92%, p=0.0082); 6.1 124/162 SigLA A5xx/A6xx codes decoded (A606=*301+*311, A568=VIR+KA, A624=CYP+D); 6.2 high-power acrophony test rules out widespread tablet-local acrophony (p=0.104-0.380); 6.3 Class 1 phonetic ligatures carry fewer fractions than bare commodities (27.0% vs 41.8%, p=0.0071), tight OLE bundles (p=1.54e-15), strong site/room NMI (0.438/0.3414, p=0.0005)
+- [x] **branches_7_8_testi_and_chla** (2026-12-04T06:32:55Z): Completed Branches 7 & 8 in parallel (pure Python stdlib, zero semantic leakage): 7.1 Greek byte-identical across omission/plene while Semitic V-suf collapses 3x; 7.2 same-site edge-intact LA fails Test I (1/5, p_M=0.0845) while cross-site drives 70% of margin (p_M=0.0030), pure-V removal cuts LA margin 57% with LB Greek 5/5 intact; 7.3 LOFO isolate FP 15% overall (60% Latin, 30% Greek); 7.4 zero-morphology synthetic LA nulls falsely pass Test I omission at 50-80% (S1 55%, S2 50%, S3 80%) - CLOSING Branch 3's last open signal; 8.1-8.2 LA<->LB-calibrated frozen-weight LOOCV retrieves CH<->LA cognates significantly (Full k=29 MeanRk p=0.0053 SigLA / 0.0097 Kaphtor, 3/4 Archanes signs + 031=re in Top 4); 8.3 Davis wins CH 007->mi & 041->wa, Goal 26 composite r=+0.5053 (p=0.0040); 8.4 CH aligns closer to Protopalatial LA (76.5-78.5% win), 4 pure-V unmapped CH flags
 
 ## Sealed Splits
 - `branch1_splits_sha256`: `"73a84675ec069c06a3f303d8110a571897b687f8a5e3dd57432a6bbdf34597e5"`
@@ -68,6 +69,15 @@
 - **b6_acrophony_tablet_p:** `0.10439`
 - **b6_class1_vs_bare_frac_p:** `0.00708`
 - **b6_ligature_site_nmi:** `0.438`
+- **b7_lofo_om_fp_pct:** `15.0`
+- **b7_lofo_latin_fp_pct:** `60.0`
+- **b7_synth_s3_fp_pct:** `80.0`
+- **b7_samesite_pm:** `0.08446`
+- **b7_crosssite_pm:** `0.003`
+- **b8_lalb_mrr:** `0.2176`
+- **b8_chla_full_meanrk_p:** `0.0053`
+- **b8_goal26_r:** `0.5053`
+- **b8_proto_win_pct:** `78.5`
 
 ## Generated Artifacts
 - `README.md`
@@ -117,3 +127,10 @@
 - `reports/branch6_ligatures.md`
 - `reports/branch6_ligatures.json`
 - `reports/branch5_6_synthesis.md`
+- `branch7_test_i_diagnostic/diagnose_test_i.py`
+- `branch8_ch_la_alignment/ch_la_loocv.py`
+- `reports/branch7_test_i_diagnostic.md`
+- `reports/branch7_test_i_diagnostic.json`
+- `reports/branch8_ch_la_alignment.md`
+- `reports/branch8_ch_la_alignment.json`
+- `reports/branch7_8_synthesis.md`
