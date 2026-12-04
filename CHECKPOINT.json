@@ -1,5 +1,5 @@
 {
-  "phase": "public_release_part2_complete",
+  "phase": "branches_12_13_complete",
   "completed_steps": [
     {
       "id": "phase_0_init",
@@ -80,6 +80,11 @@
       "id": "phase_6_public_release_part2",
       "summary": "Drafted, QA-verified, and committed Part 2 public release package (Branches 5-11 + Back-Applicability Addendum closing kaphtor Test I omission & revising Branch 2 A709-2 + ready-to-file HT 123+124a upstream errata)",
       "utc": "2026-12-04T07:03:27Z"
+    },
+    {
+      "id": "branches_12_13_roundels_and_votive",
+      "summary": "Completed Branches 12 & 13 in parallel (pure Python stdlib, zero semantic leakage): 12.1 Hallager Roundel Receipt Law confirmed (115 physical roundels, circumference r=0.807, rho=0.730, p=0.0002; within KH r=0.817; GO Wc 1 exact 5=5; ligature H=17.40, p=0.0066); 12.2 Minoan GRA:NI co-scales at ~2:1 (1.91:1, rho=0.842, p=0.0004, distinct from Mycenaean 1:1), 3-tier lot-size scale (H=114.34), Benford rejected (51.6% mult-5); 12.3 KI-RO quotas snap to multiples of 5 (4/5=80%, p=0.0068, median deficit 23.65%); 13.1 Core_Libation_45 holds 100% of LA's S2-surviving morphology (MDL Z_S2=+3.67, p=0.0050; 0/157 non-core Z beats S2); 13.2 CH Archanes->KN_S_4_4_001->LA S3 bridge (p=8.69e-12, 16/16 seals -> 19/19 vessels p=2.46e-10); 13.3 East-vs-Central Crete sanctuary dialect split (OR=37.33, p=0.00081) and A- clause-initial vs JA- clause-medial alternation (p=0.00255; preceding-vowel & Admin controls both p=1.0)",
+      "utc": "2026-12-04T21:34:40Z"
     }
   ],
   "sealed_splits": {
@@ -153,7 +158,15 @@
     "b11_visual_pos_mantel_p": 0.75945,
     "b11_fmv21_full_mrr_p": 0.0488,
     "part2_comment_chars": 9470,
-    "part2_dossier_lines": 202
+    "part2_dossier_lines": 202,
+    "b12_roundel_circ_r": 0.8073,
+    "b12_grani_rho": 0.8415,
+    "b12_grani_median_ratio": 1.91,
+    "b12_kiro_mult5_p": 0.0068,
+    "b13_core_libation_mdl_zs2": 3.67,
+    "b13_archanes_colloc_p": 8.69e-12,
+    "b13_east_west_dialect_p": 0.00081,
+    "b13_a_ja_initial_p": 0.00255
   },
   "artifacts": [
     "README.md",
@@ -225,9 +238,16 @@
     "reports/branch10_11_synthesis.md",
     "public_release/GITHUB_ISSUE_373_COMMENT_PART2.md",
     "public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md",
-    "public_release/UPSTREAM_ERRATA_HT123_124a.md"
+    "public_release/UPSTREAM_ERRATA_HT123_124a.md",
+    "branch12_roundels_and_ratios/roundels_and_ratios.py",
+    "branch13_votive_and_archanes/votive_and_archanes.py",
+    "reports/branch12_roundels_and_ratios.md",
+    "reports/branch12_roundels_and_ratios.json",
+    "reports/branch13_votive_and_archanes.md",
+    "reports/branch13_votive_and_archanes.json",
+    "reports/branch12_13_synthesis.md"
   ],
-  "next_command": "Review & post public_release/GITHUB_ISSUE_373_COMMENT_PART2.md + attach V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md on elder-plinius/V3R1T4S#373, and optionally file UPSTREAM_ERRATA_HT123_124a.md on mwenge/lineara.xyz & Navarre-AI/linear-a",
+  "next_command": "Optionally fold Branches 12-13 into Part 2 GitHub release before posting, or post Part 2 (Branches 5-11) as-is and save Branches 12-13 for Part 3",
   "notes": [],
-  "updated_utc": "2026-12-04T07:03:27Z"
+  "updated_utc": "2026-12-04T21:34:40Z"
 }

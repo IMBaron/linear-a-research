@@ -1,6 +1,6 @@
-# Linear A Research — V3R1T4S Branches 1–11
+# Linear A Research — V3R1T4S Branches 1–13
 
-Self-contained, reproducible, checkpoint-resumable research workspace covering eleven structured V3R1T4S Linear A research tracks and their public GitHub release packages:
+Self-contained, reproducible, checkpoint-resumable research workspace covering thirteen structured V3R1T4S Linear A research tracks and their public GitHub release packages:
 
 - **Branch 1 (`branch1_morphology/`):** [`linear-a-morphology-heldout`](https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/undeciphered-scripts/linear-a-morphology-heldout.md)
   - **1A (`p2`):** Knossos Linear B onomastic cross-prediction on sealed discovery (`0` held-out spent).
@@ -27,6 +27,10 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering e
   - Size-matched Linear B crushes S1/S2 nulls (`MDL Z_S2 = +3.76`, `75` Kober squares `Z_S2 = +6.70`), whereas Administrative LA & CH collapse to S2 bigram phonotactics (`p_S2 = 0.23–0.99`), isolating Votive/Libation LA (`MDL p_S2 = 0.0398`, `{a-/ja-} + sa-sa-ra + {∅/-me/-ma}`) as the sole S2-surviving LA morphological paradigm.
 - **Branch 11 (`branch11_clean_paleography/`):** Overlay-Free Visual Paleography & FMV-2021 Sign-Merger Audit
   - Corpus-scale proof of `imagemaps.js` overlap (`70.28%` boxes overlapping across `3,530` plates) vs. `101/101` clean `sigla.phis.me` PNGs (`0.0%` overlap), graphic arbitrariness (`Mantel p = 0.7595`), and FMV-2021 mergers improving every Branch 8 LOOCV suite (`Full 1-to-1 SigLA MRR p = 0.0488`, `MeanRk p = 0.0044`).
+- **Branch 12 (`branch12_roundels_and_ratios/`):** Roundel Receipt Law & Non-`KU-RO` Accounting Ratios
+  - Quantitative confirmation of Hallager's Roundel Receipt Law (`115` physical roundels, circumference `r = 0.807, p = 0.0002`), Minoan `GRA:NI` `~2:1` ratio (`rho = 0.842, p = 0.0004`, distinct from Mycenaean `1:1`), 3-tier commodity lot-size scale (`H = 114.34`), and `KI-RO` quinary quota snapping (`4/5` multiples of 5, `p = 0.0068`).
+- **Branch 13 (`branch13_votive_and_archanes/`):** Deep Votive Grammar & `CH Archanes ↔ LA Libation` Bridge
+  - `202`-doc Z-series Admin↔Votive spectrum (`Core_Libation_45` holds 100% of LA's `S2`-surviving morphology, `MDL Z_S2 = +3.67, p = 0.0050`), `CH Archanes → KN_S_4_4_001 → LA S3` structural bridge (`p = 8.69e-12`), East-vs.-Central Crete sanctuary dialect split (`OR = 37.33, p = 0.00081`), and `A-` clause-initial vs. `JA-` clause-medial alternation (`p = 0.00255`, Admin control `p = 1.0`).
 - **Public Release (`public_release/`):**
   - `public_release/GITHUB_ISSUE_373_COMMENT.md` — Part 1 GitHub comment for `elder-plinius/V3R1T4S#373` (Branches 1–4).
   - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md` — Part 1 technical monograph (Branches 1–4).
@@ -57,6 +61,8 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering e
 - `branch9_gorila_autopsy/` — GORILA plate fetcher, `PLATE_MANIFEST.json`, and 4-edition alignment dump
 - `branch10_morph_segmentation/` — Null-calibrated Harris, 2-part MDL & Kober 2×2 morphological segmentation
 - `branch11_clean_paleography/` — `imagemaps.js` census, clean SigLA PNG confusability atlas & FMV-2021 merger audit
+- `branch12_roundels_and_ratios/` — Hallager roundel receipt law, non-`KU-RO` commodity ratios & `KI-RO` quota audit
+- `branch13_votive_and_archanes/` — `202`-doc Z-series spectrum, `CH Archanes ↔ LA S3` bridge & `A- ~ JA-` hiatus/morphology test
 - `reports/` — Full Markdown and JSON ledgers for every completed branch
 
 ## Resuming or Replicating

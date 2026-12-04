@@ -1,0 +1,4958 @@
+{
+  "seed": 20261203,
+  "runtime_sec": 21.58,
+  "task_13_1_register_and_secondary_formulas": {
+    "partition_counts": {
+      "total_kaphtor_corpus": 1719,
+      "admin_non_z": 1517,
+      "total_z_series": 202,
+      "core_libation_45": 45,
+      "non_core_z_series": 157,
+      "by_z_class": {
+        "Za": {
+          "total": 59,
+          "in_core_45": 37,
+          "non_core": 22
+        },
+        "Zb": {
+          "total": 79,
+          "in_core_45": 2,
+          "non_core": 77
+        },
+        "Zc": {
+          "total": 9,
+          "in_core_45": 2,
+          "non_core": 7
+        },
+        "Zd": {
+          "total": 3,
+          "in_core_45": 0,
+          "non_core": 3
+        },
+        "Ze": {
+          "total": 6,
+          "in_core_45": 0,
+          "non_core": 6
+        },
+        "Zf": {
+          "total": 22,
+          "in_core_45": 3,
+          "non_core": 19
+        },
+        "Zg": {
+          "total": 24,
+          "in_core_45": 1,
+          "non_core": 23
+        }
+      }
+    },
+    "log_odds_calibration": {
+      "p_num_admin": 0.2184,
+      "p_num_votive": 0.0543,
+      "p_frac_admin": 0.0965,
+      "p_frac_votive": 0.0109,
+      "p_logo_admin": 0.1545,
+      "p_logo_votive": 0.0543
+    },
+    "register_spectrum": {
+      "Admin_NonZ": {
+        "n_docs": 1517,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 548,
+        "pct_with_numeral": 21.8,
+        "pct_with_fraction": 9.6,
+        "pct_with_logogram": 15.4,
+        "pct_with_any_accounting": 26.2,
+        "commodity_counts": {
+          "GRA": 75,
+          "OLIV": 18,
+          "OLE": 49,
+          "VIN": 46
+        },
+        "admin_lex_overlap_count": 548,
+        "admin_lex_overlap_rate": 1.0,
+        "admin_lex_z": 0.0,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 4,
+        "core_lex_overlap_rate": 0.0073,
+        "core_lex_z": -13.191,
+        "core_lex_p_5k": 1.0,
+        "mean_admin_votive_log_odds": 0.504,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 26.2
+      },
+      "Core_Libation_45": {
+        "n_docs": 45,
+        "n_in_core_45": 45,
+        "n_distinct_clean_words": 49,
+        "pct_with_numeral": 4.4,
+        "pct_with_fraction": 0.0,
+        "pct_with_logogram": 4.4,
+        "pct_with_any_accounting": 4.4,
+        "commodity_counts": {
+          "OLE": 1,
+          "OLIV": 1,
+          "VIN": 1
+        },
+        "admin_lex_overlap_count": 4,
+        "admin_lex_overlap_rate": 0.0816,
+        "admin_lex_z": -13.038,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 49,
+        "core_lex_overlap_rate": 1.0,
+        "core_lex_z": 0.0,
+        "core_lex_p_5k": 1.0,
+        "mean_admin_votive_log_odds": -0.391,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 4.4
+      },
+      "NonCore_Z_157": {
+        "n_docs": 157,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 98,
+        "pct_with_numeral": 4.5,
+        "pct_with_fraction": 2.5,
+        "pct_with_logogram": 11.5,
+        "pct_with_any_accounting": 15.9,
+        "commodity_counts": {
+          "VIN": 11,
+          "OLE": 1,
+          "GRA": 2,
+          "OLIV": 1
+        },
+        "admin_lex_overlap_count": 6,
+        "admin_lex_overlap_rate": 0.0612,
+        "admin_lex_z": -19.491,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 1,
+        "core_lex_overlap_rate": 0.0102,
+        "core_lex_z": -2.572,
+        "core_lex_p_5k": 0.9992,
+        "mean_admin_votive_log_odds": -0.19,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 15.9
+      },
+      "Unaligned_Za": {
+        "n_docs": 22,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 9,
+        "pct_with_numeral": 0.0,
+        "pct_with_fraction": 4.5,
+        "pct_with_logogram": 0.0,
+        "pct_with_any_accounting": 4.5,
+        "commodity_counts": {},
+        "admin_lex_overlap_count": 0,
+        "admin_lex_overlap_rate": 0.0,
+        "admin_lex_z": -6.121,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 0,
+        "core_lex_overlap_rate": 0.0,
+        "core_lex_z": -0.842,
+        "core_lex_p_5k": 1.0,
+        "mean_admin_votive_log_odds": -0.418,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 4.5
+      },
+      "All_Za": {
+        "n_docs": 59,
+        "n_in_core_45": 37,
+        "n_distinct_clean_words": 47,
+        "pct_with_numeral": 1.7,
+        "pct_with_fraction": 1.7,
+        "pct_with_logogram": 1.7,
+        "pct_with_any_accounting": 3.4,
+        "commodity_counts": {
+          "OLE": 1,
+          "OLIV": 1
+        },
+        "admin_lex_overlap_count": 2,
+        "admin_lex_overlap_rate": 0.0426,
+        "admin_lex_z": -13.531,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 38,
+        "core_lex_overlap_rate": 0.8085,
+        "core_lex_z": 20.412,
+        "core_lex_p_5k": 0.0002,
+        "mean_admin_votive_log_odds": -0.444,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 3.4
+      },
+      "All_Zb": {
+        "n_docs": 79,
+        "n_in_core_45": 2,
+        "n_distinct_clean_words": 47,
+        "pct_with_numeral": 6.3,
+        "pct_with_fraction": 1.3,
+        "pct_with_logogram": 16.5,
+        "pct_with_any_accounting": 19.0,
+        "commodity_counts": {
+          "VIN": 9,
+          "OLE": 1
+        },
+        "admin_lex_overlap_count": 6,
+        "admin_lex_overlap_rate": 0.1277,
+        "admin_lex_z": -12.096,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 7,
+        "core_lex_overlap_rate": 0.1489,
+        "core_lex_z": 2.118,
+        "core_lex_p_5k": 0.04479,
+        "mean_admin_votive_log_odds": -0.106,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 19.0
+      },
+      "NonCore_Zb": {
+        "n_docs": 77,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 40,
+        "pct_with_numeral": 5.2,
+        "pct_with_fraction": 1.3,
+        "pct_with_logogram": 15.6,
+        "pct_with_any_accounting": 18.2,
+        "commodity_counts": {
+          "VIN": 8,
+          "OLE": 1
+        },
+        "admin_lex_overlap_count": 4,
+        "admin_lex_overlap_rate": 0.1,
+        "admin_lex_z": -11.639,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 0,
+        "core_lex_overlap_rate": 0.0,
+        "core_lex_z": -1.788,
+        "core_lex_p_5k": 1.0,
+        "mean_admin_votive_log_odds": -0.146,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 18.2
+      },
+      "All_Zc": {
+        "n_docs": 9,
+        "n_in_core_45": 2,
+        "n_distinct_clean_words": 12,
+        "pct_with_numeral": 0.0,
+        "pct_with_fraction": 0.0,
+        "pct_with_logogram": 0.0,
+        "pct_with_any_accounting": 0.0,
+        "commodity_counts": {},
+        "admin_lex_overlap_count": 0,
+        "admin_lex_overlap_rate": 0.0,
+        "admin_lex_z": -6.856,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 1,
+        "core_lex_overlap_rate": 0.0833,
+        "core_lex_z": 0.151,
+        "core_lex_p_5k": 0.59968,
+        "mean_admin_votive_log_odds": -0.567,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 0.0
+      },
+      "NonCore_Zc": {
+        "n_docs": 7,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 12,
+        "pct_with_numeral": 0.0,
+        "pct_with_fraction": 0.0,
+        "pct_with_logogram": 0.0,
+        "pct_with_any_accounting": 0.0,
+        "commodity_counts": {},
+        "admin_lex_overlap_count": 0,
+        "admin_lex_overlap_rate": 0.0,
+        "admin_lex_z": -7.022,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 1,
+        "core_lex_overlap_rate": 0.0833,
+        "core_lex_z": 0.168,
+        "core_lex_p_5k": 0.59408,
+        "mean_admin_votive_log_odds": -0.567,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 0.0
+      },
+      "All_Zd": {
+        "n_docs": 3,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 4,
+        "pct_with_numeral": 33.3,
+        "pct_with_fraction": 33.3,
+        "pct_with_logogram": 0.0,
+        "pct_with_any_accounting": 33.3,
+        "commodity_counts": {},
+        "admin_lex_overlap_count": 0,
+        "admin_lex_overlap_rate": 0.0,
+        "admin_lex_z": -3.936,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 0,
+        "core_lex_overlap_rate": 0.0,
+        "core_lex_z": -0.559,
+        "core_lex_p_5k": 1.0,
+        "mean_admin_votive_log_odds": 1.287,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 33.3
+      },
+      "All_Ze": {
+        "n_docs": 6,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 5,
+        "pct_with_numeral": 0.0,
+        "pct_with_fraction": 0.0,
+        "pct_with_logogram": 0.0,
+        "pct_with_any_accounting": 0.0,
+        "commodity_counts": {},
+        "admin_lex_overlap_count": 0,
+        "admin_lex_overlap_rate": 0.0,
+        "admin_lex_z": -4.392,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 0,
+        "core_lex_overlap_rate": 0.0,
+        "core_lex_z": -0.618,
+        "core_lex_p_5k": 1.0,
+        "mean_admin_votive_log_odds": -0.567,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 0.0
+      },
+      "All_Zf": {
+        "n_docs": 22,
+        "n_in_core_45": 3,
+        "n_distinct_clean_words": 23,
+        "pct_with_numeral": 0.0,
+        "pct_with_fraction": 0.0,
+        "pct_with_logogram": 0.0,
+        "pct_with_any_accounting": 0.0,
+        "commodity_counts": {},
+        "admin_lex_overlap_count": 0,
+        "admin_lex_overlap_rate": 0.0,
+        "admin_lex_z": -9.894,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 3,
+        "core_lex_overlap_rate": 0.1304,
+        "core_lex_z": 1.108,
+        "core_lex_p_5k": 0.21976,
+        "mean_admin_votive_log_odds": -0.567,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 0.0
+      },
+      "NonCore_Zf": {
+        "n_docs": 19,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 20,
+        "pct_with_numeral": 0.0,
+        "pct_with_fraction": 0.0,
+        "pct_with_logogram": 0.0,
+        "pct_with_any_accounting": 0.0,
+        "commodity_counts": {},
+        "admin_lex_overlap_count": 0,
+        "admin_lex_overlap_rate": 0.0,
+        "admin_lex_z": -9.053,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 0,
+        "core_lex_overlap_rate": 0.0,
+        "core_lex_z": -1.254,
+        "core_lex_p_5k": 1.0,
+        "mean_admin_votive_log_odds": -0.567,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 0.0
+      },
+      "All_Zg": {
+        "n_docs": 24,
+        "n_in_core_45": 1,
+        "n_distinct_clean_words": 11,
+        "pct_with_numeral": 8.3,
+        "pct_with_fraction": 4.2,
+        "pct_with_logogram": 25.0,
+        "pct_with_any_accounting": 37.5,
+        "commodity_counts": {
+          "VIN": 3,
+          "GRA": 2,
+          "OLIV": 1
+        },
+        "admin_lex_overlap_count": 2,
+        "admin_lex_overlap_rate": 0.1818,
+        "admin_lex_z": -5.196,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 2,
+        "core_lex_overlap_rate": 0.1818,
+        "core_lex_z": 1.406,
+        "core_lex_p_5k": 0.18516,
+        "mean_admin_votive_log_odds": 0.177,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 37.5
+      },
+      "NonCore_Zg": {
+        "n_docs": 23,
+        "n_in_core_45": 0,
+        "n_distinct_clean_words": 9,
+        "pct_with_numeral": 8.7,
+        "pct_with_fraction": 4.3,
+        "pct_with_logogram": 26.1,
+        "pct_with_any_accounting": 39.1,
+        "commodity_counts": {
+          "VIN": 3,
+          "GRA": 2,
+          "OLIV": 1
+        },
+        "admin_lex_overlap_count": 2,
+        "admin_lex_overlap_rate": 0.2222,
+        "admin_lex_z": -4.383,
+        "admin_lex_p_5k": 1.0,
+        "core_lex_overlap_count": 0,
+        "core_lex_overlap_rate": 0.0,
+        "core_lex_z": -0.834,
+        "core_lex_p_5k": 1.0,
+        "mean_admin_votive_log_odds": 0.209,
+        "median_admin_votive_log_odds": -0.567,
+        "pct_admin_leaning_docs": 39.1
+      }
+    },
+    "zb_split_summary": {
+      "n_total_zb": 79,
+      "n_admin_like_zb": 14,
+      "n_votive_or_dedicatory_zb": 39,
+      "n_unclassified_short_zb": 26,
+      "admin_like_examples": [
+        {
+          "doc_id": "KEZb5",
+          "site": "Kea",
+          "context": "LMIB",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "VIN+RA"
+          ]
+        },
+        {
+          "doc_id": "KHZb98",
+          "site": "Khania",
+          "context": "MMIII",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "NI"
+          ]
+        },
+        {
+          "doc_id": "KNZb27",
+          "site": "Knossos",
+          "context": "MMIIIB",
+          "in_core_45": false,
+          "log_odds": 3.383,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": true,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [
+            "di-na-u"
+          ],
+          "transliteratedWords": [
+            "DI-NA-U",
+            "𐄁",
+            "VIN",
+            "17"
+          ]
+        },
+        {
+          "doc_id": "KNZb34",
+          "site": "Knossos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "VIN+TE"
+          ]
+        },
+        {
+          "doc_id": "KNZb35",
+          "site": "Knossos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 3.383,
+          "commodities": [
+            "OLE"
+          ],
+          "has_num": true,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "]-JA-[",
+            "]-DI-[",
+            "]-WI-[",
+            "]OLE",
+            "100",
+            "NI",
+            "2"
+          ]
+        },
+        {
+          "doc_id": "KNZb36",
+          "site": "Knossos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "VIN"
+          ]
+        },
+        {
+          "doc_id": "KNZb37",
+          "site": "Knossos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "VIN"
+          ]
+        },
+        {
+          "doc_id": "KNZb38",
+          "site": "Knossos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "VIN"
+          ]
+        },
+        {
+          "doc_id": "KNZb<39>",
+          "site": "Knossos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "NI"
+          ]
+        },
+        {
+          "doc_id": "PKZb24",
+          "site": "Palaikastro",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "VIN"
+          ]
+        },
+        {
+          "doc_id": "PKZbX",
+          "site": "Palaikastro",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 2.714,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": true,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "RE",
+            "¹⁄₃"
+          ]
+        },
+        {
+          "doc_id": "TELZb1",
+          "site": "Tel Haror",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 1.102,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "MU",
+            "≈",
+            "TELA+TE",
+            "≈",
+            "NI"
+          ]
+        },
+        {
+          "doc_id": "THEZb13",
+          "site": "Thera",
+          "context": "LCI",
+          "in_core_45": false,
+          "log_odds": 3.383,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": true,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "QI",
+            "VIN+TE",
+            "120",
+            "KA-A-SI-[?]-[?]-TE"
+          ]
+        },
+        {
+          "doc_id": "THEZb15",
+          "site": "Thera",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": 1.714,
+          "commodities": [],
+          "has_num": true,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "SE-*332",
+            "2"
+          ]
+        }
+      ],
+      "votive_or_dedicatory_examples": [
+        {
+          "doc_id": "HTZb158b",
+          "site": "Haghia Triada",
+          "context": "LMIB",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "SU-KI-RI-TE-I-JA"
+          ]
+        },
+        {
+          "doc_id": "HTZb160",
+          "site": "Haghia Triada",
+          "context": "LMIB",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "PA-TA-DA",
+            "DU-PU₂-RE["
+          ]
+        },
+        {
+          "doc_id": "HTZb161",
+          "site": "Haghia Triada",
+          "context": "LMIB",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "SI-PU"
+          ]
+        },
+        {
+          "doc_id": "INZb1",
+          "site": "Inatos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "NU-RO"
+          ]
+        },
+        {
+          "doc_id": "IOZb10",
+          "site": "Iouktas",
+          "context": "LMI",
+          "in_core_45": true,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-SA-SA-RA-ME"
+          ]
+        },
+        {
+          "doc_id": "KAMZb1",
+          "site": "Kamilari",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "NU-RO",
+            "𐄁",
+            "𐄁"
+          ]
+        },
+        {
+          "doc_id": "KEZb4",
+          "site": "Kea",
+          "context": "MMIII",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "𐄁",
+            "JA-SI-E"
+          ]
+        },
+        {
+          "doc_id": "KNZb20",
+          "site": "Knossos",
+          "context": "LMIA",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "NA-A-PA₃"
+          ]
+        },
+        {
+          "doc_id": "KNZb4",
+          "site": "Knossos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "]-JU",
+            "𐄁",
+            "JA-SI",
+            "𐄁",
+            "SI["
+          ]
+        },
+        {
+          "doc_id": "KNZb40",
+          "site": "Knossos",
+          "context": "LMII",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-PA-KI",
+            "\n",
+            "U-NA-A"
+          ]
+        },
+        {
+          "doc_id": "KNZb5",
+          "site": "Knossos",
+          "context": "MMIIIB",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-TU-RI-SI-TI",
+            "𐄁"
+          ]
+        },
+        {
+          "doc_id": "LAZb1(bis)",
+          "site": "Larani",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "JA-TI-TU-KU"
+          ]
+        },
+        {
+          "doc_id": "MAZb15",
+          "site": "Malia",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "*405-VS-*906"
+          ]
+        },
+        {
+          "doc_id": "MAZb8",
+          "site": "Malia",
+          "context": "LMIA",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [
+            "ja-sa"
+          ],
+          "transliteratedWords": [
+            "JA-SA"
+          ]
+        },
+        {
+          "doc_id": "MILZb1",
+          "site": "Miletos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "PA₃-SI-*47"
+          ]
+        },
+        {
+          "doc_id": "MILZb2",
+          "site": "Miletos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "PA₃-PU₂"
+          ]
+        },
+        {
+          "doc_id": "MILZb3",
+          "site": "Miletos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [
+            "si-te"
+          ],
+          "transliteratedWords": [
+            "SI-TE"
+          ]
+        },
+        {
+          "doc_id": "MILZb4",
+          "site": "Miletos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "RE-*86"
+          ]
+        },
+        {
+          "doc_id": "MIZb1",
+          "site": "Milos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "KI-RU"
+          ]
+        },
+        {
+          "doc_id": "MIZb3",
+          "site": "Milos",
+          "context": "LMIA",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [
+            "re-ti"
+          ],
+          "transliteratedWords": [
+            "RE-TI"
+          ]
+        },
+        {
+          "doc_id": "PEZb",
+          "site": "Petras",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-NU"
+          ]
+        },
+        {
+          "doc_id": "PEZb7",
+          "site": "Petras",
+          "context": "LMIB",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "JA-WA-PI",
+            "𐄁",
+            "JA-[?]"
+          ]
+        },
+        {
+          "doc_id": "PHZb4",
+          "site": "Phaistos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "SI-MA",
+            "𐄁",
+            "I-JA-TE"
+          ]
+        },
+        {
+          "doc_id": "PHZb5",
+          "site": "Phaistos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "WA-PI-TI-NA-RA₂"
+          ]
+        },
+        {
+          "doc_id": "PKZb19",
+          "site": "Palaikastro",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "SE-SI-TA"
+          ]
+        },
+        {
+          "doc_id": "PKZb25",
+          "site": "Palaikastro",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "MI-DA-RA"
+          ]
+        },
+        {
+          "doc_id": "PKZb26",
+          "site": "Palaikastro",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-PA₃-DI"
+          ]
+        },
+        {
+          "doc_id": "PYRZb5",
+          "site": "Pyrgos",
+          "context": "LMI",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "TE-JA"
+          ]
+        },
+        {
+          "doc_id": "THEZb2",
+          "site": "Thera",
+          "context": "LMIA",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-RE-SA-NA"
+          ]
+        },
+        {
+          "doc_id": "THEZb4",
+          "site": "Thera",
+          "context": "LMIA",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-RE"
+          ]
+        },
+        {
+          "doc_id": "THEZb6",
+          "site": "Thera",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-TA-NA-JE"
+          ]
+        },
+        {
+          "doc_id": "THEZb7",
+          "site": "Thera",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-JE"
+          ]
+        },
+        {
+          "doc_id": "TIZb1",
+          "site": "Tiryns",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "*301-SI"
+          ]
+        },
+        {
+          "doc_id": "TRAZb1",
+          "site": "Traostalos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "RE-JA"
+          ]
+        },
+        {
+          "doc_id": "TYZb4",
+          "site": "Tylissos",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "A-*301-KI-TA-A"
+          ]
+        },
+        {
+          "doc_id": "VRYZb2",
+          "site": "Vrysinas",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "PO-SA"
+          ]
+        },
+        {
+          "doc_id": "VRYZb3",
+          "site": "Vrysinas",
+          "context": "",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "U-TE"
+          ]
+        },
+        {
+          "doc_id": "ZAZb3",
+          "site": "Zakros",
+          "context": "LMIB",
+          "in_core_45": true,
+          "log_odds": 3.383,
+          "commodities": [
+            "VIN"
+          ],
+          "has_num": true,
+          "has_frac": false,
+          "has_logo": true,
+          "admin_overlap_words": [
+            "a-se",
+            "ti-ti-ku"
+          ],
+          "transliteratedWords": [
+            "VIN",
+            "32",
+            "\n",
+            "DI-DI-KA-SE",
+            "A-SA-MU-NE",
+            "A-SE",
+            "\n",
+            "A-TA-I-*301-DE-KA",
+            "𐄁",
+            "A-RE-PI-RE-NA",
+            "𐄁",
+            "TI-TI-KU"
+          ]
+        },
+        {
+          "doc_id": "ZAZb34",
+          "site": "Zakros",
+          "context": "LMIB",
+          "in_core_45": false,
+          "log_odds": -0.567,
+          "commodities": [],
+          "has_num": false,
+          "has_frac": false,
+          "has_logo": false,
+          "admin_overlap_words": [],
+          "transliteratedWords": [
+            "]PU₂-RE-JA",
+            "𐄁",
+            "KO-MU",
+            "𐄁",
+            "RU-DI["
+          ]
+        }
+      ]
+    },
+    "secondary_formula_mining": {
+      "NonCore_Z_157_pooled": {
+        "n_docs": 157,
+        "n_distinct_clean_words": 98,
+        "recurring_words_ge2": [
+          {
+            "word": "pi-mi-ti-ta-ra2",
+            "len": 5,
+            "n_objects": 2,
+            "objects": [
+              "TROZg1",
+              "TROZg2"
+            ],
+            "sites": [
+              "Troy"
+            ],
+            "in_admin_corpus": false,
+            "admin_doc_freq": 0,
+            "in_core_45": false
+          },
+          {
+            "word": "ja-si",
+            "len": 2,
+            "n_objects": 2,
+            "objects": [
+              "KNZb4",
+              "PEZc4"
+            ],
+            "sites": [
+              "Knossos",
+              "Petras"
+            ],
+            "in_admin_corpus": false,
+            "admin_doc_freq": 0,
+            "in_core_45": false
+          },
+          {
+            "word": "nu-ro",
+            "len": 2,
+            "n_objects": 2,
+            "objects": [
+              "INZb1",
+              "KAMZb1"
+            ],
+            "sites": [
+              "Inatos",
+              "Kamilari"
+            ],
+            "in_admin_corpus": false,
+            "admin_doc_freq": 0,
+            "in_core_45": false
+          }
+        ],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": [
+          {
+            "motif_3sign": "ma-ti-ti",
+            "n_objects": 2,
+            "objects": [
+              "HTZd155",
+              "HTZd157+156"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ],
+            "example_words": [
+              "na-ma-ma-ti-ti-*319",
+              "wi-ja-su-ma-ti-ti-*319"
+            ]
+          },
+          {
+            "motif_3sign": "mi-ti-ta",
+            "n_objects": 2,
+            "objects": [
+              "TROZg1",
+              "TROZg2"
+            ],
+            "sites": [
+              "Troy"
+            ],
+            "example_words": [
+              "pi-mi-ti-ta-ra2"
+            ]
+          },
+          {
+            "motif_3sign": "pi-mi-ti",
+            "n_objects": 2,
+            "objects": [
+              "TROZg1",
+              "TROZg2"
+            ],
+            "sites": [
+              "Troy"
+            ],
+            "example_words": [
+              "pi-mi-ti-ta-ra2"
+            ]
+          },
+          {
+            "motif_3sign": "ti-ta-ra2",
+            "n_objects": 2,
+            "objects": [
+              "TROZg1",
+              "TROZg2"
+            ],
+            "sites": [
+              "Troy"
+            ],
+            "example_words": [
+              "pi-mi-ti-ta-ra2"
+            ]
+          },
+          {
+            "motif_3sign": "ti-ti-*319",
+            "n_objects": 2,
+            "objects": [
+              "HTZd155",
+              "HTZd157+156"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ],
+            "example_words": [
+              "na-ma-ma-ti-ti-*319",
+              "wi-ja-su-ma-ti-ti-*319"
+            ]
+          }
+        ]
+      },
+      "Unaligned_Za_22": {
+        "n_docs": 22,
+        "n_distinct_clean_words": 9,
+        "recurring_words_ge2": [],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": []
+      },
+      "NonCore_Zb_77": {
+        "n_docs": 77,
+        "n_distinct_clean_words": 40,
+        "recurring_words_ge2": [
+          {
+            "word": "nu-ro",
+            "len": 2,
+            "n_objects": 2,
+            "objects": [
+              "INZb1",
+              "KAMZb1"
+            ],
+            "sites": [
+              "Inatos",
+              "Kamilari"
+            ],
+            "in_admin_corpus": false,
+            "admin_doc_freq": 0,
+            "in_core_45": false
+          }
+        ],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": []
+      },
+      "All_Zb_79": {
+        "n_docs": 79,
+        "n_distinct_clean_words": 47,
+        "recurring_words_ge2": [
+          {
+            "word": "nu-ro",
+            "len": 2,
+            "n_objects": 2,
+            "objects": [
+              "INZb1",
+              "KAMZb1"
+            ],
+            "sites": [
+              "Inatos",
+              "Kamilari"
+            ],
+            "in_admin_corpus": false,
+            "admin_doc_freq": 0,
+            "in_core_45": false
+          }
+        ],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": []
+      },
+      "NonCore_Zf_19": {
+        "n_docs": 19,
+        "n_distinct_clean_words": 20,
+        "recurring_words_ge2": [],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": []
+      },
+      "NonCore_Zg_23": {
+        "n_docs": 23,
+        "n_distinct_clean_words": 9,
+        "recurring_words_ge2": [
+          {
+            "word": "pi-mi-ti-ta-ra2",
+            "len": 5,
+            "n_objects": 2,
+            "objects": [
+              "TROZg1",
+              "TROZg2"
+            ],
+            "sites": [
+              "Troy"
+            ],
+            "in_admin_corpus": false,
+            "admin_doc_freq": 0,
+            "in_core_45": false
+          }
+        ],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": [
+          {
+            "motif_3sign": "mi-ti-ta",
+            "n_objects": 2,
+            "objects": [
+              "TROZg1",
+              "TROZg2"
+            ],
+            "sites": [
+              "Troy"
+            ],
+            "example_words": [
+              "pi-mi-ti-ta-ra2"
+            ]
+          },
+          {
+            "motif_3sign": "pi-mi-ti",
+            "n_objects": 2,
+            "objects": [
+              "TROZg1",
+              "TROZg2"
+            ],
+            "sites": [
+              "Troy"
+            ],
+            "example_words": [
+              "pi-mi-ti-ta-ra2"
+            ]
+          },
+          {
+            "motif_3sign": "ti-ta-ra2",
+            "n_objects": 2,
+            "objects": [
+              "TROZg1",
+              "TROZg2"
+            ],
+            "sites": [
+              "Troy"
+            ],
+            "example_words": [
+              "pi-mi-ti-ta-ra2"
+            ]
+          }
+        ]
+      },
+      "NonCore_Zc_7": {
+        "n_docs": 7,
+        "n_distinct_clean_words": 12,
+        "recurring_words_ge2": [],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": []
+      },
+      "All_Zd_3": {
+        "n_docs": 3,
+        "n_distinct_clean_words": 4,
+        "recurring_words_ge2": [],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": [
+          {
+            "motif_3sign": "ma-ti-ti",
+            "n_objects": 2,
+            "objects": [
+              "HTZd155",
+              "HTZd157+156"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ],
+            "example_words": [
+              "na-ma-ma-ti-ti-*319",
+              "wi-ja-su-ma-ti-ti-*319"
+            ]
+          },
+          {
+            "motif_3sign": "ti-ti-*319",
+            "n_objects": 2,
+            "objects": [
+              "HTZd155",
+              "HTZd157+156"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ],
+            "example_words": [
+              "na-ma-ma-ti-ti-*319",
+              "wi-ja-su-ma-ti-ti-*319"
+            ]
+          }
+        ]
+      },
+      "All_Ze_6": {
+        "n_docs": 6,
+        "n_distinct_clean_words": 5,
+        "recurring_words_ge2": [],
+        "recurring_word_bigrams_ge2": [],
+        "recurring_3sign_motifs_ge2": []
+      }
+    },
+    "b10_s2_mdl_and_kober": {
+      "All_Zb_79": {
+        "name": "All_Zb_79",
+        "N_types": 47,
+        "N_distinct_signs": 48,
+        "mean_word_len": 3,
+        "H_bigram_cond_obs": 1.7649,
+        "S2_smoothing_alpha": 0.4238,
+        "S2_H_bigram_cond_calibrated": 1.7055,
+        "n_nulls_each": 200,
+        "harris": {
+          "H_succ_1": {
+            "S1": {
+              "obs": 1.5248,
+              "null_mean": 1.941,
+              "null_std": 0.2091,
+              "Z": -1.99,
+              "p_ge": 0.99,
+              "p_le": 0.0149
+            },
+            "S2": {
+              "obs": 1.5248,
+              "null_mean": 1.7505,
+              "null_std": 0.2169,
+              "Z": -1.041,
+              "p_ge": 0.8607,
+              "p_le": 0.1443
+            }
+          },
+          "H_succ_2": {
+            "S1": {
+              "obs": 0.2288,
+              "null_mean": 0.1424,
+              "null_std": 0.0769,
+              "Z": 1.123,
+              "p_ge": 0.1294,
+              "p_le": 0.9005
+            },
+            "S2": {
+              "obs": 0.2288,
+              "null_mean": 0.2973,
+              "null_std": 0.1061,
+              "Z": -0.645,
+              "p_ge": 0.7463,
+              "p_le": 0.3234
+            }
+          },
+          "sharp_succ": {
+            "S1": {
+              "obs": -1.296,
+              "null_mean": -1.7986,
+              "null_std": 0.2243,
+              "Z": 2.241,
+              "p_ge": 0.01,
+              "p_le": 0.995
+            },
+            "S2": {
+              "obs": -1.296,
+              "null_mean": -1.4532,
+              "null_std": 0.2377,
+              "Z": 0.661,
+              "p_ge": 0.2338,
+              "p_le": 0.7711
+            }
+          },
+          "H_pred_1": {
+            "S1": {
+              "obs": 0.5428,
+              "null_mean": 1.0724,
+              "null_std": 0.1301,
+              "Z": -4.07,
+              "p_ge": 1.0,
+              "p_le": 0.005
+            },
+            "S2": {
+              "obs": 0.5428,
+              "null_mean": 0.9617,
+              "null_std": 0.1508,
+              "Z": -2.778,
+              "p_ge": 1.0,
+              "p_le": 0.01
+            }
+          },
+          "H_pred_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.0472,
+              "null_std": 0.043,
+              "Z": -1.097,
+              "p_ge": 1.0,
+              "p_le": 0.3085
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.1339,
+              "null_std": 0.0696,
+              "Z": -1.925,
+              "p_ge": 1.0,
+              "p_le": 0.0249
+            }
+          },
+          "sharp_pred": {
+            "S1": {
+              "obs": -0.5428,
+              "null_mean": -1.0252,
+              "null_std": 0.1442,
+              "Z": 3.345,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": -0.5428,
+              "null_mean": -0.8277,
+              "null_std": 0.1736,
+              "Z": 1.642,
+              "p_ge": 0.0498,
+              "p_le": 0.9552
+            }
+          },
+          "fwd_peak_frac": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.024,
+              "null_std": 0.0394,
+              "Z": -0.609,
+              "p_ge": 1.0,
+              "p_le": 0.6866
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.0958,
+              "null_std": 0.0699,
+              "Z": -1.371,
+              "p_ge": 1.0,
+              "p_le": 0.1443
+            }
+          },
+          "bwd_peak_frac": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.0301,
+              "null_std": 0.045,
+              "Z": -0.669,
+              "p_ge": 1.0,
+              "p_le": 0.5871
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.1016,
+              "null_std": 0.0673,
+              "Z": -1.51,
+              "p_ge": 1.0,
+              "p_le": 0.1144
+            }
+          }
+        },
+        "mdl": {
+          "n_unique_morphs": 48,
+          "bits_saved_per_word": {
+            "S1": {
+              "obs": 0.3166,
+              "null_mean": 0.23,
+              "null_std": 0.1569,
+              "Z": 0.552,
+              "p_ge": 0.2438,
+              "p_le": 0.7612
+            },
+            "S2": {
+              "obs": 0.3166,
+              "null_mean": 0.7587,
+              "null_std": 0.2837,
+              "Z": -1.558,
+              "p_ge": 0.9303,
+              "p_le": 0.0746
+            }
+          },
+          "pct_words_segmented": {
+            "S1": {
+              "obs": 23.4043,
+              "null_mean": 11.2872,
+              "null_std": 9.2588,
+              "Z": 1.309,
+              "p_ge": 0.209,
+              "p_le": 0.8905
+            },
+            "S2": {
+              "obs": 23.4043,
+              "null_mean": 23.8191,
+              "null_std": 9.2354,
+              "Z": -0.045,
+              "p_ge": 0.5522,
+              "p_le": 0.5522
+            }
+          },
+          "induced_morphs_ge3": [
+            {
+              "role": "stem",
+              "morph": "a-re",
+              "len": 2,
+              "obs_count": 3,
+              "s1_mean": 0.17,
+              "Z_S1": 5.749,
+              "p_S1": 0.005,
+              "s2_mean": 1.305,
+              "Z_S2": 1.312,
+              "p_S2": 0.2189,
+              "survives_both_p05": false,
+              "examples": [
+                "S:a-re + F:pi-re-na",
+                "S:a-re + F:sa-na"
+              ]
+            },
+            {
+              "role": "prefix",
+              "morph": "a",
+              "len": 1,
+              "obs_count": 8,
+              "s1_mean": 2.505,
+              "Z_S1": 1.324,
+              "p_S1": 0.2289,
+              "s2_mean": 3.095,
+              "Z_S2": 1.272,
+              "p_S2": 0.199,
+              "survives_both_p05": false,
+              "examples": [
+                "P:a + S:*301-ki-ta-a",
+                "P:a + S:pa-ki",
+                "P:a + S:pa3-di",
+                "P:a + S:sa-mu-ne",
+                "P:a + S:sa-sa-ra-me"
+              ]
+            }
+          ]
+        },
+        "kober": {
+          "total": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.045,
+              "null_std": 0.2078,
+              "Z": -0.217,
+              "p_ge": 1.0,
+              "p_le": 0.9552
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.045,
+              "null_std": 0.2078,
+              "Z": -0.217,
+              "p_ge": 1.0,
+              "p_le": 0.9552
+            }
+          },
+          "grid_1_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.015,
+              "null_std": 0.1219,
+              "Z": -0.123,
+              "p_ge": 1.0,
+              "p_le": 0.9851
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.03,
+              "null_std": 0.171,
+              "Z": -0.175,
+              "p_ge": 1.0,
+              "p_le": 0.9701
+            }
+          },
+          "grid_2_1": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.025,
+              "null_std": 0.1565,
+              "Z": -0.16,
+              "p_ge": 1.0,
+              "p_le": 0.9751
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.015,
+              "null_std": 0.1219,
+              "Z": -0.123,
+              "p_ge": 1.0,
+              "p_le": 0.9851
+            }
+          },
+          "grid_2_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.005,
+              "null_std": 0.0707,
+              "Z": -0.071,
+              "p_ge": 1.0,
+              "p_le": 0.995
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.0,
+              "null_std": 0.0,
+              "Z": 0.0,
+              "p_ge": 1.0,
+              "p_le": 1.0
+            }
+          },
+          "participation_pct": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.383,
+              "null_std": 1.7687,
+              "Z": -0.217,
+              "p_ge": 1.0,
+              "p_le": 0.9552
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.383,
+              "null_std": 1.7687,
+              "Z": -0.217,
+              "p_ge": 1.0,
+              "p_le": 0.9552
+            }
+          },
+          "same_site": 0,
+          "cross_site": 0,
+          "squares": []
+        },
+        "elapsed_sec": 0.56
+      },
+      "NonCore_Zb_77": {
+        "name": "NonCore_Zb_77",
+        "N_types": 40,
+        "N_distinct_signs": 44,
+        "mean_word_len": 2.8,
+        "H_bigram_cond_obs": 1.5313,
+        "S2_smoothing_alpha": 0.4238,
+        "S2_H_bigram_cond_calibrated": 1.5625,
+        "n_nulls_each": 200,
+        "harris": {
+          "H_succ_1": {
+            "S1": {
+              "obs": 1.2912,
+              "null_mean": 1.6853,
+              "null_std": 0.2129,
+              "Z": -1.851,
+              "p_ge": 0.9701,
+              "p_le": 0.0348
+            },
+            "S2": {
+              "obs": 1.2912,
+              "null_mean": 1.4896,
+              "null_std": 0.1899,
+              "Z": -1.045,
+              "p_ge": 0.8706,
+              "p_le": 0.1343
+            }
+          },
+          "H_succ_2": {
+            "S1": {
+              "obs": 0.1,
+              "null_mean": 0.1022,
+              "null_std": 0.0815,
+              "Z": -0.027,
+              "p_ge": 0.5871,
+              "p_le": 0.6866
+            },
+            "S2": {
+              "obs": 0.1,
+              "null_mean": 0.2374,
+              "null_std": 0.1108,
+              "Z": -1.241,
+              "p_ge": 0.9453,
+              "p_le": 0.1244
+            }
+          },
+          "sharp_succ": {
+            "S1": {
+              "obs": -1.1912,
+              "null_mean": -1.5831,
+              "null_std": 0.2256,
+              "Z": 1.737,
+              "p_ge": 0.0299,
+              "p_le": 0.9751
+            },
+            "S2": {
+              "obs": -1.1912,
+              "null_mean": -1.2522,
+              "null_std": 0.2355,
+              "Z": 0.259,
+              "p_ge": 0.408,
+              "p_le": 0.597
+            }
+          },
+          "H_pred_1": {
+            "S1": {
+              "obs": 0.4877,
+              "null_mean": 1.0397,
+              "null_std": 0.1463,
+              "Z": -3.773,
+              "p_ge": 1.0,
+              "p_le": 0.005
+            },
+            "S2": {
+              "obs": 0.4877,
+              "null_mean": 0.9189,
+              "null_std": 0.1747,
+              "Z": -2.468,
+              "p_ge": 0.99,
+              "p_le": 0.0149
+            }
+          },
+          "H_pred_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.0486,
+              "null_std": 0.0442,
+              "Z": -1.101,
+              "p_ge": 1.0,
+              "p_le": 0.3383
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.1237,
+              "null_std": 0.0843,
+              "Z": -1.467,
+              "p_ge": 1.0,
+              "p_le": 0.0896
+            }
+          },
+          "sharp_pred": {
+            "S1": {
+              "obs": -0.4877,
+              "null_mean": -0.9911,
+              "null_std": 0.1545,
+              "Z": 3.258,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": -0.4877,
+              "null_mean": -0.7953,
+              "null_std": 0.2091,
+              "Z": 1.471,
+              "p_ge": 0.0846,
+              "p_le": 0.9204
+            }
+          },
+          "fwd_peak_frac": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.0297,
+              "null_std": 0.0521,
+              "Z": -0.571,
+              "p_ge": 1.0,
+              "p_le": 0.6866
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.1162,
+              "null_std": 0.09,
+              "Z": -1.292,
+              "p_ge": 1.0,
+              "p_le": 0.1343
+            }
+          },
+          "bwd_peak_frac": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.0399,
+              "null_std": 0.0571,
+              "Z": -0.698,
+              "p_ge": 1.0,
+              "p_le": 0.5622
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.1019,
+              "null_std": 0.0839,
+              "Z": -1.214,
+              "p_ge": 1.0,
+              "p_le": 0.1891
+            }
+          }
+        },
+        "mdl": {
+          "n_unique_morphs": 40,
+          "bits_saved_per_word": {
+            "S1": {
+              "obs": 0.2601,
+              "null_mean": 0.1938,
+              "null_std": 0.1767,
+              "Z": 0.375,
+              "p_ge": 0.2736,
+              "p_le": 0.7313
+            },
+            "S2": {
+              "obs": 0.2601,
+              "null_mean": 0.666,
+              "null_std": 0.2875,
+              "Z": -1.412,
+              "p_ge": 0.9403,
+              "p_le": 0.0647
+            }
+          },
+          "pct_words_segmented": {
+            "S1": {
+              "obs": 5.0,
+              "null_mean": 6.6375,
+              "null_std": 7.4373,
+              "Z": -0.22,
+              "p_ge": 0.5572,
+              "p_le": 0.6219
+            },
+            "S2": {
+              "obs": 5.0,
+              "null_mean": 18.925,
+              "null_std": 8.2802,
+              "Z": -1.682,
+              "p_ge": 1.0,
+              "p_le": 0.0448
+            }
+          }
+        },
+        "kober": {
+          "total": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.03,
+              "null_std": 0.171,
+              "Z": -0.175,
+              "p_ge": 1.0,
+              "p_le": 0.9701
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.06,
+              "null_std": 0.2381,
+              "Z": -0.252,
+              "p_ge": 1.0,
+              "p_le": 0.9403
+            }
+          },
+          "grid_1_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.02,
+              "null_std": 0.1404,
+              "Z": -0.142,
+              "p_ge": 1.0,
+              "p_le": 0.9801
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.035,
+              "null_std": 0.1842,
+              "Z": -0.19,
+              "p_ge": 1.0,
+              "p_le": 0.9652
+            }
+          },
+          "grid_2_1": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.01,
+              "null_std": 0.0997,
+              "Z": -0.1,
+              "p_ge": 1.0,
+              "p_le": 0.99
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.025,
+              "null_std": 0.1565,
+              "Z": -0.16,
+              "p_ge": 1.0,
+              "p_le": 0.9751
+            }
+          },
+          "grid_2_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.0,
+              "null_std": 0.0,
+              "Z": 0.0,
+              "p_ge": 1.0,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.0,
+              "null_std": 0.0,
+              "Z": 0.0,
+              "p_ge": 1.0,
+              "p_le": 1.0
+            }
+          },
+          "participation_pct": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.3,
+              "null_std": 1.7102,
+              "Z": -0.175,
+              "p_ge": 1.0,
+              "p_le": 0.9701
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.6,
+              "null_std": 2.3808,
+              "Z": -0.252,
+              "p_ge": 1.0,
+              "p_le": 0.9403
+            }
+          },
+          "same_site": 0,
+          "cross_site": 0,
+          "squares": []
+        },
+        "elapsed_sec": 0.42
+      },
+      "NonCore_Z_157": {
+        "name": "NonCore_Z_157",
+        "N_types": 98,
+        "N_distinct_signs": 64,
+        "mean_word_len": 3.3673,
+        "H_bigram_cond_obs": 2.4687,
+        "S2_smoothing_alpha": 0.7442,
+        "S2_H_bigram_cond_calibrated": 2.5549,
+        "n_nulls_each": 200,
+        "harris": {
+          "H_succ_1": {
+            "S1": {
+              "obs": 1.7821,
+              "null_mean": 2.1467,
+              "null_std": 0.1484,
+              "Z": -2.456,
+              "p_ge": 1.0,
+              "p_le": 0.005
+            },
+            "S2": {
+              "obs": 1.7821,
+              "null_mean": 2.1236,
+              "null_std": 0.162,
+              "Z": -2.107,
+              "p_ge": 0.9851,
+              "p_le": 0.0199
+            }
+          },
+          "H_succ_2": {
+            "S1": {
+              "obs": 0.2195,
+              "null_mean": 0.1785,
+              "null_std": 0.0658,
+              "Z": 0.623,
+              "p_ge": 0.2687,
+              "p_le": 0.7562
+            },
+            "S2": {
+              "obs": 0.2195,
+              "null_mean": 0.2046,
+              "null_std": 0.0647,
+              "Z": 0.23,
+              "p_ge": 0.403,
+              "p_le": 0.6368
+            }
+          },
+          "sharp_succ": {
+            "S1": {
+              "obs": -1.5626,
+              "null_mean": -1.9682,
+              "null_std": 0.1488,
+              "Z": 2.726,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": -1.5626,
+              "null_mean": -1.919,
+              "null_std": 0.164,
+              "Z": 2.172,
+              "p_ge": 0.0249,
+              "p_le": 0.9801
+            }
+          },
+          "H_pred_1": {
+            "S1": {
+              "obs": 1.4043,
+              "null_mean": 1.7594,
+              "null_std": 0.109,
+              "Z": -3.259,
+              "p_ge": 1.0,
+              "p_le": 0.005
+            },
+            "S2": {
+              "obs": 1.4043,
+              "null_mean": 1.5877,
+              "null_std": 0.1245,
+              "Z": -1.473,
+              "p_ge": 0.9204,
+              "p_le": 0.0846
+            }
+          },
+          "H_pred_2": {
+            "S1": {
+              "obs": 0.1097,
+              "null_mean": 0.0885,
+              "null_std": 0.0412,
+              "Z": 0.517,
+              "p_ge": 0.3284,
+              "p_le": 0.7114
+            },
+            "S2": {
+              "obs": 0.1097,
+              "null_mean": 0.1088,
+              "null_std": 0.0487,
+              "Z": 0.02,
+              "p_ge": 0.4627,
+              "p_le": 0.5622
+            }
+          },
+          "sharp_pred": {
+            "S1": {
+              "obs": -1.2946,
+              "null_mean": -1.6709,
+              "null_std": 0.1211,
+              "Z": 3.108,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": -1.2946,
+              "null_mean": -1.4789,
+              "null_std": 0.1409,
+              "Z": 1.308,
+              "p_ge": 0.0945,
+              "p_le": 0.9104
+            }
+          },
+          "fwd_peak_frac": {
+            "S1": {
+              "obs": 0.0469,
+              "null_mean": 0.0163,
+              "null_std": 0.0208,
+              "Z": 1.471,
+              "p_ge": 0.0945,
+              "p_le": 0.9154
+            },
+            "S2": {
+              "obs": 0.0469,
+              "null_mean": 0.0298,
+              "null_std": 0.0272,
+              "Z": 0.629,
+              "p_ge": 0.2438,
+              "p_le": 0.7662
+            }
+          },
+          "bwd_peak_frac": {
+            "S1": {
+              "obs": 0.0625,
+              "null_mean": 0.0168,
+              "null_std": 0.0229,
+              "Z": 1.999,
+              "p_ge": 0.0547,
+              "p_le": 0.9552
+            },
+            "S2": {
+              "obs": 0.0625,
+              "null_mean": 0.0312,
+              "null_std": 0.0282,
+              "Z": 1.11,
+              "p_ge": 0.1343,
+              "p_le": 0.8806
+            }
+          }
+        },
+        "mdl": {
+          "n_unique_morphs": 100,
+          "bits_saved_per_word": {
+            "S1": {
+              "obs": 0.7923,
+              "null_mean": 0.3507,
+              "null_std": 0.1598,
+              "Z": 2.764,
+              "p_ge": 0.0199,
+              "p_le": 0.9851
+            },
+            "S2": {
+              "obs": 0.7923,
+              "null_mean": 0.5115,
+              "null_std": 0.1771,
+              "Z": 1.586,
+              "p_ge": 0.0647,
+              "p_le": 0.9403
+            }
+          },
+          "pct_words_segmented": {
+            "S1": {
+              "obs": 27.551,
+              "null_mean": 19.1786,
+              "null_std": 7.7714,
+              "Z": 1.077,
+              "p_ge": 0.1642,
+              "p_le": 0.8806
+            },
+            "S2": {
+              "obs": 27.551,
+              "null_mean": 23.0867,
+              "null_std": 6.9014,
+              "Z": 0.647,
+              "p_ge": 0.2886,
+              "p_le": 0.7761
+            }
+          },
+          "induced_morphs_ge3": [
+            {
+              "role": "stem",
+              "morph": "wa-pi",
+              "len": 2,
+              "obs_count": 3,
+              "s1_mean": 0.005,
+              "Z_S1": 42.356,
+              "p_S1": 0.005,
+              "s2_mean": 0.15,
+              "Z_S2": 5.497,
+              "p_S2": 0.0199,
+              "survives_both_p05": true,
+              "examples": [
+                "P:a + S:wa-pi",
+                "P:ja + S:wa-pi",
+                "S:wa-pi + F:ti-na-ra2"
+              ]
+            },
+            {
+              "role": "stem",
+              "morph": "si-te",
+              "len": 2,
+              "obs_count": 3,
+              "s1_mean": 0.11,
+              "Z_S1": 8.061,
+              "p_S1": 0.005,
+              "s2_mean": 0.195,
+              "Z_S2": 4.82,
+              "p_S2": 0.0199,
+              "survives_both_p05": true,
+              "examples": [
+                "P:ke + S:si-te",
+                "P:qe + S:si-te"
+              ]
+            },
+            {
+              "role": "stem",
+              "morph": "i-ja",
+              "len": 2,
+              "obs_count": 3,
+              "s1_mean": 0.115,
+              "Z_S1": 8.608,
+              "p_S1": 0.005,
+              "s2_mean": 0.455,
+              "Z_S2": 2.824,
+              "p_S2": 0.0547,
+              "survives_both_p05": false,
+              "examples": [
+                "S:i-ja + F:te",
+                "P:su-ki-ri-te + S:i-ja"
+              ]
+            },
+            {
+              "role": "stem",
+              "morph": "a-re",
+              "len": 2,
+              "obs_count": 3,
+              "s1_mean": 0.3,
+              "Z_S1": 4.489,
+              "p_S1": 0.01,
+              "s2_mean": 0.6,
+              "Z_S2": 2.336,
+              "p_S2": 0.0995,
+              "survives_both_p05": false,
+              "examples": [
+                "S:a-re + F:ne-si-di-*301-pi-ke-pa-ja-ta-ri-se-te-ri-mu-a-ja-ku",
+                "S:a-re + F:sa-na"
+              ]
+            },
+            {
+              "role": "stem",
+              "morph": "ja-sa",
+              "len": 2,
+              "obs_count": 3,
+              "s1_mean": 0.165,
+              "Z_S1": 6.06,
+              "p_S1": 0.005,
+              "s2_mean": 0.58,
+              "Z_S2": 2.238,
+              "p_S2": 0.0896,
+              "survives_both_p05": false,
+              "examples": [
+                "S:ja-sa + F:ja",
+                "S:ja-sa + F:ra-a-na-ne"
+              ]
+            },
+            {
+              "role": "prefix",
+              "morph": "a",
+              "len": 1,
+              "obs_count": 11,
+              "s1_mean": 10.09,
+              "Z_S1": 0.133,
+              "p_S1": 0.6468,
+              "s2_mean": 10.235,
+              "Z_S2": 0.126,
+              "p_S2": 0.6219,
+              "survives_both_p05": false,
+              "examples": [
+                "P:a + S:*301-ki-ta-a",
+                "P:a + S:da-ra",
+                "P:a + S:ka-nu-za-ti",
+                "P:a + S:mi-ja-ru",
+                "P:a + S:pa-ki"
+              ]
+            }
+          ]
+        },
+        "kober": {
+          "total": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.2,
+              "null_std": 0.5112,
+              "Z": -0.391,
+              "p_ge": 1.0,
+              "p_le": 0.8358
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.13,
+              "null_std": 0.3371,
+              "Z": -0.386,
+              "p_ge": 1.0,
+              "p_le": 0.8706
+            }
+          },
+          "grid_1_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.075,
+              "null_std": 0.316,
+              "Z": -0.237,
+              "p_ge": 1.0,
+              "p_le": 0.9403
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.045,
+              "null_std": 0.2078,
+              "Z": -0.217,
+              "p_ge": 1.0,
+              "p_le": 0.9552
+            }
+          },
+          "grid_2_1": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.115,
+              "null_std": 0.3639,
+              "Z": -0.316,
+              "p_ge": 1.0,
+              "p_le": 0.8955
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.085,
+              "null_std": 0.2796,
+              "Z": -0.304,
+              "p_ge": 1.0,
+              "p_le": 0.9154
+            }
+          },
+          "grid_2_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.01,
+              "null_std": 0.0997,
+              "Z": -0.1,
+              "p_ge": 1.0,
+              "p_le": 0.99
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.0,
+              "null_std": 0.0,
+              "Z": 0.0,
+              "p_ge": 1.0,
+              "p_le": 1.0
+            }
+          },
+          "participation_pct": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.7602,
+              "null_std": 1.7982,
+              "Z": -0.423,
+              "p_ge": 1.0,
+              "p_le": 0.8358
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.5306,
+              "null_std": 1.3761,
+              "Z": -0.386,
+              "p_ge": 1.0,
+              "p_le": 0.8706
+            }
+          },
+          "same_site": 0,
+          "cross_site": 0,
+          "squares": []
+        },
+        "elapsed_sec": 1.52
+      },
+      "Core_Libation_45": {
+        "name": "Core_Libation_45",
+        "N_types": 49,
+        "N_distinct_signs": 48,
+        "mean_word_len": 4.2653,
+        "H_bigram_cond_obs": 1.7373,
+        "S2_smoothing_alpha": 0.2046,
+        "S2_H_bigram_cond_calibrated": 1.7338,
+        "n_nulls_each": 200,
+        "harris": {
+          "H_succ_1": {
+            "S1": {
+              "obs": 1.6271,
+              "null_mean": 2.4109,
+              "null_std": 0.2016,
+              "Z": -3.888,
+              "p_ge": 1.0,
+              "p_le": 0.005
+            },
+            "S2": {
+              "obs": 1.6271,
+              "null_mean": 1.9088,
+              "null_std": 0.1926,
+              "Z": -1.463,
+              "p_ge": 0.9154,
+              "p_le": 0.0896
+            }
+          },
+          "H_succ_2": {
+            "S1": {
+              "obs": 0.4156,
+              "null_mean": 0.288,
+              "null_std": 0.1044,
+              "Z": 1.222,
+              "p_ge": 0.0945,
+              "p_le": 0.9104
+            },
+            "S2": {
+              "obs": 0.4156,
+              "null_mean": 0.5572,
+              "null_std": 0.1403,
+              "Z": -1.009,
+              "p_ge": 0.8806,
+              "p_le": 0.1294
+            }
+          },
+          "sharp_succ": {
+            "S1": {
+              "obs": -1.2115,
+              "null_mean": -2.1229,
+              "null_std": 0.2227,
+              "Z": 4.092,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": -1.2115,
+              "null_mean": -1.3516,
+              "null_std": 0.2593,
+              "Z": 0.54,
+              "p_ge": 0.2786,
+              "p_le": 0.7264
+            }
+          },
+          "H_pred_1": {
+            "S1": {
+              "obs": 0.7984,
+              "null_mean": 1.4078,
+              "null_std": 0.1411,
+              "Z": -4.317,
+              "p_ge": 1.0,
+              "p_le": 0.005
+            },
+            "S2": {
+              "obs": 0.7984,
+              "null_mean": 0.9081,
+              "null_std": 0.1615,
+              "Z": -0.679,
+              "p_ge": 0.7662,
+              "p_le": 0.2537
+            }
+          },
+          "H_pred_2": {
+            "S1": {
+              "obs": 0.0408,
+              "null_mean": 0.0925,
+              "null_std": 0.0586,
+              "Z": -0.883,
+              "p_ge": 0.9353,
+              "p_le": 0.3234
+            },
+            "S2": {
+              "obs": 0.0408,
+              "null_mean": 0.2589,
+              "null_std": 0.0919,
+              "Z": -2.373,
+              "p_ge": 1.0,
+              "p_le": 0.0199
+            }
+          },
+          "sharp_pred": {
+            "S1": {
+              "obs": -0.7575,
+              "null_mean": -1.3152,
+              "null_std": 0.1596,
+              "Z": 3.495,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": -0.7575,
+              "null_mean": -0.6492,
+              "null_std": 0.2068,
+              "Z": -0.524,
+              "p_ge": 0.7264,
+              "p_le": 0.2886
+            }
+          },
+          "fwd_peak_frac": {
+            "S1": {
+              "obs": 0.4419,
+              "null_mean": 0.0221,
+              "null_std": 0.0329,
+              "Z": 12.756,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": 0.4419,
+              "null_mean": 0.196,
+              "null_std": 0.0837,
+              "Z": 2.939,
+              "p_ge": 0.0149,
+              "p_le": 0.99
+            }
+          },
+          "bwd_peak_frac": {
+            "S1": {
+              "obs": 0.2093,
+              "null_mean": 0.0369,
+              "null_std": 0.0383,
+              "Z": 4.501,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": 0.2093,
+              "null_mean": 0.1932,
+              "null_std": 0.0821,
+              "Z": 0.196,
+              "p_ge": 0.4478,
+              "p_le": 0.5771
+            }
+          }
+        },
+        "mdl": {
+          "n_unique_morphs": 51,
+          "bits_saved_per_word": {
+            "S1": {
+              "obs": 3.3233,
+              "null_mean": 0.3487,
+              "null_std": 0.2088,
+              "Z": 14.245,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": 3.3233,
+              "null_mean": 1.6534,
+              "null_std": 0.4546,
+              "Z": 3.673,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            }
+          },
+          "pct_words_segmented": {
+            "S1": {
+              "obs": 57.1429,
+              "null_mean": 36.0204,
+              "null_std": 14.3781,
+              "Z": 1.469,
+              "p_ge": 0.1045,
+              "p_le": 0.9154
+            },
+            "S2": {
+              "obs": 57.1429,
+              "null_mean": 57.4796,
+              "null_std": 9.7837,
+              "Z": -0.034,
+              "p_ge": 0.597,
+              "p_le": 0.4776
+            }
+          },
+          "induced_morphs_ge3": [
+            {
+              "role": "stem",
+              "morph": "sa-sa-ra-me",
+              "len": 4,
+              "obs_count": 3,
+              "s1_mean": 0.0,
+              "Z_S1": 10.0,
+              "p_S1": 0.005,
+              "s2_mean": 0.03,
+              "Z_S2": 13.37,
+              "p_S2": 0.005,
+              "survives_both_p05": true,
+              "examples": [
+                "P:a + S:sa-sa-ra-me",
+                "P:ja + S:sa-sa-ra-me"
+              ]
+            },
+            {
+              "role": "prefix",
+              "morph": "a-ta-i-*301",
+              "len": 4,
+              "obs_count": 3,
+              "s1_mean": 0.0,
+              "Z_S1": 10.0,
+              "p_S1": 0.005,
+              "s2_mean": 0.0,
+              "Z_S2": 10.0,
+              "p_S2": 0.005,
+              "survives_both_p05": true,
+              "examples": [
+                "P:a-ta-i-*301 + S:de-ka",
+                "P:a-ta-i-*301 + S:wa-e",
+                "P:a-ta-i-*301 + S:wa-ja"
+              ]
+            },
+            {
+              "role": "stem",
+              "morph": "sa-sa-ra",
+              "len": 3,
+              "obs_count": 3,
+              "s1_mean": 0.0,
+              "Z_S1": 10.0,
+              "p_S1": 0.005,
+              "s2_mean": 0.115,
+              "Z_S2": 5.328,
+              "p_S2": 0.0149,
+              "survives_both_p05": true,
+              "examples": [
+                "P:a + S:sa-sa-ra",
+                "P:ja + S:sa-sa-ra",
+                "P:ja + S:sa-sa-ra + F:ma"
+              ]
+            },
+            {
+              "role": "stem",
+              "morph": "i-da",
+              "len": 2,
+              "obs_count": 5,
+              "s1_mean": 0.105,
+              "Z_S1": 12.443,
+              "p_S1": 0.005,
+              "s2_mean": 1.83,
+              "Z_S2": 1.379,
+              "p_S2": 0.1642,
+              "survives_both_p05": false,
+              "examples": [
+                "S:i-da + F:a",
+                "S:i-da + F:da",
+                "S:i-da + F:ma-te",
+                "S:i-da + F:mi"
+              ]
+            },
+            {
+              "role": "prefix",
+              "morph": "ja",
+              "len": 1,
+              "obs_count": 6,
+              "s1_mean": 2.645,
+              "Z_S1": 0.693,
+              "p_S1": 0.2338,
+              "s2_mean": 2.655,
+              "Z_S2": 0.868,
+              "p_S2": 0.2637,
+              "survives_both_p05": false,
+              "examples": [
+                "P:ja + S:di-ki-tu",
+                "P:ja + S:i-nwa-ro",
+                "P:ja + S:sa-sa-ra",
+                "P:ja + S:sa-sa-ra + F:ma",
+                "P:ja + S:sa-sa-ra-me"
+              ]
+            },
+            {
+              "role": "prefix",
+              "morph": "a",
+              "len": 1,
+              "obs_count": 6,
+              "s1_mean": 7.165,
+              "Z_S1": -0.189,
+              "p_S1": 0.597,
+              "s2_mean": 5.845,
+              "Z_S2": 0.031,
+              "p_S2": 0.5572,
+              "survives_both_p05": false,
+              "examples": [
+                "P:a + S:ko-a-ne",
+                "P:a + S:re-pi-re-na",
+                "P:a + S:ro-te",
+                "P:a + S:sa-mu-ne",
+                "P:a + S:sa-sa-ra"
+              ]
+            }
+          ]
+        },
+        "kober": {
+          "total": {
+            "S1": {
+              "obs": 1.0,
+              "null_mean": 0.01,
+              "null_std": 0.0997,
+              "Z": 9.925,
+              "p_ge": 0.0149,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": 1.0,
+              "null_mean": 0.04,
+              "null_std": 0.1965,
+              "Z": 4.887,
+              "p_ge": 0.0448,
+              "p_le": 1.0
+            }
+          },
+          "grid_1_2": {
+            "S1": {
+              "obs": 1.0,
+              "null_mean": 0.0,
+              "null_std": 0.0,
+              "Z": 10.0,
+              "p_ge": 0.005,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": 1.0,
+              "null_mean": 0.025,
+              "null_std": 0.1565,
+              "Z": 6.229,
+              "p_ge": 0.0299,
+              "p_le": 1.0
+            }
+          },
+          "grid_2_1": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.01,
+              "null_std": 0.0997,
+              "Z": -0.1,
+              "p_ge": 1.0,
+              "p_le": 0.99
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.005,
+              "null_std": 0.0707,
+              "Z": -0.071,
+              "p_ge": 1.0,
+              "p_le": 0.995
+            }
+          },
+          "grid_2_2": {
+            "S1": {
+              "obs": 0.0,
+              "null_mean": 0.0,
+              "null_std": 0.0,
+              "Z": 0.0,
+              "p_ge": 1.0,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": 0.0,
+              "null_mean": 0.01,
+              "null_std": 0.0997,
+              "Z": -0.1,
+              "p_ge": 1.0,
+              "p_le": 0.99
+            }
+          },
+          "participation_pct": {
+            "S1": {
+              "obs": 8.1633,
+              "null_mean": 0.0816,
+              "null_std": 0.8143,
+              "Z": 9.925,
+              "p_ge": 0.0149,
+              "p_le": 1.0
+            },
+            "S2": {
+              "obs": 8.1633,
+              "null_mean": 0.3265,
+              "null_std": 1.6037,
+              "Z": 4.887,
+              "p_ge": 0.0448,
+              "p_le": 1.0
+            }
+          },
+          "same_site": 0,
+          "cross_site": 1,
+          "squares": [
+            {
+              "category": "1+2",
+              "A": "a",
+              "B": "ja",
+              "X": "sa-sa-ra",
+              "Y": "sa-sa-ra-me",
+              "forms": [
+                "a-sa-sa-ra",
+                "a-sa-sa-ra-me",
+                "ja-sa-sa-ra",
+                "ja-sa-sa-ra-me"
+              ],
+              "same_site": false,
+              "shared_sites": [],
+              "all_sites": [
+                "Iouktas",
+                "Palaikastro",
+                "Prassa",
+                "Psykhro",
+                "Troullos"
+              ],
+              "form_sites": {
+                "a-sa-sa-ra": [
+                  "Palaikastro"
+                ],
+                "a-sa-sa-ra-me": [
+                  "Iouktas",
+                  "Prassa"
+                ],
+                "ja-sa-sa-ra": [
+                  "Iouktas"
+                ],
+                "ja-sa-sa-ra-me": [
+                  "Iouktas",
+                  "Palaikastro",
+                  "Psykhro",
+                  "Troullos"
+                ]
+              }
+            }
+          ]
+        },
+        "elapsed_sec": 0.96
+      }
+    }
+  },
+  "task_13_2_ch_archanes_la_bridge": {
+    "deduplication_audit": {
+      "total_records_in_file": 387,
+      "excluded_synthetic_records": [
+        "ARCHANES_FORMULA",
+        "ARKALOCHORI_AXE"
+      ],
+      "n_unique_chic_records": 331,
+      "n_post_chic_records": 54,
+      "synthetic_summary_archanes_formula": {
+        "id": "ARCHANES_FORMULA",
+        "site": "Archanes/Phourni (4), Knossos (1), Moni Odigitria (1)",
+        "date": "EM III – MM IA (c. 2100–1900 BCE)",
+        "note": "Excluded from ALL statistical tests to prevent double-counting."
+      }
+    },
+    "fmv2021_mergers_affecting_archanes": {
+      "175": "042"
+    },
+    "witness_inventory": {
+      "n_chic_witnesses_raw": 16,
+      "n_chic_witnesses_fmv": 16,
+      "n_chic_full_2seg_witnesses": 8,
+      "n_chic_042_019_only": 8,
+      "n_post_chic_witnesses": 2,
+      "chic_site_counts": {
+        "Knossos": 3,
+        "Samothrace": 3,
+        "Crete (provenance uncertain)": 2,
+        "Archanes": 4,
+        "Crete (provenance unknown)": 2,
+        "Gouves": 1,
+        "Moni Odigitria": 1
+      },
+      "chic_category_counts": {
+        "empreintes": 5,
+        "sceaux": 11
+      },
+      "chic_date_counts": {
+        "Undated": 9,
+        "MM II ?-[III]": 3,
+        "MM II": 1,
+        "MM I A": 3
+      },
+      "witnesses_chic_raw": [
+        {
+          "id": "CHIC_134",
+          "corpus_layer": "CHIC",
+          "site": "Knossos",
+          "category": "empreintes",
+          "object_type": "Pendule (I)",
+          "date": "Undated",
+          "raw_sequences": "042-019",
+          "has_042_019": true,
+          "has_019_095": false,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_135",
+          "corpus_layer": "CHIC",
+          "site": "Samothrace",
+          "category": "empreintes",
+          "object_type": "Rondelle (I)",
+          "date": "MM II ?-[III]",
+          "raw_sequences": "042-019",
+          "has_042_019": true,
+          "has_019_095": false,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_136",
+          "corpus_layer": "CHIC",
+          "site": "Samothrace",
+          "category": "empreintes",
+          "object_type": "Rondelle (I)",
+          "date": "MM II ?-[III]",
+          "raw_sequences": "042-019",
+          "has_042_019": true,
+          "has_019_095": false,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_137",
+          "corpus_layer": "CHIC",
+          "site": "Samothrace",
+          "category": "empreintes",
+          "object_type": "Boulette (I)",
+          "date": "MM II ?-[III]",
+          "raw_sequences": "042-019",
+          "has_042_019": true,
+          "has_019_095": false,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_179",
+          "corpus_layer": "CHIC",
+          "site": "Knossos",
+          "category": "empreintes",
+          "object_type": "Scellé (I)",
+          "date": "MM II",
+          "raw_sequences": "042-019 | | 019-095[",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_201",
+          "corpus_layer": "CHIC",
+          "site": "Crete (provenance uncertain)",
+          "category": "sceaux",
+          "object_type": "Sceau-cylindre (S)",
+          "date": "Undated",
+          "raw_sequences": "X 042-019-•-•",
+          "has_042_019": true,
+          "has_019_095": false,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_202",
+          "corpus_layer": "CHIC",
+          "site": "Archanes",
+          "category": "sceaux",
+          "object_type": "Discoïde (S)",
+          "date": "Undated",
+          "raw_sequences": "042-019 | 019-095-052",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_203",
+          "corpus_layer": "CHIC",
+          "site": "Knossos",
+          "category": "sceaux",
+          "object_type": "Discoïde (S)",
+          "date": "MM I A",
+          "raw_sequences": "042-019 | 019-095-052",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_205",
+          "corpus_layer": "CHIC",
+          "site": "Crete (provenance unknown)",
+          "category": "sceaux",
+          "object_type": "Cylindre aplati (S)",
+          "date": "Undated",
+          "raw_sequences": "X 042-019 | 019-095-052",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_222",
+          "corpus_layer": "CHIC",
+          "site": "Crete (provenance unknown)",
+          "category": "sceaux",
+          "object_type": "Prisme a 3 faces (S)",
+          "date": "Undated",
+          "raw_sequences": "042-019-070-009 ><",
+          "has_042_019": true,
+          "has_019_095": false,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_251",
+          "corpus_layer": "CHIC",
+          "site": "Archanes",
+          "category": "sceaux",
+          "object_type": "Gable (S)",
+          "date": "Undated",
+          "raw_sequences": "019-095-052 | 042-019 | 094-038 ><",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_252",
+          "corpus_layer": "CHIC",
+          "site": "Archanes",
+          "category": "sceaux",
+          "object_type": "Gable (S)",
+          "date": "MM I A",
+          "raw_sequences": "019-095-052 | 042-019 | 062-•-•-•",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_292",
+          "corpus_layer": "CHIC",
+          "site": "Gouves",
+          "category": "sceaux",
+          "object_type": "Prisme à 4 faces (S)",
+          "date": "Undated",
+          "raw_sequences": "042-019 | ⋋ | Σ | 019-095-052 | Ϙ | Δ",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_301",
+          "corpus_layer": "CHIC",
+          "site": "Crete (provenance uncertain)",
+          "category": "sceaux",
+          "object_type": "Prisme à 4 faces (S)",
+          "date": "Undated",
+          "raw_sequences": "X 044-049 | X 044-005 | X 018-046 | X 042-019-031",
+          "has_042_019": true,
+          "has_019_095": false,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_313",
+          "corpus_layer": "CHIC",
+          "site": "Moni Odigitria",
+          "category": "sceaux",
+          "object_type": "Cube (S)",
+          "date": "Undated",
+          "raw_sequences": "042-019 | 019-095-052",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": false
+        },
+        {
+          "id": "CHIC_315",
+          "corpus_layer": "CHIC",
+          "site": "Archanes",
+          "category": "sceaux",
+          "object_type": "Barre à 4 faces (S)",
+          "date": "MM I A",
+          "raw_sequences": "042-019 | 019-095-052",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": false
+        }
+      ],
+      "witnesses_post_chic": [
+        {
+          "id": "KN_S_4_4_001",
+          "corpus_layer": "post_CHIC",
+          "site": "Knossos",
+          "category": "post_chic_seal",
+          "object_type": "Four-faced seal in glass paste or steatite (Ephorie inv. D 3702), found August 2016 by Ath",
+          "date": "Undated",
+          "raw_sequences": "042-019-019-095-052 | 042-010 | 302-308-309 | *181-*164-*165",
+          "has_042_019": true,
+          "has_019_095": true,
+          "has_095_052": true,
+          "has_019_095_052": true,
+          "has_both_segments": true,
+          "has_fused_sequence": true
+        },
+        {
+          "id": "CR_S_1_1_007",
+          "corpus_layer": "post_CHIC",
+          "site": "Crete (post-CHIC)",
+          "category": "post_chic_seal",
+          "object_type": "Fragmentary Petschaft in chlorite (BM GR/R 1947.0926.13), datable on stylistic grounds to ",
+          "date": "Undated",
+          "raw_sequences": "042-019",
+          "has_042_019": true,
+          "has_019_095": false,
+          "has_095_052": false,
+          "has_019_095_052": false,
+          "has_both_segments": false,
+          "has_fused_sequence": false
+        }
+      ]
+    },
+    "collocation_strength": {
+      "chic_only_raw": {
+        "n_docs_with_multisign_segs": 300,
+        "n_segments": 574,
+        "n_sign_tokens": 1518,
+        "sign_unigram_counts": {
+          "042": 66,
+          "019": 60,
+          "095": 9,
+          "052": 12
+        },
+        "042-019": {
+          "obs_count": 16,
+          "pmi_bits": 3.302,
+          "null_mean": 1.62,
+          "null_sd": 1.248,
+          "z_score": 11.519,
+          "p_10k": 0.0001
+        },
+        "019-095": {
+          "obs_count": 9,
+          "pmi_bits": 5.346,
+          "null_mean": 0.215,
+          "null_sd": 0.458,
+          "z_score": 19.174,
+          "p_10k": 0.0001
+        },
+        "095-052": {
+          "obs_count": 8,
+          "pmi_bits": 7.498,
+          "null_mean": 0.049,
+          "null_sd": 0.222,
+          "z_score": 35.811,
+          "p_10k": 0.0001
+        },
+        "019-095-052": {
+          "obs_count": 8,
+          "pmi_bits": 13.511,
+          "null_mean": 0.001,
+          "null_sd": 0.024,
+          "z_score": 326.656,
+          "p_10k": 0.0001
+        },
+        "doc_level_cooccurrence_042_019_vs_019_095_052": {
+          "table_2x2": [
+            [
+              8,
+              8
+            ],
+            [
+              0,
+              284
+            ]
+          ],
+          "both": 8,
+          "only_042_019": 8,
+          "only_019_095_052": 0,
+          "neither": 284,
+          "fisher_p_two_sided": 8.689709060298694e-12,
+          "odds_ratio": 999.0
+        }
+      },
+      "chic_only_fmv2021": {
+        "n_docs_with_multisign_segs": 300,
+        "n_segments": 574,
+        "n_sign_tokens": 1518,
+        "sign_unigram_counts": {
+          "042": 66,
+          "019": 60,
+          "095": 9,
+          "052": 12
+        },
+        "042-019": {
+          "obs_count": 16,
+          "pmi_bits": 3.302,
+          "null_mean": 1.616,
+          "null_sd": 1.226,
+          "z_score": 11.731,
+          "p_10k": 0.0001
+        },
+        "019-095": {
+          "obs_count": 9,
+          "pmi_bits": 5.346,
+          "null_mean": 0.222,
+          "null_sd": 0.467,
+          "z_score": 18.794,
+          "p_10k": 0.0001
+        },
+        "095-052": {
+          "obs_count": 8,
+          "pmi_bits": 7.498,
+          "null_mean": 0.045,
+          "null_sd": 0.212,
+          "z_score": 37.579,
+          "p_10k": 0.0001
+        },
+        "019-095-052": {
+          "obs_count": 8,
+          "pmi_bits": 13.511,
+          "null_mean": 0.001,
+          "null_sd": 0.028,
+          "z_score": 282.913,
+          "p_10k": 0.0001
+        },
+        "doc_level_cooccurrence_042_019_vs_019_095_052": {
+          "table_2x2": [
+            [
+              8,
+              8
+            ],
+            [
+              0,
+              284
+            ]
+          ],
+          "both": 8,
+          "only_042_019": 8,
+          "only_019_095_052": 0,
+          "neither": 284,
+          "fisher_p_two_sided": 8.689709060298694e-12,
+          "odds_ratio": 999.0
+        }
+      },
+      "chic_plus_post_chic_raw": {
+        "n_docs_with_multisign_segs": 321,
+        "n_segments": 612,
+        "n_sign_tokens": 1638,
+        "sign_unigram_counts": {
+          "042": 77,
+          "019": 66,
+          "095": 10,
+          "052": 13
+        },
+        "042-019": {
+          "obs_count": 18,
+          "pmi_bits": 3.211,
+          "null_mean": 1.937,
+          "null_sd": 1.362,
+          "z_score": 11.79,
+          "p_10k": 0.0001
+        },
+        "019-095": {
+          "obs_count": 10,
+          "pmi_bits": 5.308,
+          "null_mean": 0.261,
+          "null_sd": 0.499,
+          "z_score": 19.523,
+          "p_10k": 0.0001
+        },
+        "095-052": {
+          "obs_count": 9,
+          "pmi_bits": 7.5,
+          "null_mean": 0.05,
+          "null_sd": 0.22,
+          "z_score": 40.63,
+          "p_10k": 0.0001
+        },
+        "019-095-052": {
+          "obs_count": 9,
+          "pmi_bits": 13.443,
+          "null_mean": 0.001,
+          "null_sd": 0.03,
+          "z_score": 300.09,
+          "p_10k": 0.0001
+        },
+        "doc_level_cooccurrence_042_019_vs_019_095_052": {
+          "table_2x2": [
+            [
+              9,
+              9
+            ],
+            [
+              0,
+              303
+            ]
+          ],
+          "both": 9,
+          "only_042_019": 9,
+          "only_019_095_052": 0,
+          "neither": 303,
+          "fisher_p_two_sided": 5.459769264677458e-13,
+          "odds_ratio": 999.0
+        }
+      }
+    },
+    "geographic_and_support_shift": {
+      "ch_archanes_supports": {
+        "Portable seal/impression": 16
+      },
+      "la_s3_n_docs": 19,
+      "la_s3_supports": {
+        "Stone libation table/vessel": 15,
+        "Clay/painted vessel": 2,
+        "Silver pin": 1,
+        "Terracotta statuette": 1
+      },
+      "la_s3_sites": {
+        "Iouktas": 6,
+        "Khania": 1,
+        "Knossos": 1,
+        "Palaikastro": 6,
+        "Platanos": 1,
+        "Poros Herakleiou": 1,
+        "Prassa": 1,
+        "Psykhro": 1,
+        "Troullos": 1
+      },
+      "la_s3_variants": {
+        "JA-SA-SA-RA-ME": 9,
+        "A-SA-SA-RA-ME": 3,
+        "SA-SA-RA-MI": 1,
+        "JA-SA-SA-RA-MA-NA": 1,
+        "RA-ME": 1,
+        "JA-SA-SA": 1,
+        "A-SA-SA-RA": 1,
+        "JA-SA": 1,
+        "RI-QE-TI-A-SA-SA-RA": 1
+      },
+      "support_shift_fisher_2x2": {
+        "table": [
+          [
+            16,
+            0
+          ],
+          [
+            0,
+            19
+          ]
+        ],
+        "p_two_sided": 2.463097291394716e-10
+      },
+      "off_crete_ch_witnesses": [
+        "CHIC_135",
+        "CHIC_136",
+        "CHIC_137"
+      ]
+    },
+    "structural_transformation_bridge": {
+      "ch_2seg_canonical": "042-019 | 019-095-052  ->  a-sa | sa-ra-ne",
+      "ch_post_chic_fused_bridge": "KN_S_4_4_001: 042-019-019-095-052 (single face, Neopalatial Knossos Bougada Metochi)",
+      "la_s3_fused_canonical": "A/JA-SA-SA-RA-ME (13x), -MA-NA (1x), -MI (1x), -RA (1x)",
+      "morphological_shift": "2-segment cross-face formula (a-sa | sa-ra-ne) fuses into 1-word 5-6 sign compound (A/JA-SA-SA-RA-ME/-MA-NA/-MI) with final nasal-sign alternation CH 052 (ne) -> LA -ME/-MA-NA/-MI and initial A-/JA- hiatus/prefix alternation.",
+      "sign_correspondences": [
+        {
+          "ch_number": "042",
+          "linear_a_sign": "AB08",
+          "linear_a_name": "a",
+          "linear_b_value": "a",
+          "confidence": "HIGH",
+          "goal26_verdict": {
+            "verdict": "SUPPORTED",
+            "p_value": 0.0093,
+            "composite": 0.9806,
+            "occurrences": 71,
+            "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+          },
+          "goal27_verdict": null
+        },
+        {
+          "ch_number": "019",
+          "linear_a_sign": "AB31",
+          "linear_a_name": "sa",
+          "linear_b_value": "sa",
+          "confidence": "HIGH",
+          "goal26_verdict": {
+            "verdict": "SUPPORTED",
+            "p_value": 0.0271,
+            "composite": 0.8353,
+            "occurrences": 62,
+            "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+          },
+          "goal27_verdict": null
+        },
+        {
+          "ch_number": "095",
+          "linear_a_sign": "AB60",
+          "linear_a_name": "ra",
+          "linear_b_value": "ra",
+          "confidence": "HIGH",
+          "goal26_verdict": {
+            "verdict": "SUPPORTED",
+            "p_value": 0.0477,
+            "composite": 0.6462,
+            "occurrences": 9,
+            "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+          },
+          "goal27_verdict": null
+        },
+        {
+          "ch_number": "052",
+          "linear_a_sign": "AB24",
+          "linear_a_name": "ne",
+          "linear_b_value": "ne",
+          "confidence": "HIGH",
+          "goal26_verdict": {
+            "verdict": "INDETERMINATE",
+            "p_value": 0.1067,
+            "composite": 0.6841,
+            "occurrences": 12,
+            "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+          },
+          "goal27_verdict": {
+            "verdict": "CANDIDATE",
+            "p_value": 0.011,
+            "note": "re-scored with expanded seeds; formula-final -ne firmed (was p=0.107)",
+            "battery": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)"
+          }
+        }
+      ]
+    }
+  },
+  "task_13_3_sanctuary_dialect_and_a_ja": {
+    "sanctuary_dialect_geography": {
+      "n_aligned_slot_tokens": 85,
+      "n_sanctuaries": 17,
+      "overall_nmi_sanctuary_vs_slot_variant": {
+        "n": 85,
+        "obs_nmi": 0.4726,
+        "null_mean": 0.4309,
+        "null_sd": 0.0201,
+        "z_score": 2.071,
+        "p_value": 0.0208,
+        "n_perms": 5000
+      },
+      "per_slot_nmi": {
+        "S1": {
+          "n": 18,
+          "obs_nmi": 0.5498,
+          "null_mean": 0.4738,
+          "null_sd": 0.0751,
+          "z_score": 1.012,
+          "p_value": 0.16937,
+          "n_perms": 5000,
+          "variant_by_site": {
+            "*301-WA": {
+              "Iouktas": 1
+            },
+            "A-NA-TI-*301-WA-JA": {
+              "Iouktas": 1
+            },
+            "A-TA-I-*301-DE-KA": {
+              "Zakros": 1
+            },
+            "A-TA-I-*301-WA-E": {
+              "Palaikastro": 1
+            },
+            "A-TA-I-*301-WA-JA": {
+              "Iouktas": 3,
+              "Kophinas": 1,
+              "Palaikastro": 1,
+              "Syme": 5,
+              "Troullos": 1
+            },
+            "JA-TA-I-*301-U-JA": {
+              "Apodoulou": 1
+            },
+            "TA-NA-I-*301-...": {
+              "Iouktas": 1,
+              "Psykhro": 1
+            }
+          }
+        },
+        "S2": {
+          "n": 5,
+          "obs_nmi": 1.0,
+          "null_mean": 0.2803,
+          "null_sd": 0.3592,
+          "z_score": 2.004,
+          "p_value": 0.19956,
+          "n_perms": 5000,
+          "variant_by_site": {
+            "A/JA-DI-KI-TE-TE-...": {
+              "Palaikastro": 4
+            },
+            "JA-DI-KI-TU": {
+              "Iouktas": 1
+            }
+          }
+        },
+        "S3": {
+          "n": 19,
+          "obs_nmi": 0.548,
+          "null_mean": 0.513,
+          "null_sd": 0.0698,
+          "z_score": 0.502,
+          "p_value": 0.30774,
+          "n_perms": 5000,
+          "variant_by_site": {
+            "A-SA-SA-RA": {
+              "Palaikastro": 1
+            },
+            "A-SA-SA-RA-ME": {
+              "Iouktas": 1,
+              "Palaikastro": 1,
+              "Prassa": 1
+            },
+            "JA-SA": {
+              "Palaikastro": 1
+            },
+            "JA-SA-SA-RA-MA-NA": {
+              "Knossos": 1
+            },
+            "JA-SA-SA-RA-ME": {
+              "Iouktas": 5,
+              "Palaikastro": 2,
+              "Platanos": 1,
+              "Psykhro": 1,
+              "Troullos": 1
+            },
+            "RA-ME": {
+              "Palaikastro": 1
+            },
+            "RI-QE-TI-A-SA-SA-RA": {
+              "Poros Herakleiou": 1
+            },
+            "]-SA-SA-RA-MI": {
+              "Khania": 1
+            }
+          }
+        },
+        "S4": {
+          "n": 13,
+          "obs_nmi": 0.1265,
+          "null_mean": 0.2233,
+          "null_sd": 0.0907,
+          "z_score": -1.066,
+          "p_value": 0.88802,
+          "n_perms": 5000,
+          "variant_by_site": {
+            "U-NA-KA-NA-SI": {
+              "Apodoulou": 1,
+              "Iouktas": 2,
+              "Kophinas": 1,
+              "Palaikastro": 3,
+              "Syme": 2,
+              "Troullos": 1
+            },
+            "U-NA-RU-KA-...": {
+              "Iouktas": 1,
+              "Palaikastro": 2
+            }
+          }
+        },
+        "S5": {
+          "n": 9,
+          "obs_nmi": 0.504,
+          "null_mean": 0.4594,
+          "null_sd": 0.0956,
+          "z_score": 0.467,
+          "p_value": 0.52669,
+          "n_perms": 5000,
+          "variant_by_site": {
+            "I-PI": {
+              "Palaikastro": 1
+            },
+            "I-PI-NA-MA": {
+              "Apodoulou": 1,
+              "Iouktas": 2,
+              "Kophinas": 1,
+              "Troullos": 1,
+              "Vrysinas": 1
+            },
+            "I-PI-NA-MI-NA": {
+              "Palaikastro": 2
+            }
+          }
+        },
+        "S6": {
+          "n": 9,
+          "obs_nmi": 0.5503,
+          "null_mean": 0.3437,
+          "null_sd": 0.0983,
+          "z_score": 2.102,
+          "p_value": 0.10018,
+          "n_perms": 5000,
+          "variant_by_site": {
+            "SI-RU-TE": {
+              "Iouktas": 3,
+              "Kophinas": 1,
+              "Syme": 1,
+              "Vrysinas": 1
+            },
+            "SI-RU-[": {
+              "Palaikastro": 2,
+              "Troullos": 1
+            }
+          }
+        },
+        "S7": {
+          "n": 12,
+          "obs_nmi": 0.7995,
+          "null_mean": 0.6621,
+          "null_sd": 0.0498,
+          "z_score": 2.761,
+          "p_value": 0.0152,
+          "n_perms": 5000,
+          "variant_by_site": {
+            "I-DA": {
+              "Iouktas": 2,
+              "Nerokurou": 1,
+              "Palaikastro": 2
+            },
+            "I-DA-A": {
+              "Kophinas": 1
+            },
+            "I-DA-DA": {
+              "Crete": 1
+            },
+            "I-DA-MA-TE": {
+              "Arkhalkhori": 2
+            },
+            "I-DA-MI": {
+              "Syme": 1
+            },
+            "TA-NA-...": {
+              "Iouktas": 1,
+              "Prassa": 1
+            }
+          }
+        }
+      },
+      "key_isogloss_fisher_tests": {
+        "S5_Palaikastro_IPINAMINA_vs_IPINAMA": {
+          "table_2x2": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "p_two_sided": 0.03571,
+          "odds_ratio": 999.0
+        },
+        "S4_Palaikastro_UNARUKA_vs_UNAKANASI": {
+          "table_2x2": [
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "p_two_sided": 0.51049,
+          "odds_ratio": 4.67
+        },
+        "S2_Palaikastro_DIKITETE_vs_Iouktas_DIKITU": {
+          "table_2x2": [
+            [
+              4,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "p_two_sided": 0.2,
+          "odds_ratio": 999.0
+        },
+        "Pooled_EastCrete_Palaikastro_S2_S4_S5": {
+          "table_2x2": [
+            [
+              8,
+              3
+            ],
+            [
+              1,
+              14
+            ]
+          ],
+          "p_two_sided": 0.00081,
+          "odds_ratio": 37.33
+        }
+      }
+    },
+    "a_vs_ja_analysis": {
+      "n_total_witnesses": 37,
+      "n_A": 21,
+      "n_JA": 16,
+      "H_hiatus_position_raw": {
+        "table_2x2": [
+          [
+            15,
+            6
+          ],
+          [
+            3,
+            13
+          ]
+        ],
+        "A_init": 15,
+        "A_noninit": 6,
+        "JA_init": 3,
+        "JA_noninit": 13,
+        "fisher_p_two_sided": 0.00255,
+        "odds_ratio": 10.833
+      },
+      "H_hiatus_position_strict_left_intact": {
+        "n_excluded_left_broken": 4,
+        "excluded_docs": [
+          "IOZa8",
+          "IOZb10",
+          "PKZa15",
+          "SYZa1"
+        ],
+        "table_2x2": [
+          [
+            12,
+            6
+          ],
+          [
+            2,
+            13
+          ]
+        ],
+        "A_init": 12,
+        "A_noninit": 6,
+        "JA_init": 2,
+        "JA_noninit": 13,
+        "fisher_p_two_sided": 0.003989,
+        "odds_ratio": 13.0
+      },
+      "per_slot_a_ja": {
+        "S1": {
+          "A_init_raw": 13,
+          "A_noninit_raw": 1,
+          "JA_init_raw": 1,
+          "JA_noninit_raw": 0,
+          "fisher_p_two_sided": 1.0,
+          "odds_ratio": 0.0
+        },
+        "S2": {
+          "A_init_raw": 0,
+          "A_noninit_raw": 2,
+          "JA_init_raw": 1,
+          "JA_noninit_raw": 2,
+          "fisher_p_two_sided": 1.0,
+          "odds_ratio": 0.0
+        },
+        "S3": {
+          "A_init_raw": 2,
+          "A_noninit_raw": 3,
+          "JA_init_raw": 1,
+          "JA_noninit_raw": 11,
+          "fisher_p_two_sided": 0.19118,
+          "odds_ratio": 7.333
+        }
+      },
+      "slot_confound_S1_vs_S3_A_vs_JA": {
+        "table_2x2": [
+          [
+            14,
+            1
+          ],
+          [
+            5,
+            12
+          ]
+        ],
+        "fisher_p_two_sided": 0.000297,
+        "odds_ratio": 33.6
+      },
+      "H_hiatus_preceding_vowel_noninit": {
+        "A_prev_vowel": {
+          "e": 3,
+          "a": 2,
+          "i": 1
+        },
+        "JA_prev_vowel": {
+          "a": 2,
+          "u": 1,
+          "i": 4,
+          "e": 3
+        },
+        "front_ie_vs_aou_table": [
+          [
+            7,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "front_ie_fisher_p_two_sided": 1.0,
+        "prev_i_only_fisher_p_two_sided": 0.58791
+      },
+      "H_harmony_within_inscription": {
+        "n_multi_slot_vessels": 5,
+        "n_concordant_vessels": 3,
+        "binomial_p_vessels": 1.0,
+        "n_adjacent_pairs": 7,
+        "n_concordant_pairs": 5,
+        "n_discordant_pairs": 2,
+        "binomial_p_pairs": 0.45312,
+        "vessels": [
+          {
+            "doc_id": "IOZa2",
+            "site": "Iouktas",
+            "slots": [
+              "S1",
+              "S2",
+              "S3"
+            ],
+            "prefixes": [
+              "A",
+              "JA",
+              "JA"
+            ],
+            "tokens": [
+              "A-TA-I-*301-WA-JA",
+              "JA-DI-KI-TU",
+              "JA-SA-SA-RA-ME"
+            ],
+            "all_concordant": false
+          },
+          {
+            "doc_id": "PKZa11",
+            "site": "Palaikastro",
+            "slots": [
+              "S1",
+              "S2",
+              "S3"
+            ],
+            "prefixes": [
+              "A",
+              "A",
+              "A"
+            ],
+            "tokens": [
+              "A-TA-I-*301-WA-E",
+              "A-DI-KI-TE-TE",
+              "A-SA-SA-RA-ME"
+            ],
+            "all_concordant": true
+          },
+          {
+            "doc_id": "PKZa12",
+            "site": "Palaikastro",
+            "slots": [
+              "S1",
+              "S2"
+            ],
+            "prefixes": [
+              "A",
+              "A"
+            ],
+            "tokens": [
+              "A-TA-I-*301-WA-JA",
+              "A-DI-KI-TE"
+            ],
+            "all_concordant": true
+          },
+          {
+            "doc_id": "PKZa8",
+            "site": "Palaikastro",
+            "slots": [
+              "S2",
+              "S3"
+            ],
+            "prefixes": [
+              "JA",
+              "JA"
+            ],
+            "tokens": [
+              "JA-DI-KI-TE-TE-*307-PU₂-RE",
+              "JA-SA"
+            ],
+            "all_concordant": true
+          },
+          {
+            "doc_id": "TLZa1",
+            "site": "Troullos",
+            "slots": [
+              "S1",
+              "S3"
+            ],
+            "prefixes": [
+              "A",
+              "JA"
+            ],
+            "tokens": [
+              "A-TA-I-*301-WA-JA",
+              "JA-SA-SA-RA-ME"
+            ],
+            "all_concordant": false
+          }
+        ]
+      },
+      "sanctuary_conditioning": {
+        "counts_by_site": {
+          "Apodoulou": {
+            "A": 0,
+            "JA": 1
+          },
+          "Iouktas": {
+            "A": 5,
+            "JA": 6
+          },
+          "Knossos": {
+            "A": 0,
+            "JA": 1
+          },
+          "Kophinas": {
+            "A": 1,
+            "JA": 0
+          },
+          "Palaikastro": {
+            "A": 6,
+            "JA": 5
+          },
+          "Platanos": {
+            "A": 0,
+            "JA": 1
+          },
+          "Poros Herakleiou": {
+            "A": 1,
+            "JA": 0
+          },
+          "Prassa": {
+            "A": 1,
+            "JA": 0
+          },
+          "Psykhro": {
+            "A": 0,
+            "JA": 1
+          },
+          "Syme": {
+            "A": 5,
+            "JA": 0
+          },
+          "Troullos": {
+            "A": 1,
+            "JA": 1
+          },
+          "Zakros": {
+            "A": 1,
+            "JA": 0
+          }
+        },
+        "nmi_site_vs_prefix": {
+          "n": 37,
+          "obs_nmi": 0.1812,
+          "null_mean": 0.1532,
+          "null_sd": 0.0289,
+          "z_score": 0.968,
+          "p_value": 0.16677,
+          "n_perms": 5000
+        }
+      },
+      "chronological_conditioning": {
+        "Undated": {
+          "A": 8,
+          "JA": 7
+        },
+        "LM I / LM IA": {
+          "A": 7,
+          "JA": 5
+        },
+        "MM III–LM I": {
+          "A": 3,
+          "JA": 4
+        },
+        "LM IB": {
+          "A": 2,
+          "JA": 0
+        },
+        "LM IIIA": {
+          "A": 1,
+          "JA": 0
+        }
+      },
+      "corpus_wide_control_sigla_db": {
+        "all": {
+          "A_init": 35,
+          "A_noninit": 48,
+          "JA_init": 6,
+          "JA_noninit": 13,
+          "position_fisher_p_two_sided": 0.44736,
+          "position_odds_ratio": 1.58,
+          "A_prev_vowel": {
+            "a": 16,
+            "u": 5,
+            "o": 2,
+            "e": 9,
+            "i": 6
+          },
+          "JA_prev_vowel": {
+            "u": 2,
+            "i": 5,
+            "a": 3
+          },
+          "post_ie_vs_aou_fisher_p_two_sided": 0.72093,
+          "post_ie_vs_aou_odds_ratio": 1.533
+        },
+        "admin": {
+          "A_init": 26,
+          "A_noninit": 46,
+          "JA_init": 5,
+          "JA_noninit": 9,
+          "position_fisher_p_two_sided": 1.0,
+          "position_odds_ratio": 1.017,
+          "A_prev_vowel": {
+            "a": 16,
+            "u": 5,
+            "o": 2,
+            "e": 8,
+            "i": 5
+          },
+          "JA_prev_vowel": {
+            "u": 2,
+            "i": 3,
+            "a": 2
+          },
+          "post_ie_vs_aou_fisher_p_two_sided": 1.0,
+          "post_ie_vs_aou_odds_ratio": 1.327
+        },
+        "votive": {
+          "A_init": 4,
+          "A_noninit": 0,
+          "JA_init": 0,
+          "JA_noninit": 3,
+          "position_fisher_p_two_sided": 0.02857,
+          "position_odds_ratio": 999.0,
+          "A_prev_vowel": {},
+          "JA_prev_vowel": {
+            "i": 2,
+            "a": 1
+          },
+          "post_ie_vs_aou_fisher_p_two_sided": 1.0,
+          "post_ie_vs_aou_odds_ratio": 0.0
+        }
+      },
+      "all_witnesses": [
+        {
+          "doc_id": "APZa1",
+          "site": "Apodoulou",
+          "context": "",
+          "slot": "S1",
+          "token": "JA-TA-I-*301-U-JA",
+          "prefix": "JA",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa12",
+          "site": "Iouktas",
+          "context": "LMI",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": false,
+          "prev_token": "[?]-[?]",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa16",
+          "site": "Iouktas",
+          "context": "MM III B–LM I",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "]*123",
+          "prev_last_sign": "*123",
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa2",
+          "site": "Iouktas",
+          "context": "MM III – LM I",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa2",
+          "site": "Iouktas",
+          "context": "MM III – LM I",
+          "slot": "S2",
+          "token": "JA-DI-KI-TU",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-TA-I-*301-WA-JA",
+          "prev_last_sign": "JA",
+          "prev_vowel": "a",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa2",
+          "site": "Iouktas",
+          "context": "MM III – LM I",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "JA-DI-KI-TU",
+          "prev_last_sign": "TU",
+          "prev_vowel": "u",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa3",
+          "site": "Iouktas",
+          "context": "",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa6",
+          "site": "Iouktas",
+          "context": "LMIA",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "I-NA-TA-I-ZU-DI-SI-KA",
+          "prev_last_sign": "KA",
+          "prev_vowel": "a",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa7",
+          "site": "Iouktas",
+          "context": "LMI",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa8",
+          "site": "Iouktas",
+          "context": "LMI",
+          "slot": "S1",
+          "token": "A-NA-TI-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": true,
+          "left_intact": false,
+          "prev_token": "<LACUNA_LEFT>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZa9",
+          "site": "Iouktas",
+          "context": "",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "IOZb10",
+          "site": "Iouktas",
+          "context": "LMI",
+          "slot": "S3",
+          "token": "A-SA-SA-RA-ME",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": true,
+          "left_intact": false,
+          "prev_token": "<LACUNA_LEFT>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "KNZa10",
+          "site": "Knossos",
+          "context": "LMIA",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-MA-NA",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "]TA-NU-MU-TI",
+          "prev_last_sign": "TI",
+          "prev_vowel": "i",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "KOZa1",
+          "site": "Kophinas",
+          "context": "LMIB",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa11",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-E",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa11",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S2",
+          "token": "A-DI-KI-TE-TE",
+          "prefix": "A",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-TA-I-*301-WA-E",
+          "prev_last_sign": "E",
+          "prev_vowel": "e",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa11",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S3",
+          "token": "A-SA-SA-RA-ME",
+          "prefix": "A",
+          "token_index": 5,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-KO-A-NE",
+          "prev_last_sign": "NE",
+          "prev_vowel": "e",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa12",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa12",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S2",
+          "token": "A-DI-KI-TE",
+          "prefix": "A",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-TA-I-*301-WA-JA",
+          "prev_last_sign": "JA",
+          "prev_vowel": "a",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa14",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S3",
+          "token": "JA-SA-SA",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "]-TU-ME-I",
+          "prev_last_sign": "I",
+          "prev_vowel": "i",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa15",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S2",
+          "token": "JA-DI-KI-TE-TE-DU-PU₂-RE",
+          "prefix": "JA",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": true,
+          "left_intact": false,
+          "prev_token": "<LACUNA_LEFT>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa27",
+          "site": "Palaikastro",
+          "context": "Neopalatial",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": false,
+          "prev_token": "[…]",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa4",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S3",
+          "token": "A-SA-SA-RA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa8",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S2",
+          "token": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+          "prefix": "JA",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "PA₃-E",
+          "prev_last_sign": "E",
+          "prev_vowel": "e",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PKZa8",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S3",
+          "token": "JA-SA",
+          "prefix": "JA",
+          "token_index": 4,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "TU-ME-I",
+          "prev_last_sign": "I",
+          "prev_vowel": "i",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PLZf1",
+          "site": "Platanos",
+          "context": "LMI",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 3,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "U-QE-TI",
+          "prev_last_sign": "TI",
+          "prev_vowel": "i",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "POZc1",
+          "site": "Poros Herakleiou",
+          "context": "LMIIIA1–2",
+          "slot": "S3",
+          "token": "RI-QE-TI-A-SA-SA-RA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "RI-QE-TI",
+          "prev_last_sign": "TI",
+          "prev_vowel": "i",
+          "is_fused_medial": true
+        },
+        {
+          "doc_id": "PRZa1",
+          "site": "Prassa",
+          "context": "LMIA",
+          "slot": "S3",
+          "token": "A-SA-SA-RA-ME",
+          "prefix": "A",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "SE-TO-I-JA",
+          "prev_last_sign": "JA",
+          "prev_vowel": "a",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "PSZa2",
+          "site": "Psykhro",
+          "context": "MM III–LM I",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 3,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "[…]-JA-(TI/E)",
+          "prev_last_sign": "TI/E",
+          "prev_vowel": "e",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "SYZa1",
+          "site": "Syme",
+          "context": "MMIIIB",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": true,
+          "left_intact": false,
+          "prev_token": "<LACUNA_LEFT>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "SYZa2",
+          "site": "Syme",
+          "context": "LMI",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "SYZa3",
+          "site": "Syme",
+          "context": "MM IIIB terminus post quem",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "SYZa4",
+          "site": "Syme",
+          "context": "LMIA",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "SYZa8",
+          "site": "Syme",
+          "context": "LMIA",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "TLZa1",
+          "site": "Troullos",
+          "context": "",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "TLZa1",
+          "site": "Troullos",
+          "context": "",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "O-SU-QA-RE",
+          "prev_last_sign": "RE",
+          "prev_vowel": "e",
+          "is_fused_medial": false
+        },
+        {
+          "doc_id": "ZAZb3",
+          "site": "Zakros",
+          "context": "LMIB",
+          "slot": "S1",
+          "token": "A-TA-I-*301-DE-KA",
+          "prefix": "A",
+          "token_index": 5,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-SE",
+          "prev_last_sign": "SE",
+          "prev_vowel": "e",
+          "is_fused_medial": false
+        }
+      ]
+    }
+  }
+}

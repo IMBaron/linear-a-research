@@ -1,0 +1,4869 @@
+{
+  "metadata": {
+    "branch": "Branch 12 — Roundel Receipt Law & Non-KU-RO Accounting Ratios",
+    "seed": 20261203,
+    "n_permutations": 5000,
+    "python_stdlib_only": true,
+    "zero_semantic_leakage": true,
+    "inputs": [
+      "data/pinned/kaphtor_corpus.json",
+      "data/pinned/kaphtor_sigla_db.json",
+      "data/pinned/navarre_corpus.json",
+      "data/pinned/navarre_physical_objects.json",
+      "reports/branch6_ligatures.json"
+    ]
+  },
+  "task_12_1_roundel_receipt_law": {
+    "corpus_join_summary": {
+      "sigla_sealed_roundel_records": 132,
+      "unique_physical_sealed_roundels": 115,
+      "two_sided_roundels_deduplicated": 17,
+      "joined_to_kaphtor_records": 132,
+      "joined_to_navarre_records": 132,
+      "with_dimensions_cm": 132
+    },
+    "hallager_direct_4_numeral_roundels": [
+      {
+        "roundel": "GO Wc 1",
+        "in_sigla_db": true,
+        "cms_seal": "CMS II,6 no. 159",
+        "motif": "bull",
+        "dimensions_cm": [
+          3.5,
+          3.5,
+          1.0
+        ],
+        "seal_count": 5,
+        "incised_numeral_str": "5",
+        "incised_numeral_val": 5.0,
+        "incised_inscription": "GOWc1a: A-SA-SU-MA-I-SE | GOWc1b: *23M 5",
+        "seal_to_numeral_ratio": 1.0,
+        "status": "EXACT_1_TO_1_MATCH"
+      },
+      {
+        "roundel": "HT Wc 3024",
+        "in_sigla_db": false,
+        "cms_seal": null,
+        "motif": null,
+        "dimensions_cm": null,
+        "seal_count": null,
+        "incised_numeral_str": "6",
+        "incised_numeral_val": 6.0,
+        "incised_inscription": "HTWc3024: A-RA-TU-ME *22F 6",
+        "seal_to_numeral_ratio": null,
+        "status": "NO_CMS_COUNT_IN_SIGLA_DB"
+      },
+      {
+        "roundel": "MA Wc <5>",
+        "in_sigla_db": true,
+        "cms_seal": "CMS II,6",
+        "motif": "two birds",
+        "dimensions_cm": [
+          2.7,
+          2.5,
+          0.5
+        ],
+        "seal_count": 1,
+        "incised_numeral_str": "4",
+        "incised_numeral_val": 4.0,
+        "incised_inscription": "MAWc<5>: A-SA-DA-KA GRA+E 4",
+        "seal_to_numeral_ratio": 0.25,
+        "status": "MISMATCH"
+      },
+      {
+        "roundel": "PH Wc 41",
+        "in_sigla_db": true,
+        "cms_seal": "CMS II,5 no. 97",
+        "motif": "cross and dot",
+        "dimensions_cm": [
+          2.0,
+          2.1,
+          1.0
+        ],
+        "seal_count": 4,
+        "incised_numeral_str": "1 1/2",
+        "incised_numeral_val": 1.5,
+        "incised_inscription": "PHWc41: VIN 1 ¹⁄₂",
+        "seal_to_numeral_ratio": 2.6667,
+        "status": "MISMATCH"
+      }
+    ],
+    "bonus_fraction_or_numeral_roundels": [
+      {
+        "kaphtor_key": "GOWc3",
+        "words": [
+          "*809",
+          "𐄑,𐄈"
+        ],
+        "quantity_tokens": [
+          "𐄑,𐄈"
+        ],
+        "seal_count": null,
+        "cms_seal": null
+      },
+      {
+        "kaphtor_key": "HTWc3001",
+        "words": [
+          "PA-SE-JA",
+          "¹⁄₂"
+        ],
+        "quantity_tokens": [
+          "¹⁄₂"
+        ],
+        "seal_count": 3,
+        "cms_seal": "CMS II,6 no. 142"
+      },
+      {
+        "kaphtor_key": "HTWc3019",
+        "words": [
+          "WA",
+          "¹⁄₄"
+        ],
+        "quantity_tokens": [
+          "¹⁄₄"
+        ],
+        "seal_count": 3,
+        "cms_seal": "CMS II,6 no. 33"
+      },
+      {
+        "kaphtor_key": "KEWc2",
+        "words": [
+          "¹⁄₅",
+          "?"
+        ],
+        "quantity_tokens": [
+          "¹⁄₅"
+        ],
+        "seal_count": 1,
+        "cms_seal": "null"
+      },
+      {
+        "kaphtor_key": "PHWc46",
+        "words": [
+          "*328",
+          "¹⁄₄"
+        ],
+        "quantity_tokens": [
+          "¹⁄₄"
+        ],
+        "seal_count": null,
+        "cms_seal": null
+      }
+    ],
+    "rim_impression_ergonomics": {
+      "all_132_records": {
+        "label": "All 132 SigLA roundel records",
+        "n_with_dims": 132,
+        "seal_count_stats": {
+          "n": 132,
+          "mean": 4.25,
+          "sd": 2.824,
+          "median": 4.0,
+          "q25": 2.0,
+          "q75": 6.0,
+          "iqr": 4.0,
+          "min": 1.0,
+          "max": 15.0
+        },
+        "diameter_cm_stats": {
+          "n": 132,
+          "mean": 3.4223,
+          "sd": 1.1451,
+          "median": 3.05,
+          "q25": 2.55,
+          "q75": 4.175,
+          "iqr": 1.625,
+          "min": 1.4,
+          "max": 7.2
+        },
+        "circumference_cm_stats": {
+          "n": 132,
+          "mean": 10.7516,
+          "sd": 3.5973,
+          "median": 9.5819,
+          "q25": 8.0111,
+          "q75": 13.1161,
+          "iqr": 5.105,
+          "min": 4.3982,
+          "max": 22.6195
+        },
+        "rim_spacing_all_cm_per_seal": {
+          "n": 132,
+          "mean": 3.5444,
+          "sd": 2.3474,
+          "median": 2.6704,
+          "q25": 1.9871,
+          "q75": 3.927,
+          "iqr": 1.9399,
+          "min": 1.309,
+          "max": 11.781
+        },
+        "rim_spacing_multi_imp_cm_per_seal": {
+          "n": 113,
+          "mean": 2.6849,
+          "sd": 0.9453,
+          "median": 2.4609,
+          "q25": 1.9242,
+          "q75": 3.4558,
+          "iqr": 1.5316,
+          "min": 1.309,
+          "max": 5.969
+        },
+        "spearman_seal_count_vs_circumference": {
+          "n": 132,
+          "stat": 0.6888,
+          "p_perm_two_sided": 0.0002
+        },
+        "pearson_seal_count_vs_circumference": {
+          "n": 132,
+          "stat": 0.798,
+          "p_perm_two_sided": 0.0002
+        },
+        "spearman_seal_count_vs_thickness": {
+          "n": 132,
+          "stat": 0.4545,
+          "p_perm_two_sided": 0.0002
+        }
+      },
+      "deduplicated_115_physical": {
+        "label": "Deduplicated 115 physical roundels",
+        "n_with_dims": 115,
+        "seal_count_stats": {
+          "n": 115,
+          "mean": 4.5043,
+          "sd": 2.8879,
+          "median": 4.0,
+          "q25": 2.0,
+          "q75": 6.0,
+          "iqr": 4.0,
+          "min": 1.0,
+          "max": 15.0
+        },
+        "diameter_cm_stats": {
+          "n": 115,
+          "mean": 3.5026,
+          "sd": 1.1806,
+          "median": 3.25,
+          "q25": 2.575,
+          "q75": 4.25,
+          "iqr": 1.675,
+          "min": 1.4,
+          "max": 7.2
+        },
+        "circumference_cm_stats": {
+          "n": 115,
+          "mean": 11.0038,
+          "sd": 3.7088,
+          "median": 10.2102,
+          "q25": 8.0896,
+          "q75": 13.3518,
+          "iqr": 5.2622,
+          "min": 4.3982,
+          "max": 22.6195
+        },
+        "rim_spacing_all_cm_per_seal": {
+          "n": 115,
+          "mean": 3.3355,
+          "sd": 2.1997,
+          "median": 2.5395,
+          "q25": 1.9714,
+          "q75": 3.6128,
+          "iqr": 1.6414,
+          "min": 1.309,
+          "max": 11.781
+        },
+        "rim_spacing_multi_imp_cm_per_seal": {
+          "n": 102,
+          "mean": 2.6441,
+          "sd": 0.9357,
+          "median": 2.4303,
+          "q25": 1.8948,
+          "q75": 3.3674,
+          "iqr": 1.4726,
+          "min": 1.309,
+          "max": 5.969
+        },
+        "spearman_seal_count_vs_circumference": {
+          "n": 115,
+          "stat": 0.7295,
+          "p_perm_two_sided": 0.0002
+        },
+        "pearson_seal_count_vs_circumference": {
+          "n": 115,
+          "stat": 0.8073,
+          "p_perm_two_sided": 0.0002
+        },
+        "spearman_seal_count_vs_thickness": {
+          "n": 115,
+          "stat": 0.4516,
+          "p_perm_two_sided": 0.0002
+        }
+      },
+      "khania_physical_only": {
+        "label": "Khania physical roundels only",
+        "n_with_dims": 81,
+        "seal_count_stats": {
+          "n": 81,
+          "mean": 5.2346,
+          "sd": 2.9592,
+          "median": 5.0,
+          "q25": 3.0,
+          "q75": 7.0,
+          "iqr": 4.0,
+          "min": 1.0,
+          "max": 15.0
+        },
+        "diameter_cm_stats": {
+          "n": 81,
+          "mean": 3.8519,
+          "sd": 1.1644,
+          "median": 3.65,
+          "q25": 2.95,
+          "q75": 4.6,
+          "iqr": 1.65,
+          "min": 2.0,
+          "max": 7.2
+        },
+        "circumference_cm_stats": {
+          "n": 81,
+          "mean": 12.1009,
+          "sd": 3.6582,
+          "median": 11.4668,
+          "q25": 9.2677,
+          "q75": 14.4513,
+          "iqr": 5.1836,
+          "min": 6.2832,
+          "max": 22.6195
+        },
+        "rim_spacing_all_cm_per_seal": {
+          "n": 81,
+          "mean": 2.9058,
+          "sd": 1.5467,
+          "median": 2.4871,
+          "q25": 1.885,
+          "q75": 3.4558,
+          "iqr": 1.5708,
+          "min": 1.309,
+          "max": 9.5819
+        },
+        "rim_spacing_multi_imp_cm_per_seal": {
+          "n": 77,
+          "mean": 2.6284,
+          "sd": 0.9505,
+          "median": 2.4347,
+          "q25": 1.8588,
+          "q75": 3.3379,
+          "iqr": 1.4791,
+          "min": 1.309,
+          "max": 5.969
+        },
+        "spearman_seal_count_vs_circumference": {
+          "n": 81,
+          "stat": 0.7848,
+          "p_perm_two_sided": 0.0002
+        },
+        "pearson_seal_count_vs_circumference": {
+          "n": 81,
+          "stat": 0.817,
+          "p_perm_two_sided": 0.0002
+        },
+        "spearman_seal_count_vs_thickness": {
+          "n": 81,
+          "stat": 0.408,
+          "p_perm_two_sided": 0.0002
+        }
+      },
+      "haghia_triada_physical_only": {
+        "label": "Haghia Triada physical roundels only",
+        "n_with_dims": 19,
+        "seal_count_stats": {
+          "n": 19,
+          "mean": 2.6842,
+          "sd": 1.0569,
+          "median": 3.0,
+          "q25": 2.0,
+          "q75": 3.0,
+          "iqr": 1.0,
+          "min": 1.0,
+          "max": 5.0
+        },
+        "diameter_cm_stats": {
+          "n": 19,
+          "mean": 2.3316,
+          "sd": 0.4279,
+          "median": 2.35,
+          "q25": 2.175,
+          "q75": 2.525,
+          "iqr": 0.35,
+          "min": 1.4,
+          "max": 3.1
+        },
+        "circumference_cm_stats": {
+          "n": 19,
+          "mean": 7.3249,
+          "sd": 1.3443,
+          "median": 7.3827,
+          "q25": 6.833,
+          "q75": 7.9326,
+          "iqr": 1.0996,
+          "min": 4.3982,
+          "max": 9.7389
+        },
+        "rim_spacing_all_cm_per_seal": {
+          "n": 19,
+          "mean": 3.2203,
+          "sd": 1.7389,
+          "median": 2.9845,
+          "q25": 2.0813,
+          "q75": 3.6128,
+          "iqr": 1.5315,
+          "min": 1.4661,
+          "max": 9.2677
+        },
+        "rim_spacing_multi_imp_cm_per_seal": {
+          "n": 17,
+          "mean": 2.7675,
+          "sd": 0.8534,
+          "median": 2.906,
+          "q25": 1.9635,
+          "q75": 3.5343,
+          "iqr": 1.5708,
+          "min": 1.4661,
+          "max": 4.0841
+        },
+        "spearman_seal_count_vs_circumference": {
+          "n": 19,
+          "stat": 0.1877,
+          "p_perm_two_sided": 0.44631
+        },
+        "pearson_seal_count_vs_circumference": {
+          "n": 19,
+          "stat": 0.1645,
+          "p_perm_two_sided": 0.5031
+        },
+        "spearman_seal_count_vs_thickness": {
+          "n": 19,
+          "stat": 0.1623,
+          "p_perm_two_sided": 0.5137
+        }
+      }
+    },
+    "site_stratification_132": {
+      "groups": {
+        "Khania": {
+          "n": 83,
+          "mean": 5.2048,
+          "sd": 2.9291,
+          "median": 5.0,
+          "q25": 3.0,
+          "q75": 6.5,
+          "iqr": 3.5,
+          "min": 1.0,
+          "max": 15.0
+        },
+        "Haghia Triada": {
+          "n": 27,
+          "mean": 2.7407,
+          "sd": 1.1298,
+          "median": 3.0,
+          "q25": 2.0,
+          "q75": 3.5,
+          "iqr": 1.5,
+          "min": 1.0,
+          "max": 5.0
+        },
+        "Phaistos": {
+          "n": 9,
+          "mean": 1.5556,
+          "sd": 1.0138,
+          "median": 1.0,
+          "q25": 1.0,
+          "q75": 2.0,
+          "iqr": 1.0,
+          "min": 1.0,
+          "max": 4.0
+        },
+        "Knossos": {
+          "n": 5,
+          "mean": 3.8,
+          "sd": 3.3466,
+          "median": 3.0,
+          "q25": 1.0,
+          "q75": 5.0,
+          "iqr": 4.0,
+          "min": 1.0,
+          "max": 9.0
+        },
+        "Mallia": {
+          "n": 3,
+          "mean": 2.6667,
+          "sd": 2.8868,
+          "median": 1.0,
+          "q25": 1.0,
+          "q75": 3.5,
+          "iqr": 2.5,
+          "min": 1.0,
+          "max": 6.0
+        },
+        "Gournia": {
+          "n": 2,
+          "mean": 5.0,
+          "sd": 0.0,
+          "median": 5.0,
+          "q25": 5.0,
+          "q75": 5.0,
+          "iqr": 0.0,
+          "min": 5.0,
+          "max": 5.0
+        },
+        "Kea": {
+          "n": 2,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "q25": 1.0,
+          "q75": 1.0,
+          "iqr": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "Zakros": {
+          "n": 1,
+          "mean": 2.0,
+          "sd": 0.0,
+          "median": 2.0,
+          "q25": 2.0,
+          "q75": 2.0,
+          "iqr": 0.0,
+          "min": 2.0,
+          "max": 2.0
+        }
+      },
+      "kruskal_wallis": {
+        "k_groups": 8,
+        "n_total": 132,
+        "H": 39.1502,
+        "p_perm": 0.0002
+      }
+    },
+    "site_stratification_115_physical": {
+      "groups": {
+        "Khania": {
+          "n": 81,
+          "mean": 5.2346,
+          "sd": 2.9592,
+          "median": 5.0,
+          "q25": 3.0,
+          "q75": 7.0,
+          "iqr": 4.0,
+          "min": 1.0,
+          "max": 15.0
+        },
+        "Haghia Triada": {
+          "n": 19,
+          "mean": 2.6842,
+          "sd": 1.0569,
+          "median": 3.0,
+          "q25": 2.0,
+          "q75": 3.0,
+          "iqr": 1.0,
+          "min": 1.0,
+          "max": 5.0
+        },
+        "Phaistos": {
+          "n": 6,
+          "mean": 1.6667,
+          "sd": 1.2111,
+          "median": 1.0,
+          "q25": 1.0,
+          "q75": 1.75,
+          "iqr": 0.75,
+          "min": 1.0,
+          "max": 4.0
+        },
+        "Knossos": {
+          "n": 4,
+          "mean": 4.5,
+          "sd": 3.4157,
+          "median": 4.0,
+          "q25": 2.5,
+          "q75": 6.0,
+          "iqr": 3.5,
+          "min": 1.0,
+          "max": 9.0
+        },
+        "Mallia": {
+          "n": 2,
+          "mean": 3.5,
+          "sd": 3.5355,
+          "median": 3.5,
+          "q25": 2.25,
+          "q75": 4.75,
+          "iqr": 2.5,
+          "min": 1.0,
+          "max": 6.0
+        },
+        "Gournia": {
+          "n": 1,
+          "mean": 5.0,
+          "sd": 0.0,
+          "median": 5.0,
+          "q25": 5.0,
+          "q75": 5.0,
+          "iqr": 0.0,
+          "min": 5.0,
+          "max": 5.0
+        },
+        "Kea": {
+          "n": 1,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "q25": 1.0,
+          "q75": 1.0,
+          "iqr": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "Zakros": {
+          "n": 1,
+          "mean": 2.0,
+          "sd": 0.0,
+          "median": 2.0,
+          "q25": 2.0,
+          "q75": 2.0,
+          "iqr": 0.0,
+          "min": 2.0,
+          "max": 2.0
+        }
+      },
+      "kruskal_wallis": {
+        "k_groups": 8,
+        "n_total": 115,
+        "H": 27.2468,
+        "p_perm": 0.0002
+      }
+    },
+    "site_pairwise_mwu_physical": {
+      "Khania_vs_Haghia Triada": {
+        "n_a": 81,
+        "n_b": 19,
+        "median_a": 5.0,
+        "median_b": 3.0,
+        "U": 330.5,
+        "rank_biserial": 0.5705,
+        "p_perm_two_sided": 0.0004
+      },
+      "Khania_vs_Phaistos": {
+        "n_a": 81,
+        "n_b": 6,
+        "median_a": 5.0,
+        "median_b": 1.0,
+        "U": 49.5,
+        "rank_biserial": 0.7963,
+        "p_perm_two_sided": 0.0002
+      },
+      "Haghia Triada_vs_Phaistos": {
+        "n_a": 19,
+        "n_b": 6,
+        "median_a": 3.0,
+        "median_b": 1.0,
+        "U": 26.0,
+        "rank_biserial": 0.5439,
+        "p_perm_two_sided": 0.03119
+      },
+      "Khania_vs_Knossos": {
+        "n_a": 81,
+        "n_b": 4,
+        "median_a": 5.0,
+        "median_b": 4.0,
+        "U": 136.5,
+        "rank_biserial": 0.1574,
+        "p_perm_two_sided": 0.60828
+      }
+    },
+    "token_class_stratification_physical": {
+      "groups": {
+        "*411-VS (A411B)": {
+          "n": 12,
+          "mean": 4.8333,
+          "sd": 3.3257,
+          "median": 4.0,
+          "q25": 4.0,
+          "q75": 4.0,
+          "iqr": 0.0,
+          "min": 2.0,
+          "max": 15.0
+        },
+        "O (AB61)": {
+          "n": 12,
+          "mean": 6.6667,
+          "sd": 2.9644,
+          "median": 7.5,
+          "q25": 5.25,
+          "q75": 8.5,
+          "iqr": 3.25,
+          "min": 2.0,
+          "max": 10.0
+        },
+        "AB164 (*164)": {
+          "n": 11,
+          "mean": 3.0,
+          "sd": 1.8974,
+          "median": 2.0,
+          "q25": 1.5,
+          "q75": 5.0,
+          "iqr": 3.5,
+          "min": 1.0,
+          "max": 6.0
+        },
+        "*301+*311 (A606)": {
+          "n": 10,
+          "mean": 4.9,
+          "sd": 1.3703,
+          "median": 5.0,
+          "q25": 4.25,
+          "q75": 5.0,
+          "iqr": 0.75,
+          "min": 3.0,
+          "max": 7.0
+        },
+        "*86+*188 (A566)": {
+          "n": 6,
+          "mean": 7.0,
+          "sd": 3.1623,
+          "median": 7.5,
+          "q25": 4.5,
+          "q75": 9.0,
+          "iqr": 4.5,
+          "min": 3.0,
+          "max": 11.0
+        },
+        "VIR+KA (A568)": {
+          "n": 5,
+          "mean": 6.2,
+          "sd": 1.7889,
+          "median": 6.0,
+          "q25": 6.0,
+          "q75": 6.0,
+          "iqr": 0.0,
+          "min": 4.0,
+          "max": 9.0
+        },
+        "*304+PA (A629)": {
+          "n": 2,
+          "mean": 3.0,
+          "sd": 2.8284,
+          "median": 3.0,
+          "q25": 2.0,
+          "q75": 4.0,
+          "iqr": 2.0,
+          "min": 1.0,
+          "max": 5.0
+        },
+        "CYP+D (A624)": {
+          "n": 2,
+          "mean": 3.0,
+          "sd": 2.8284,
+          "median": 3.0,
+          "q25": 2.0,
+          "q75": 4.0,
+          "iqr": 2.0,
+          "min": 1.0,
+          "max": 5.0
+        },
+        "KU (AB81)": {
+          "n": 1,
+          "mean": 5.0,
+          "sd": 0.0,
+          "median": 5.0,
+          "q25": 5.0,
+          "q75": 5.0,
+          "iqr": 0.0,
+          "min": 5.0,
+          "max": 5.0
+        }
+      },
+      "kruskal_wallis": {
+        "k_groups": 8,
+        "n_total": 60,
+        "H": 17.4036,
+        "p_perm": 0.0066
+      }
+    },
+    "token_class_pairwise_mwu_physical": {
+      "*411-VS (A411B) vs *301+*311 (A606)": {
+        "n_a": 12,
+        "n_b": 10,
+        "median_a": 4.0,
+        "median_b": 5.0,
+        "U": 39.0,
+        "rank_biserial": -0.35,
+        "p_perm_two_sided": 0.15817
+      },
+      "*411-VS (A411B) vs AB164 (*164)": {
+        "n_a": 12,
+        "n_b": 11,
+        "median_a": 4.0,
+        "median_b": 2.0,
+        "U": 43.5,
+        "rank_biserial": 0.3409,
+        "p_perm_two_sided": 0.15777
+      },
+      "*301+*311 (A606) vs *86+*188 (A566)": {
+        "n_a": 10,
+        "n_b": 6,
+        "median_a": 5.0,
+        "median_b": 7.5,
+        "U": 18.5,
+        "rank_biserial": -0.3833,
+        "p_perm_two_sided": 0.22256
+      },
+      "O (AB61) vs *301+*311 (A606)": {
+        "n_a": 12,
+        "n_b": 10,
+        "median_a": 7.5,
+        "median_b": 5.0,
+        "U": 34.0,
+        "rank_biserial": 0.4333,
+        "p_perm_two_sided": 0.08578
+      },
+      "VIR+KA (A568) vs *411-VS (A411B)": {
+        "n_a": 5,
+        "n_b": 12,
+        "median_a": 6.0,
+        "median_b": 4.0,
+        "U": 11.5,
+        "rank_biserial": 0.6167,
+        "p_perm_two_sided": 0.03319
+      }
+    },
+    "cms_seal_stratification_physical_n_ge_3": {
+      "groups": {
+        "CMS V Supp. 1A no. 158": {
+          "n": 19,
+          "mean": 4.6842,
+          "sd": 1.7655,
+          "median": 4.0,
+          "q25": 4.0,
+          "q75": 6.0,
+          "iqr": 2.0,
+          "min": 2.0,
+          "max": 9.0
+        },
+        "CMS V no. 236; V Supp. 1A nos. 144, 163": {
+          "n": 15,
+          "mean": 7.4667,
+          "sd": 3.6814,
+          "median": 8.0,
+          "q25": 4.5,
+          "q75": 10.0,
+          "iqr": 5.5,
+          "min": 2.0,
+          "max": 15.0
+        },
+        "CMS II,6 no. 142": {
+          "n": 13,
+          "mean": 2.7692,
+          "sd": 0.8321,
+          "median": 3.0,
+          "q25": 2.0,
+          "q75": 3.0,
+          "iqr": 1.0,
+          "min": 2.0,
+          "max": 4.0
+        },
+        "CMS V Supp. 1A no. 156": {
+          "n": 12,
+          "mean": 4.25,
+          "sd": 1.7123,
+          "median": 4.5,
+          "q25": 3.0,
+          "q75": 5.0,
+          "iqr": 2.0,
+          "min": 2.0,
+          "max": 7.0
+        },
+        "CMS V Supp. 1A no. 169": {
+          "n": 8,
+          "mean": 2.375,
+          "sd": 1.685,
+          "median": 2.0,
+          "q25": 1.0,
+          "q75": 2.75,
+          "iqr": 1.75,
+          "min": 1.0,
+          "max": 5.0
+        },
+        "UNASSIGNED": {
+          "n": 4,
+          "mean": 2.25,
+          "sd": 2.5,
+          "median": 1.0,
+          "q25": 1.0,
+          "q75": 2.25,
+          "iqr": 1.25,
+          "min": 1.0,
+          "max": 6.0
+        },
+        "CMS V Supp. 1A no. 170": {
+          "n": 3,
+          "mean": 4.6667,
+          "sd": 3.7859,
+          "median": 3.0,
+          "q25": 2.5,
+          "q75": 6.0,
+          "iqr": 3.5,
+          "min": 2.0,
+          "max": 9.0
+        },
+        "CMS V Supp. 1A no. 176": {
+          "n": 3,
+          "mean": 6.3333,
+          "sd": 4.5092,
+          "median": 6.0,
+          "q25": 4.0,
+          "q75": 8.5,
+          "iqr": 4.5,
+          "min": 2.0,
+          "max": 11.0
+        }
+      },
+      "kruskal_wallis": {
+        "k_groups": 8,
+        "n_total": 77,
+        "H": 27.8223,
+        "p_perm": 0.0002
+      }
+    },
+    "cms_motif_stratification_physical_n_ge_3": {
+      "groups": {
+        "two facing goat heads": {
+          "n": 19,
+          "mean": 4.6842,
+          "sd": 1.7655,
+          "median": 4.0,
+          "q25": 4.0,
+          "q75": 6.0,
+          "iqr": 2.0,
+          "min": 2.0,
+          "max": 9.0
+        },
+        "two lions couchants": {
+          "n": 16,
+          "mean": 7.375,
+          "sd": 3.5754,
+          "median": 7.5,
+          "q25": 4.75,
+          "q75": 10.0,
+          "iqr": 5.25,
+          "min": 2.0,
+          "max": 15.0
+        },
+        "cow licking suckling calf": {
+          "n": 13,
+          "mean": 4.5385,
+          "sd": 2.2217,
+          "median": 5.0,
+          "q25": 3.0,
+          "q75": 5.0,
+          "iqr": 2.0,
+          "min": 1.0,
+          "max": 9.0
+        },
+        "talismanic fly": {
+          "n": 13,
+          "mean": 2.7692,
+          "sd": 0.8321,
+          "median": 3.0,
+          "q25": 2.0,
+          "q75": 3.0,
+          "iqr": 1.0,
+          "min": 2.0,
+          "max": 4.0
+        },
+        "butterfly": {
+          "n": 11,
+          "mean": 3.0,
+          "sd": 2.4495,
+          "median": 2.0,
+          "q25": 1.5,
+          "q75": 4.0,
+          "iqr": 2.5,
+          "min": 1.0,
+          "max": 9.0
+        },
+        "unknown": {
+          "n": 4,
+          "mean": 2.5,
+          "sd": 2.3805,
+          "median": 1.5,
+          "q25": 1.0,
+          "q75": 3.0,
+          "iqr": 2.0,
+          "min": 1.0,
+          "max": 6.0
+        },
+        "woman at shrine": {
+          "n": 3,
+          "mean": 6.3333,
+          "sd": 4.5092,
+          "median": 6.0,
+          "q25": 4.0,
+          "q75": 8.5,
+          "iqr": 4.5,
+          "min": 2.0,
+          "max": 11.0
+        }
+      },
+      "kruskal_wallis": {
+        "k_groups": 7,
+        "n_total": 79,
+        "H": 26.297,
+        "p_perm": 0.0002
+      }
+    },
+    "multi_seal_roundels_audit": {
+      "schema_len_seals_ge_2_count": 0,
+      "compound_cms_string_count": 18,
+      "genuine_multi_seal_count": 1,
+      "catalog": [
+        {
+          "physical_id": "KH Wc 2001",
+          "site": "Khania",
+          "cms_raw": "CMS V no. 236; V Supp. 1A nos. 144, 163",
+          "motif_raw": "two lions couchants",
+          "seal_count": 8,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2002",
+          "site": "Khania",
+          "cms_raw": "CMS V no. 236; V Supp. 1A nos. 144, 163",
+          "motif_raw": "two lions couchants",
+          "seal_count": 10,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2019",
+          "site": "Khania",
+          "cms_raw": "CMS V, no. 236; V Supp. 1A, nos. 144, 163",
+          "motif_raw": "two lions",
+          "seal_count": 15,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2020",
+          "site": "Khania",
+          "cms_raw": "CMS V, no. 236; V Supp. 1A, nos. 144, 163",
+          "motif_raw": "two lions",
+          "seal_count": 12,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2034",
+          "site": "Khania",
+          "cms_raw": "CMS V no. 234; V Supp. 1A nos. 144, 163",
+          "motif_raw": "2 lions couchants",
+          "seal_count": 6,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2035",
+          "site": "Khania",
+          "cms_raw": "CMS V no. 236; V Supp. 1A nos. 144, 163",
+          "motif_raw": "2 lions couchants",
+          "seal_count": 2,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2062",
+          "site": "Khania",
+          "cms_raw": "CMS V no. 236; V Supp. 1A nos. 144, 163",
+          "motif_raw": "2 lion couchants",
+          "seal_count": 9,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2084",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; V Supp. 1A no. 144, 163",
+          "motif_raw": "2 lions lying down",
+          "seal_count": 3,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2101",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; V Supp. 1A no. 144, 163",
+          "motif_raw": "2 lions lying down",
+          "seal_count": 7,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2102",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; V Supp. 1A no. 144, 163",
+          "motif_raw": "2 lions lying down",
+          "seal_count": 4,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2103",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; V Supp. 1A no. 144, 163",
+          "motif_raw": "2 lions lying down",
+          "seal_count": 5,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2104",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; V Supp. 1A no. 144, 163",
+          "motif_raw": "2 lions lying down",
+          "seal_count": 10,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2105",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; V Supp. 1A no. 144, 163",
+          "motif_raw": "2 lions lying down",
+          "seal_count": 10,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2110",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; V Supp. 1A no. 144, 163",
+          "motif_raw": "2 lions lying down",
+          "seal_count": 8,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2115",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; V Supp. 1A no. 144, 163",
+          "motif_raw": "2 lions lying down",
+          "seal_count": 3,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KH Wc 2118",
+          "site": "Khania",
+          "cms_raw": "CMS V 236; CMS V Supp. 1A nos. 144, 163",
+          "motif_raw": "two lions",
+          "seal_count": 6,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        },
+        {
+          "physical_id": "KN Wc 3",
+          "site": "Knossos",
+          "cms_raw": "CMS II,8 nos. 116, 121; CMS V Supp. 1A nos. 144, 163",
+          "motif_raw": "three rosettes (no. 116), cross and dot (no. 121)",
+          "seal_count": 3,
+          "classification": "GENUINE_MULTI_SEAL_ROUNDEL"
+        },
+        {
+          "physical_id": "KN Wc 30",
+          "site": "Knossos",
+          "cms_raw": "CMS II,8 nos 91, 122, 479",
+          "motif_raw": "architectonic (no. 91), cross (no. 122), recumbent bull (no. 479)",
+          "seal_count": 5,
+          "classification": "CMS_MULTI_VOLUME_CROSS_REFERENCE_SINGLE_MOTIF"
+        }
+      ]
+    }
+  },
+  "task_12_2_metrology_and_ratios": {
+    "corpus_counts": {
+      "kaphtor_total_tablets": 434,
+      "quantified_tablet_faces": 347,
+      "quantified_tablet_faces_kuro": 35,
+      "quantified_tablet_faces_non_kuro": 312,
+      "quantified_physical_tablets": 273,
+      "quantified_physical_tablets_kuro": 30,
+      "quantified_physical_tablets_non_kuro": 243,
+      "parse_stats": {
+        "total_qty_like_tokens": 1623,
+        "parsed_int_clean": 1167,
+        "parsed_int_damaged": 74,
+        "parsed_frac_clean": 343,
+        "parsed_frac_damaged": 32,
+        "unparsed_qty_like": 7,
+        "parsed_total": 1616,
+        "parse_rate_pct": 99.57,
+        "unparsed_top_examples": [
+          [
+            "𐝍",
+            4
+          ],
+          [
+            "𐝍𐝫",
+            2
+          ],
+          [
+            "𐝃𐝏𐝏𐝏𐝫",
+            1
+          ]
+        ]
+      }
+    },
+    "numeral_granularity_and_benford": {
+      "n_clean_integers": 1167,
+      "share_eq_1_pct": 24.68,
+      "count_eq_1": 288,
+      "share_2_to_4_pct": 25.19,
+      "count_2_to_4": 294,
+      "share_mult_5_pct": 25.88,
+      "count_mult_5": 302,
+      "share_mult_10_pct": 16.62,
+      "count_mult_10": 194,
+      "share_ge_100_pct": 5.83,
+      "count_ge_100": 68,
+      "mult_5_among_ge_5_pct": 51.62,
+      "mult_10_among_ge_10_pct": 48.26,
+      "benford_all_integers": {
+        "n": 1167,
+        "chi2": 102.969,
+        "df": 8,
+        "p_mc": 0.0002,
+        "digits": {
+          "1": {
+            "obs": 471,
+            "obs_pct": 40.36,
+            "benford_pct": 30.1
+          },
+          "2": {
+            "obs": 225,
+            "obs_pct": 19.28,
+            "benford_pct": 17.61
+          },
+          "3": {
+            "obs": 122,
+            "obs_pct": 10.45,
+            "benford_pct": 12.49
+          },
+          "4": {
+            "obs": 103,
+            "obs_pct": 8.83,
+            "benford_pct": 9.69
+          },
+          "5": {
+            "obs": 93,
+            "obs_pct": 7.97,
+            "benford_pct": 7.92
+          },
+          "6": {
+            "obs": 71,
+            "obs_pct": 6.08,
+            "benford_pct": 6.69
+          },
+          "7": {
+            "obs": 36,
+            "obs_pct": 3.08,
+            "benford_pct": 5.8
+          },
+          "8": {
+            "obs": 27,
+            "obs_pct": 2.31,
+            "benford_pct": 5.12
+          },
+          "9": {
+            "obs": 19,
+            "obs_pct": 1.63,
+            "benford_pct": 4.58
+          }
+        }
+      },
+      "benford_integers_ge_2": {
+        "n": 879,
+        "chi2": 95.2457,
+        "df": 8,
+        "p_mc": 0.0002,
+        "digits": {
+          "1": {
+            "obs": 183,
+            "obs_pct": 20.82,
+            "benford_pct": 30.1
+          },
+          "2": {
+            "obs": 225,
+            "obs_pct": 25.6,
+            "benford_pct": 17.61
+          },
+          "3": {
+            "obs": 122,
+            "obs_pct": 13.88,
+            "benford_pct": 12.49
+          },
+          "4": {
+            "obs": 103,
+            "obs_pct": 11.72,
+            "benford_pct": 9.69
+          },
+          "5": {
+            "obs": 93,
+            "obs_pct": 10.58,
+            "benford_pct": 7.92
+          },
+          "6": {
+            "obs": 71,
+            "obs_pct": 8.08,
+            "benford_pct": 6.69
+          },
+          "7": {
+            "obs": 36,
+            "obs_pct": 4.1,
+            "benford_pct": 5.8
+          },
+          "8": {
+            "obs": 27,
+            "obs_pct": 3.07,
+            "benford_pct": 5.12
+          },
+          "9": {
+            "obs": 19,
+            "obs_pct": 2.16,
+            "benford_pct": 4.58
+          }
+        }
+      }
+    },
+    "commodity_lot_size_hierarchy": {
+      "note_transliteration": "In Kaphtor, Linear A figs (FIC) are transliterated NI (AB30) and *303 (cyperus) is transliterated CYP.",
+      "commodities": {
+        "GRA": {
+          "physical_doc_count": 56,
+          "entry_count": 102,
+          "stats": {
+            "n": 102,
+            "mean": 56.5303,
+            "sd": 146.6948,
+            "median": 12.5,
+            "q25": 4.0,
+            "q75": 40.0,
+            "iqr": 36.0,
+            "min": 0.0625,
+            "max": 976.0
+          },
+          "fraction_attachment_rate_pct": 18.63,
+          "fraction_entry_count": 19
+        },
+        "OLE": {
+          "physical_doc_count": 39,
+          "entry_count": 112,
+          "stats": {
+            "n": 112,
+            "mean": 7.2182,
+            "sd": 15.6696,
+            "median": 3.0,
+            "q25": 1.0,
+            "q75": 6.125,
+            "iqr": 5.125,
+            "min": 0.0417,
+            "max": 104.0
+          },
+          "fraction_attachment_rate_pct": 34.82,
+          "fraction_entry_count": 39
+        },
+        "OLIV": {
+          "physical_doc_count": 15,
+          "entry_count": 25,
+          "stats": {
+            "n": 25,
+            "mean": 9.4747,
+            "sd": 11.6343,
+            "median": 3.0,
+            "q25": 1.25,
+            "q75": 15.0,
+            "iqr": 13.75,
+            "min": 0.0417,
+            "max": 41.0
+          },
+          "fraction_attachment_rate_pct": 28.0,
+          "fraction_entry_count": 7
+        },
+        "VIN": {
+          "physical_doc_count": 28,
+          "entry_count": 37,
+          "stats": {
+            "n": 37,
+            "mean": 10.5448,
+            "sd": 21.6527,
+            "median": 3.0,
+            "q25": 1.0,
+            "q75": 7.0,
+            "iqr": 6.0,
+            "min": 0.0417,
+            "max": 104.0
+          },
+          "fraction_attachment_rate_pct": 37.84,
+          "fraction_entry_count": 14
+        },
+        "NI": {
+          "physical_doc_count": 46,
+          "entry_count": 59,
+          "stats": {
+            "n": 59,
+            "mean": 15.479,
+            "sd": 52.8595,
+            "median": 2.1875,
+            "q25": 1.0,
+            "q75": 10.1667,
+            "iqr": 9.1667,
+            "min": 0.0417,
+            "max": 400.0
+          },
+          "fraction_attachment_rate_pct": 44.07,
+          "fraction_entry_count": 26
+        },
+        "CYP": {
+          "physical_doc_count": 41,
+          "entry_count": 75,
+          "stats": {
+            "n": 75,
+            "mean": 1.9426,
+            "sd": 3.2947,
+            "median": 0.5,
+            "q25": 0.3167,
+            "q75": 2.0,
+            "iqr": 1.6833,
+            "min": 0.0625,
+            "max": 20.0
+          },
+          "fraction_attachment_rate_pct": 72.0,
+          "fraction_entry_count": 54
+        },
+        "VIR": {
+          "physical_doc_count": 29,
+          "entry_count": 38,
+          "stats": {
+            "n": 38,
+            "mean": 40.1102,
+            "sd": 56.7439,
+            "median": 14.5,
+            "q25": 6.0,
+            "q75": 59.5,
+            "iqr": 53.5,
+            "min": 0.0625,
+            "max": 235.0
+          },
+          "fraction_attachment_rate_pct": 5.26,
+          "fraction_entry_count": 2
+        },
+        "*304": {
+          "physical_doc_count": 27,
+          "entry_count": 30,
+          "stats": {
+            "n": 30,
+            "mean": 5.4997,
+            "sd": 5.1602,
+            "median": 3.0,
+            "q25": 1.0625,
+            "q75": 10.0,
+            "iqr": 8.9375,
+            "min": 0.0417,
+            "max": 20.0
+          },
+          "fraction_attachment_rate_pct": 26.67,
+          "fraction_entry_count": 8
+        }
+      },
+      "kruskal_wallis": {
+        "k_groups": 8,
+        "n_total": 478,
+        "H": 114.3351,
+        "p_perm": 0.0002
+      },
+      "pairwise_mwu": {
+        "GRA_vs_OLE": {
+          "n_a": 102,
+          "n_b": 112,
+          "median_a": 12.5,
+          "median_b": 3.0,
+          "U": 2991.0,
+          "rank_biserial": 0.4764,
+          "p_perm_two_sided": 0.0002
+        },
+        "GRA_vs_NI": {
+          "n_a": 102,
+          "n_b": 59,
+          "median_a": 12.5,
+          "median_b": 2.1875,
+          "U": 1815.0,
+          "rank_biserial": 0.3968,
+          "p_perm_two_sided": 0.0002
+        },
+        "GRA_vs_VIN": {
+          "n_a": 102,
+          "n_b": 37,
+          "median_a": 12.5,
+          "median_b": 3.0,
+          "U": 1097.5,
+          "rank_biserial": 0.4184,
+          "p_perm_two_sided": 0.0004
+        },
+        "GRA_vs_CYP": {
+          "n_a": 102,
+          "n_b": 75,
+          "median_a": 12.5,
+          "median_b": 0.5,
+          "U": 1000.5,
+          "rank_biserial": 0.7384,
+          "p_perm_two_sided": 0.0002
+        },
+        "GRA_vs_OLIV": {
+          "n_a": 102,
+          "n_b": 25,
+          "median_a": 12.5,
+          "median_b": 3.0,
+          "U": 835.0,
+          "rank_biserial": 0.3451,
+          "p_perm_two_sided": 0.0076
+        },
+        "VIR_vs_GRA": {
+          "n_a": 38,
+          "n_b": 102,
+          "median_a": 14.5,
+          "median_b": 12.5,
+          "U": 1711.5,
+          "rank_biserial": 0.1169,
+          "p_perm_two_sided": 0.29434
+        },
+        "OLE_vs_VIN": {
+          "n_a": 112,
+          "n_b": 37,
+          "median_a": 3.0,
+          "median_b": 3.0,
+          "U": 1976.5,
+          "rank_biserial": -0.0461,
+          "p_perm_two_sided": 0.66767
+        },
+        "NI_vs_VIN": {
+          "n_a": 59,
+          "n_b": 37,
+          "median_a": 2.1875,
+          "median_b": 3.0,
+          "U": 1088.0,
+          "rank_biserial": -0.0032,
+          "p_perm_two_sided": 0.9812
+        },
+        "OLIV_vs_OLE": {
+          "n_a": 25,
+          "n_b": 112,
+          "median_a": 3.0,
+          "median_b": 3.0,
+          "U": 1185.5,
+          "rank_biserial": 0.1532,
+          "p_perm_two_sided": 0.22735
+        },
+        "GRA_vs_*304": {
+          "n_a": 102,
+          "n_b": 30,
+          "median_a": 12.5,
+          "median_b": 3.0,
+          "U": 868.5,
+          "rank_biserial": 0.4324,
+          "p_perm_two_sided": 0.0004
+        }
+      }
+    },
+    "multi_commodity_ratios_all_physical_tablets": {
+      "GRA:NI": {
+        "n_tablets": 15,
+        "tablets": [
+          {
+            "parent_id": "HT 110",
+            "Q_GRA": 20.0,
+            "Q_NI": 16.5,
+            "ratio": 1.2121
+          },
+          {
+            "parent_id": "HT 114",
+            "Q_GRA": 10.0,
+            "Q_NI": 1.0,
+            "ratio": 10.0
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_GRA": 5.0,
+            "Q_NI": 2.0,
+            "ratio": 2.5
+          },
+          {
+            "parent_id": "HT 125",
+            "Q_GRA": 29.5,
+            "Q_NI": 23.0,
+            "ratio": 1.2826
+          },
+          {
+            "parent_id": "HT 129",
+            "Q_GRA": 74.3333,
+            "Q_NI": 22.0,
+            "ratio": 3.3788
+          },
+          {
+            "parent_id": "HT 131",
+            "Q_GRA": 58.0,
+            "Q_NI": 92.0,
+            "ratio": 0.6304
+          },
+          {
+            "parent_id": "HT 18",
+            "Q_GRA": 30.0,
+            "Q_NI": 10.0,
+            "ratio": 3.0
+          },
+          {
+            "parent_id": "HT 27",
+            "Q_GRA": 5.0,
+            "Q_NI": 10.3333,
+            "ratio": 0.4839
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_GRA": 30.0,
+            "Q_NI": 10.0,
+            "ratio": 3.0
+          },
+          {
+            "parent_id": "HT 90",
+            "Q_GRA": 21.0,
+            "Q_NI": 11.0,
+            "ratio": 1.9091
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_NI": 0.0417,
+            "ratio": 7.2
+          },
+          {
+            "parent_id": "HT 96",
+            "Q_GRA": 45.75,
+            "Q_NI": 24.1,
+            "ratio": 1.8983
+          },
+          {
+            "parent_id": "KH 8",
+            "Q_GRA": 0.5,
+            "Q_NI": 0.75,
+            "ratio": 0.6667
+          },
+          {
+            "parent_id": "KH 91",
+            "Q_GRA": 1.0,
+            "Q_NI": 0.0625,
+            "ratio": 16.0
+          },
+          {
+            "parent_id": "ZA 1",
+            "Q_GRA": 47.0,
+            "Q_NI": 42.5,
+            "ratio": 1.1059
+          }
+        ],
+        "spearman": {
+          "n": 15,
+          "stat": 0.8415,
+          "p_perm_two_sided": 0.0004
+        },
+        "pearson": {
+          "n": 15,
+          "stat": 0.6972,
+          "p_perm_two_sided": 0.0054
+        },
+        "ratio_stats": {
+          "n": 15,
+          "mean": 3.6179,
+          "sd": 4.3081,
+          "median": 1.9091,
+          "q25": 1.159,
+          "q75": 3.1894,
+          "iqr": 2.0304,
+          "min": 0.4839,
+          "max": 16.0
+        },
+        "closest_canonical_to_median": "2:1",
+        "median_rel_error_to_closest_pct": 4.55,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 6.7,
+            "within_25pct_n": 2
+          },
+          "2:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 13.3,
+            "within_25pct_n": 3
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 6.7,
+            "within_25pct_n": 2
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 6.7,
+            "within_25pct_n": 1
+          }
+        }
+      },
+      "VIR:GRA": {
+        "n_tablets": 6,
+        "tablets": [
+          {
+            "parent_id": "HT 108",
+            "Q_VIR": 1.0,
+            "Q_GRA": 70.0,
+            "ratio": 0.0143
+          },
+          {
+            "parent_id": "HT 27",
+            "Q_VIR": 132.0,
+            "Q_GRA": 5.0,
+            "ratio": 26.4
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_VIR": 6.0,
+            "Q_GRA": 30.0,
+            "ratio": 0.2
+          },
+          {
+            "parent_id": "HT 62+73",
+            "Q_VIR": 4.0,
+            "Q_GRA": 15.25,
+            "ratio": 0.2623
+          },
+          {
+            "parent_id": "HT 93",
+            "Q_VIR": 16.125,
+            "Q_GRA": 43.75,
+            "ratio": 0.3686
+          },
+          {
+            "parent_id": "PE 1",
+            "Q_VIR": 122.0,
+            "Q_GRA": 62.5,
+            "ratio": 1.952
+          }
+        ],
+        "spearman": {
+          "n": 6,
+          "stat": -0.4286,
+          "p_perm_two_sided": 0.40272
+        },
+        "pearson": {
+          "n": 6,
+          "stat": -0.163,
+          "p_perm_two_sided": 0.70466
+        },
+        "ratio_stats": {
+          "n": 6,
+          "mean": 4.8662,
+          "sd": 10.5729,
+          "median": 0.3154,
+          "q25": 0.2156,
+          "q75": 1.5561,
+          "iqr": 1.3406,
+          "min": 0.0143,
+          "max": 26.4
+        },
+        "closest_canonical_to_median": "1:1",
+        "median_rel_error_to_closest_pct": 68.46,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 16.7,
+            "within_25pct_n": 1
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "VIR:NI": {
+        "n_tablets": 9,
+        "tablets": [
+          {
+            "parent_id": "HT 100",
+            "Q_VIR": 74.0,
+            "Q_NI": 2.2,
+            "ratio": 33.6364
+          },
+          {
+            "parent_id": "HT 27",
+            "Q_VIR": 132.0,
+            "Q_NI": 10.3333,
+            "ratio": 12.7742
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_VIR": 6.0,
+            "Q_NI": 10.0,
+            "ratio": 0.6
+          },
+          {
+            "parent_id": "HT 88",
+            "Q_VIR": 20.0,
+            "Q_NI": 7.0,
+            "ratio": 2.8571
+          },
+          {
+            "parent_id": "HT 89",
+            "Q_VIR": 13.0,
+            "Q_NI": 2.25,
+            "ratio": 5.7778
+          },
+          {
+            "parent_id": "HT 94",
+            "Q_VIR": 80.0,
+            "Q_NI": 3.4625,
+            "ratio": 23.1047
+          },
+          {
+            "parent_id": "KH 14",
+            "Q_VIR": 2.0,
+            "Q_NI": 0.25,
+            "ratio": 8.0
+          },
+          {
+            "parent_id": "KH 26",
+            "Q_VIR": 60.0,
+            "Q_NI": 2.275,
+            "ratio": 26.3736
+          },
+          {
+            "parent_id": "KH 9",
+            "Q_VIR": 0.0625,
+            "Q_NI": 0.5833,
+            "ratio": 0.1071
+          }
+        ],
+        "spearman": {
+          "n": 9,
+          "stat": 0.5667,
+          "p_perm_two_sided": 0.12118
+        },
+        "pearson": {
+          "n": 9,
+          "stat": 0.3663,
+          "p_perm_two_sided": 0.32673
+        },
+        "ratio_stats": {
+          "n": 9,
+          "mean": 12.5812,
+          "sd": 12.2745,
+          "median": 8.0,
+          "q25": 2.8571,
+          "q75": 23.1047,
+          "iqr": 20.2476,
+          "min": 0.1071,
+          "max": 33.6364
+        },
+        "closest_canonical_to_median": "10:1",
+        "median_rel_error_to_closest_pct": 20.0,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          }
+        }
+      },
+      "OLE:VIN": {
+        "n_tablets": 11,
+        "tablets": [
+          {
+            "parent_id": "ARKH 3",
+            "Q_OLE": 6.0,
+            "Q_VIN": 1.0,
+            "ratio": 6.0
+          },
+          {
+            "parent_id": "HT 100",
+            "Q_OLE": 5.8125,
+            "Q_VIN": 2.5,
+            "ratio": 2.325
+          },
+          {
+            "parent_id": "HT 114",
+            "Q_OLE": 7.0,
+            "Q_VIN": 1.0,
+            "ratio": 7.0
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_OLE": 14.0,
+            "Q_VIN": 3.0,
+            "ratio": 4.6667
+          },
+          {
+            "parent_id": "HT 23",
+            "Q_OLE": 0.5208,
+            "Q_VIN": 10.0,
+            "ratio": 0.0521
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_OLE": 25.55,
+            "Q_VIN": 16.0,
+            "ratio": 1.5969
+          },
+          {
+            "parent_id": "HT 30",
+            "Q_OLE": 0.6,
+            "Q_VIN": 9.0,
+            "ratio": 0.0667
+          },
+          {
+            "parent_id": "HT 35",
+            "Q_OLE": 5.3333,
+            "Q_VIN": 0.2,
+            "ratio": 26.6667
+          },
+          {
+            "parent_id": "HT 44",
+            "Q_OLE": 13.0,
+            "Q_VIN": 75.0,
+            "ratio": 0.1733
+          },
+          {
+            "parent_id": "HT 60",
+            "Q_OLE": 0.0625,
+            "Q_VIN": 0.0625,
+            "ratio": 1.0
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_OLE": 0.1667,
+            "Q_VIN": 0.0417,
+            "ratio": 4.0
+          }
+        ],
+        "spearman": {
+          "n": 11,
+          "stat": 0.5877,
+          "p_perm_two_sided": 0.06639
+        },
+        "pearson": {
+          "n": 11,
+          "stat": 0.3664,
+          "p_perm_two_sided": 0.16377
+        },
+        "ratio_stats": {
+          "n": 11,
+          "mean": 4.8679,
+          "sd": 7.6303,
+          "median": 2.325,
+          "q25": 0.5867,
+          "q75": 5.3333,
+          "iqr": 4.7467,
+          "min": 0.0521,
+          "max": 26.6667
+        },
+        "closest_canonical_to_median": "2:1",
+        "median_rel_error_to_closest_pct": 16.25,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 9.1,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 2
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 9.1,
+            "within_25pct_n": 1
+          },
+          "5:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 9.1,
+            "within_25pct_n": 3
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "GRA:OLIV": {
+        "n_tablets": 11,
+        "tablets": [
+          {
+            "parent_id": "ARKH 3",
+            "Q_GRA": 20.2,
+            "Q_OLIV": 3.2,
+            "ratio": 6.3125
+          },
+          {
+            "parent_id": "HT 101",
+            "Q_GRA": 81.0,
+            "Q_OLIV": 2.25,
+            "ratio": 36.0
+          },
+          {
+            "parent_id": "HT 116",
+            "Q_GRA": 109.0,
+            "Q_OLIV": 5.0,
+            "ratio": 21.8
+          },
+          {
+            "parent_id": "HT 131",
+            "Q_GRA": 58.0,
+            "Q_OLIV": 2.0,
+            "ratio": 29.0
+          },
+          {
+            "parent_id": "HT 14",
+            "Q_GRA": 77.0,
+            "Q_OLIV": 27.0,
+            "ratio": 2.8519
+          },
+          {
+            "parent_id": "HT 21",
+            "Q_GRA": 161.0,
+            "Q_OLIV": 1.25,
+            "ratio": 128.8
+          },
+          {
+            "parent_id": "HT 50",
+            "Q_GRA": 0.25,
+            "Q_OLIV": 3.375,
+            "ratio": 0.0741
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_OLIV": 0.0417,
+            "ratio": 7.2
+          },
+          {
+            "parent_id": "ZA 11",
+            "Q_GRA": 5.0,
+            "Q_OLIV": 3.0,
+            "ratio": 1.6667
+          },
+          {
+            "parent_id": "ZA 18",
+            "Q_GRA": 4.4,
+            "Q_OLIV": 0.25,
+            "ratio": 17.6
+          },
+          {
+            "parent_id": "ZA 6",
+            "Q_GRA": 110.25,
+            "Q_OLIV": 50.0,
+            "ratio": 2.205
+          }
+        ],
+        "spearman": {
+          "n": 11,
+          "stat": 0.3364,
+          "p_perm_two_sided": 0.31914
+        },
+        "pearson": {
+          "n": 11,
+          "stat": 0.3677,
+          "p_perm_two_sided": 0.31454
+        },
+        "ratio_stats": {
+          "n": 11,
+          "mean": 23.0464,
+          "sd": 37.1166,
+          "median": 7.2,
+          "q25": 2.5284,
+          "q75": 25.4,
+          "iqr": 22.8716,
+          "min": 0.0741,
+          "max": 128.8
+        },
+        "closest_canonical_to_median": "10:1",
+        "median_rel_error_to_closest_pct": 28.0,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 9.1,
+            "within_25pct_n": 2
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 9.1,
+            "within_25pct_n": 1
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "GRA:OLE": {
+        "n_tablets": 19,
+        "tablets": [
+          {
+            "parent_id": "ARKH 3",
+            "Q_GRA": 20.2,
+            "Q_OLE": 6.0,
+            "ratio": 3.3667
+          },
+          {
+            "parent_id": "HT 101",
+            "Q_GRA": 81.0,
+            "Q_OLE": 32.0,
+            "ratio": 2.5312
+          },
+          {
+            "parent_id": "HT 114",
+            "Q_GRA": 10.0,
+            "Q_OLE": 7.0,
+            "ratio": 1.4286
+          },
+          {
+            "parent_id": "HT 116",
+            "Q_GRA": 109.0,
+            "Q_OLE": 18.0,
+            "ratio": 6.0556
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_GRA": 5.0,
+            "Q_OLE": 14.0,
+            "ratio": 0.3571
+          },
+          {
+            "parent_id": "HT 125",
+            "Q_GRA": 29.5,
+            "Q_OLE": 3.6667,
+            "ratio": 8.0455
+          },
+          {
+            "parent_id": "HT 129",
+            "Q_GRA": 74.3333,
+            "Q_OLE": 7.0,
+            "ratio": 10.619
+          },
+          {
+            "parent_id": "HT 131",
+            "Q_GRA": 58.0,
+            "Q_OLE": 12.5,
+            "ratio": 4.64
+          },
+          {
+            "parent_id": "HT 137",
+            "Q_GRA": 3.0,
+            "Q_OLE": 8.0,
+            "ratio": 0.375
+          },
+          {
+            "parent_id": "HT 139",
+            "Q_GRA": 1.0,
+            "Q_OLE": 0.5,
+            "ratio": 2.0
+          },
+          {
+            "parent_id": "HT 14",
+            "Q_GRA": 77.0,
+            "Q_OLE": 15.0,
+            "ratio": 5.1333
+          },
+          {
+            "parent_id": "HT 18",
+            "Q_GRA": 30.0,
+            "Q_OLE": 2.0,
+            "ratio": 15.0
+          },
+          {
+            "parent_id": "HT 21",
+            "Q_GRA": 161.0,
+            "Q_OLE": 14.75,
+            "ratio": 10.9153
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_GRA": 30.0,
+            "Q_OLE": 25.55,
+            "ratio": 1.1742
+          },
+          {
+            "parent_id": "HT 50",
+            "Q_GRA": 0.25,
+            "Q_OLE": 2.25,
+            "ratio": 0.1111
+          },
+          {
+            "parent_id": "HT 90",
+            "Q_GRA": 21.0,
+            "Q_OLE": 4.0,
+            "ratio": 5.25
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_OLE": 0.1667,
+            "ratio": 1.8
+          },
+          {
+            "parent_id": "HT 96",
+            "Q_GRA": 45.75,
+            "Q_OLE": 4.0,
+            "ratio": 11.4375
+          },
+          {
+            "parent_id": "KH 61",
+            "Q_GRA": 1.0,
+            "Q_OLE": 0.05,
+            "ratio": 20.0
+          }
+        ],
+        "spearman": {
+          "n": 19,
+          "stat": 0.703,
+          "p_perm_two_sided": 0.002
+        },
+        "pearson": {
+          "n": 19,
+          "stat": 0.5407,
+          "p_perm_two_sided": 0.0178
+        },
+        "ratio_stats": {
+          "n": 19,
+          "mean": 5.8021,
+          "sd": 5.5459,
+          "median": 4.64,
+          "q25": 1.6143,
+          "q75": 9.3323,
+          "iqr": 7.718,
+          "min": 0.1111,
+          "max": 20.0
+        },
+        "closest_canonical_to_median": "5:1",
+        "median_rel_error_to_closest_pct": 7.2,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 10.5,
+            "within_25pct_n": 2
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 5.3,
+            "within_25pct_n": 3
+          },
+          "5:1": {
+            "within_15pct_n": 3,
+            "within_15pct_share": 15.8,
+            "within_25pct_n": 4
+          },
+          "10:1": {
+            "within_15pct_n": 3,
+            "within_15pct_share": 15.8,
+            "within_25pct_n": 4
+          }
+        }
+      },
+      "GRA:VIN": {
+        "n_tablets": 9,
+        "tablets": [
+          {
+            "parent_id": "ARKH 3",
+            "Q_GRA": 20.2,
+            "Q_VIN": 1.0,
+            "ratio": 20.2
+          },
+          {
+            "parent_id": "HT 114",
+            "Q_GRA": 10.0,
+            "Q_VIN": 1.0,
+            "ratio": 10.0
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_GRA": 5.0,
+            "Q_VIN": 3.0,
+            "ratio": 1.6667
+          },
+          {
+            "parent_id": "HT 27",
+            "Q_GRA": 5.0,
+            "Q_VIN": 18.0,
+            "ratio": 0.2778
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_GRA": 30.0,
+            "Q_VIN": 16.0,
+            "ratio": 1.875
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_VIN": 0.0417,
+            "ratio": 7.2
+          },
+          {
+            "parent_id": "KH 91",
+            "Q_GRA": 1.0,
+            "Q_VIN": 1.0,
+            "ratio": 1.0
+          },
+          {
+            "parent_id": "ZA 11",
+            "Q_GRA": 5.0,
+            "Q_VIN": 1.0,
+            "ratio": 5.0
+          },
+          {
+            "parent_id": "ZA 6",
+            "Q_GRA": 110.25,
+            "Q_VIN": 50.0,
+            "ratio": 2.205
+          }
+        ],
+        "spearman": {
+          "n": 9,
+          "stat": 0.6285,
+          "p_perm_two_sided": 0.07139
+        },
+        "pearson": {
+          "n": 9,
+          "stat": 0.9217,
+          "p_perm_two_sided": 0.018
+        },
+        "ratio_stats": {
+          "n": 9,
+          "mean": 5.4916,
+          "sd": 6.3806,
+          "median": 2.205,
+          "q25": 1.6667,
+          "q75": 7.2,
+          "iqr": 5.5333,
+          "min": 0.2778,
+          "max": 20.2
+        },
+        "closest_canonical_to_median": "2:1",
+        "median_rel_error_to_closest_pct": 10.25,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 11.1,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 22.2,
+            "within_25pct_n": 3
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 11.1,
+            "within_25pct_n": 2
+          },
+          "5:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 11.1,
+            "within_25pct_n": 1
+          },
+          "10:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 11.1,
+            "within_25pct_n": 1
+          }
+        }
+      },
+      "OLE:NI": {
+        "n_tablets": 14,
+        "tablets": [
+          {
+            "parent_id": "HT 100",
+            "Q_OLE": 5.8125,
+            "Q_NI": 2.2,
+            "ratio": 2.642
+          },
+          {
+            "parent_id": "HT 114",
+            "Q_OLE": 7.0,
+            "Q_NI": 1.0,
+            "ratio": 7.0
+          },
+          {
+            "parent_id": "HT 12",
+            "Q_OLE": 5.0,
+            "Q_NI": 1.0,
+            "ratio": 5.0
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_OLE": 14.0,
+            "Q_NI": 2.0,
+            "ratio": 7.0
+          },
+          {
+            "parent_id": "HT 125",
+            "Q_OLE": 3.6667,
+            "Q_NI": 23.0,
+            "ratio": 0.1594
+          },
+          {
+            "parent_id": "HT 129",
+            "Q_OLE": 7.0,
+            "Q_NI": 22.0,
+            "ratio": 0.3182
+          },
+          {
+            "parent_id": "HT 131",
+            "Q_OLE": 12.5,
+            "Q_NI": 92.0,
+            "ratio": 0.1359
+          },
+          {
+            "parent_id": "HT 18",
+            "Q_OLE": 2.0,
+            "Q_NI": 10.0,
+            "ratio": 0.2
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_OLE": 25.55,
+            "Q_NI": 10.0,
+            "ratio": 2.555
+          },
+          {
+            "parent_id": "HT 30",
+            "Q_OLE": 0.6,
+            "Q_NI": 7.6,
+            "ratio": 0.0789
+          },
+          {
+            "parent_id": "HT 44",
+            "Q_OLE": 13.0,
+            "Q_NI": 1.0,
+            "ratio": 13.0
+          },
+          {
+            "parent_id": "HT 90",
+            "Q_OLE": 4.0,
+            "Q_NI": 11.0,
+            "ratio": 0.3636
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_OLE": 0.1667,
+            "Q_NI": 0.0417,
+            "ratio": 4.0
+          },
+          {
+            "parent_id": "HT 96",
+            "Q_OLE": 4.0,
+            "Q_NI": 24.1,
+            "ratio": 0.166
+          }
+        ],
+        "spearman": {
+          "n": 14,
+          "stat": 0.0155,
+          "p_perm_two_sided": 0.95801
+        },
+        "pearson": {
+          "n": 14,
+          "stat": 0.1576,
+          "p_perm_two_sided": 0.56229
+        },
+        "ratio_stats": {
+          "n": 14,
+          "mean": 3.0442,
+          "sd": 3.8443,
+          "median": 1.4593,
+          "q25": 0.1745,
+          "q75": 4.75,
+          "iqr": 4.5755,
+          "min": 0.0789,
+          "max": 13.0
+        },
+        "closest_canonical_to_median": "3:2",
+        "median_rel_error_to_closest_pct": 2.71,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "5:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 7.1,
+            "within_25pct_n": 2
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "GRA:*304": {
+        "n_tablets": 16,
+        "tablets": [
+          {
+            "parent_id": "HT 101",
+            "Q_GRA": 81.0,
+            "Q_*304": 3.0,
+            "ratio": 27.0
+          },
+          {
+            "parent_id": "HT 116",
+            "Q_GRA": 109.0,
+            "Q_*304": 15.0,
+            "ratio": 7.2667
+          },
+          {
+            "parent_id": "HT 125",
+            "Q_GRA": 29.5,
+            "Q_*304": 10.0,
+            "ratio": 2.95
+          },
+          {
+            "parent_id": "HT 129",
+            "Q_GRA": 74.3333,
+            "Q_*304": 10.0,
+            "ratio": 7.4333
+          },
+          {
+            "parent_id": "HT 131",
+            "Q_GRA": 58.0,
+            "Q_*304": 12.75,
+            "ratio": 4.549
+          },
+          {
+            "parent_id": "HT 14",
+            "Q_GRA": 77.0,
+            "Q_*304": 15.0,
+            "ratio": 5.1333
+          },
+          {
+            "parent_id": "HT 18",
+            "Q_GRA": 30.0,
+            "Q_*304": 3.0,
+            "ratio": 10.0
+          },
+          {
+            "parent_id": "HT 21",
+            "Q_GRA": 161.0,
+            "Q_*304": 7.75,
+            "ratio": 20.7742
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_GRA": 30.0,
+            "Q_*304": 2.0,
+            "ratio": 15.0
+          },
+          {
+            "parent_id": "HT 50",
+            "Q_GRA": 0.25,
+            "Q_*304": 1.5,
+            "ratio": 0.1667
+          },
+          {
+            "parent_id": "HT 82",
+            "Q_GRA": 0.0625,
+            "Q_*304": 0.25,
+            "ratio": 0.25
+          },
+          {
+            "parent_id": "HT 90",
+            "Q_GRA": 21.0,
+            "Q_*304": 1.0,
+            "ratio": 21.0
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_*304": 0.0417,
+            "ratio": 7.2
+          },
+          {
+            "parent_id": "HT 92",
+            "Q_GRA": 680.0,
+            "Q_*304": 12.0,
+            "ratio": 56.6667
+          },
+          {
+            "parent_id": "KH 8",
+            "Q_GRA": 0.5,
+            "Q_*304": 0.25,
+            "ratio": 2.0
+          },
+          {
+            "parent_id": "ZA 6",
+            "Q_GRA": 110.25,
+            "Q_*304": 20.0,
+            "ratio": 5.5125
+          }
+        ],
+        "spearman": {
+          "n": 16,
+          "stat": 0.7816,
+          "p_perm_two_sided": 0.0014
+        },
+        "pearson": {
+          "n": 16,
+          "stat": 0.3883,
+          "p_perm_two_sided": 0.09078
+        },
+        "ratio_stats": {
+          "n": 16,
+          "mean": 12.0564,
+          "sd": 14.2877,
+          "median": 7.2333,
+          "q25": 4.1493,
+          "q75": 16.4435,
+          "iqr": 12.2943,
+          "min": 0.1667,
+          "max": 56.6667
+        },
+        "closest_canonical_to_median": "10:1",
+        "median_rel_error_to_closest_pct": 27.67,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 6.2,
+            "within_25pct_n": 1
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "5:1": {
+            "within_15pct_n": 3,
+            "within_15pct_share": 18.8,
+            "within_25pct_n": 3
+          },
+          "10:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 6.2,
+            "within_25pct_n": 1
+          }
+        }
+      },
+      "CYP:NI": {
+        "n_tablets": 18,
+        "tablets": [
+          {
+            "parent_id": "HT 100",
+            "Q_CYP": 5.25,
+            "Q_NI": 2.2,
+            "ratio": 2.3864
+          },
+          {
+            "parent_id": "HT 110",
+            "Q_CYP": 20.0,
+            "Q_NI": 16.5,
+            "ratio": 1.2121
+          },
+          {
+            "parent_id": "HT 12",
+            "Q_CYP": 3.0,
+            "Q_NI": 1.0,
+            "ratio": 3.0
+          },
+          {
+            "parent_id": "HT 27",
+            "Q_CYP": 10.0833,
+            "Q_NI": 10.3333,
+            "ratio": 0.9758
+          },
+          {
+            "parent_id": "HT 30",
+            "Q_CYP": 22.5,
+            "Q_NI": 7.6,
+            "ratio": 2.9605
+          },
+          {
+            "parent_id": "HT 89",
+            "Q_CYP": 2.75,
+            "Q_NI": 2.25,
+            "ratio": 1.2222
+          },
+          {
+            "parent_id": "HT 94",
+            "Q_CYP": 5.2,
+            "Q_NI": 3.4625,
+            "ratio": 1.5018
+          },
+          {
+            "parent_id": "HT 99",
+            "Q_CYP": 4.0,
+            "Q_NI": 4.0,
+            "ratio": 1.0
+          },
+          {
+            "parent_id": "KH 11",
+            "Q_CYP": 3.7333,
+            "Q_NI": 1.0,
+            "ratio": 3.7333
+          },
+          {
+            "parent_id": "KH 14",
+            "Q_CYP": 6.3125,
+            "Q_NI": 0.25,
+            "ratio": 25.25
+          },
+          {
+            "parent_id": "KH 15",
+            "Q_CYP": 0.5,
+            "Q_NI": 0.75,
+            "ratio": 0.6667
+          },
+          {
+            "parent_id": "KH 20",
+            "Q_CYP": 0.8333,
+            "Q_NI": 0.25,
+            "ratio": 3.3333
+          },
+          {
+            "parent_id": "KH 21",
+            "Q_CYP": 0.2,
+            "Q_NI": 2.0,
+            "ratio": 0.1
+          },
+          {
+            "parent_id": "KH 5",
+            "Q_CYP": 5.0417,
+            "Q_NI": 2.8333,
+            "ratio": 1.7794
+          },
+          {
+            "parent_id": "KH 75",
+            "Q_CYP": 0.1125,
+            "Q_NI": 0.3333,
+            "ratio": 0.3375
+          },
+          {
+            "parent_id": "KH 8",
+            "Q_CYP": 0.75,
+            "Q_NI": 0.75,
+            "ratio": 1.0
+          },
+          {
+            "parent_id": "KH 9",
+            "Q_CYP": 1.05,
+            "Q_NI": 0.5833,
+            "ratio": 1.8
+          },
+          {
+            "parent_id": "PH 1",
+            "Q_CYP": 0.0625,
+            "Q_NI": 2.1875,
+            "ratio": 0.0286
+          }
+        ],
+        "spearman": {
+          "n": 18,
+          "stat": 0.5974,
+          "p_perm_two_sided": 0.0074
+        },
+        "pearson": {
+          "n": 18,
+          "stat": 0.8257,
+          "p_perm_two_sided": 0.0012
+        },
+        "ratio_stats": {
+          "n": 18,
+          "mean": 2.9049,
+          "sd": 5.6845,
+          "median": 1.362,
+          "q25": 0.9819,
+          "q75": 2.817,
+          "iqr": 1.8351,
+          "min": 0.0286,
+          "max": 25.25
+        },
+        "closest_canonical_to_median": "3:2",
+        "median_rel_error_to_closest_pct": 9.2,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 3,
+            "within_15pct_share": 16.7,
+            "within_25pct_n": 5
+          },
+          "2:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 11.1,
+            "within_25pct_n": 4
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 5.6,
+            "within_25pct_n": 5
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "CYP:VIN": {
+        "n_tablets": 8,
+        "tablets": [
+          {
+            "parent_id": "HT 100",
+            "Q_CYP": 5.25,
+            "Q_VIN": 2.5,
+            "ratio": 2.1
+          },
+          {
+            "parent_id": "HT 23",
+            "Q_CYP": 0.6667,
+            "Q_VIN": 10.0,
+            "ratio": 0.0667
+          },
+          {
+            "parent_id": "HT 27",
+            "Q_CYP": 10.0833,
+            "Q_VIN": 18.0,
+            "ratio": 0.5602
+          },
+          {
+            "parent_id": "HT 30",
+            "Q_CYP": 22.5,
+            "Q_VIN": 9.0,
+            "ratio": 2.5
+          },
+          {
+            "parent_id": "HT 35",
+            "Q_CYP": 1.0,
+            "Q_VIN": 0.2,
+            "ratio": 5.0
+          },
+          {
+            "parent_id": "HT 89",
+            "Q_CYP": 2.75,
+            "Q_VIN": 6.0,
+            "ratio": 0.4583
+          },
+          {
+            "parent_id": "HT 99",
+            "Q_CYP": 4.0,
+            "Q_VIN": 1.0625,
+            "ratio": 3.7647
+          },
+          {
+            "parent_id": "KH 11",
+            "Q_CYP": 3.7333,
+            "Q_VIN": 3.0417,
+            "ratio": 1.2274
+          }
+        ],
+        "spearman": {
+          "n": 8,
+          "stat": 0.2381,
+          "p_perm_two_sided": 0.58128
+        },
+        "pearson": {
+          "n": 8,
+          "stat": 0.4172,
+          "p_perm_two_sided": 0.27235
+        },
+        "ratio_stats": {
+          "n": 8,
+          "mean": 1.9597,
+          "sd": 1.738,
+          "median": 1.6637,
+          "q25": 0.5347,
+          "q75": 2.8162,
+          "iqr": 2.2815,
+          "min": 0.0667,
+          "max": 5.0
+        },
+        "closest_canonical_to_median": "3:2",
+        "median_rel_error_to_closest_pct": 10.91,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 12.5,
+            "within_25pct_n": 2
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "5:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 12.5,
+            "within_25pct_n": 2
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      }
+    },
+    "multi_commodity_ratios_non_kuro_physical_tablets": {
+      "GRA:NI": {
+        "n_tablets": 12,
+        "tablets": [
+          {
+            "parent_id": "HT 114",
+            "Q_GRA": 10.0,
+            "Q_NI": 1.0,
+            "ratio": 10.0
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_GRA": 5.0,
+            "Q_NI": 2.0,
+            "ratio": 2.5
+          },
+          {
+            "parent_id": "HT 125",
+            "Q_GRA": 29.5,
+            "Q_NI": 23.0,
+            "ratio": 1.2826
+          },
+          {
+            "parent_id": "HT 129",
+            "Q_GRA": 74.3333,
+            "Q_NI": 22.0,
+            "ratio": 3.3788
+          },
+          {
+            "parent_id": "HT 18",
+            "Q_GRA": 30.0,
+            "Q_NI": 10.0,
+            "ratio": 3.0
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_GRA": 30.0,
+            "Q_NI": 10.0,
+            "ratio": 3.0
+          },
+          {
+            "parent_id": "HT 90",
+            "Q_GRA": 21.0,
+            "Q_NI": 11.0,
+            "ratio": 1.9091
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_NI": 0.0417,
+            "ratio": 7.2
+          },
+          {
+            "parent_id": "HT 96",
+            "Q_GRA": 45.75,
+            "Q_NI": 24.1,
+            "ratio": 1.8983
+          },
+          {
+            "parent_id": "KH 8",
+            "Q_GRA": 0.5,
+            "Q_NI": 0.75,
+            "ratio": 0.6667
+          },
+          {
+            "parent_id": "KH 91",
+            "Q_GRA": 1.0,
+            "Q_NI": 0.0625,
+            "ratio": 16.0
+          },
+          {
+            "parent_id": "ZA 1",
+            "Q_GRA": 47.0,
+            "Q_NI": 42.5,
+            "ratio": 1.1059
+          }
+        ],
+        "spearman": {
+          "n": 12,
+          "stat": 0.8737,
+          "p_perm_two_sided": 0.0004
+        },
+        "pearson": {
+          "n": 12,
+          "stat": 0.7939,
+          "p_perm_two_sided": 0.0018
+        },
+        "ratio_stats": {
+          "n": 12,
+          "mean": 4.3284,
+          "sd": 4.5651,
+          "median": 2.75,
+          "q25": 1.7444,
+          "q75": 4.3341,
+          "iqr": 2.5897,
+          "min": 0.6667,
+          "max": 16.0
+        },
+        "closest_canonical_to_median": "2:1",
+        "median_rel_error_to_closest_pct": 37.5,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 8.3,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 16.7,
+            "within_25pct_n": 3
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 8.3,
+            "within_25pct_n": 1
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 8.3,
+            "within_25pct_n": 1
+          }
+        }
+      },
+      "VIR:GRA": {
+        "n_tablets": 5,
+        "tablets": [
+          {
+            "parent_id": "HT 108",
+            "Q_VIR": 1.0,
+            "Q_GRA": 70.0,
+            "ratio": 0.0143
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_VIR": 6.0,
+            "Q_GRA": 30.0,
+            "ratio": 0.2
+          },
+          {
+            "parent_id": "HT 62+73",
+            "Q_VIR": 4.0,
+            "Q_GRA": 15.25,
+            "ratio": 0.2623
+          },
+          {
+            "parent_id": "HT 93",
+            "Q_VIR": 16.125,
+            "Q_GRA": 43.75,
+            "ratio": 0.3686
+          },
+          {
+            "parent_id": "PE 1",
+            "Q_VIR": 122.0,
+            "Q_GRA": 62.5,
+            "ratio": 1.952
+          }
+        ],
+        "spearman": {
+          "n": 5,
+          "stat": 0.0,
+          "p_perm_two_sided": 1.0
+        },
+        "pearson": {
+          "n": 5,
+          "stat": 0.4346,
+          "p_perm_two_sided": 0.54369
+        },
+        "ratio_stats": {
+          "n": 5,
+          "mean": 0.5594,
+          "sd": 0.789,
+          "median": 0.2623,
+          "q25": 0.2,
+          "q75": 0.3686,
+          "iqr": 0.1686,
+          "min": 0.0143,
+          "max": 1.952
+        },
+        "closest_canonical_to_median": "1:1",
+        "median_rel_error_to_closest_pct": 73.77,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 20.0,
+            "within_25pct_n": 1
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "VIR:NI": {
+        "n_tablets": 4,
+        "tablets": [
+          {
+            "parent_id": "HT 28",
+            "Q_VIR": 6.0,
+            "Q_NI": 10.0,
+            "ratio": 0.6
+          },
+          {
+            "parent_id": "KH 14",
+            "Q_VIR": 2.0,
+            "Q_NI": 0.25,
+            "ratio": 8.0
+          },
+          {
+            "parent_id": "KH 26",
+            "Q_VIR": 60.0,
+            "Q_NI": 2.275,
+            "ratio": 26.3736
+          },
+          {
+            "parent_id": "KH 9",
+            "Q_VIR": 0.0625,
+            "Q_NI": 0.5833,
+            "ratio": 0.1071
+          }
+        ],
+        "spearman": {
+          "n": 4,
+          "stat": 0.6,
+          "p_perm_two_sided": 0.40472
+        },
+        "pearson": {
+          "n": 4,
+          "stat": -0.066,
+          "p_perm_two_sided": 0.96181
+        },
+        "ratio_stats": {
+          "n": 4,
+          "mean": 8.7702,
+          "sd": 12.2784,
+          "median": 4.3,
+          "q25": 0.4768,
+          "q75": 12.5934,
+          "iqr": 12.1166,
+          "min": 0.1071,
+          "max": 26.3736
+        },
+        "closest_canonical_to_median": "5:1",
+        "median_rel_error_to_closest_pct": 14.0,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          }
+        }
+      },
+      "OLE:VIN": {
+        "n_tablets": 10,
+        "tablets": [
+          {
+            "parent_id": "ARKH 3",
+            "Q_OLE": 6.0,
+            "Q_VIN": 1.0,
+            "ratio": 6.0
+          },
+          {
+            "parent_id": "HT 114",
+            "Q_OLE": 7.0,
+            "Q_VIN": 1.0,
+            "ratio": 7.0
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_OLE": 14.0,
+            "Q_VIN": 3.0,
+            "ratio": 4.6667
+          },
+          {
+            "parent_id": "HT 23",
+            "Q_OLE": 0.5208,
+            "Q_VIN": 10.0,
+            "ratio": 0.0521
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_OLE": 25.55,
+            "Q_VIN": 16.0,
+            "ratio": 1.5969
+          },
+          {
+            "parent_id": "HT 30",
+            "Q_OLE": 0.6,
+            "Q_VIN": 9.0,
+            "ratio": 0.0667
+          },
+          {
+            "parent_id": "HT 35",
+            "Q_OLE": 5.3333,
+            "Q_VIN": 0.2,
+            "ratio": 26.6667
+          },
+          {
+            "parent_id": "HT 44",
+            "Q_OLE": 13.0,
+            "Q_VIN": 75.0,
+            "ratio": 0.1733
+          },
+          {
+            "parent_id": "HT 60",
+            "Q_OLE": 0.0625,
+            "Q_VIN": 0.0625,
+            "ratio": 1.0
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_OLE": 0.1667,
+            "Q_VIN": 0.0417,
+            "ratio": 4.0
+          }
+        ],
+        "spearman": {
+          "n": 10,
+          "stat": 0.6201,
+          "p_perm_two_sided": 0.06279
+        },
+        "pearson": {
+          "n": 10,
+          "stat": 0.363,
+          "p_perm_two_sided": 0.20896
+        },
+        "ratio_stats": {
+          "n": 10,
+          "mean": 5.1222,
+          "sd": 7.9938,
+          "median": 2.7984,
+          "q25": 0.38,
+          "q75": 5.6667,
+          "iqr": 5.2867,
+          "min": 0.0521,
+          "max": 26.6667
+        },
+        "closest_canonical_to_median": "2:1",
+        "median_rel_error_to_closest_pct": 39.92,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 10.0,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 10.0,
+            "within_25pct_n": 1
+          },
+          "5:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 10.0,
+            "within_25pct_n": 3
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "GRA:OLIV": {
+        "n_tablets": 9,
+        "tablets": [
+          {
+            "parent_id": "ARKH 3",
+            "Q_GRA": 20.2,
+            "Q_OLIV": 3.2,
+            "ratio": 6.3125
+          },
+          {
+            "parent_id": "HT 101",
+            "Q_GRA": 81.0,
+            "Q_OLIV": 2.25,
+            "ratio": 36.0
+          },
+          {
+            "parent_id": "HT 14",
+            "Q_GRA": 77.0,
+            "Q_OLIV": 27.0,
+            "ratio": 2.8519
+          },
+          {
+            "parent_id": "HT 21",
+            "Q_GRA": 161.0,
+            "Q_OLIV": 1.25,
+            "ratio": 128.8
+          },
+          {
+            "parent_id": "HT 50",
+            "Q_GRA": 0.25,
+            "Q_OLIV": 3.375,
+            "ratio": 0.0741
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_OLIV": 0.0417,
+            "ratio": 7.2
+          },
+          {
+            "parent_id": "ZA 11",
+            "Q_GRA": 5.0,
+            "Q_OLIV": 3.0,
+            "ratio": 1.6667
+          },
+          {
+            "parent_id": "ZA 18",
+            "Q_GRA": 4.4,
+            "Q_OLIV": 0.25,
+            "ratio": 17.6
+          },
+          {
+            "parent_id": "ZA 6",
+            "Q_GRA": 110.25,
+            "Q_OLIV": 50.0,
+            "ratio": 2.205
+          }
+        ],
+        "spearman": {
+          "n": 9,
+          "stat": 0.25,
+          "p_perm_two_sided": 0.5189
+        },
+        "pearson": {
+          "n": 9,
+          "stat": 0.427,
+          "p_perm_two_sided": 0.27514
+        },
+        "ratio_stats": {
+          "n": 9,
+          "mean": 22.5233,
+          "sd": 41.4381,
+          "median": 6.3125,
+          "q25": 2.205,
+          "q75": 17.6,
+          "iqr": 15.395,
+          "min": 0.0741,
+          "max": 128.8
+        },
+        "closest_canonical_to_median": "5:1",
+        "median_rel_error_to_closest_pct": 26.25,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 11.1,
+            "within_25pct_n": 2
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 11.1,
+            "within_25pct_n": 1
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "GRA:OLE": {
+        "n_tablets": 17,
+        "tablets": [
+          {
+            "parent_id": "ARKH 3",
+            "Q_GRA": 20.2,
+            "Q_OLE": 6.0,
+            "ratio": 3.3667
+          },
+          {
+            "parent_id": "HT 101",
+            "Q_GRA": 81.0,
+            "Q_OLE": 32.0,
+            "ratio": 2.5312
+          },
+          {
+            "parent_id": "HT 114",
+            "Q_GRA": 10.0,
+            "Q_OLE": 7.0,
+            "ratio": 1.4286
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_GRA": 5.0,
+            "Q_OLE": 14.0,
+            "ratio": 0.3571
+          },
+          {
+            "parent_id": "HT 125",
+            "Q_GRA": 29.5,
+            "Q_OLE": 3.6667,
+            "ratio": 8.0455
+          },
+          {
+            "parent_id": "HT 129",
+            "Q_GRA": 74.3333,
+            "Q_OLE": 7.0,
+            "ratio": 10.619
+          },
+          {
+            "parent_id": "HT 137",
+            "Q_GRA": 3.0,
+            "Q_OLE": 8.0,
+            "ratio": 0.375
+          },
+          {
+            "parent_id": "HT 139",
+            "Q_GRA": 1.0,
+            "Q_OLE": 0.5,
+            "ratio": 2.0
+          },
+          {
+            "parent_id": "HT 14",
+            "Q_GRA": 77.0,
+            "Q_OLE": 15.0,
+            "ratio": 5.1333
+          },
+          {
+            "parent_id": "HT 18",
+            "Q_GRA": 30.0,
+            "Q_OLE": 2.0,
+            "ratio": 15.0
+          },
+          {
+            "parent_id": "HT 21",
+            "Q_GRA": 161.0,
+            "Q_OLE": 14.75,
+            "ratio": 10.9153
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_GRA": 30.0,
+            "Q_OLE": 25.55,
+            "ratio": 1.1742
+          },
+          {
+            "parent_id": "HT 50",
+            "Q_GRA": 0.25,
+            "Q_OLE": 2.25,
+            "ratio": 0.1111
+          },
+          {
+            "parent_id": "HT 90",
+            "Q_GRA": 21.0,
+            "Q_OLE": 4.0,
+            "ratio": 5.25
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_OLE": 0.1667,
+            "ratio": 1.8
+          },
+          {
+            "parent_id": "HT 96",
+            "Q_GRA": 45.75,
+            "Q_OLE": 4.0,
+            "ratio": 11.4375
+          },
+          {
+            "parent_id": "KH 61",
+            "Q_GRA": 1.0,
+            "Q_OLE": 0.05,
+            "ratio": 20.0
+          }
+        ],
+        "spearman": {
+          "n": 17,
+          "stat": 0.6548,
+          "p_perm_two_sided": 0.0058
+        },
+        "pearson": {
+          "n": 17,
+          "stat": 0.4943,
+          "p_perm_two_sided": 0.04659
+        },
+        "ratio_stats": {
+          "n": 17,
+          "mean": 5.8556,
+          "sd": 5.8745,
+          "median": 3.3667,
+          "q25": 1.4286,
+          "q75": 10.619,
+          "iqr": 9.1905,
+          "min": 0.1111,
+          "max": 20.0
+        },
+        "closest_canonical_to_median": "5:1",
+        "median_rel_error_to_closest_pct": 32.67,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 11.8,
+            "within_25pct_n": 2
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 5.9,
+            "within_25pct_n": 3
+          },
+          "5:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 11.8,
+            "within_25pct_n": 2
+          },
+          "10:1": {
+            "within_15pct_n": 3,
+            "within_15pct_share": 17.6,
+            "within_25pct_n": 4
+          }
+        }
+      },
+      "GRA:VIN": {
+        "n_tablets": 8,
+        "tablets": [
+          {
+            "parent_id": "ARKH 3",
+            "Q_GRA": 20.2,
+            "Q_VIN": 1.0,
+            "ratio": 20.2
+          },
+          {
+            "parent_id": "HT 114",
+            "Q_GRA": 10.0,
+            "Q_VIN": 1.0,
+            "ratio": 10.0
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_GRA": 5.0,
+            "Q_VIN": 3.0,
+            "ratio": 1.6667
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_GRA": 30.0,
+            "Q_VIN": 16.0,
+            "ratio": 1.875
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_VIN": 0.0417,
+            "ratio": 7.2
+          },
+          {
+            "parent_id": "KH 91",
+            "Q_GRA": 1.0,
+            "Q_VIN": 1.0,
+            "ratio": 1.0
+          },
+          {
+            "parent_id": "ZA 11",
+            "Q_GRA": 5.0,
+            "Q_VIN": 1.0,
+            "ratio": 5.0
+          },
+          {
+            "parent_id": "ZA 6",
+            "Q_GRA": 110.25,
+            "Q_VIN": 50.0,
+            "ratio": 2.205
+          }
+        ],
+        "spearman": {
+          "n": 8,
+          "stat": 0.7847,
+          "p_perm_two_sided": 0.02799
+        },
+        "pearson": {
+          "n": 8,
+          "stat": 0.9819,
+          "p_perm_two_sided": 0.0068
+        },
+        "ratio_stats": {
+          "n": 8,
+          "mean": 6.1433,
+          "sd": 6.493,
+          "median": 3.6025,
+          "q25": 1.8229,
+          "q75": 7.9,
+          "iqr": 6.0771,
+          "min": 1.0,
+          "max": 20.2
+        },
+        "closest_canonical_to_median": "5:1",
+        "median_rel_error_to_closest_pct": 27.95,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 12.5,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 25.0,
+            "within_25pct_n": 3
+          },
+          "3:2": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 12.5,
+            "within_25pct_n": 2
+          },
+          "5:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 12.5,
+            "within_25pct_n": 1
+          },
+          "10:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 12.5,
+            "within_25pct_n": 1
+          }
+        }
+      },
+      "OLE:NI": {
+        "n_tablets": 12,
+        "tablets": [
+          {
+            "parent_id": "HT 114",
+            "Q_OLE": 7.0,
+            "Q_NI": 1.0,
+            "ratio": 7.0
+          },
+          {
+            "parent_id": "HT 12",
+            "Q_OLE": 5.0,
+            "Q_NI": 1.0,
+            "ratio": 5.0
+          },
+          {
+            "parent_id": "HT 121",
+            "Q_OLE": 14.0,
+            "Q_NI": 2.0,
+            "ratio": 7.0
+          },
+          {
+            "parent_id": "HT 125",
+            "Q_OLE": 3.6667,
+            "Q_NI": 23.0,
+            "ratio": 0.1594
+          },
+          {
+            "parent_id": "HT 129",
+            "Q_OLE": 7.0,
+            "Q_NI": 22.0,
+            "ratio": 0.3182
+          },
+          {
+            "parent_id": "HT 18",
+            "Q_OLE": 2.0,
+            "Q_NI": 10.0,
+            "ratio": 0.2
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_OLE": 25.55,
+            "Q_NI": 10.0,
+            "ratio": 2.555
+          },
+          {
+            "parent_id": "HT 30",
+            "Q_OLE": 0.6,
+            "Q_NI": 7.6,
+            "ratio": 0.0789
+          },
+          {
+            "parent_id": "HT 44",
+            "Q_OLE": 13.0,
+            "Q_NI": 1.0,
+            "ratio": 13.0
+          },
+          {
+            "parent_id": "HT 90",
+            "Q_OLE": 4.0,
+            "Q_NI": 11.0,
+            "ratio": 0.3636
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_OLE": 0.1667,
+            "Q_NI": 0.0417,
+            "ratio": 4.0
+          },
+          {
+            "parent_id": "HT 96",
+            "Q_OLE": 4.0,
+            "Q_NI": 24.1,
+            "ratio": 0.166
+          }
+        ],
+        "spearman": {
+          "n": 12,
+          "stat": -0.0389,
+          "p_perm_two_sided": 0.89682
+        },
+        "pearson": {
+          "n": 12,
+          "stat": -0.1321,
+          "p_perm_two_sided": 0.69526
+        },
+        "ratio_stats": {
+          "n": 12,
+          "mean": 3.3201,
+          "sd": 4.0741,
+          "median": 1.4593,
+          "q25": 0.1915,
+          "q75": 5.5,
+          "iqr": 5.3085,
+          "min": 0.0789,
+          "max": 13.0
+        },
+        "closest_canonical_to_median": "3:2",
+        "median_rel_error_to_closest_pct": 2.71,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "5:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 8.3,
+            "within_25pct_n": 2
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "GRA:*304": {
+        "n_tablets": 14,
+        "tablets": [
+          {
+            "parent_id": "HT 101",
+            "Q_GRA": 81.0,
+            "Q_*304": 3.0,
+            "ratio": 27.0
+          },
+          {
+            "parent_id": "HT 125",
+            "Q_GRA": 29.5,
+            "Q_*304": 10.0,
+            "ratio": 2.95
+          },
+          {
+            "parent_id": "HT 129",
+            "Q_GRA": 74.3333,
+            "Q_*304": 10.0,
+            "ratio": 7.4333
+          },
+          {
+            "parent_id": "HT 14",
+            "Q_GRA": 77.0,
+            "Q_*304": 15.0,
+            "ratio": 5.1333
+          },
+          {
+            "parent_id": "HT 18",
+            "Q_GRA": 30.0,
+            "Q_*304": 3.0,
+            "ratio": 10.0
+          },
+          {
+            "parent_id": "HT 21",
+            "Q_GRA": 161.0,
+            "Q_*304": 7.75,
+            "ratio": 20.7742
+          },
+          {
+            "parent_id": "HT 28",
+            "Q_GRA": 30.0,
+            "Q_*304": 2.0,
+            "ratio": 15.0
+          },
+          {
+            "parent_id": "HT 50",
+            "Q_GRA": 0.25,
+            "Q_*304": 1.5,
+            "ratio": 0.1667
+          },
+          {
+            "parent_id": "HT 82",
+            "Q_GRA": 0.0625,
+            "Q_*304": 0.25,
+            "ratio": 0.25
+          },
+          {
+            "parent_id": "HT 90",
+            "Q_GRA": 21.0,
+            "Q_*304": 1.0,
+            "ratio": 21.0
+          },
+          {
+            "parent_id": "HT 91",
+            "Q_GRA": 0.3,
+            "Q_*304": 0.0417,
+            "ratio": 7.2
+          },
+          {
+            "parent_id": "HT 92",
+            "Q_GRA": 680.0,
+            "Q_*304": 12.0,
+            "ratio": 56.6667
+          },
+          {
+            "parent_id": "KH 8",
+            "Q_GRA": 0.5,
+            "Q_*304": 0.25,
+            "ratio": 2.0
+          },
+          {
+            "parent_id": "ZA 6",
+            "Q_GRA": 110.25,
+            "Q_*304": 20.0,
+            "ratio": 5.5125
+          }
+        ],
+        "spearman": {
+          "n": 14,
+          "stat": 0.8046,
+          "p_perm_two_sided": 0.001
+        },
+        "pearson": {
+          "n": 14,
+          "stat": 0.4311,
+          "p_perm_two_sided": 0.10038
+        },
+        "ratio_stats": {
+          "n": 14,
+          "mean": 12.9348,
+          "sd": 15.12,
+          "median": 7.3167,
+          "q25": 3.4958,
+          "q75": 19.3306,
+          "iqr": 15.8348,
+          "min": 0.1667,
+          "max": 56.6667
+        },
+        "closest_canonical_to_median": "10:1",
+        "median_rel_error_to_closest_pct": 26.83,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "2:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 7.1,
+            "within_25pct_n": 1
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "5:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 14.3,
+            "within_25pct_n": 2
+          },
+          "10:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 7.1,
+            "within_25pct_n": 1
+          }
+        }
+      },
+      "CYP:NI": {
+        "n_tablets": 13,
+        "tablets": [
+          {
+            "parent_id": "HT 12",
+            "Q_CYP": 3.0,
+            "Q_NI": 1.0,
+            "ratio": 3.0
+          },
+          {
+            "parent_id": "HT 30",
+            "Q_CYP": 22.5,
+            "Q_NI": 7.6,
+            "ratio": 2.9605
+          },
+          {
+            "parent_id": "HT 99",
+            "Q_CYP": 4.0,
+            "Q_NI": 4.0,
+            "ratio": 1.0
+          },
+          {
+            "parent_id": "KH 11",
+            "Q_CYP": 3.7333,
+            "Q_NI": 1.0,
+            "ratio": 3.7333
+          },
+          {
+            "parent_id": "KH 14",
+            "Q_CYP": 6.3125,
+            "Q_NI": 0.25,
+            "ratio": 25.25
+          },
+          {
+            "parent_id": "KH 15",
+            "Q_CYP": 0.5,
+            "Q_NI": 0.75,
+            "ratio": 0.6667
+          },
+          {
+            "parent_id": "KH 20",
+            "Q_CYP": 0.8333,
+            "Q_NI": 0.25,
+            "ratio": 3.3333
+          },
+          {
+            "parent_id": "KH 21",
+            "Q_CYP": 0.2,
+            "Q_NI": 2.0,
+            "ratio": 0.1
+          },
+          {
+            "parent_id": "KH 5",
+            "Q_CYP": 5.0417,
+            "Q_NI": 2.8333,
+            "ratio": 1.7794
+          },
+          {
+            "parent_id": "KH 75",
+            "Q_CYP": 0.1125,
+            "Q_NI": 0.3333,
+            "ratio": 0.3375
+          },
+          {
+            "parent_id": "KH 8",
+            "Q_CYP": 0.75,
+            "Q_NI": 0.75,
+            "ratio": 1.0
+          },
+          {
+            "parent_id": "KH 9",
+            "Q_CYP": 1.05,
+            "Q_NI": 0.5833,
+            "ratio": 1.8
+          },
+          {
+            "parent_id": "PH 1",
+            "Q_CYP": 0.0625,
+            "Q_NI": 2.1875,
+            "ratio": 0.0286
+          }
+        ],
+        "spearman": {
+          "n": 13,
+          "stat": 0.2648,
+          "p_perm_two_sided": 0.38932
+        },
+        "pearson": {
+          "n": 13,
+          "stat": 0.8327,
+          "p_perm_two_sided": 0.016
+        },
+        "ratio_stats": {
+          "n": 13,
+          "mean": 3.4607,
+          "sd": 6.6687,
+          "median": 1.7794,
+          "q25": 0.6667,
+          "q75": 3.0,
+          "iqr": 2.3333,
+          "min": 0.0286,
+          "max": 25.25
+        },
+        "closest_canonical_to_median": "2:1",
+        "median_rel_error_to_closest_pct": 11.03,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 15.4,
+            "within_25pct_n": 2
+          },
+          "2:1": {
+            "within_15pct_n": 2,
+            "within_15pct_share": 15.4,
+            "within_25pct_n": 2
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 2
+          },
+          "5:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      },
+      "CYP:VIN": {
+        "n_tablets": 5,
+        "tablets": [
+          {
+            "parent_id": "HT 23",
+            "Q_CYP": 0.6667,
+            "Q_VIN": 10.0,
+            "ratio": 0.0667
+          },
+          {
+            "parent_id": "HT 30",
+            "Q_CYP": 22.5,
+            "Q_VIN": 9.0,
+            "ratio": 2.5
+          },
+          {
+            "parent_id": "HT 35",
+            "Q_CYP": 1.0,
+            "Q_VIN": 0.2,
+            "ratio": 5.0
+          },
+          {
+            "parent_id": "HT 99",
+            "Q_CYP": 4.0,
+            "Q_VIN": 1.0625,
+            "ratio": 3.7647
+          },
+          {
+            "parent_id": "KH 11",
+            "Q_CYP": 3.7333,
+            "Q_VIN": 3.0417,
+            "ratio": 1.2274
+          }
+        ],
+        "spearman": {
+          "n": 5,
+          "stat": -0.1,
+          "p_perm_two_sided": 0.94301
+        },
+        "pearson": {
+          "n": 5,
+          "stat": 0.4587,
+          "p_perm_two_sided": 0.58008
+        },
+        "ratio_stats": {
+          "n": 5,
+          "mean": 2.5118,
+          "sd": 1.9615,
+          "median": 2.5,
+          "q25": 1.2274,
+          "q75": 3.7647,
+          "iqr": 2.5373,
+          "min": 0.0667,
+          "max": 5.0
+        },
+        "closest_canonical_to_median": "2:1",
+        "median_rel_error_to_closest_pct": 25.0,
+        "canonical_proximity": {
+          "1:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "2:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "3:2": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 1
+          },
+          "5:1": {
+            "within_15pct_n": 1,
+            "within_15pct_share": 20.0,
+            "within_25pct_n": 2
+          },
+          "10:1": {
+            "within_15pct_n": 0,
+            "within_15pct_share": 0.0,
+            "within_25pct_n": 0
+          }
+        }
+      }
+    },
+    "classic_13_multi_commodity_tablets": [
+      {
+        "tablet": "HT 2",
+        "found": true,
+        "faces": [
+          "HT2"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 6,
+        "commodity_totals": {
+          "OLE": 141.0
+        },
+        "key_ratios": {}
+      },
+      {
+        "tablet": "HT 14",
+        "found": true,
+        "faces": [
+          "HT14"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 10,
+        "commodity_totals": {
+          "*304": 15.0,
+          "GRA": 77.0,
+          "OLE": 15.0,
+          "OLIV": 27.0
+        },
+        "key_ratios": {
+          "GRA:OLE": 5.1333,
+          "GRA:OLIV": 2.8519,
+          "GRA:*304": 5.1333
+        }
+      },
+      {
+        "tablet": "HT 28",
+        "found": true,
+        "faces": [
+          "HT28a",
+          "HT28b"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 22,
+        "commodity_totals": {
+          "*304": 2.0,
+          "GRA": 30.0,
+          "NI": 10.0,
+          "OLE": 25.55,
+          "VIN": 16.0,
+          "VIR": 6.0
+        },
+        "key_ratios": {
+          "GRA:NI": 3.0,
+          "GRA:OLE": 1.1742,
+          "GRA:VIN": 1.875,
+          "GRA:*304": 15.0,
+          "OLE:VIN": 1.5969,
+          "VIR:NI": 0.6
+        }
+      },
+      {
+        "tablet": "HT 30",
+        "found": true,
+        "faces": [
+          "HT30"
+        ],
+        "has_kuro": false,
+        "has_kiro": true,
+        "n_entries": 14,
+        "commodity_totals": {
+          "CYP": 22.5,
+          "NI": 7.6,
+          "OLE": 0.6,
+          "VIN": 9.0
+        },
+        "key_ratios": {
+          "CYP:NI": 2.9605,
+          "CYP:VIN": 2.5,
+          "OLE:VIN": 0.0667
+        }
+      },
+      {
+        "tablet": "HT 90",
+        "found": true,
+        "faces": [
+          "HT90"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 7,
+        "commodity_totals": {
+          "*304": 1.0,
+          "GRA": 21.0,
+          "NI": 11.0,
+          "OLE": 4.0
+        },
+        "key_ratios": {
+          "GRA:NI": 1.9091,
+          "GRA:OLE": 5.25,
+          "GRA:*304": 21.0
+        }
+      },
+      {
+        "tablet": "HT 91",
+        "found": true,
+        "faces": [
+          "HT91"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 11,
+        "commodity_totals": {
+          "*304": 0.0417,
+          "GRA": 0.3,
+          "NI": 0.0417,
+          "OLE": 0.1667,
+          "OLIV": 0.0417,
+          "VIN": 0.0417
+        },
+        "key_ratios": {
+          "GRA:NI": 7.2,
+          "GRA:OLE": 1.8,
+          "GRA:OLIV": 7.2,
+          "GRA:VIN": 7.2,
+          "GRA:*304": 7.2,
+          "OLE:VIN": 4.0
+        }
+      },
+      {
+        "tablet": "HT 99",
+        "found": true,
+        "faces": [
+          "HT99a",
+          "HT99b"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 7,
+        "commodity_totals": {
+          "CYP": 4.0,
+          "NI": 4.0,
+          "VIN": 1.0625
+        },
+        "key_ratios": {
+          "CYP:NI": 1.0,
+          "CYP:VIN": 3.7647
+        }
+      },
+      {
+        "tablet": "HT 100",
+        "found": true,
+        "faces": [
+          "HT100"
+        ],
+        "has_kuro": true,
+        "has_kiro": false,
+        "n_entries": 12,
+        "commodity_totals": {
+          "*304": 12.0,
+          "CYP": 5.25,
+          "NI": 2.2,
+          "OLE": 5.8125,
+          "VIN": 2.5,
+          "VIR": 74.0
+        },
+        "key_ratios": {
+          "CYP:NI": 2.3864,
+          "CYP:VIN": 2.1,
+          "OLE:VIN": 2.325,
+          "VIR:CYP": 14.0952,
+          "VIR:NI": 33.6364
+        }
+      },
+      {
+        "tablet": "HT 114",
+        "found": true,
+        "faces": [
+          "HT114a",
+          "HT114b"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 6,
+        "commodity_totals": {
+          "GRA": 10.0,
+          "NI": 1.0,
+          "OLE": 7.0,
+          "VIN": 1.0
+        },
+        "key_ratios": {
+          "GRA:NI": 10.0,
+          "GRA:OLE": 1.4286,
+          "GRA:VIN": 10.0,
+          "OLE:VIN": 7.0
+        }
+      },
+      {
+        "tablet": "HT 116",
+        "found": true,
+        "faces": [
+          "HT116a",
+          "HT116b"
+        ],
+        "has_kuro": true,
+        "has_kiro": false,
+        "n_entries": 18,
+        "commodity_totals": {
+          "*304": 15.0,
+          "GRA": 109.0,
+          "OLE": 18.0,
+          "OLIV": 5.0
+        },
+        "key_ratios": {
+          "GRA:OLE": 6.0556,
+          "GRA:OLIV": 21.8,
+          "GRA:*304": 7.2667
+        }
+      },
+      {
+        "tablet": "HT 121",
+        "found": true,
+        "faces": [
+          "HT121"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 6,
+        "commodity_totals": {
+          "GRA": 5.0,
+          "NI": 2.0,
+          "OLE": 14.0,
+          "VIN": 3.0
+        },
+        "key_ratios": {
+          "GRA:NI": 2.5,
+          "GRA:OLE": 0.3571,
+          "GRA:VIN": 1.6667,
+          "OLE:VIN": 4.6667
+        }
+      },
+      {
+        "tablet": "HT 125",
+        "found": true,
+        "faces": [
+          "HT125a",
+          "HT125b"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 9,
+        "commodity_totals": {
+          "*304": 10.0,
+          "GRA": 29.5,
+          "NI": 23.0,
+          "OLE": 3.6667
+        },
+        "key_ratios": {
+          "GRA:NI": 1.2826,
+          "GRA:OLE": 8.0455,
+          "GRA:*304": 2.95
+        }
+      },
+      {
+        "tablet": "ZA 10",
+        "found": true,
+        "faces": [
+          "ZA10a",
+          "ZA10b"
+        ],
+        "has_kuro": false,
+        "has_kiro": false,
+        "n_entries": 21,
+        "commodity_totals": {},
+        "key_ratios": {}
+      }
+    ]
+  },
+  "task_12_3_ki_ro_deficit_audit": {
+    "standalone_ki_ro_faces": 12,
+    "standalone_ki_ro_physical_tablets": 11,
+    "non_standalone_note": "ARKH 4b contains A-KI-RO 3 (prefixed/compound word, excluded from standalone KI-RO audit).",
+    "deficit_fraction_summary": {
+      "n": 8,
+      "mean": 0.249,
+      "sd": 0.1146,
+      "median": 0.2365,
+      "q25": 0.1983,
+      "q75": 0.3174,
+      "iqr": 0.1191,
+      "min": 0.0435,
+      "max": 0.4124
+    },
+    "tablets": [
+      {
+        "tablet": "HT 1",
+        "faces": [
+          "HT1"
+        ],
+        "structure": "Heading QE-RA2-U; KI-RO 197 followed by 4 entries (70, 52, 109, 105; sum=336)",
+        "delivered_or_kuro": 336.0,
+        "kiro_amount": 197.0,
+        "sum_total": 533.0,
+        "deficit_fraction": 0.3696,
+        "exact_pair_for_roundness": false,
+        "note": "KI-RO precedes the 4 recipient entries (sum=336); ambiguous whether 197 is a deficit against 336 or an independent entry."
+      },
+      {
+        "tablet": "HT 15",
+        "faces": [
+          "HT15"
+        ],
+        "structure": "GRA: DU-AROM-A 684, GRA+L4+L4 570, *188 KI-RO 400",
+        "delivered_or_kuro": 570.0,
+        "kiro_amount": 400.0,
+        "sum_total": 970.0,
+        "deficit_fraction": 0.4124,
+        "exact_pair_for_roundness": true,
+        "note": "570 + 400 = 970 (multiple of 10); if combined with 684 -> 1,654."
+      },
+      {
+        "tablet": "HT 30",
+        "faces": [
+          "HT30"
+        ],
+        "structure": "SA-RA2 delivered bundle (CYP 14.5, NI 7.2, VIN 8.5, OLE+TA 0.4, *23M 1) vs KI-RO deficit bundle (CYP 8, NI 0.4, VIN 0.5, *23M 1, OLE+TA 0.2)",
+        "delivered_or_kuro": 31.6,
+        "kiro_amount": 10.1,
+        "sum_total": 41.7,
+        "deficit_fraction": 0.2422,
+        "exact_pair_for_roundness": false,
+        "sub_items": [
+          {
+            "item": "CYP",
+            "delivered": 14.5,
+            "kiro": 8.0,
+            "sum": 22.5,
+            "deficit_frac": 0.3556
+          },
+          {
+            "item": "NI",
+            "delivered": 7.2,
+            "kiro": 0.4,
+            "sum": 7.6,
+            "deficit_frac": 0.0526
+          },
+          {
+            "item": "VIN",
+            "delivered": 8.5,
+            "kiro": 0.5,
+            "sum": 9.0,
+            "deficit_frac": 0.0556
+          },
+          {
+            "item": "OLE+TA",
+            "delivered": 0.4,
+            "kiro": 0.2,
+            "sum": 0.6,
+            "deficit_frac": 0.3333
+          },
+          {
+            "item": "*23M",
+            "delivered": 1.0,
+            "kiro": 1.0,
+            "sum": 2.0,
+            "deficit_frac": 0.5
+          }
+        ],
+        "note": "Classic parallel delivered-vs-KI-RO commodity ledger; VIN 8.5 + 0.5 = 9.0 (exact integer), *23M 1 + 1 = 2."
+      },
+      {
+        "tablet": "HT 34",
+        "faces": [
+          "HT34"
+        ],
+        "structure": "GRA 200, MI+JA+I 245, SA+MU+KU 100, PA3 70, KI-RO 30 (erased [[7]])",
+        "delivered_or_kuro": 70.0,
+        "kiro_amount": 30.0,
+        "sum_total": 100.0,
+        "deficit_fraction": 0.3,
+        "exact_pair_for_roundness": true,
+        "note": "PA3 70 + KI-RO 30 = 100 (exact multiple of 10; total all integers 200+245+100+70+30 = 645, multiple of 5)."
+      },
+      {
+        "tablet": "HT 37",
+        "faces": [
+          "HT37"
+        ],
+        "structure": "Fragmentary top (6, KI-*310-RE 1); KI-RO section: KA-KI 11, A 15, ]-QE 17 (sum=43)",
+        "delivered_or_kuro": null,
+        "kiro_amount": 43.0,
+        "sum_total": null,
+        "deficit_fraction": null,
+        "exact_pair_for_roundness": false,
+        "note": "Top delivered section is damaged/fragmentary; KI-RO section lists 3 entries summing to 43."
+      },
+      {
+        "tablet": "HT 55",
+        "faces": [
+          "HT55a",
+          "HT55b"
+        ],
+        "structure": "]KI-RO heading on face a followed by 4 preserved personnel entries of 1 each (and 2 on face b)",
+        "delivered_or_kuro": null,
+        "kiro_amount": 4.0,
+        "sum_total": null,
+        "deficit_fraction": null,
+        "exact_pair_for_roundness": false,
+        "note": "Fragmentary personnel deficit roster; no delivered total preserved."
+      },
+      {
+        "tablet": "HT 88",
+        "faces": [
+          "HT88"
+        ],
+        "structure": "A-DU VIR+KA 20, RE-ZA 6, NI KI-KI-NA 7; KI-RO list of 6 individuals (1 each) -> KU-RO 6",
+        "delivered_or_kuro": 20.0,
+        "kiro_amount": 6.0,
+        "sum_total": 26.0,
+        "deficit_fraction": 0.2308,
+        "exact_pair_for_roundness": true,
+        "note": "Personnel roster: VIR+KA 20 (or 20+6=26; if RE-ZA 6 is separate, 20 vs 6 -> 26)."
+      },
+      {
+        "tablet": "HT 93",
+        "faces": [
+          "HT93a",
+          "HT93b"
+        ],
+        "structure": "Face a: GRA/VIR disbursements; Face b: ]165 1/6, KI-RO (no numeral preserved after KI-RO)",
+        "delivered_or_kuro": 165.0,
+        "kiro_amount": null,
+        "sum_total": null,
+        "deficit_fraction": null,
+        "exact_pair_for_roundness": false,
+        "note": "KI-RO appears at end of face b without a preserved following numeral."
+      },
+      {
+        "tablet": "HT 94",
+        "faces": [
+          "HT94a",
+          "HT94b"
+        ],
+        "structure": "Face a: KA-PA personnel list (62+20+7+18+4 -> KU-RO 110); Face b: KI-RO list of 5 individuals -> KU-RO 5",
+        "delivered_or_kuro": 110.0,
+        "kiro_amount": 5.0,
+        "sum_total": 115.0,
+        "deficit_fraction": 0.0435,
+        "exact_pair_for_roundness": true,
+        "note": "KU-RO 110 (face a) + KI-RO KU-RO 5 (face b) = 115 (exact multiple of 5)."
+      },
+      {
+        "tablet": "HT 117",
+        "faces": [
+          "HT117a",
+          "HT117b"
+        ],
+        "structure": "Face a: MA-KA-RI-TE KI-RO U-MI-NA-SI -> 10 individuals (KU-RO 10) + SA-TA 5 individuals (face b: 2)",
+        "delivered_or_kuro": null,
+        "kiro_amount": 10.0,
+        "sum_total": null,
+        "deficit_fraction": null,
+        "exact_pair_for_roundness": false,
+        "note": "Entire section is a KI-RO personnel roster totaling KU-RO 10 (plus 5 under SA-TA = 15)."
+      },
+      {
+        "tablet": "HT 123+124a",
+        "faces": [
+          "HT123+124a"
+        ],
+        "structure": "4 entries (OLIV, *308, KI-RO): KU-RO OLIV 93.5, *308 KU-RO 25 + 1/16, KI-RO 6",
+        "delivered_or_kuro": 25.0625,
+        "kiro_amount": 6.0,
+        "sum_total": 31.0625,
+        "deficit_fraction": 0.1932,
+        "exact_pair_for_roundness": true,
+        "note": "4 sub-entries sum exactly to OLIV 93.5 and *308 25+1/16; KI-RO total = 6 (25 + 6 = 31, not mult of 5)."
+      },
+      {
+        "tablet": "HT 123+124b",
+        "faces": [
+          "HT123+124b"
+        ],
+        "structure": "Entries -> KU-RO 20, KI-RO 5",
+        "delivered_or_kuro": 20.0,
+        "kiro_amount": 5.0,
+        "sum_total": 25.0,
+        "deficit_fraction": 0.2,
+        "exact_pair_for_roundness": true,
+        "note": "Textbook KU-RO 20 + KI-RO 5 = 25 (exact multiple of 5; exact 20.0% deficit)."
+      }
+    ],
+    "roundness_permutation_test_strict_5_integer_pairs": {
+      "n_pairs": 5,
+      "pairs": [
+        {
+          "tablet": "HT 15",
+          "delivered": 570,
+          "kiro": 400,
+          "sum": 970,
+          "mult5": true,
+          "mult10": true
+        },
+        {
+          "tablet": "HT 34",
+          "delivered": 70,
+          "kiro": 30,
+          "sum": 100,
+          "mult5": true,
+          "mult10": true
+        },
+        {
+          "tablet": "HT 88",
+          "delivered": 20,
+          "kiro": 6,
+          "sum": 26,
+          "mult5": false,
+          "mult10": false
+        },
+        {
+          "tablet": "HT 94",
+          "delivered": 110,
+          "kiro": 5,
+          "sum": 115,
+          "mult5": true,
+          "mult10": false
+        },
+        {
+          "tablet": "HT 123+124b",
+          "delivered": 20,
+          "kiro": 5,
+          "sum": 25,
+          "mult5": true,
+          "mult10": false
+        }
+      ],
+      "obs_mult5": 4,
+      "exp_mult5": 1.0,
+      "p_perm_mult5": 0.0068,
+      "obs_mult10": 2,
+      "exp_mult10": 0.5,
+      "p_perm_mult10": 0.07778
+    },
+    "roundness_permutation_test_extended_7_pairs": {
+      "n_pairs": 7,
+      "pairs": [
+        {
+          "tablet": "HT 15",
+          "delivered": 570,
+          "kiro": 400,
+          "sum": 970,
+          "mult5": true,
+          "mult10": true
+        },
+        {
+          "tablet": "HT 34",
+          "delivered": 70,
+          "kiro": 30,
+          "sum": 100,
+          "mult5": true,
+          "mult10": true
+        },
+        {
+          "tablet": "HT 88",
+          "delivered": 20,
+          "kiro": 6,
+          "sum": 26,
+          "mult5": false,
+          "mult10": false
+        },
+        {
+          "tablet": "HT 94",
+          "delivered": 110,
+          "kiro": 5,
+          "sum": 115,
+          "mult5": true,
+          "mult10": false
+        },
+        {
+          "tablet": "HT 123+124b",
+          "delivered": 20,
+          "kiro": 5,
+          "sum": 25,
+          "mult5": true,
+          "mult10": false
+        },
+        {
+          "tablet": "HT 123+124a",
+          "delivered": 25,
+          "kiro": 6,
+          "sum": 31,
+          "mult5": false,
+          "mult10": false
+        },
+        {
+          "tablet": "HT 1",
+          "delivered": 336,
+          "kiro": 197,
+          "sum": 533,
+          "mult5": false,
+          "mult10": false
+        }
+      ],
+      "obs_mult5": 4,
+      "exp_mult5": 1.4,
+      "p_perm_mult5": 0.03259,
+      "obs_mult10": 2,
+      "exp_mult10": 0.7,
+      "p_perm_mult10": 0.14397
+    }
+  }
+}
