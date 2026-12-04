@@ -28,8 +28,11 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering e
 - **Branch 11 (`branch11_clean_paleography/`):** Overlay-Free Visual Paleography & FMV-2021 Sign-Merger Audit
   - Corpus-scale proof of `imagemaps.js` overlap (`70.28%` boxes overlapping across `3,530` plates) vs. `101/101` clean `sigla.phis.me` PNGs (`0.0%` overlap), graphic arbitrariness (`Mantel p = 0.7595`), and FMV-2021 mergers improving every Branch 8 LOOCV suite (`Full 1-to-1 SigLA MRR p = 0.0488`, `MeanRk p = 0.0044`).
 - **Public Release (`public_release/`):**
-  - `public_release/GITHUB_ISSUE_373_COMMENT.md` — Copy-paste-ready GitHub comment for `elder-plinius/V3R1T4S#373` (Plain-Language BLUF + Technical Summary).
-  - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md` — Full nitty-gritty technical monograph for AI research agents and Aegean linguists using AI.
+  - `public_release/GITHUB_ISSUE_373_COMMENT.md` — Part 1 GitHub comment for `elder-plinius/V3R1T4S#373` (Branches 1–4).
+  - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md` — Part 1 technical monograph (Branches 1–4).
+  - `public_release/GITHUB_ISSUE_373_COMMENT_PART2.md` — Part 2 GitHub comment (Branches 5–11 + Back-Applicability Addendum closing `kaphtor` Test I `omission`).
+  - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md` — Part 2 technical monograph (Branches 5–11).
+  - `public_release/UPSTREAM_ERRATA_HT123_124a.md` — Plate-verified upstream errata note for `mwenge/lineara.xyz` & `Navarre-AI/linear-a`.
 
 ## Strict Anti-Leakage Rules
 1. **Zero semantic leakage:** Kaphtor's `lexicon.json`, `translations.json`, and `onomasticon.json` (and any CH/CM translation/lexicon files) are **never** downloaded or read.

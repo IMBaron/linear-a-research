@@ -1,8 +1,8 @@
 # Linear A Research — Live Status Dashboard
 
-- **Updated (UTC):** `2026-12-04T06:59:26Z`
-- **Current Phase:** `branches_10_11_complete`
-- **Next Command to Resume:** `Execute Phase B: draft, QA-verify, and commit Part 2 Public Release (Branches 5-11 + Back-Applicability Addendum + HT 123+124a upstream errata)`
+- **Updated (UTC):** `2026-12-04T07:03:27Z`
+- **Current Phase:** `public_release_part2_complete`
+- **Next Command to Resume:** `Review & post public_release/GITHUB_ISSUE_373_COMMENT_PART2.md + attach V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md on elder-plinius/V3R1T4S#373, and optionally file UPSTREAM_ERRATA_HT123_124a.md on mwenge/lineara.xyz & Navarre-AI/linear-a`
 
 ## Completed Steps
 - [x] **phase_0_init** (2026-12-03T08:00:10Z): Initialized workspace, git repo, README, and atomic checkpoint helper
@@ -20,6 +20,7 @@
 - [x] **branches_7_8_testi_and_chla** (2026-12-04T06:32:55Z): Completed Branches 7 & 8 in parallel (pure Python stdlib, zero semantic leakage): 7.1 Greek byte-identical across omission/plene while Semitic V-suf collapses 3x; 7.2 same-site edge-intact LA fails Test I (1/5, p_M=0.0845) while cross-site drives 70% of margin (p_M=0.0030), pure-V removal cuts LA margin 57% with LB Greek 5/5 intact; 7.3 LOFO isolate FP 15% overall (60% Latin, 30% Greek); 7.4 zero-morphology synthetic LA nulls falsely pass Test I omission at 50-80% (S1 55%, S2 50%, S3 80%) - CLOSING Branch 3's last open signal; 8.1-8.2 LA<->LB-calibrated frozen-weight LOOCV retrieves CH<->LA cognates significantly (Full k=29 MeanRk p=0.0053 SigLA / 0.0097 Kaphtor, 3/4 Archanes signs + 031=re in Top 4); 8.3 Davis wins CH 007->mi & 041->wa, Goal 26 composite r=+0.5053 (p=0.0040); 8.4 CH aligns closer to Protopalatial LA (76.5-78.5% win), 4 pure-V unmapped CH flags
 - [x] **branch_9_gorila_autopsy** (2026-12-04T06:39:13Z): Completed Branch 9 Physical GORILA Plate Autopsy (6 pinned GORILA Vol. 1 plates + wide-margin 2.5x crops): HT 9a 100% intact -> confirmed genuine ancient scribal arithmetic error (Delta=+3/4); HT 123+124a Line 3-4 *308 row 2 visibly shows only E (A704) at horizontal fracture -> supports SigLA '8 E' over lineara.xyz/Navarre '8 JE' (upstream errata target); HT 123+124b visually confirms J+L2 AND SigLA HT 123b pos 20 already encodes A709-2 (variant='2') -> revises Branch 2 unlogged diffs from 2 down to 1 while keeping 13/45 baseline closures unchanged
 - [x] **branches_10_11_mdl_and_paleography** (2026-12-04T06:59:26Z): Completed Branches 10 & 11 in parallel (pure Python stdlib, zero semantic leakage): 10.1-10.3 size-matched LB crushes S1/S2 on Harris (Z_S2=+7.62), MDL (2.501 b/w, Z_S2=+3.76, p=0.0050), and Kober 2x2 (75 squares, 20 2+2, Z_S2=+8.84), while LA Admin & CH collapse to S2 bigram phonotactics (LA_SigLA MDL Z_S2=+0.83, Kober Z_S2=-1.77), leaving LA Votive ({a-/ja-}+sa-sa-ra+{0/-me/-ma}, MDL p_S2=0.0398) as the sole S2-surviving LA paradigm; 11.1 corpus census of imagemaps.js proves 70.28% boxes overlap (84.58% multi-box plates) vs 101/101 clean SigLA PNGs (0.0% overlap); 11.2 graphic arbitrariness Mantel p=0.7595 + A311=A606 duplicate SigLA tracing catch; 11.3 FMV-2021 mergers improve all 4 Branch 8 LOOCV suites monotonically (Full 1-to-1 SigLA MRR p=0.0488, MeanRk p=0.0044)
+- [x] **phase_6_public_release_part2** (2026-12-04T07:03:27Z): Drafted, QA-verified, and committed Part 2 public release package (Branches 5-11 + Back-Applicability Addendum closing kaphtor Test I omission & revising Branch 2 A709-2 + ready-to-file HT 123+124a upstream errata)
 
 ## Sealed Splits
 - `branch1_splits_sha256`: `"73a84675ec069c06a3f303d8110a571897b687f8a5e3dd57432a6bbdf34597e5"`
@@ -91,6 +92,8 @@
 - **b11_clean_sigla_pngs:** `101`
 - **b11_visual_pos_mantel_p:** `0.75945`
 - **b11_fmv21_full_mrr_p:** `0.0488`
+- **part2_comment_chars:** `9470`
+- **part2_dossier_lines:** `202`
 
 ## Generated Artifacts
 - `README.md`
@@ -160,3 +163,6 @@
 - `reports/branch11_clean_paleography.md`
 - `reports/branch11_clean_paleography.json`
 - `reports/branch10_11_synthesis.md`
+- `public_release/GITHUB_ISSUE_373_COMMENT_PART2.md`
+- `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md`
+- `public_release/UPSTREAM_ERRATA_HT123_124a.md`

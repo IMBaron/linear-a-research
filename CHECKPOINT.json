@@ -1,5 +1,5 @@
 {
-  "phase": "branches_10_11_complete",
+  "phase": "public_release_part2_complete",
   "completed_steps": [
     {
       "id": "phase_0_init",
@@ -75,6 +75,11 @@
       "id": "branches_10_11_mdl_and_paleography",
       "summary": "Completed Branches 10 & 11 in parallel (pure Python stdlib, zero semantic leakage): 10.1-10.3 size-matched LB crushes S1/S2 on Harris (Z_S2=+7.62), MDL (2.501 b/w, Z_S2=+3.76, p=0.0050), and Kober 2x2 (75 squares, 20 2+2, Z_S2=+8.84), while LA Admin & CH collapse to S2 bigram phonotactics (LA_SigLA MDL Z_S2=+0.83, Kober Z_S2=-1.77), leaving LA Votive ({a-/ja-}+sa-sa-ra+{0/-me/-ma}, MDL p_S2=0.0398) as the sole S2-surviving LA paradigm; 11.1 corpus census of imagemaps.js proves 70.28% boxes overlap (84.58% multi-box plates) vs 101/101 clean SigLA PNGs (0.0% overlap); 11.2 graphic arbitrariness Mantel p=0.7595 + A311=A606 duplicate SigLA tracing catch; 11.3 FMV-2021 mergers improve all 4 Branch 8 LOOCV suites monotonically (Full 1-to-1 SigLA MRR p=0.0488, MeanRk p=0.0044)",
       "utc": "2026-12-04T06:59:26Z"
+    },
+    {
+      "id": "phase_6_public_release_part2",
+      "summary": "Drafted, QA-verified, and committed Part 2 public release package (Branches 5-11 + Back-Applicability Addendum closing kaphtor Test I omission & revising Branch 2 A709-2 + ready-to-file HT 123+124a upstream errata)",
+      "utc": "2026-12-04T07:03:27Z"
     }
   ],
   "sealed_splits": {
@@ -146,7 +151,9 @@
     "b11_imagemaps_box_overlap_pct": 70.28,
     "b11_clean_sigla_pngs": 101,
     "b11_visual_pos_mantel_p": 0.75945,
-    "b11_fmv21_full_mrr_p": 0.0488
+    "b11_fmv21_full_mrr_p": 0.0488,
+    "part2_comment_chars": 9470,
+    "part2_dossier_lines": 202
   },
   "artifacts": [
     "README.md",
@@ -215,9 +222,12 @@
     "reports/branch10_morph_segmentation.json",
     "reports/branch11_clean_paleography.md",
     "reports/branch11_clean_paleography.json",
-    "reports/branch10_11_synthesis.md"
+    "reports/branch10_11_synthesis.md",
+    "public_release/GITHUB_ISSUE_373_COMMENT_PART2.md",
+    "public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md",
+    "public_release/UPSTREAM_ERRATA_HT123_124a.md"
   ],
-  "next_command": "Execute Phase B: draft, QA-verify, and commit Part 2 Public Release (Branches 5-11 + Back-Applicability Addendum + HT 123+124a upstream errata)",
+  "next_command": "Review & post public_release/GITHUB_ISSUE_373_COMMENT_PART2.md + attach V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md on elder-plinius/V3R1T4S#373, and optionally file UPSTREAM_ERRATA_HT123_124a.md on mwenge/lineara.xyz & Navarre-AI/linear-a",
   "notes": [],
-  "updated_utc": "2026-12-04T06:59:26Z"
+  "updated_utc": "2026-12-04T07:03:27Z"
 }
