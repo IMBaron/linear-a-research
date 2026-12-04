@@ -1,8 +1,8 @@
 # Linear A Research — Live Status Dashboard
 
-- **Updated (UTC):** `2026-12-03T18:38:48Z`
-- **Current Phase:** `branch_4_complete`
-- **Next Command to Resume:** `Draft public research write-up covering Branches 1-4`
+- **Updated (UTC):** `2026-12-04T04:52:23Z`
+- **Current Phase:** `public_writeup_complete`
+- **Next Command to Resume:** `Post public_release/GITHUB_ISSUE_373_COMMENT.md and attach/link public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md on elder-plinius/V3R1T4S#373`
 
 ## Completed Steps
 - [x] **phase_0_init** (2026-12-03T08:00:10Z): Initialized workspace, git repo, README, and atomic checkpoint helper
@@ -15,6 +15,7 @@
 - [x] **branch_3_linear_a_check_2** (2026-12-03T13:50:12Z): Completed Branch 3 Linear-A-Check 2.0 symmetric audit of Kaphtor v1.3.2 (Tests D, J, K, I) with Linear B->Greek positive controls intact across every fix. Test I omission survives edge-intact filtering (5/5, p_M=0.007) but collapses in plene (0/5 edge-intact); Test K ties under R2_accounting_fair (dLL=+0.027 triad); Test J loses p_concept under equalized synsets, flips to Greek without 3 trade loans, and misclassifies real Linear B Greek + 3 Semitic trade loans as Semitic (p=0.0012)
 - [x] **phase_4_0_pin_aegean** (2026-12-03T18:27:50Z): Pinned 6 epigraphic CH & CM files (AEGEAN_MANIFEST.json): 387 CH records with sign_sequences + 40 CH-LA cognates verified; discovered cypro_minoan_catalogue.json is metadata-only (263 docs: 200 CM1, 8 CM3, 3 CM2) because Kaphtor withholds Valerio 2016 Appendix A sign sequences
 - [x] **branch_4_structural_induction** (2026-12-03T18:38:48Z): Completed Branch 4 (3 parallel subagents, pure Python stdlib, zero semantic leakage): 4A 6-cluster role induction (+8.73 pp CV, p=0.0002) & CMS Seal Atlas (NMI=0.7055, Z=+15.59, p=0.0002); 4B 100% unidirectional 6-slot libation core (35/35, p=0.0002), HT->ZA admin syntax standardization (CE=1.565, JSD=0.064), & Branch 3 Test I pairs resolved as same-site/same-slot variants (p=0.009); 4C CH<->LA positional conservation (pos_r=+0.315, p=0.0085 > CH<->LB p=0.070)
+- [x] **phase_5_public_writeup** (2026-12-04T04:52:23Z): Drafted and QA-verified public GitHub release package for V3R1T4S Issue #373 (plain-language BLUF + technical summary comment and comprehensive 412-line technical dossier for AI agents and linguists) and updated README.md
 
 ## Sealed Splits
 - `branch1_splits_sha256`: `"73a84675ec069c06a3f303d8110a571897b687f8a5e3dd57432a6bbdf34597e5"`
@@ -54,6 +55,8 @@
 - **b4b_libation_core_monotonicity:** `1.0`
 - **b4b_admin_trigram_z:** `-94.11`
 - **b4c_ch_la_pos_p:** `0.0085`
+- **public_comment_chars:** `12478`
+- **public_dossier_lines:** `412`
 
 ## Generated Artifacts
 - `README.md`
@@ -94,3 +97,5 @@
 - `reports/branch4b_slot_grammar.md`
 - `reports/branch4c_cross_script.md`
 - `reports/branch4_structural_synthesis.md`
+- `public_release/GITHUB_ISSUE_373_COMMENT.md`
+- `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md`

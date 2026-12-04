@@ -1,5 +1,5 @@
 {
-  "phase": "branch_4_complete",
+  "phase": "public_writeup_complete",
   "completed_steps": [
     {
       "id": "phase_0_init",
@@ -50,6 +50,11 @@
       "id": "branch_4_structural_induction",
       "summary": "Completed Branch 4 (3 parallel subagents, pure Python stdlib, zero semantic leakage): 4A 6-cluster role induction (+8.73 pp CV, p=0.0002) & CMS Seal Atlas (NMI=0.7055, Z=+15.59, p=0.0002); 4B 100% unidirectional 6-slot libation core (35/35, p=0.0002), HT->ZA admin syntax standardization (CE=1.565, JSD=0.064), & Branch 3 Test I pairs resolved as same-site/same-slot variants (p=0.009); 4C CH<->LA positional conservation (pos_r=+0.315, p=0.0085 > CH<->LB p=0.070)",
       "utc": "2026-12-03T18:38:48Z"
+    },
+    {
+      "id": "phase_5_public_writeup",
+      "summary": "Drafted and QA-verified public GitHub release package for V3R1T4S Issue #373 (plain-language BLUF + technical summary comment and comprehensive 412-line technical dossier for AI agents and linguists) and updated README.md",
+      "utc": "2026-12-04T04:52:23Z"
     }
   ],
   "sealed_splits": {
@@ -89,7 +94,9 @@
     "b4a_cms_seal_nmi": 0.7055,
     "b4b_libation_core_monotonicity": 1.0,
     "b4b_admin_trigram_z": -94.11,
-    "b4c_ch_la_pos_p": 0.0085
+    "b4c_ch_la_pos_p": 0.0085,
+    "public_comment_chars": 12478,
+    "public_dossier_lines": 412
   },
   "artifacts": [
     "README.md",
@@ -129,9 +136,11 @@
     "reports/branch4a_distributional_roles.md",
     "reports/branch4b_slot_grammar.md",
     "reports/branch4c_cross_script.md",
-    "reports/branch4_structural_synthesis.md"
+    "reports/branch4_structural_synthesis.md",
+    "public_release/GITHUB_ISSUE_373_COMMENT.md",
+    "public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md"
   ],
-  "next_command": "Draft public research write-up covering Branches 1-4",
+  "next_command": "Post public_release/GITHUB_ISSUE_373_COMMENT.md and attach/link public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md on elder-plinius/V3R1T4S#373",
   "notes": [],
-  "updated_utc": "2026-12-03T18:38:48Z"
+  "updated_utc": "2026-12-04T04:52:23Z"
 }

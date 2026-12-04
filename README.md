@@ -1,31 +1,41 @@
-# Linear A Research — V3R1T4S Branches 1 & 2
+# Linear A Research — V3R1T4S Branches 1–4
 
-Self-contained, reproducible, checkpoint-resumable research workspace for two active V3R1T4S Linear A tracks:
+Self-contained, reproducible, checkpoint-resumable research workspace covering four structured V3R1T4S Linear A research tracks and their public GitHub release package:
 
 - **Branch 1 (`branch1_morphology/`):** [`linear-a-morphology-heldout`](https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/undeciphered-scripts/linear-a-morphology-heldout.md)
-  - **1A (`p2`):** Onomastic cross-prediction (Linear A sign-groups shared with Knossos Linear B personal names/toponyms vs. personnel logograms `VIR`/`MUL`).
-  - **1B (`p1` / Full Win):** Edge-intact morphological alternation discovery on sealed discovery/held-out splits.
+  - **1A (`p2`):** Knossos Linear B onomastic cross-prediction on sealed discovery (`0` held-out spent).
+  - **1B (`p1` / Full Win):** Pre-registered edge-intact morphological alternations evaluated one-shot on the sealed 30% object-grouped held-out split (`0/5` passed; `stratified_70_30` held-out spent).
 - **Branch 2 (`branch2_kuro/`):** [`linear-a-kuro-arithmetic`](https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/undeciphered-scripts/linear-a-kuro-arithmetic.md)
-  - **2A:** Multi-source `KU-RO` / `PO-TO-KU-RO` pre-registration & Corazza et al. (2021) baseline.
-  - **2B (`p1`):** Cross-edition transcription discrepancy audit (`lineara.xyz` vs. `Navarre-AI` vs. `SigLA` vs. `Kaphtor`).
-  - **2C (`p2` / `p3` / Full Win):** `H/A` arithmetic discriminant & exact-rational LOTO solver.
+  - Multi-source columnar & multi-face `KU-RO` / `PO-TO-KU-RO` baseline (`45` sections / `35` docs, `13/45` closures), `p1` cross-edition discrepancy audit (`2` unlogged SigLA vs. `lineara.xyz` diffs on `HT 123+124a/b`), and `p2`/`p3` exact-rational solver (`0` LOTO replications).
+- **Branch 3 (`branch3_kaphtor_audit/`):** [`linear-a-language-identification`](https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/undeciphered-scripts/linear-a-language-identification.md)
+  - "Linear-A-Check 2.0": Symmetric adversarial audit of `plasma-ai/kaphtor` v1.3.2 (Tests D, J, K, and I) with Mycenaean Linear B → Greek positive controls checked on every fix.
+- **Branch 4 (`branch4_structural/`):** Language-Free Cross-Script Structural & Distributional Induction (`CH ↔ LA ↔ LB` + Cypro-Minoan audit)
+  - **4A:** Unsupervised 6-cluster functional role induction & first systematic Linear A ↔ CMS Seal Motif Atlas (`305` sealed docs, `NMI = 0.7055`).
+  - **4B:** Full votive libation-formula slot grammar (`35/35` unidirectional core), administrative syntax & HT → Zakros transfer, and resolution of Branch 3's Test I mystery.
+  - **4C:** Size-equalized Aegean Triad (`CH ↔ LA ↔ LB`) fingerprints, Sukhotin negative control, permutation-validated `CH ↔ LA` positional alignment (`p = 0.0085`), and Cypro-Minoan `p3` blocker audit.
+- **Public Release (`public_release/`):**
+  - `public_release/GITHUB_ISSUE_373_COMMENT.md` — Copy-paste-ready GitHub comment for `elder-plinius/V3R1T4S#373` (Plain-Language BLUF + Technical Summary).
+  - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md` — Full nitty-gritty technical monograph for AI research agents and Aegean linguists using AI.
 
 ## Strict Anti-Leakage Rules
-1. **No semantic leakage:** Kaphtor's `lexicon.json`, `translations.json`, and `onomasticon.json` are **never** downloaded or read.
-2. **Sealed held-out split:** `data/splits/branch1_splits.json` groups all faces by `parent_object` and seals `held_out` before any Branch 1 analysis. Discovery scripts enforce `assert doc_id in discovery_ids` and never read, print, or score `held_out`.
-3. **Edge-intactness & p-value floors:** All Branch 1 candidates check physical edges against `unicode_text` lacunae (`U+1076B..U+1076F`) and `sigla_db.json` neighbor flags, and compute minimum attainable p-value floors before freezing hypotheses.
+1. **Zero semantic leakage:** Kaphtor's `lexicon.json`, `translations.json`, and `onomasticon.json` (and any CH/CM translation/lexicon files) are **never** downloaded or read.
+2. **Sealed held-out split:** `data/splits/branch1_splits.json` (SHA-256 `73a84675...`) groups all faces by `parent_object` and sealed `held_out` before Branch 1 discovery. `FROZEN_HYPOTHESES.json` (SHA-256 `4ada8e72...`) was committed (`2a5d03ac`) prior to the single held-out evaluation.
+3. **Pure stdlib & pinned provenance:** Branches 1, 2, and 4 run in pure Python 3.13 stdlib (seed `20261203`), with all pinned upstream assets SHA-256 verified in `data/pinned/MANIFEST.json`, `branch3_kaphtor_audit/VENDOR_MANIFEST.json`, and `data/pinned/aegean_scripts/AEGEAN_MANIFEST.json`.
 
 ## Directory Map
-- `STATUS.md` — Human-readable live progress dashboard (check this first after any pause!)
+- `STATUS.md` — Human-readable live progress dashboard (check this first after any pause)
 - `CHECKPOINT.json` — Machine-readable checkpoint state
-- `data/pinned/` — Immutable upstream snapshots + `MANIFEST.json` (commit SHAs, URLs, SHA-256)
+- `public_release/` — Public GitHub Issue #373 comment and full technical dossier
+- `data/pinned/` — Immutable upstream snapshots + `MANIFEST.json` + `aegean_scripts/AEGEAN_MANIFEST.json`
 - `data/splits/` — Sealed Branch 1 object-grouped splits + SHA-256 seal
 - `scripts/` — `pin_data.py`, `parse_lineara_js.py`, `update_checkpoint.py`
-- `branch1_morphology/` — Branch 1 split, Knossos LB extraction, and discovery scripts
-- `branch2_kuro/` — Branch 2 KU-RO extraction, `p1` audit, and `p2`/`p3` solver scripts
-- `reports/` — Markdown and JSON reports for every completed stage
+- `branch1_morphology/` — Branch 1 split, Knossos LB extraction, discovery, frozen hypotheses, and held-out eval
+- `branch2_kuro/` — Branch 2 v1/v2 KU-RO extraction, `p1` audit, and `p2`/`p3` exact-rational solver
+- `branch3_kaphtor_audit/` — Kaphtor v1.3.2 vendoring script, `VENDOR_MANIFEST.json`, and Tests D/J/K & I audits
+- `branch4_structural/` — Aegean pinning script and 4A/4B/4C pure-stdlib structural induction scripts
+- `reports/` — Full Markdown and JSON ledgers for every completed branch
 
-## Resuming After a Pause
-1. Open `STATUS.md` (or inspect `CHECKPOINT.json`) to see completed milestones, verified hashes, and `next_command`.
+## Resuming or Replicating
+1. Open `STATUS.md` (or inspect `CHECKPOINT.json`) to see completed milestones and verified hashes.
 2. Run `python scripts/pin_data.py --verify` to confirm pinned data integrity.
-3. Continue from `next_command`.
+3. Follow the complete reproduction runbook in `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md`.
