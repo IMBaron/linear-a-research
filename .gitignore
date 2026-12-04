@@ -11,3 +11,7 @@ branch3_kaphtor_audit/vendor_kaphtor/data/
 branch9_gorila_autopsy/plates/
 branch9_gorila_autopsy/crops/
 
+
+branch11_clean_paleography/sign_pngs/
+branch11_clean_paleography/*.png
+

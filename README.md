@@ -1,6 +1,6 @@
-# Linear A Research — V3R1T4S Branches 1–9
+# Linear A Research — V3R1T4S Branches 1–11
 
-Self-contained, reproducible, checkpoint-resumable research workspace covering nine structured V3R1T4S Linear A research tracks and their public GitHub release package:
+Self-contained, reproducible, checkpoint-resumable research workspace covering eleven structured V3R1T4S Linear A research tracks and their public GitHub release packages:
 
 - **Branch 1 (`branch1_morphology/`):** [`linear-a-morphology-heldout`](https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/undeciphered-scripts/linear-a-morphology-heldout.md)
   - **1A (`p2`):** Knossos Linear B onomastic cross-prediction on sealed discovery (`0` held-out spent).
@@ -23,6 +23,10 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering n
   - `LA ↔ LB`-calibrated frozen-weight LOOCV retriever (`CH ↔ LA` Full `MeanRk p = 0.0053`, 3/4 Archanes signs + `031=re` in Top 4), arbitration of 3 Ferrara-2022 vs. Davis-2024 sign disputes, unmapped CH discovery atlas, and Protopalatial continuity bridge.
 - **Branch 9 (`branch9_gorila_autopsy/`):** Physical GORILA Plate Autopsy (`HT 9a`, `HT 123+124a`, `HT 123+124b`)
   - SHA-256–pinned visual inspection of 6 GORILA Vol. 1 facsimiles & photos confirming `HT 9a` (`Δ = +3/4`) as a genuine ancient scribal error, settling `HT 123+124a` `*308` row 2 in favor of `SigLA` (`8 E` at fracture), and catching `SigLA HT 123b` `A709-2` (`L2`) 4-edition agreement.
+- **Branch 10 (`branch10_morph_segmentation/`):** Null-Calibrated Unsupervised Morphological Segmentation (`MDL`, Harris & Kober 2×2)
+  - Size-matched Linear B crushes S1/S2 nulls (`MDL Z_S2 = +3.76`, `75` Kober squares `Z_S2 = +6.70`), whereas Administrative LA & CH collapse to S2 bigram phonotactics (`p_S2 = 0.23–0.99`), isolating Votive/Libation LA (`MDL p_S2 = 0.0398`, `{a-/ja-} + sa-sa-ra + {∅/-me/-ma}`) as the sole S2-surviving LA morphological paradigm.
+- **Branch 11 (`branch11_clean_paleography/`):** Overlay-Free Visual Paleography & FMV-2021 Sign-Merger Audit
+  - Corpus-scale proof of `imagemaps.js` overlap (`70.28%` boxes overlapping across `3,530` plates) vs. `101/101` clean `sigla.phis.me` PNGs (`0.0%` overlap), graphic arbitrariness (`Mantel p = 0.7595`), and FMV-2021 mergers improving every Branch 8 LOOCV suite (`Full 1-to-1 SigLA MRR p = 0.0488`, `MeanRk p = 0.0044`).
 - **Public Release (`public_release/`):**
   - `public_release/GITHUB_ISSUE_373_COMMENT.md` — Copy-paste-ready GitHub comment for `elder-plinius/V3R1T4S#373` (Plain-Language BLUF + Technical Summary).
   - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md` — Full nitty-gritty technical monograph for AI research agents and Aegean linguists using AI.
@@ -48,6 +52,8 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering n
 - `branch7_test_i_diagnostic/` — Test I `omission`-vs.-`plene` orthographic autopsy, LOFO & synthetic zero-morphology benchmarks
 - `branch8_ch_la_alignment/` — `LA ↔ LB`-calibrated frozen-weight `CH ↔ LA` LOOCV alignment & dispute arbitration
 - `branch9_gorila_autopsy/` — GORILA plate fetcher, `PLATE_MANIFEST.json`, and 4-edition alignment dump
+- `branch10_morph_segmentation/` — Null-calibrated Harris, 2-part MDL & Kober 2×2 morphological segmentation
+- `branch11_clean_paleography/` — `imagemaps.js` census, clean SigLA PNG confusability atlas & FMV-2021 merger audit
 - `reports/` — Full Markdown and JSON ledgers for every completed branch
 
 ## Resuming or Replicating

@@ -1,5 +1,5 @@
 {
-  "phase": "branch_9_complete",
+  "phase": "branches_10_11_complete",
   "completed_steps": [
     {
       "id": "phase_0_init",
@@ -70,6 +70,11 @@
       "id": "branch_9_gorila_autopsy",
       "summary": "Completed Branch 9 Physical GORILA Plate Autopsy (6 pinned GORILA Vol. 1 plates + wide-margin 2.5x crops): HT 9a 100% intact -> confirmed genuine ancient scribal arithmetic error (Delta=+3/4); HT 123+124a Line 3-4 *308 row 2 visibly shows only E (A704) at horizontal fracture -> supports SigLA '8 E' over lineara.xyz/Navarre '8 JE' (upstream errata target); HT 123+124b visually confirms J+L2 AND SigLA HT 123b pos 20 already encodes A709-2 (variant='2') -> revises Branch 2 unlogged diffs from 2 down to 1 while keeping 13/45 baseline closures unchanged",
       "utc": "2026-12-04T06:39:13Z"
+    },
+    {
+      "id": "branches_10_11_mdl_and_paleography",
+      "summary": "Completed Branches 10 & 11 in parallel (pure Python stdlib, zero semantic leakage): 10.1-10.3 size-matched LB crushes S1/S2 on Harris (Z_S2=+7.62), MDL (2.501 b/w, Z_S2=+3.76, p=0.0050), and Kober 2x2 (75 squares, 20 2+2, Z_S2=+8.84), while LA Admin & CH collapse to S2 bigram phonotactics (LA_SigLA MDL Z_S2=+0.83, Kober Z_S2=-1.77), leaving LA Votive ({a-/ja-}+sa-sa-ra+{0/-me/-ma}, MDL p_S2=0.0398) as the sole S2-surviving LA paradigm; 11.1 corpus census of imagemaps.js proves 70.28% boxes overlap (84.58% multi-box plates) vs 101/101 clean SigLA PNGs (0.0% overlap); 11.2 graphic arbitrariness Mantel p=0.7595 + A311=A606 duplicate SigLA tracing catch; 11.3 FMV-2021 mergers improve all 4 Branch 8 LOOCV suites monotonically (Full 1-to-1 SigLA MRR p=0.0488, MeanRk p=0.0044)",
+      "utc": "2026-12-04T06:59:26Z"
     }
   ],
   "sealed_splits": {
@@ -133,7 +138,15 @@
     "b8_proto_win_pct": 78.5,
     "b9_plates_verified": 6,
     "b9_b2_unlogged_diffs_revised": 1,
-    "b9_ht9a_scribal_error_confirmed": true
+    "b9_ht9a_scribal_error_confirmed": true,
+    "b10_lb_mdl_zs2": 3.76,
+    "b10_la_admin_mdl_ps2": 0.2289,
+    "b10_la_votive_mdl_ps2": 0.0398,
+    "b10_la_kober_zs2": -1.77,
+    "b11_imagemaps_box_overlap_pct": 70.28,
+    "b11_clean_sigla_pngs": 101,
+    "b11_visual_pos_mantel_p": 0.75945,
+    "b11_fmv21_full_mrr_p": 0.0488
   },
   "artifacts": [
     "README.md",
@@ -194,9 +207,17 @@
     "branch9_gorila_autopsy/PLATE_MANIFEST.json",
     "branch9_gorila_autopsy/editions_alignment.json",
     "reports/branch9_gorila_autopsy.md",
-    "reports/branch9_gorila_autopsy.json"
+    "reports/branch9_gorila_autopsy.json",
+    "branch10_morph_segmentation/morph_segmentation.py",
+    "branch11_clean_paleography/clean_paleography.py",
+    "branch11_clean_paleography/SIGN_MANIFEST.json",
+    "reports/branch10_morph_segmentation.md",
+    "reports/branch10_morph_segmentation.json",
+    "reports/branch11_clean_paleography.md",
+    "reports/branch11_clean_paleography.json",
+    "reports/branch10_11_synthesis.md"
   ],
-  "next_command": "Choose next line of attack: (1) Part 2 Public Release & Upstream Errata Package (Branches 5-9 + Issue #373 Addendum closing Test I omission + HT 123+124a errata) OR (2) Deep Structural & Clean-Vision Frontier (Branch 10 null-calibrated MDL/Harris segmentation + Branch 11 overlay-free SigLA PNG visual verification of Branch 8 CH<->LA candidates)",
+  "next_command": "Execute Phase B: draft, QA-verify, and commit Part 2 Public Release (Branches 5-11 + Back-Applicability Addendum + HT 123+124a upstream errata)",
   "notes": [],
-  "updated_utc": "2026-12-04T06:39:13Z"
+  "updated_utc": "2026-12-04T06:59:26Z"
 }
