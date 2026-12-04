@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "completed_utc": "2026-12-04T06:38:00Z",
+  "plate_manifest": "branch9_gorila_autopsy/PLATE_MANIFEST.json",
+  "editions_alignment": "branch9_gorila_autopsy/editions_alignment.json",
+  "branch2_baseline_closures_unchanged": true,
+  "branch2_unlogged_diffs_revised": 1,
+  "tablets": {
+    "HT 9a": {
+      "gorila_ref": "Vol. 1, p. 18 (CEFAEL sp=54)",
+      "physically_intact": true,
+      "four_edition_agreement": true,
+      "visual_verdict": "All addends (5+JE, 10, 4, 2, 2+J, 2+J, 4+E -> sum 31) and total (KU-RO 31+JE) are 100% intact with zero damage, erasure, or unrecorded marks. Confirms Delta=+3/4 is a genuine ancient Minoan scribal arithmetic error.",
+      "residual_H16_A24": "3/4",
+      "upstream_errata_needed": false
+    },
+    "HT 123+124a": {
+      "gorila_ref": "Vol. 1 (CEFAEL sp=246)",
+      "physically_intact": false,
+      "four_edition_agreement": false,
+      "discrepancy_locus": "Line 3-4 right edge (*308 col row 2): SigLA pos 16 '8 E' (A704) vs lineara.xyz/Navarre/Kaphtor '8 JE'",
+      "visual_verdict": "GORILA facsimile and photo visibly show only a single 7-shaped E (A704) touching the horizontal fracture line beneath 8; no J stroke is visible. Supports SigLA '8 E' (or '8 E[') over unbroken '8 JE'. Central through-hole cuts 4 A[ (Line 5) and right break cuts ]25 H (Line 8).",
+      "residual_H16_A24_if_8JE": "-11/48",
+      "residual_H16_A24_if_8E": "13/48",
+      "upstream_errata_needed": true,
+      "upstream_target": "mwenge/lineara.xyz & Navarre-AI/linear-a"
+    },
+    "HT 123+124b": {
+      "gorila_ref": "Vol. 1 (CEFAEL sp=248)",
+      "physically_intact": false,
+      "four_edition_agreement": true,
+      "back_application_fix": "SigLA HT 123b pos 20 already encodes A709 with variant='2' (sign_id='A709-2' = L2). Branch 2 parser omitted sign['variant'].",
+      "visual_verdict": "GORILA clearly shows intact J+L2 on Line 4 left after TU-PA-DI-DA, confirming 100% 4-edition agreement. Central through-hole cuts Lines 4-5; Line 6 closes with KU-RO 20 + KI-RO 5.",
+      "upstream_errata_needed": false
+    }
+  }
+}

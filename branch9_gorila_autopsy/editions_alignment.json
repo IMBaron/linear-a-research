@@ -1,0 +1,2241 @@
+{
+  "HT 9a": {
+    "navarre_id": "HT 9a",
+    "lineara_id": "HT9a",
+    "sigla_id": "HT 9a",
+    "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=54",
+    "navarre_gorila_ref": "1, p. 18",
+    "navarre_unicode_text": "𐘞𐘁𐄁𐘃𐄁𐙍𐄁\n𐘂𐘦𐄁𐄋𐝕𐙚𐘹\n𐄐𐘆𐘅𐘉𐄊𐘿𐘫\n𐄈𐙰𐘆𐘴𐄈𐝆𐘳\n𐘚𐙌𐄈𐝆𐘇𐘘\n𐄊𐝃𐙂𐘁𐄒𐄇𐝆𐝃",
+    "lineara_transliteratedWords": [],
+    "kaphtor_name": null,
+    "kaphtor_transliteratedWords": [],
+    "sigla_fractions_with_variant": [
+      "J",
+      "E",
+      "J",
+      "J",
+      "E",
+      "J",
+      "E"
+    ],
+    "sigla_positions_count": 30,
+    "sigla_positions": [
+      {
+        "pos": 1,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "sa"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB31",
+            "phon": "sa",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB31"
+          }
+        ]
+      },
+      {
+        "pos": 2,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "role": "transaction_sign",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "te"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB4",
+            "phon": "te",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB04"
+          }
+        ]
+      },
+      {
+        "pos": 4,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "VINa"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB131",
+            "phon": null,
+            "name": "VIN",
+            "variant": "a",
+            "sign_id": "AB131A"
+          }
+        ]
+      },
+      {
+        "pos": 5,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "pa"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB3",
+            "phon": "pa",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB03"
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "de"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB45",
+            "phon": "de",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB45"
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 8,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 9,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A306"
+        ],
+        "raw_signs": [
+          {
+            "code": "A306",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A306"
+          }
+        ]
+      },
+      {
+        "pos": 10,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "tu"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB69",
+            "phon": "tu",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB69"
+          }
+        ]
+      },
+      {
+        "pos": 11,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "di"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB7",
+            "phon": "di",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB07"
+          }
+        ]
+      },
+      {
+        "pos": 12,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "na"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB6",
+            "phon": "na",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB06"
+          }
+        ]
+      },
+      {
+        "pos": 13,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "u"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB10",
+            "phon": "u",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB10"
+          }
+        ]
+      },
+      {
+        "pos": 14,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "qe"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB78",
+            "phon": "qe",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB78"
+          }
+        ]
+      },
+      {
+        "pos": 15,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "pu"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB50",
+            "phon": "pu",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB50"
+          }
+        ]
+      },
+      {
+        "pos": 16,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A324"
+        ],
+        "raw_signs": [
+          {
+            "code": "A324",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A324"
+          }
+        ]
+      },
+      {
+        "pos": 17,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "di"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB7",
+            "phon": "di",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB07"
+          }
+        ]
+      },
+      {
+        "pos": 18,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ra"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB60",
+            "phon": "ra",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB60"
+          }
+        ]
+      },
+      {
+        "pos": 19,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 20,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ta"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB59",
+            "phon": "ta",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB59"
+          }
+        ]
+      },
+      {
+        "pos": 21,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "i"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB28",
+            "phon": "i",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB28"
+          }
+        ]
+      },
+      {
+        "pos": 22,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "AROM"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB123",
+            "phon": null,
+            "name": "AROM",
+            "variant": null,
+            "sign_id": "AB123"
+          }
+        ]
+      },
+      {
+        "pos": 23,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 24,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "a"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB8",
+            "phon": "a",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB08"
+          }
+        ]
+      },
+      {
+        "pos": 25,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ru"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB26",
+            "phon": "ru",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB26"
+          }
+        ]
+      },
+      {
+        "pos": 26,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 27,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ku"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB81",
+            "phon": "ku",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB81"
+          }
+        ]
+      },
+      {
+        "pos": 28,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 29,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 30,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      }
+    ]
+  },
+  "HT 123+124a": {
+    "navarre_id": "HT 123+124a",
+    "lineara_id": "HT123+124a",
+    "sigla_id": "HT 123a",
+    "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=246",
+    "navarre_gorila_ref": null,
+    "navarre_unicode_text": "𐘸𐘳𐘚𐄁𐙋𐄒𐄇\n𐙜𐄎𐝃𐘸𐘁𐄇𐝎\n𐘫𐙍𐙋𐄒𐄇𐝆𐙜𐄎\n𐝕𐘸𐘁𐝎𐘞𐘘𐙋𐄐𐄌\n𐙜𐄊𐝀𐝫𐘸𐘁𐝆𐝃\n𐘀𐘹𐙋𐄐𐄋𐙜𐄊𐝃\n𐘸𐘁𐝕𐙂𐘁𐙋\n𐄘𐄉𐝆𐙜𐄁𐙂𐘁𐝫𐄑\n𐄋𐝅𐘸𐘁𐄌𐝫",
+    "lineara_transliteratedWords": [],
+    "kaphtor_name": null,
+    "kaphtor_transliteratedWords": [],
+    "sigla_fractions_with_variant": [
+      "E",
+      "X",
+      "J",
+      "E",
+      "X",
+      "A",
+      "J",
+      "E",
+      "E",
+      "J",
+      "E",
+      "J",
+      "H"
+    ],
+    "sigla_positions_count": 51,
+    "sigla_positions": [
+      {
+        "pos": 1,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 2,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ta"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB59",
+            "phon": "ta",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB59"
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "i"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB28",
+            "phon": "i",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB28"
+          }
+        ]
+      },
+      {
+        "pos": 4,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "OLIV"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB122",
+            "phon": null,
+            "name": "OLIV",
+            "variant": null,
+            "sign_id": "AB122"
+          }
+        ]
+      },
+      {
+        "pos": 5,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A308"
+        ],
+        "raw_signs": [
+          {
+            "code": "A308",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A308"
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 8,
+        "role": "unknown",
+        "read": true,
+        "certain": true,
+        "erased": true,
+        "rendered": [
+          "ja"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB57",
+            "phon": "ja",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB57"
+          }
+        ]
+      },
+      {
+        "pos": 9,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 10,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "X"
+        ],
+        "raw_signs": [
+          {
+            "code": "A711",
+            "phon": null,
+            "name": "X",
+            "variant": null,
+            "sign_id": "A711"
+          }
+        ]
+      },
+      {
+        "pos": 11,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "pu"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB50",
+            "phon": "pu",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB50"
+          }
+        ]
+      },
+      {
+        "pos": 12,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "VINa"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB131",
+            "phon": null,
+            "name": "VIN",
+            "variant": "a",
+            "sign_id": "AB131A"
+          }
+        ]
+      },
+      {
+        "pos": 13,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "OLIV"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB122",
+            "phon": null,
+            "name": "OLIV",
+            "variant": null,
+            "sign_id": "AB122"
+          }
+        ]
+      },
+      {
+        "pos": 14,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 15,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A308"
+        ],
+        "raw_signs": [
+          {
+            "code": "A308",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A308"
+          }
+        ]
+      },
+      {
+        "pos": 16,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 17,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 18,
+        "role": "unknown",
+        "read": true,
+        "certain": true,
+        "erased": true,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 19,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 20,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "X"
+        ],
+        "raw_signs": [
+          {
+            "code": "A711",
+            "phon": null,
+            "name": "X",
+            "variant": null,
+            "sign_id": "A711"
+          }
+        ]
+      },
+      {
+        "pos": 21,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "sa"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB31",
+            "phon": "sa",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB31"
+          }
+        ]
+      },
+      {
+        "pos": 22,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ru"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB26",
+            "phon": "ru",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB26"
+          }
+        ]
+      },
+      {
+        "pos": 23,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "OLIV"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB122",
+            "phon": null,
+            "name": "OLIV",
+            "variant": null,
+            "sign_id": "AB122"
+          }
+        ]
+      },
+      {
+        "pos": 24,
+        "role": "unknown",
+        "read": false,
+        "certain": null,
+        "erased": true,
+        "rendered": [],
+        "raw_signs": []
+      },
+      {
+        "pos": 25,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A308"
+        ],
+        "raw_signs": [
+          {
+            "code": "A308",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A308"
+          }
+        ]
+      },
+      {
+        "pos": 26,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A"
+        ],
+        "raw_signs": [
+          {
+            "code": "A701",
+            "phon": null,
+            "name": "A",
+            "variant": null,
+            "sign_id": "A701"
+          }
+        ]
+      },
+      {
+        "pos": 27,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 28,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 29,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 30,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 31,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "da"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB1",
+            "phon": "da",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB01"
+          }
+        ]
+      },
+      {
+        "pos": 32,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 33,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "OLIV"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB122",
+            "phon": null,
+            "name": "OLIV",
+            "variant": null,
+            "sign_id": "AB122"
+          }
+        ]
+      },
+      {
+        "pos": 34,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A308"
+        ],
+        "raw_signs": [
+          {
+            "code": "A308",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A308"
+          }
+        ]
+      },
+      {
+        "pos": 35,
+        "role": "unknown",
+        "read": false,
+        "certain": null,
+        "erased": true,
+        "rendered": [],
+        "raw_signs": []
+      },
+      {
+        "pos": 36,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 37,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 38,
+        "role": "unknown",
+        "read": false,
+        "certain": null,
+        "erased": true,
+        "rendered": [],
+        "raw_signs": []
+      },
+      {
+        "pos": 39,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 40,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 41,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 42,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ku"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB81",
+            "phon": "ku",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB81"
+          }
+        ]
+      },
+      {
+        "pos": 43,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 44,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "OLIV"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB122",
+            "phon": null,
+            "name": "OLIV",
+            "variant": null,
+            "sign_id": "AB122"
+          }
+        ]
+      },
+      {
+        "pos": 45,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 46,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A308"
+        ],
+        "raw_signs": [
+          {
+            "code": "A308",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A308"
+          }
+        ]
+      },
+      {
+        "pos": 47,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ku"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB81",
+            "phon": "ku",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB81"
+          }
+        ]
+      },
+      {
+        "pos": 48,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 49,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "H"
+        ],
+        "raw_signs": [
+          {
+            "code": "A706",
+            "phon": null,
+            "name": "H",
+            "variant": null,
+            "sign_id": "A706"
+          }
+        ]
+      },
+      {
+        "pos": 50,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 51,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      }
+    ]
+  },
+  "HT 123+124b": {
+    "navarre_id": "HT 123+124b",
+    "lineara_id": "HT123+124b",
+    "sigla_id": "HT 123b",
+    "sigla_edition_url": "https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&sp=248",
+    "navarre_gorila_ref": null,
+    "navarre_unicode_text": "𐙓𐙜𐄐𐄇𐙢𐄇𐝕\n𐘠𐘀𐘳𐄁𐘢𐘞𐄊𐙓\n𐄇𐙓𐘬𐄐𐘹𐘂𐘆𐘀\n𐝆𐝉𐘾𐘅𐝫𐘤𐘬\n𐝀𐘬𐙁𐘚𐘅𐝃𐝄\n𐙂𐘁𐄑𐘸𐘁𐄋",
+    "lineara_transliteratedWords": [],
+    "kaphtor_name": null,
+    "kaphtor_transliteratedWords": [],
+    "sigla_fractions_with_variant": [
+      "J",
+      "E",
+      "J",
+      "L2",
+      "A",
+      "E",
+      "F"
+    ],
+    "sigla_positions_count": 35,
+    "sigla_positions": [
+      {
+        "pos": 1,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "AB188"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB188",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "AB188"
+          }
+        ]
+      },
+      {
+        "pos": 2,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A308"
+        ],
+        "raw_signs": [
+          {
+            "code": "A308",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A308"
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A312"
+        ],
+        "raw_signs": [
+          {
+            "code": "A312",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "A312"
+          }
+        ]
+      },
+      {
+        "pos": 4,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 5,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ti"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB37",
+            "phon": "ti",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB37"
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "da"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB1",
+            "phon": "da",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB01"
+          }
+        ]
+      },
+      {
+        "pos": 8,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ta"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB59",
+            "phon": "ta",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB59"
+          }
+        ]
+      },
+      {
+        "pos": 9,
+        "role": "unknown",
+        "read": false,
+        "certain": null,
+        "erased": true,
+        "rendered": [],
+        "raw_signs": []
+      },
+      {
+        "pos": 10,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "pi"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB39",
+            "phon": "pi",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB39"
+          }
+        ]
+      },
+      {
+        "pos": 11,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "sa"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB31",
+            "phon": "sa",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB31"
+          }
+        ]
+      },
+      {
+        "pos": 12,
+        "role": "logogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "AB188"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB188",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "AB188"
+          }
+        ]
+      },
+      {
+        "pos": 13,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "AB188"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB188",
+            "phon": null,
+            "name": null,
+            "variant": null,
+            "sign_id": "AB188"
+          }
+        ]
+      },
+      {
+        "pos": 14,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "du"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB51",
+            "phon": "du",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB51"
+          }
+        ]
+      },
+      {
+        "pos": 15,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "tu"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB69",
+            "phon": "tu",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB69"
+          }
+        ]
+      },
+      {
+        "pos": 16,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 17,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "di"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB7",
+            "phon": "di",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB07"
+          }
+        ]
+      },
+      {
+        "pos": 18,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "da"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB1",
+            "phon": "da",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB01"
+          }
+        ]
+      },
+      {
+        "pos": 19,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "J"
+        ],
+        "raw_signs": [
+          {
+            "code": "A707",
+            "phon": null,
+            "name": "J",
+            "variant": null,
+            "sign_id": "A707"
+          }
+        ]
+      },
+      {
+        "pos": 20,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "L2"
+        ],
+        "raw_signs": [
+          {
+            "code": "A709",
+            "phon": null,
+            "name": "L",
+            "variant": "2",
+            "sign_id": "A709-2"
+          }
+        ]
+      },
+      {
+        "pos": 21,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ka"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB77",
+            "phon": "ka",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB77"
+          }
+        ]
+      },
+      {
+        "pos": 22,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "na"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB6",
+            "phon": "na",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB06"
+          }
+        ]
+      },
+      {
+        "pos": 23,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "si"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB41",
+            "phon": "si",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB41"
+          }
+        ]
+      },
+      {
+        "pos": 24,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "du"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB51",
+            "phon": "du",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB51"
+          }
+        ]
+      },
+      {
+        "pos": 25,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "A"
+        ],
+        "raw_signs": [
+          {
+            "code": "A701",
+            "phon": null,
+            "name": "A",
+            "variant": null,
+            "sign_id": "A701"
+          }
+        ]
+      },
+      {
+        "pos": 26,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "du"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB51",
+            "phon": "du",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB51"
+          }
+        ]
+      },
+      {
+        "pos": 27,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ma"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB80",
+            "phon": "ma",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB80"
+          }
+        ]
+      },
+      {
+        "pos": 28,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "i"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB28",
+            "phon": "i",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB28"
+          }
+        ]
+      },
+      {
+        "pos": 29,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "na"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB6",
+            "phon": "na",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB06"
+          }
+        ]
+      },
+      {
+        "pos": 30,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "E"
+        ],
+        "raw_signs": [
+          {
+            "code": "A704",
+            "phon": null,
+            "name": "E",
+            "variant": null,
+            "sign_id": "A704"
+          }
+        ]
+      },
+      {
+        "pos": 31,
+        "role": "fraction",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "F"
+        ],
+        "raw_signs": [
+          {
+            "code": "A705",
+            "phon": null,
+            "name": "F",
+            "variant": null,
+            "sign_id": "A705"
+          }
+        ]
+      },
+      {
+        "pos": 32,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ku"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB81",
+            "phon": "ku",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB81"
+          }
+        ]
+      },
+      {
+        "pos": 33,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      },
+      {
+        "pos": 34,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ki"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB67",
+            "phon": "ki",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB67"
+          }
+        ]
+      },
+      {
+        "pos": 35,
+        "role": "syllabogram",
+        "read": true,
+        "certain": true,
+        "erased": false,
+        "rendered": [
+          "ro"
+        ],
+        "raw_signs": [
+          {
+            "code": "AB2",
+            "phon": "ro",
+            "name": null,
+            "variant": null,
+            "sign_id": "AB02"
+          }
+        ]
+      }
+    ]
+  }
+}

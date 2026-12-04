@@ -1,5 +1,5 @@
 {
-  "phase": "branches_7_8_complete",
+  "phase": "branch_9_complete",
   "completed_steps": [
     {
       "id": "phase_0_init",
@@ -65,6 +65,11 @@
       "id": "branches_7_8_testi_and_chla",
       "summary": "Completed Branches 7 & 8 in parallel (pure Python stdlib, zero semantic leakage): 7.1 Greek byte-identical across omission/plene while Semitic V-suf collapses 3x; 7.2 same-site edge-intact LA fails Test I (1/5, p_M=0.0845) while cross-site drives 70% of margin (p_M=0.0030), pure-V removal cuts LA margin 57% with LB Greek 5/5 intact; 7.3 LOFO isolate FP 15% overall (60% Latin, 30% Greek); 7.4 zero-morphology synthetic LA nulls falsely pass Test I omission at 50-80% (S1 55%, S2 50%, S3 80%) - CLOSING Branch 3's last open signal; 8.1-8.2 LA<->LB-calibrated frozen-weight LOOCV retrieves CH<->LA cognates significantly (Full k=29 MeanRk p=0.0053 SigLA / 0.0097 Kaphtor, 3/4 Archanes signs + 031=re in Top 4); 8.3 Davis wins CH 007->mi & 041->wa, Goal 26 composite r=+0.5053 (p=0.0040); 8.4 CH aligns closer to Protopalatial LA (76.5-78.5% win), 4 pure-V unmapped CH flags",
       "utc": "2026-12-04T06:32:55Z"
+    },
+    {
+      "id": "branch_9_gorila_autopsy",
+      "summary": "Completed Branch 9 Physical GORILA Plate Autopsy (6 pinned GORILA Vol. 1 plates + wide-margin 2.5x crops): HT 9a 100% intact -> confirmed genuine ancient scribal arithmetic error (Delta=+3/4); HT 123+124a Line 3-4 *308 row 2 visibly shows only E (A704) at horizontal fracture -> supports SigLA '8 E' over lineara.xyz/Navarre '8 JE' (upstream errata target); HT 123+124b visually confirms J+L2 AND SigLA HT 123b pos 20 already encodes A709-2 (variant='2') -> revises Branch 2 unlogged diffs from 2 down to 1 while keeping 13/45 baseline closures unchanged",
+      "utc": "2026-12-04T06:39:13Z"
     }
   ],
   "sealed_splits": {
@@ -125,7 +130,10 @@
     "b8_lalb_mrr": 0.2176,
     "b8_chla_full_meanrk_p": 0.0053,
     "b8_goal26_r": 0.5053,
-    "b8_proto_win_pct": 78.5
+    "b8_proto_win_pct": 78.5,
+    "b9_plates_verified": 6,
+    "b9_b2_unlogged_diffs_revised": 1,
+    "b9_ht9a_scribal_error_confirmed": true
   },
   "artifacts": [
     "README.md",
@@ -181,9 +189,14 @@
     "reports/branch7_test_i_diagnostic.json",
     "reports/branch8_ch_la_alignment.md",
     "reports/branch8_ch_la_alignment.json",
-    "reports/branch7_8_synthesis.md"
+    "reports/branch7_8_synthesis.md",
+    "branch9_gorila_autopsy/fetch_plates.py",
+    "branch9_gorila_autopsy/PLATE_MANIFEST.json",
+    "branch9_gorila_autopsy/editions_alignment.json",
+    "reports/branch9_gorila_autopsy.md",
+    "reports/branch9_gorila_autopsy.json"
   ],
-  "next_command": "Draft Issue #373 Part 2 public write-up covering Branches 5-8 + Back-Applicability Addendum (closing Test I omission), or run Branch 9 GORILA plate autopsy",
+  "next_command": "Choose next line of attack: (1) Part 2 Public Release & Upstream Errata Package (Branches 5-9 + Issue #373 Addendum closing Test I omission + HT 123+124a errata) OR (2) Deep Structural & Clean-Vision Frontier (Branch 10 null-calibrated MDL/Harris segmentation + Branch 11 overlay-free SigLA PNG visual verification of Branch 8 CH<->LA candidates)",
   "notes": [],
-  "updated_utc": "2026-12-04T06:32:55Z"
+  "updated_utc": "2026-12-04T06:39:13Z"
 }

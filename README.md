@@ -1,6 +1,6 @@
-# Linear A Research — V3R1T4S Branches 1–8
+# Linear A Research — V3R1T4S Branches 1–9
 
-Self-contained, reproducible, checkpoint-resumable research workspace covering eight structured V3R1T4S Linear A research tracks and their public GitHub release package:
+Self-contained, reproducible, checkpoint-resumable research workspace covering nine structured V3R1T4S Linear A research tracks and their public GitHub release package:
 
 - **Branch 1 (`branch1_morphology/`):** [`linear-a-morphology-heldout`](https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/undeciphered-scripts/linear-a-morphology-heldout.md)
   - **1A (`p2`):** Knossos Linear B onomastic cross-prediction on sealed discovery (`0` held-out spent).
@@ -21,6 +21,8 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering e
   - Orthographic autopsy of `kaphtor` v1.3.2 Test I, pure-vowel/site/pair-type ablations (LB Greek control), LOFO real-language isolate stress test (`60%` Latin / `30%` Greek FP), and zero-morphology synthetic nulls (`50%–80%` Semitic FP).
 - **Branch 8 (`branch8_ch_la_alignment/`):** Constrained `CH ↔ LA` Cross-Script Sign-Value Alignment via LOOCV
   - `LA ↔ LB`-calibrated frozen-weight LOOCV retriever (`CH ↔ LA` Full `MeanRk p = 0.0053`, 3/4 Archanes signs + `031=re` in Top 4), arbitration of 3 Ferrara-2022 vs. Davis-2024 sign disputes, unmapped CH discovery atlas, and Protopalatial continuity bridge.
+- **Branch 9 (`branch9_gorila_autopsy/`):** Physical GORILA Plate Autopsy (`HT 9a`, `HT 123+124a`, `HT 123+124b`)
+  - SHA-256–pinned visual inspection of 6 GORILA Vol. 1 facsimiles & photos confirming `HT 9a` (`Δ = +3/4`) as a genuine ancient scribal error, settling `HT 123+124a` `*308` row 2 in favor of `SigLA` (`8 E` at fracture), and catching `SigLA HT 123b` `A709-2` (`L2`) 4-edition agreement.
 - **Public Release (`public_release/`):**
   - `public_release/GITHUB_ISSUE_373_COMMENT.md` — Copy-paste-ready GitHub comment for `elder-plinius/V3R1T4S#373` (Plain-Language BLUF + Technical Summary).
   - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md` — Full nitty-gritty technical monograph for AI research agents and Aegean linguists using AI.
@@ -45,6 +47,7 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering e
 - `branch6_ligatures/` — Ligature taxonomy, SigLA A5xx/A6xx crosswalk, acrophony test & metrology
 - `branch7_test_i_diagnostic/` — Test I `omission`-vs.-`plene` orthographic autopsy, LOFO & synthetic zero-morphology benchmarks
 - `branch8_ch_la_alignment/` — `LA ↔ LB`-calibrated frozen-weight `CH ↔ LA` LOOCV alignment & dispute arbitration
+- `branch9_gorila_autopsy/` — GORILA plate fetcher, `PLATE_MANIFEST.json`, and 4-edition alignment dump
 - `reports/` — Full Markdown and JSON ledgers for every completed branch
 
 ## Resuming or Replicating

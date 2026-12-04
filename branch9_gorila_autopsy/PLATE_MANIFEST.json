@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "generated_utc": "2026-12-04T06:36:38Z",
+  "source_repo": "mwenge/lineara.xyz",
+  "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+  "plates": [
+    {
+      "file": "HT9a-Facsimile.jpg",
+      "tablet": "HT 9a",
+      "kind": "facsimile",
+      "gorila_ref": "GORILA Vol. 1, p. 18 (CEFAEL sp=54)",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT9a-Facsimile.jpg",
+      "bytes": 33877,
+      "width_px": 268,
+      "height_px": 437,
+      "sha256": "d8099481f81549e680ed1d926f0a23a473a2755a6f8441c9aa422e0121600866"
+    },
+    {
+      "file": "HT9a-Inscription.jpg",
+      "tablet": "HT 9a",
+      "kind": "inscription_photo",
+      "gorila_ref": "GORILA Vol. 1, p. 18 (CEFAEL sp=54)",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT9a-Inscription.jpg",
+      "bytes": 74196,
+      "width_px": 408,
+      "height_px": 572,
+      "sha256": "5bd1c240302c4d031403f0ea1a7f917b63b22e2a08247e0ce536234b49af0042"
+    },
+    {
+      "file": "HT123+124a-Facsimile.jpg",
+      "tablet": "HT 123+124a",
+      "kind": "facsimile",
+      "gorila_ref": "GORILA Vol. 1 (CEFAEL sp=246)",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT123%2B124a-Facsimile.jpg",
+      "bytes": 63898,
+      "width_px": 350,
+      "height_px": 601,
+      "sha256": "84521448ae9cc163813d45a0cb6690df7eacce6a327f53c8cb28a5c51feffad8"
+    },
+    {
+      "file": "HT123+124a-Inscription.jpg",
+      "tablet": "HT 123+124a",
+      "kind": "inscription_photo",
+      "gorila_ref": "GORILA Vol. 1 (CEFAEL sp=246)",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT123%2B124a-Inscription.jpg",
+      "bytes": 118118,
+      "width_px": 385,
+      "height_px": 641,
+      "sha256": "5fb2ecfb1a13851ef00fba5bd25d14faf1b809e2a23a20b3e90976159499a2f2"
+    },
+    {
+      "file": "HT123+124b-Facsimile.jpg",
+      "tablet": "HT 123+124b",
+      "kind": "facsimile",
+      "gorila_ref": "GORILA Vol. 1 (CEFAEL sp=248)",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT123%2B124b-Facsimile.jpg",
+      "bytes": 108340,
+      "width_px": 361,
+      "height_px": 648,
+      "sha256": "fa77eb99a2173e4c73268738ae8ebfbb985a0f79e8db5b5687896534a0d254a9"
+    },
+    {
+      "file": "HT123+124b-Inscription.jpg",
+      "tablet": "HT 123+124b",
+      "kind": "inscription_photo",
+      "gorila_ref": "GORILA Vol. 1 (CEFAEL sp=248)",
+      "commit_sha": "9c81beba669a4ffec3f5b29d4e7748d02c060eff",
+      "url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/9c81beba669a4ffec3f5b29d4e7748d02c060eff/images/HT123%2B124b-Inscription.jpg",
+      "bytes": 113393,
+      "width_px": 379,
+      "height_px": 649,
+      "sha256": "a0899a05431f4b0e2a647978f5dc4ee5d72c6907d98d56b4cfacebeea926911d"
+    }
+  ],
+  "optional_sigla_pngs": [
+    {
+      "file": "sigla_HT123a_full.png",
+      "url": "https://sigla.phis.me/document/HT%20123a/HT%20123a.png",
+      "status": "OK",
+      "bytes": 762245,
+      "sha256": "717e3a5b120e947a5c78251e54c828b68672c129d96a0025a533450434743ab3"
+    },
+    {
+      "file": "sigla_HT123a_pos15.png",
+      "url": "https://sigla.phis.me/document/HT%20123a/HT%20123a_15.png",
+      "status": "OK",
+      "bytes": 4234,
+      "sha256": "a787e4a2dbbf1e4391555f7ed541d9be3b1e4905589442d87c221106d791fc79"
+    },
+    {
+      "file": "sigla_HT123a_pos16.png",
+      "url": "https://sigla.phis.me/document/HT%20123a/HT%20123a_16.png",
+      "status": "OK",
+      "bytes": 10750,
+      "sha256": "d2e750f07eb94a36fc1e5fcf56b011593747d912a3729f119ace154c1f79439e"
+    }
+  ]
+}
