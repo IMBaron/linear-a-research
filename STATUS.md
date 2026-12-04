@@ -1,8 +1,8 @@
 # Linear A Research — Live Status Dashboard
 
-- **Updated (UTC):** `2026-12-04T21:34:40Z`
-- **Current Phase:** `branches_12_13_complete`
-- **Next Command to Resume:** `Optionally fold Branches 12-13 into Part 2 GitHub release before posting, or post Part 2 (Branches 5-11) as-is and save Branches 12-13 for Part 3`
+- **Updated (UTC):** `2026-12-04T22:23:38Z`
+- **Current Phase:** `public_release_part2_b5_13_complete`
+- **Next Command to Resume:** `Post public_release/GITHUB_ISSUE_373_COMMENT_PART2.md + attach V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md on elder-plinius/V3R1T4S#373, and optionally file UPSTREAM_ERRATA_HT123_124a.md`
 
 ## Completed Steps
 - [x] **phase_0_init** (2026-12-03T08:00:10Z): Initialized workspace, git repo, README, and atomic checkpoint helper
@@ -22,6 +22,7 @@
 - [x] **branches_10_11_mdl_and_paleography** (2026-12-04T06:59:26Z): Completed Branches 10 & 11 in parallel (pure Python stdlib, zero semantic leakage): 10.1-10.3 size-matched LB crushes S1/S2 on Harris (Z_S2=+7.62), MDL (2.501 b/w, Z_S2=+3.76, p=0.0050), and Kober 2x2 (75 squares, 20 2+2, Z_S2=+8.84), while LA Admin & CH collapse to S2 bigram phonotactics (LA_SigLA MDL Z_S2=+0.83, Kober Z_S2=-1.77), leaving LA Votive ({a-/ja-}+sa-sa-ra+{0/-me/-ma}, MDL p_S2=0.0398) as the sole S2-surviving LA paradigm; 11.1 corpus census of imagemaps.js proves 70.28% boxes overlap (84.58% multi-box plates) vs 101/101 clean SigLA PNGs (0.0% overlap); 11.2 graphic arbitrariness Mantel p=0.7595 + A311=A606 duplicate SigLA tracing catch; 11.3 FMV-2021 mergers improve all 4 Branch 8 LOOCV suites monotonically (Full 1-to-1 SigLA MRR p=0.0488, MeanRk p=0.0044)
 - [x] **phase_6_public_release_part2** (2026-12-04T07:03:27Z): Drafted, QA-verified, and committed Part 2 public release package (Branches 5-11 + Back-Applicability Addendum closing kaphtor Test I omission & revising Branch 2 A709-2 + ready-to-file HT 123+124a upstream errata)
 - [x] **branches_12_13_roundels_and_votive** (2026-12-04T21:34:40Z): Completed Branches 12 & 13 in parallel (pure Python stdlib, zero semantic leakage): 12.1 Hallager Roundel Receipt Law confirmed (115 physical roundels, circumference r=0.807, rho=0.730, p=0.0002; within KH r=0.817; GO Wc 1 exact 5=5; ligature H=17.40, p=0.0066); 12.2 Minoan GRA:NI co-scales at ~2:1 (1.91:1, rho=0.842, p=0.0004, distinct from Mycenaean 1:1), 3-tier lot-size scale (H=114.34), Benford rejected (51.6% mult-5); 12.3 KI-RO quotas snap to multiples of 5 (4/5=80%, p=0.0068, median deficit 23.65%); 13.1 Core_Libation_45 holds 100% of LA's S2-surviving morphology (MDL Z_S2=+3.67, p=0.0050; 0/157 non-core Z beats S2); 13.2 CH Archanes->KN_S_4_4_001->LA S3 bridge (p=8.69e-12, 16/16 seals -> 19/19 vessels p=2.46e-10); 13.3 East-vs-Central Crete sanctuary dialect split (OR=37.33, p=0.00081) and A- clause-initial vs JA- clause-medial alternation (p=0.00255; preceding-vowel & Admin controls both p=1.0)
+- [x] **phase_7_public_release_part2_b5_13** (2026-12-04T22:23:38Z): Unified Part 2 public release covering all unposted work (Branches 5-13 + Back-Applicability Addendum) with high-school plain-English BLUF + implications, tight technical summary (12,548 chars), and full 253-line technical dossier; QA passed 100%
 
 ## Sealed Splits
 - `branch1_splits_sha256`: `"73a84675ec069c06a3f303d8110a571897b687f8a5e3dd57432a6bbdf34597e5"`
@@ -103,6 +104,8 @@
 - **b13_archanes_colloc_p:** `8.69e-12`
 - **b13_east_west_dialect_p:** `0.00081`
 - **b13_a_ja_initial_p:** `0.00255`
+- **part2_unified_comment_chars:** `12548`
+- **part2_unified_dossier_lines:** `253`
 
 ## Generated Artifacts
 - `README.md`

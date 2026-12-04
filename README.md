@@ -34,8 +34,8 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering t
 - **Public Release (`public_release/`):**
   - `public_release/GITHUB_ISSUE_373_COMMENT.md` — Part 1 GitHub comment for `elder-plinius/V3R1T4S#373` (Branches 1–4).
   - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md` — Part 1 technical monograph (Branches 1–4).
-  - `public_release/GITHUB_ISSUE_373_COMMENT_PART2.md` — Part 2 GitHub comment (Branches 5–11 + Back-Applicability Addendum closing `kaphtor` Test I `omission`).
-  - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md` — Part 2 technical monograph (Branches 5–11).
+  - `public_release/GITHUB_ISSUE_373_COMMENT_PART2.md` — Part 2 GitHub comment (Branches 5–13 + high-school plain-English BLUF & implications + Back-Applicability Addendum closing `kaphtor` Test I `omission`).
+  - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md` — Part 2 technical monograph (Branches 5–13).
   - `public_release/UPSTREAM_ERRATA_HT123_124a.md` — Plate-verified upstream errata note for `mwenge/lineara.xyz` & `Navarre-AI/linear-a`.
 
 ## Strict Anti-Leakage Rules

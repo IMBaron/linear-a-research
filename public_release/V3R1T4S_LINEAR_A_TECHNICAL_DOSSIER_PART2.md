@@ -1,7 +1,7 @@
-# V3R1T4S Linear A Research Dossier — Part 2 (Branches 5–11) & Back-Applicability Addendum
+# V3R1T4S Linear A Research Dossier — Part 2 (Branches 5–13) & Back-Applicability Addendum
 
 > **Companion to Part 1 (`V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md`, Branches 1–4).**
-> Built for dual ingestion by **(a) AI research agents** (machine-readable JSON provenance, null-calibration protocols, trap updates, and reproduction commands) and **(b) Aegean linguists & epigraphers using AI** (room-level Minoan bureaucracy, `SigLA A5xx/A6xx` ligature decoding, GORILA Vol. 1 visual autopsies, FMV-2021 sign-merger `CH ↔ LA` alignment, and Kober 2×2 paradigm tables).
+> Built for dual ingestion by **(a) AI research agents** (machine-readable JSON provenance, null-calibration protocols, trap updates, and reproduction commands) and **(b) Aegean linguists & epigraphers using AI** (room-level Minoan bureaucracy, `SigLA A5xx/A6xx` ligature decoding, GORILA Vol. 1 visual autopsies, FMV-2021 sign-merger `CH ↔ LA` alignment, roundel metrology & `KI-RO` quotas, Kober 2×2 paradigms, and deep votive/`CH Archanes` grammar).
 
 ---
 
@@ -9,12 +9,12 @@
 
 ```json
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "date_utc": "2026-12-04",
-  "project": "V3R1T4S Linear A Research — Part 2 (Branches 5–11)",
+  "project": "V3R1T4S Linear A Research — Part 2 (Branches 5–13)",
   "issue_url": "https://github.com/elder-plinius/V3R1T4S/issues/373",
   "environment": {
-    "branches_5_6_8_9_10_11": "Pure Python 3.13 standard library (+ Windows System.Drawing.Bitmap for PNG pixel grids in Branch 11)",
+    "branches_5_6_8_9_10_11_12_13": "Pure Python 3.13 standard library (+ Windows System.Drawing.Bitmap for PNG pixel grids in Branch 11)",
     "branch_7": "Read-only import of vendored plasma-ai/kaphtor v1.3.2 morphology_i.py (zero edits to vendor_kaphtor)",
     "deterministic_seed": 20261203
   },
@@ -37,7 +37,9 @@
     "branch_2_kuro_unlogged_diffs": "REVISED 2 -> 1 — Branch 9 caught that SigLA HT 123b pos 20 already encodes A709 with variant='2' (A709-2 = L2). HT 123+124a Line 3-4 (*308 row 2: GORILA/SigLA '8 E' vs lineara.xyz/Navarre '8 JE') is the single verified unlogged discrepancy; 13/45 baseline closures unchanged.",
     "branch_4a_cms_seal_atlas": "DECODED — Branch 6.1 exact Unicode crosswalk decodes A606 = *301+*311 (cow/calf x8), A568 = VIR+KA (2 goat heads x4), A645 = *337+*188 (lion scratching x2), A624 = CYP+D (archer x1).",
     "branch_8_ch_la_preprocessing": "UPGRADED — Branch 11.3 proves FMV-2021 sign mergers (23 rules) improve all 4 CH<->LA LOOCV suites monotonically (Full 1-to-1 SigLA MRR p: 0.0673 -> 0.0488, MeanRk p: 0.0053 -> 0.0044), rehabilitate CH 037, eliminate CH 094, and prune false pure-V flags on CH 046 & 068.",
-    "issue_373_visual_bug": "PROVED AT CORPUS SCALE — Branch 11.1 census of all 3,530 plates / 16,671 boxes in lineara_imagemaps.js proves 70.28% of boxes overlap a neighbor (84.58% of multi-box plates), vs 101/101 clean sigla.phis.me per-sign PNGs (0.0% overlap)."
+    "issue_373_visual_bug": "PROVED AT CORPUS SCALE — Branch 11.1 census of all 3,530 plates / 16,671 boxes in lineara_imagemaps.js proves 70.28% of boxes overlap a neighbor (84.58% of multi-box plates), vs 101/101 clean sigla.phis.me per-sign PNGs (0.0% overlap).",
+    "branch_12_metrology_and_roundels": "NEW — Deduplicated 132 SigLA roundels to 115 physical discs; confirms Hallager Receipt Law (circumference r=0.8073, p=0.0002), Minoan GRA:NI ~2:1 ratio (1.91:1 vs Mycenaean 1:1), and KI-RO quinary quota snapping (4/5 multiples of 5, p=0.0068).",
+    "branch_13_votive_and_archanes": "NEW — Core_Libation_45 holds 100% of LA's S2-surviving morphology (MDL Z_S2=+3.67, p=0.0050); East-vs-Central Crete sanctuary dialect split (OR=37.33, p=0.00081); A- clause-initial vs JA- clause-medial (p=0.00255, Admin control p=1.0); CH Archanes -> fused KN_S_4_4_001 -> LA S3 bridge (p=8.69e-12)."
   }
 }
 ```
@@ -189,7 +191,54 @@ Calibrated against `200` **S1 (Positional-Unigram)** and `200` **S2 (entropy-mat
 
 ---
 
-## 8. Reproducibility Runbook (Branches 5–11)
+## 8. Branch 12 — Roundel Receipt Law, Non-`KU-RO` Metrology & `KI-RO` Quotas (`branch12_roundels_and_ratios/roundels_and_ratios.py`)
+
+### 8.1 Hallager's Minoan Roundel Receipt Law (`132` SigLA Records → `115` Unique Physical Roundels)
+- **Deduplication:** All `132` CMS-counted roundels in `kaphtor_sigla_db.json` join `100%` to `kaphtor_corpus.json` and carry `dimensions_cm`. Deduplicating `17` two-sided (`a/b`) roundels yields **`115` unique physical roundels**.
+- **Direct check on the `4` numeral-bearing roundels:** `GO Wc 1` (`seal_count = 5` vs. incised `*23M 5`: **exact 1:1 match**); `MA Wc <5>` (`1` vs. damaged `GRA+E 4`); `PH Wc 41` (`4` vs. fractional `VIN 1 1/2`); `HT Wc 3024` (`*22F 6`, absent from `sigla_db.json`).
+- **Rim-impression circumference scaling (`5,000` perms):**
+  - `N = 115` physical roundels: **Spearman `rho = 0.7295`, Pearson `r = 0.8073` (`p = 0.0002`)**, median rim spacing **`2.43 cm/impression`** (IQR `1.47 cm`).
+  - **Within Khania alone (`N = 81`):** **`rho = 0.7848, r = 0.8170` (`p = 0.0002`)** — proving scribes shaped larger clay discs to fit larger rim unit counts (not a site artifact).
+- **Stratification (`N = 115`):** Site (`H = 27.25, p = 0.0002`: `KH` median `5.0`, `HT` `3.0`, `PH` `1.0`); Branch 6 decoded ligatures (`H = 17.40, p = 0.0066`: `O` & `*86+*188` `7.5`, `VIR+KA` `6.0`, `*301+*311` `5.0`, `*411-VS` `4.0`, `AB164` `2.0`); CMS motif (`H = 26.30, p = 0.0002`: `two lions couchants` `7.5` vs. `butterfly` `2.0`). Multi-seal audit identifies **`1` genuine multi-seal roundel (`KN Wc 3`**, `CMS II,8 nos. 116, 121`, `seal_count = 3`).
+
+### 8.2 Non-`KU-RO` Accounting Metrology & Multi-Commodity Ratios (`99.57%` Parse Rate, `1,616/1,623`)
+- **Scope:** `347` quantified tablet faces → `273` physical tablets (`243` non-`KU-RO`, `30` `KU-RO`).
+- **Numeral granularity (`N = 1,167` clean integers):** `=1` (`24.68%`), `2–4` (`25.19%`), multiples of `5` (**`51.62%` among `>=5`** vs. `20%` uniform), multiples of `10` (**`48.26%` among `>=10`** vs. `10%` uniform); strongly rejects Benford's Law (`χ² = 102.97, p = 0.0002`).
+- **3-Tier Commodity Lot-Size Hierarchy (`H = 114.34, p = 0.0002`):**
+  - Bulk/personnel: `VIR` (median `14.5`, `5.26%` frac), `GRA` (`12.5`, `18.63%` frac).
+  - Mid-tier liquids/produce: `OLE` (`3.0`, `34.82%`), `OLIV` (`3.0`, `28.0%`), `VIN` (`3.0`, `37.84%`), `*304` (`3.0`, `26.67%`), `NI`/`FIC` (`2.1875`, `44.07%`).
+  - High-precision fractional: `CYP`/`*303` (median **`0.5`**, **`72.0%` fraction attachment**).
+- **Multi-Commodity Co-Scaling & Falsification of Mycenaean `1:1` `GRA:FIC`:**
+  - **`GRA : NI (FIC)`** (`N = 15` physical tablets): **Spearman `rho = 0.8415` (`p = 0.0004`)**, median **`1.91:1`** (closest canonical **`2:1`**; only `1/15 = 6.7%` within ±15% of Linear B's `1:1` ration!).
+  - **`GRA : OLE`** (`N = 19`): `rho = 0.7030` (`p = 0.0020`, median `4.64:1`, closest `5:1`); **`GRA : *304`** (`N = 16`): `rho = 0.7816` (`p = 0.0014`, `7.23:1`); **`GRA : VIN`** (`N = 9`): `r = 0.9217` (`p = 0.0180`, `2.21:1`); **`CYP : NI`** (`N = 18`): `r = 0.8257` (`p = 0.0012`, `1.36:1`).
+
+### 8.3 Complete `KI-RO` Deficit Audit (`11` Physical HT Tablets + `ARKH 4b` `A-KI-RO 3`)
+- Median deficit fraction `KI-RO / (Delivered + KI-RO)` across `7` quantifiable tablets is **`23.65%`** (IQR `11.91%`, range `4.35%–41.24%`).
+- **Quinary Round-Target Snapping (`5,000` random-shift perms):** Among `5` strict integer `(Delivered/KU-RO, KI-RO)` pairs (`HT 15: 570+400=970`, `HT 34: 70+30=100`, `HT 88: 20+6=26`, `HT 94: 110+5=115`, `HT 123+124b: 20+5=25`), **`4/5` (`80.0%`) sum to an exact multiple of `5` (`p = 0.0068`)**; extended `7` pairs: **`4/7` (`57.1%, p = 0.0326`)**.
+
+---
+
+## 9. Branch 13 — Deep Votive Grammar, Sanctuary Dialects & `CH Archanes ↔ LA S3` Bridge (`branch13_votive_and_archanes/votive_and_archanes.py`)
+
+### 9.1 `202`-Doc Z-Series Admin-vs.-Votive Spectrum & `S2` Morphology Localization
+- **Clean Partition (`1,719` docs = `1,517` Admin + `202` Z-series):** `45` Core Libation (`37 Za, 2 Zb, 2 Zc, 3 Zf, 1 Zg`) vs. `157` Non-Core Z (`22 Za, 77 Zb, 7 Zc, 3 Zd, 6 Ze, 19 Zf, 23 Zg`).
+- **Admin ↔ Votive Log-Odds Spectrum** (`Admin_NonZ = +0.504`, `Core_Libation_45 = -0.391`): Admin-leaning `Zd` (`+1.287`) & `Zg` (`+0.177`); bimodal `Zb` (`-0.106`) splits cleanly into **`14` (`17.7%`) admin wine/oil/grain pithoi**, **`39` (`49.4%`) dedicatory vessels**, and `26` fragmentary; pure votive `Zc`/`Ze`/`Zf` (`-0.567`, `0%` accounting) & `All_Za` (`-0.444`, `80.8%` Core lexical overlap, `Z = +20.41, p = 0.0002`).
+- **Branch 10 `S2`-Calibrated MDL & Kober 2×2:** **Zero non-core Z-series beats `S2`** (`All_Zb_79` `Z_S2 = -1.56, p = 0.9303`, Kober `0`; `NonCore_Zb_77` `Z_S2 = -1.41, p = 0.9403`, Kober `0`; `NonCore_Z_157` `Z_S2 = +1.59, p = 0.0647`, Kober `0`), whereas **`Core_Libation_45` crushes `S2`** (**`MDL = 3.323 vs. 1.653, Z_S2 = +3.67, p = 0.0050`**; `Kober Z_S2 = +4.89, p = 0.0448`). Secondary formula mining across all `157` non-core Z records finds only `3` recurring multi-sign words (`pi-mi-ti-ta-ra2`, `ja-si`, `nu-ro`) and `0` recurring word bigrams.
+
+### 9.2 Systematic `CH Archanes ↔ LA S3` Cross-Script Bridge
+- **Deduplicated Witness Inventory (`ARCHANES_FORMULA` & `ARKALOCHORI_AXE` excluded):** **`16` unique `CHIC_*` witnesses** (`8` complete 2-segment `042-019 | 019-095-052`, `8` `042-019` only; invariant under FMV-2021) + **`2` post-CHIC seals**, including the **fused single-face Neopalatial Knossos seal `KN_S_4_4_001` (`042-019-019-095-052`)**.
+- **Internal CH Collocation (`10,000` perms):** `042-019` (`PMI = +3.302, Z = +11.52`), `019-095` (`+5.346, Z = +19.17`), `095-052` (`+7.498, Z = +35.81`), `019-095-052` (`+13.511, Z = +326.66`, all `p = 0.0001`); cross-face co-occurrence (`042-019 × 019-095-052`) Fisher **`p = 8.690e-12`**.
+- **Support & Geography Shift:** `16/16` CH portable seals/impressions (reaching off-Crete **Samothrace** on `CHIC_135/136/137`) → `19/19` LA `S3` ritual vessels/tables (Fisher **`p = 2.463e-10`**).
+
+### 9.3 Sanctuary Dialect Geography & Resolution of `A- ~ JA-` (`45` Core Libation Vessels)
+- **Sanctuary Dialect Geography (`5,000` perms):** Overall `NMI(sanctuary; slot_variant) = 0.4726` (`Z = +2.07`, **`p = 0.02080`**). Sharp **East Crete (Palaikastro) vs. Central/West Crete** split: `S5` `I-PI-NA-MI-NA` vs. `I-PI-NA-MA` (Fisher **`p = 0.03571`**); pooled East Crete `S2+S4+S5` (**`OR = 37.33, p = 0.000810`**); `S7` (`NMI = 0.7995, p = 0.01520`).
+- **Resolution of `A- ~ JA-` (`n = 37` `S1/S2/S3` witnesses: `21 A-`, `16 JA-`):**
+  - **Clause position (`H_hiatus`):** `A-` is `15` initial / `6` non-initial vs. `JA-` `3` initial / `13` non-initial (Fisher **`p = 0.002550, OR = 10.83`**; strictly left-intact `12/6` vs. `2/13`, **`p = 0.003989, OR = 13.0`**; zero `JA- → A-` reversals on multi-slot vessels).
+  - **Falsification of blind phonological hiatus:** Preceding-vowel stratification (`-i/-e` vs. `-a/-u/-o`) is **null (`p = 1.000`)**, and the **corpus-wide administrative control (`kaphtor_sigla_db.json`) is completely null (`A-` `26/46` vs. `JA-` `5/9`, Fisher `p = 1.00000, OR = 1.017`)**. Confirms `A- ~ JA-` is a **votive-formula-specific syntactic/morphological alternation**, not a blind sandhi glide.
+
+---
+
+## 10. Reproducibility Runbook (Branches 5–13)
 
 ```bash
 python branch5_admin_network/admin_network.py
@@ -199,4 +248,6 @@ python branch8_ch_la_alignment/ch_la_loocv.py
 python branch9_gorila_autopsy/fetch_plates.py
 python branch10_morph_segmentation/morph_segmentation.py
 python branch11_clean_paleography/clean_paleography.py
+python branch12_roundels_and_ratios/roundels_and_ratios.py
+python branch13_votive_and_archanes/votive_and_archanes.py
 ```
