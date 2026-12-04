@@ -1,0 +1,3423 @@
+{
+  "meta": {
+    "branch": "branch5_admin_network",
+    "seed": 20261203,
+    "n_permutations": 5000,
+    "inputs": [
+      "data/pinned/kaphtor_corpus.json",
+      "data/pinned/navarre_corpus.json",
+      "data/pinned/navarre_physical_objects.json",
+      "data/pinned/kaphtor_sigla_db.json"
+    ]
+  },
+  "task_5_1_scribe_seal_coupling": {
+    "counts": {
+      "total_sealed_docs": 305,
+      "sealed_docs_with_scribe": 146,
+      "sealed_docs_with_scribe_and_readable_token": 145,
+      "distinct_scribes_on_sealed": 57,
+      "distinct_cms_on_sealed_with_scribe": 29,
+      "distinct_cms_all_sealed": 78,
+      "strata_counts_with_scribe": {
+        "Haghia Triada | Nodule": 84,
+        "Haghia Triada | Roundel": 18,
+        "Haghia Triada | Tablet": 2,
+        "Khania | Nodule": 14,
+        "Khania | Roundel": 28
+      }
+    },
+    "scribe_cms_coupling": {
+      "H_scribe_bits": 5.5326,
+      "H_cms_bits": 4.0588,
+      "MI_scribe_cms_bits": 3.6993,
+      "NMI_scribe_cms": {
+        "observed": 0.7714,
+        "null_mean": 0.6284,
+        "null_sd": 0.0096,
+        "z_score": 14.854,
+        "p_perm": 0.0002
+      },
+      "within_scribe_same_cms_rate": {
+        "observed": 0.7122,
+        "null_mean": 0.2902,
+        "null_sd": 0.0284,
+        "z_score": 14.877,
+        "p_perm": 0.0002
+      },
+      "within_scribe_pairs": 205,
+      "between_scribe_same_stratum_cms_rate": 0.1937,
+      "between_scribe_same_stratum_pairs": 3908,
+      "between_scribe_all_cms_rate": 0.0776,
+      "lift_within_over_same_stratum_between": 3.68
+    },
+    "sphragistic_cardinality": {
+      "all_scribes": {
+        "total": 57,
+        "single_seal_scribes": 43,
+        "poly_seal_scribes_ge2": 14,
+        "poly_seal_pct": 24.56
+      },
+      "multi_doc_scribes_ge2_docs": {
+        "total": 38,
+        "single_seal": 24,
+        "poly_seal_ge2": 14,
+        "poly_seal_pct": 36.84
+      },
+      "all_cms_with_scribe": {
+        "total": 29,
+        "single_scribe_seals": 15,
+        "multi_scribe_bureaus_ge2": 14,
+        "multi_scribe_pct": 48.28
+      },
+      "multi_doc_cms_ge2_docs": {
+        "total": 24,
+        "single_scribe": 10,
+        "multi_scribe_ge2": 14,
+        "multi_scribe_pct": 58.33
+      },
+      "cms_II_6_no_11": {
+        "cms": "CMS II,6 no. 11",
+        "total_sealed_docs": 44,
+        "docs_with_scribe": 34,
+        "distinct_scribes": 14,
+        "scribe_breakdown": {
+          "HT Wa Scribe 84": 6,
+          "HT Wa Scribe 50": 4,
+          "HT Wa Scribe 68": 4,
+          "HT Wa Scribe 52": 3,
+          "HT Wa Scribe 53": 3,
+          "HT Wa Scribe 54": 3,
+          "HT Wa Scribe 98": 3,
+          "HT Wa Scribe 51": 2,
+          "HT Wa Scribe 63": 1,
+          "HT Wa Scribe 71": 1,
+          "HT Wa Scribe 80": 1,
+          "HT Wa Scribe 81": 1,
+          "HT Wa Scribe 85": 1,
+          "HT Wa Scribe 105": 1
+        },
+        "sites": {
+          "Haghia Triada": 44
+        },
+        "supports": {
+          "Nodule": 42,
+          "Tablet": 2
+        },
+        "motif": "man in kilt and man in robe walking left",
+        "incised_tokens": {
+          "KU": 8,
+          "I-RA2": 7,
+          "DA-KA": 5,
+          "SI-KA": 5,
+          "SI": 4,
+          "*301": 4,
+          "ZE": 3,
+          "KA": 2,
+          "A520": 1,
+          "DA": 1,
+          "I": 1,
+          "TA": 1,
+          "KA-KU-PA": 1,
+          "A303": 1
+        }
+      },
+      "top_10_cms_bureaus": [
+        {
+          "cms": "CMS II,6 no. 11",
+          "total_sealed_docs": 44,
+          "docs_with_scribe": 34,
+          "distinct_scribes": 14,
+          "scribe_breakdown": {
+            "HT Wa Scribe 84": 6,
+            "HT Wa Scribe 50": 4,
+            "HT Wa Scribe 68": 4,
+            "HT Wa Scribe 52": 3,
+            "HT Wa Scribe 53": 3,
+            "HT Wa Scribe 54": 3,
+            "HT Wa Scribe 98": 3,
+            "HT Wa Scribe 51": 2,
+            "HT Wa Scribe 63": 1,
+            "HT Wa Scribe 71": 1,
+            "HT Wa Scribe 80": 1,
+            "HT Wa Scribe 81": 1,
+            "HT Wa Scribe 85": 1,
+            "HT Wa Scribe 105": 1
+          },
+          "sites": {
+            "Haghia Triada": 44
+          },
+          "supports": {
+            "Nodule": 42,
+            "Tablet": 2
+          },
+          "motif": "man in kilt and man in robe walking left",
+          "incised_tokens": {
+            "KU": 8,
+            "I-RA2": 7,
+            "DA-KA": 5,
+            "SI-KA": 5,
+            "SI": 4,
+            "*301": 4,
+            "ZE": 3,
+            "KA": 2,
+            "A520": 1,
+            "DA": 1,
+            "I": 1,
+            "TA": 1,
+            "KA-KU-PA": 1,
+            "A303": 1
+          }
+        },
+        {
+          "cms": "CMS II,6 no. 110",
+          "total_sealed_docs": 22,
+          "docs_with_scribe": 13,
+          "distinct_scribes": 7,
+          "scribe_breakdown": {
+            "HT Wa Scribe 100": 4,
+            "HT Wa Scribe 101": 4,
+            "HT Wa Scribe 76": 1,
+            "HT Wa Scribe 79": 1,
+            "HT Wa Scribe 78": 1,
+            "HT Wa Scribe 97": 1,
+            "HT Wa Scribe 99": 1
+          },
+          "sites": {
+            "Haghia Triada": 22
+          },
+          "supports": {
+            "Nodule": 22
+          },
+          "motif": "flying bird",
+          "incised_tokens": {
+            "*301": 14,
+            "ZE": 5,
+            "A704": 1,
+            "A707": 1,
+            "A365": 1
+          }
+        },
+        {
+          "cms": "CMS II,6 no. 117",
+          "total_sealed_docs": 9,
+          "docs_with_scribe": 8,
+          "distinct_scribes": 6,
+          "scribe_breakdown": {
+            "HT Wa Scribe 90": 2,
+            "HT Wa Scribe 92": 2,
+            "HT Wa Scribe 86": 1,
+            "HT Wa Scribe 91": 1,
+            "HT Wa Scribe 93": 1,
+            "HT Wa Scribe 96": 1
+          },
+          "sites": {
+            "Haghia Triada": 9
+          },
+          "supports": {
+            "Nodule": 9
+          },
+          "motif": "waterbird",
+          "incised_tokens": {
+            "KU": 9
+          }
+        },
+        {
+          "cms": "CMS II,6 no. 142",
+          "total_sealed_docs": 20,
+          "docs_with_scribe": 17,
+          "distinct_scribes": 5,
+          "scribe_breakdown": {
+            "HT Wc Scribe 109": 6,
+            "HT Wc Scribe 108": 4,
+            "HT Wc Scribe 107": 3,
+            "HT Wc Scribe 110": 3,
+            "HT Wa Scribe 61": 1
+          },
+          "sites": {
+            "Haghia Triada": 20
+          },
+          "supports": {
+            "Nodule": 1,
+            "Roundel": 19
+          },
+          "motif": "talismanic fly",
+          "incised_tokens": {
+            "PA-SE-JA": 2,
+            "SE": 2,
+            "WA-DI-NI": 2,
+            "AB79-DI-RA": 2,
+            "A": 1,
+            "A707": 1,
+            "KA-RE-RO": 1,
+            "AB79-NI-KA": 1,
+            "TA-NI-KA": 1,
+            "WA-O-MI": 1,
+            "RA-A314-RA": 1,
+            "RU-JA-TA-DI": 1,
+            "A333-DI-SU-KA": 1,
+            "AB188": 1,
+            "A333-DI-NA-SU-KA": 1,
+            "RE-RO": 1
+          }
+        },
+        {
+          "cms": "CMS II,6 no. 101",
+          "total_sealed_docs": 7,
+          "docs_with_scribe": 4,
+          "distinct_scribes": 4,
+          "scribe_breakdown": {
+            "HT Wa Scribe 86": 1,
+            "HT Wa Scribe 87": 1,
+            "HT Wa Scribe 84": 1,
+            "HT Wa Scribe 85": 1
+          },
+          "sites": {
+            "Haghia Triada": 7
+          },
+          "supports": {
+            "Nodule": 7
+          },
+          "motif": "two griffins",
+          "incised_tokens": {
+            "KU": 6,
+            "*301": 1
+          }
+        },
+        {
+          "cms": "CMS V Supp. 1A no. 169",
+          "total_sealed_docs": 16,
+          "docs_with_scribe": 12,
+          "distinct_scribes": 3,
+          "scribe_breakdown": {
+            "KH Wa Scribe 50": 6,
+            "KH Wc Scribe 55": 4,
+            "KH Wa Scribe 51": 2
+          },
+          "sites": {
+            "Khania": 16
+          },
+          "supports": {
+            "Nodule": 8,
+            "Roundel": 8
+          },
+          "motif": "butterfly",
+          "incised_tokens": {
+            "ZE": 6,
+            "AB164D": 4,
+            "*301": 2,
+            "A606": 1,
+            "AB164B": 1,
+            "AB164C": 1,
+            "AB164A": 1
+          }
+        },
+        {
+          "cms": "CMS II,6 no. 28",
+          "total_sealed_docs": 10,
+          "docs_with_scribe": 4,
+          "distinct_scribes": 3,
+          "scribe_breakdown": {
+            "HT Wa Scribe 65": 2,
+            "HT Wa Scribe 94": 1,
+            "HT Wa Scribe 89": 1
+          },
+          "sites": {
+            "Haghia Triada": 10
+          },
+          "supports": {
+            "Nodule": 10
+          },
+          "motif": "bird-woman",
+          "incised_tokens": {
+            "KU": 3,
+            "SI": 2,
+            "KA": 1,
+            "I": 1,
+            "UNREADABLE": 1,
+            "ZE": 1,
+            "A366": 1
+          }
+        },
+        {
+          "cms": "CMS II,6 no. 87",
+          "total_sealed_docs": 4,
+          "docs_with_scribe": 4,
+          "distinct_scribes": 3,
+          "scribe_breakdown": {
+            "HT Wa Scribe 74": 2,
+            "HT Wa Scribe 73": 1,
+            "HT Wa Scribe 75": 1
+          },
+          "sites": {
+            "Haghia Triada": 4
+          },
+          "supports": {
+            "Nodule": 4
+          },
+          "motif": "lion",
+          "incised_tokens": {
+            "O": 3,
+            "TA": 1
+          }
+        },
+        {
+          "cms": "CMS II,6 no. 85",
+          "total_sealed_docs": 6,
+          "docs_with_scribe": 3,
+          "distinct_scribes": 3,
+          "scribe_breakdown": {
+            "HT Wa Scribe 83": 1,
+            "HT Wa Scribe 76": 1,
+            "HT Wa Scribe 105": 1
+          },
+          "sites": {
+            "Haghia Triada": 6
+          },
+          "supports": {
+            "Nodule": 6
+          },
+          "motif": "lion running",
+          "incised_tokens": {
+            "A301": 2,
+            "ZE": 2,
+            "KA": 1,
+            "*301": 1
+          }
+        },
+        {
+          "cms": "CMS V Supp. 1A no. 158",
+          "total_sealed_docs": 20,
+          "docs_with_scribe": 9,
+          "distinct_scribes": 2,
+          "scribe_breakdown": {
+            "KH Wc Scribe 54": 7,
+            "KH Wc Scribe 53": 2
+          },
+          "sites": {
+            "Khania": 20
+          },
+          "supports": {
+            "Roundel": 20
+          },
+          "motif": "two goat heads",
+          "incised_tokens": {
+            "A411B": 6,
+            "A568": 4,
+            "A411": 3,
+            "A417": 2,
+            "A516": 2,
+            "A411C": 1,
+            "AB23M/BOS": 1,
+            "UNREADABLE": 1
+          }
+        }
+      ],
+      "top_10_poly_seal_scribes": [
+        {
+          "scribe": "HT Wa Scribe 84",
+          "n_docs": 8,
+          "distinct_seals": 3,
+          "seal_breakdown": {
+            "CMS II,6 no. 11": 6,
+            "CMS II,6 no. 101": 1,
+            "CMS II,6 no. 70": 1
+          },
+          "incised_tokens": {
+            "KU": 8
+          }
+        },
+        {
+          "scribe": "KH Wc Scribe 59",
+          "n_docs": 3,
+          "distinct_seals": 3,
+          "seal_breakdown": {
+            "CMS V no. 236; V Supp. 1A nos. 144, 163": 1,
+            "CMS V Supp. 1A no. 182": 1,
+            "CMS V no. 234; V Supp. 1A nos. 144, 163": 1
+          },
+          "incised_tokens": {
+            "O": 3
+          }
+        },
+        {
+          "scribe": "KH Wc Scribe 54",
+          "n_docs": 9,
+          "distinct_seals": 2,
+          "seal_breakdown": {
+            "CMS V Supp. 1A no. 158": 7,
+            "CMS V Supp. 1A no. 170": 2
+          },
+          "incised_tokens": {
+            "A411B": 8,
+            "A411": 1
+          }
+        },
+        {
+          "scribe": "KH Wa Scribe 52",
+          "n_docs": 6,
+          "distinct_seals": 2,
+          "seal_breakdown": {
+            "CMS V Supp. 1A no. 168": 4,
+            "CMS V Supp. 1A no. 167": 2
+          },
+          "incised_tokens": {
+            "AB86": 3,
+            "RO": 3
+          }
+        },
+        {
+          "scribe": "HT Wa Scribe 100",
+          "n_docs": 5,
+          "distinct_seals": 2,
+          "seal_breakdown": {
+            "CMS II,6 no. 110": 4,
+            "CMS II,6 no. 84": 1
+          },
+          "incised_tokens": {
+            "*301": 5
+          }
+        },
+        {
+          "scribe": "HT Wa Scribe 53",
+          "n_docs": 4,
+          "distinct_seals": 2,
+          "seal_breakdown": {
+            "CMS II,6 no. 11": 3,
+            "CMS II,6 no. 13": 1
+          },
+          "incised_tokens": {
+            "I-RA2": 4
+          }
+        },
+        {
+          "scribe": "HT Wc Scribe 111",
+          "n_docs": 4,
+          "distinct_seals": 2,
+          "seal_breakdown": {
+            "CMS II,6 no. 21": 2,
+            "CMS II,6 no. 115": 2
+          },
+          "incised_tokens": {
+            "KA-KU-PA": 1,
+            "A629 + A624": 1,
+            "AB188-DU": 1,
+            "A630": 1
+          }
+        },
+        {
+          "scribe": "KH Wc Scribe 60",
+          "n_docs": 4,
+          "distinct_seals": 2,
+          "seal_breakdown": {
+            "CMS V 236; V Supp. 1A no. 144, 163": 3,
+            "CMS V no. 236; V Supp. 1A nos. 144, 163": 1
+          },
+          "incised_tokens": {
+            "O": 4
+          }
+        },
+        {
+          "scribe": "HT Wa Scribe 89",
+          "n_docs": 3,
+          "distinct_seals": 2,
+          "seal_breakdown": {
+            "CMS II,6 no. 18": 2,
+            "CMS II,6 no. 28": 1
+          },
+          "incised_tokens": {
+            "KU": 3
+          }
+        },
+        {
+          "scribe": "HT Wa Scribe 105",
+          "n_docs": 2,
+          "distinct_seals": 2,
+          "seal_breakdown": {
+            "CMS II,6 no. 11": 1,
+            "CMS II,6 no. 85": 1
+          },
+          "incised_tokens": {
+            "*301": 2
+          }
+        }
+      ]
+    },
+    "token_prediction_comparison": {
+      "n_docs": 145,
+      "distinct_tokens": 38,
+      "H_token_bits": 4.3841,
+      "H_token_given_cms_bits": 1.599,
+      "H_token_given_scribe_bits": 0.3503,
+      "H_token_given_cms_and_scribe_bits": 0.32,
+      "I_token_cms_bits": 2.7851,
+      "I_token_scribe_bits": 4.0338,
+      "I_token_cms_given_scribe_bits": {
+        "observed": 0.0303,
+        "null_mean": 0.0412,
+        "null_sd": 0.0111,
+        "z_score": -0.991,
+        "p_perm": 1.0
+      },
+      "I_token_scribe_given_cms_bits": {
+        "observed": 1.279,
+        "null_mean": 0.8169,
+        "null_sd": 0.0332,
+        "z_score": 13.905,
+        "p_perm": 0.0002
+      },
+      "NMI_token_cms": {
+        "observed": 0.6605,
+        "null_mean": 0.5282,
+        "null_sd": 0.0122,
+        "z_score": 10.83,
+        "p_perm": 0.0002
+      },
+      "NMI_token_scribe": {
+        "observed": 0.8142,
+        "null_mean": 0.6219,
+        "null_sd": 0.0095,
+        "z_score": 20.13,
+        "p_perm": 0.0002
+      },
+      "NMI_diff_cms_minus_scribe": -0.1537,
+      "within_cms_same_token_rate": 0.2141,
+      "within_cms_pairs": 948,
+      "within_scribe_same_token_rate": 0.75,
+      "within_scribe_pairs": 204
+    }
+  },
+  "task_5_2_ht_room_specialization": {
+    "counts": {
+      "ht_tablet_faces_total": 205,
+      "ht_physical_tablets_total": 152,
+      "ht_physical_tablets_in_4_major_rooms": 141,
+      "ht_physical_tablets_in_5_archive_rooms": 146,
+      "room_physical_tablet_counts": {
+        "Villa Magazine": 71,
+        "Casa Room 7": 29,
+        "Casa del Lebete": 30,
+        "Casa Room 9": 11,
+        "Portico 11 and Room 13": 5
+      },
+      "room_face_counts": {
+        "Villa Magazine": 96,
+        "Casa Room 7": 42,
+        "Casa del Lebete": 38,
+        "Casa Room 9": 16,
+        "Portico 11 and Room 13": 5
+      },
+      "portico11_nodules_count": 857
+    },
+    "room_specialization": {
+      "room_by_commodity_doc_counts": {
+        "Villa Magazine": {
+          "GRA": 16,
+          "OLE": 17,
+          "OLIV": 5,
+          "VIN": 12,
+          "FIC/NI": 10,
+          "CYP": 5,
+          "VIR": 12,
+          "*304": 9
+        },
+        "Casa Room 7": {
+          "GRA": 12,
+          "OLE": 5,
+          "OLIV": 2,
+          "VIN": 5,
+          "FIC/NI": 11,
+          "CYP": 7,
+          "VIR": 10,
+          "*304": 5
+        },
+        "Casa del Lebete": {
+          "GRA": 7,
+          "OLE": 4,
+          "OLIV": 2,
+          "VIN": 0,
+          "FIC/NI": 3,
+          "CYP": 0,
+          "VIR": 3,
+          "*304": 2
+        },
+        "Casa Room 9": {
+          "GRA": 7,
+          "OLE": 5,
+          "OLIV": 2,
+          "VIN": 4,
+          "FIC/NI": 5,
+          "CYP": 1,
+          "VIR": 1,
+          "*304": 3
+        },
+        "Portico 11 and Room 13": {
+          "GRA": 0,
+          "OLE": 1,
+          "OLIV": 0,
+          "VIN": 0,
+          "FIC/NI": 0,
+          "CYP": 0,
+          "VIR": 0,
+          "*304": 0
+        }
+      },
+      "room_by_commodity_tok_counts": {
+        "Villa Magazine": {
+          "GRA": 23,
+          "OLE": 50,
+          "OLIV": 6,
+          "VIN": 22,
+          "FIC/NI": 15,
+          "CYP": 7,
+          "VIR": 14,
+          "*304": 11
+        },
+        "Casa Room 7": {
+          "GRA": 21,
+          "OLE": 16,
+          "OLIV": 2,
+          "VIN": 5,
+          "FIC/NI": 18,
+          "CYP": 8,
+          "VIR": 14,
+          "*304": 5
+        },
+        "Casa del Lebete": {
+          "GRA": 16,
+          "OLE": 12,
+          "OLIV": 6,
+          "VIN": 0,
+          "FIC/NI": 3,
+          "CYP": 0,
+          "VIR": 3,
+          "*304": 2
+        },
+        "Casa Room 9": {
+          "GRA": 19,
+          "OLE": 13,
+          "OLIV": 2,
+          "VIN": 4,
+          "FIC/NI": 6,
+          "CYP": 1,
+          "VIR": 1,
+          "*304": 5
+        },
+        "Portico 11 and Room 13": {
+          "GRA": 0,
+          "OLE": 5,
+          "OLIV": 0,
+          "VIN": 0,
+          "FIC/NI": 0,
+          "CYP": 0,
+          "VIR": 0,
+          "*304": 0
+        }
+      },
+      "room_by_header_doc_counts": {
+        "Villa Magazine": {
+          "KU-RO": 10,
+          "KI-RO": 4,
+          "SA-RA2": 6,
+          "A-DU": 0,
+          "KA-PA": 2,
+          "KI-RE-TA-NA": 1
+        },
+        "Casa Room 7": {
+          "KU-RO": 8,
+          "KI-RO": 3,
+          "SA-RA2": 9,
+          "A-DU": 6,
+          "KA-PA": 3,
+          "KI-RE-TA-NA": 1
+        },
+        "Casa del Lebete": {
+          "KU-RO": 3,
+          "KI-RO": 1,
+          "SA-RA2": 1,
+          "A-DU": 1,
+          "KA-PA": 1,
+          "KI-RE-TA-NA": 0
+        },
+        "Casa Room 9": {
+          "KU-RO": 5,
+          "KI-RO": 1,
+          "SA-RA2": 3,
+          "A-DU": 0,
+          "KA-PA": 0,
+          "KI-RE-TA-NA": 1
+        },
+        "Portico 11 and Room 13": {
+          "KU-RO": 0,
+          "KI-RO": 1,
+          "SA-RA2": 0,
+          "A-DU": 0,
+          "KA-PA": 0,
+          "KI-RE-TA-NA": 1
+        }
+      },
+      "pairwise_jsd_4_major_rooms": [
+        {
+          "room_a": "Villa Magazine",
+          "room_b": "Casa Room 7",
+          "jsd_commodities": 0.065,
+          "jsd_headers": 0.1198,
+          "jsd_words": 0.7393
+        },
+        {
+          "room_a": "Villa Magazine",
+          "room_b": "Casa del Lebete",
+          "jsd_commodities": 0.1618,
+          "jsd_headers": 0.1342,
+          "jsd_words": 0.7207
+        },
+        {
+          "room_a": "Villa Magazine",
+          "room_b": "Casa Room 9",
+          "jsd_commodities": 0.0706,
+          "jsd_headers": 0.0525,
+          "jsd_words": 0.7973
+        },
+        {
+          "room_a": "Casa Room 7",
+          "room_b": "Casa del Lebete",
+          "jsd_commodities": 0.1651,
+          "jsd_headers": 0.1757,
+          "jsd_words": 0.7206
+        },
+        {
+          "room_a": "Casa Room 7",
+          "room_b": "Casa Room 9",
+          "jsd_commodities": 0.0928,
+          "jsd_headers": 0.1787,
+          "jsd_words": 0.7752
+        },
+        {
+          "room_a": "Casa del Lebete",
+          "room_b": "Casa Room 9",
+          "jsd_commodities": 0.0941,
+          "jsd_headers": 0.2362,
+          "jsd_words": 0.808
+        }
+      ],
+      "fisher_enrichments_4_major_rooms": [
+        {
+          "kind": "header",
+          "room": "Casa Room 7",
+          "feature": "A-DU",
+          "in_room_docs": 6,
+          "in_room_total": 29,
+          "in_room_pct": 20.7,
+          "other_rooms_docs": 1,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 0.9,
+          "odds_ratio": 28.96,
+          "direction": "enriched",
+          "p_fisher": 0.00029,
+          "q_bh_fdr": 0.01624
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 7",
+          "feature": "SA-RA2",
+          "in_room_docs": 9,
+          "in_room_total": 29,
+          "in_room_pct": 31.0,
+          "other_rooms_docs": 10,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 8.9,
+          "odds_ratio": 4.59,
+          "direction": "enriched",
+          "p_fisher": 0.004401,
+          "q_bh_fdr": 0.082186
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 7",
+          "feature": "CYP",
+          "in_room_docs": 7,
+          "in_room_total": 29,
+          "in_room_pct": 24.1,
+          "other_rooms_docs": 6,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 5.4,
+          "odds_ratio": 5.62,
+          "direction": "enriched",
+          "p_fisher": 0.005537,
+          "q_bh_fdr": 0.082186
+        },
+        {
+          "kind": "header",
+          "room": "Villa Magazine",
+          "feature": "A-DU",
+          "in_room_docs": 0,
+          "in_room_total": 71,
+          "in_room_pct": 0.0,
+          "other_rooms_docs": 7,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 10.0,
+          "odds_ratio": 0.0,
+          "direction": "depleted",
+          "p_fisher": 0.006344,
+          "q_bh_fdr": 0.082186
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa del Lebete",
+          "feature": "VIN",
+          "in_room_docs": 0,
+          "in_room_total": 30,
+          "in_room_pct": 0.0,
+          "other_rooms_docs": 21,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 18.9,
+          "odds_ratio": 0.0,
+          "direction": "depleted",
+          "p_fisher": 0.007338,
+          "q_bh_fdr": 0.082186
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 9",
+          "feature": "GRA",
+          "in_room_docs": 7,
+          "in_room_total": 11,
+          "in_room_pct": 63.6,
+          "other_rooms_docs": 35,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 26.9,
+          "odds_ratio": 4.75,
+          "direction": "enriched",
+          "p_fisher": 0.016643,
+          "q_bh_fdr": 0.144384
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 7",
+          "feature": "FIC/NI",
+          "in_room_docs": 11,
+          "in_room_total": 29,
+          "in_room_pct": 37.9,
+          "other_rooms_docs": 18,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 16.1,
+          "odds_ratio": 3.19,
+          "direction": "enriched",
+          "p_fisher": 0.018048,
+          "q_bh_fdr": 0.144384
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 7",
+          "feature": "VIR",
+          "in_room_docs": 10,
+          "in_room_total": 29,
+          "in_room_pct": 34.5,
+          "other_rooms_docs": 16,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 14.3,
+          "odds_ratio": 3.16,
+          "direction": "enriched",
+          "p_fisher": 0.028304,
+          "q_bh_fdr": 0.190711
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 9",
+          "feature": "KU-RO",
+          "in_room_docs": 5,
+          "in_room_total": 11,
+          "in_room_pct": 45.5,
+          "other_rooms_docs": 21,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 16.2,
+          "odds_ratio": 4.33,
+          "direction": "enriched",
+          "p_fisher": 0.03065,
+          "q_bh_fdr": 0.190711
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 9",
+          "feature": "FIC/NI",
+          "in_room_docs": 5,
+          "in_room_total": 11,
+          "in_room_pct": 45.5,
+          "other_rooms_docs": 24,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 18.5,
+          "odds_ratio": 3.68,
+          "direction": "enriched",
+          "p_fisher": 0.048764,
+          "q_bh_fdr": 0.262838
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 9",
+          "feature": "VIN",
+          "in_room_docs": 4,
+          "in_room_total": 11,
+          "in_room_pct": 36.4,
+          "other_rooms_docs": 17,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 13.1,
+          "odds_ratio": 3.8,
+          "direction": "enriched",
+          "p_fisher": 0.060071,
+          "q_bh_fdr": 0.262838
+        },
+        {
+          "kind": "commodity",
+          "room": "Villa Magazine",
+          "feature": "FIC/NI",
+          "in_room_docs": 10,
+          "in_room_total": 71,
+          "in_room_pct": 14.1,
+          "other_rooms_docs": 19,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 27.1,
+          "odds_ratio": 0.44,
+          "direction": "depleted",
+          "p_fisher": 0.063147,
+          "q_bh_fdr": 0.262838
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 9",
+          "feature": "OLE",
+          "in_room_docs": 5,
+          "in_room_total": 11,
+          "in_room_pct": 45.5,
+          "other_rooms_docs": 26,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 20.0,
+          "odds_ratio": 3.33,
+          "direction": "enriched",
+          "p_fisher": 0.06406,
+          "q_bh_fdr": 0.262838
+        },
+        {
+          "kind": "commodity",
+          "room": "Villa Magazine",
+          "feature": "GRA",
+          "in_room_docs": 16,
+          "in_room_total": 71,
+          "in_room_pct": 22.5,
+          "other_rooms_docs": 26,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 37.1,
+          "odds_ratio": 0.49,
+          "direction": "depleted",
+          "p_fisher": 0.067143,
+          "q_bh_fdr": 0.262838
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa del Lebete",
+          "feature": "CYP",
+          "in_room_docs": 0,
+          "in_room_total": 30,
+          "in_room_pct": 0.0,
+          "other_rooms_docs": 13,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 11.7,
+          "odds_ratio": 0.0,
+          "direction": "depleted",
+          "p_fisher": 0.070403,
+          "q_bh_fdr": 0.262838
+        },
+        {
+          "kind": "header",
+          "room": "Casa del Lebete",
+          "feature": "SA-RA2",
+          "in_room_docs": 1,
+          "in_room_total": 30,
+          "in_room_pct": 3.3,
+          "other_rooms_docs": 18,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 16.2,
+          "odds_ratio": 0.18,
+          "direction": "depleted",
+          "p_fisher": 0.075897,
+          "q_bh_fdr": 0.26564
+        },
+        {
+          "kind": "header",
+          "room": "Villa Magazine",
+          "feature": "SA-RA2",
+          "in_room_docs": 6,
+          "in_room_total": 71,
+          "in_room_pct": 8.5,
+          "other_rooms_docs": 13,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 18.6,
+          "odds_ratio": 0.4,
+          "direction": "depleted",
+          "p_fisher": 0.089441,
+          "q_bh_fdr": 0.294629
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 7",
+          "feature": "KA-PA",
+          "in_room_docs": 3,
+          "in_room_total": 29,
+          "in_room_pct": 10.3,
+          "other_rooms_docs": 3,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 2.7,
+          "odds_ratio": 4.19,
+          "direction": "enriched",
+          "p_fisher": 0.101466,
+          "q_bh_fdr": 0.315672
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa del Lebete",
+          "feature": "FIC/NI",
+          "in_room_docs": 3,
+          "in_room_total": 30,
+          "in_room_pct": 10.0,
+          "other_rooms_docs": 26,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 23.4,
+          "odds_ratio": 0.36,
+          "direction": "depleted",
+          "p_fisher": 0.130817,
+          "q_bh_fdr": 0.385566
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 9",
+          "feature": "*304",
+          "in_room_docs": 3,
+          "in_room_total": 11,
+          "in_room_pct": 27.3,
+          "other_rooms_docs": 16,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 12.3,
+          "odds_ratio": 2.67,
+          "direction": "enriched",
+          "p_fisher": 0.169416,
+          "q_bh_fdr": 0.434473
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 9",
+          "feature": "SA-RA2",
+          "in_room_docs": 3,
+          "in_room_total": 11,
+          "in_room_pct": 27.3,
+          "other_rooms_docs": 16,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 12.3,
+          "odds_ratio": 2.67,
+          "direction": "enriched",
+          "p_fisher": 0.169416,
+          "q_bh_fdr": 0.434473
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 7",
+          "feature": "GRA",
+          "in_room_docs": 12,
+          "in_room_total": 29,
+          "in_room_pct": 41.4,
+          "other_rooms_docs": 30,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 26.8,
+          "odds_ratio": 1.93,
+          "direction": "enriched",
+          "p_fisher": 0.170686,
+          "q_bh_fdr": 0.434473
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 7",
+          "feature": "KU-RO",
+          "in_room_docs": 8,
+          "in_room_total": 29,
+          "in_room_pct": 27.6,
+          "other_rooms_docs": 18,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 16.1,
+          "odds_ratio": 1.99,
+          "direction": "enriched",
+          "p_fisher": 0.180701,
+          "q_bh_fdr": 0.439968
+        },
+        {
+          "kind": "header",
+          "room": "Villa Magazine",
+          "feature": "KU-RO",
+          "in_room_docs": 10,
+          "in_room_total": 71,
+          "in_room_pct": 14.1,
+          "other_rooms_docs": 16,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 22.9,
+          "odds_ratio": 0.55,
+          "direction": "depleted",
+          "p_fisher": 0.19891,
+          "q_bh_fdr": 0.462013
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 9",
+          "feature": "OLIV",
+          "in_room_docs": 2,
+          "in_room_total": 11,
+          "in_room_pct": 18.2,
+          "other_rooms_docs": 9,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 6.9,
+          "odds_ratio": 2.99,
+          "direction": "enriched",
+          "p_fisher": 0.206256,
+          "q_bh_fdr": 0.462013
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 9",
+          "feature": "KI-RE-TA-NA",
+          "in_room_docs": 1,
+          "in_room_total": 11,
+          "in_room_pct": 9.1,
+          "other_rooms_docs": 2,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 1.5,
+          "odds_ratio": 6.4,
+          "direction": "enriched",
+          "p_fisher": 0.217686,
+          "q_bh_fdr": 0.468297
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa del Lebete",
+          "feature": "OLE",
+          "in_room_docs": 4,
+          "in_room_total": 30,
+          "in_room_pct": 13.3,
+          "other_rooms_docs": 27,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 24.3,
+          "odds_ratio": 0.48,
+          "direction": "depleted",
+          "p_fisher": 0.225786,
+          "q_bh_fdr": 0.468297
+        },
+        {
+          "kind": "header",
+          "room": "Casa del Lebete",
+          "feature": "KU-RO",
+          "in_room_docs": 3,
+          "in_room_total": 30,
+          "in_room_pct": 10.0,
+          "other_rooms_docs": 23,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 20.7,
+          "odds_ratio": 0.43,
+          "direction": "depleted",
+          "p_fisher": 0.287282,
+          "q_bh_fdr": 0.554751
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa del Lebete",
+          "feature": "VIR",
+          "in_room_docs": 3,
+          "in_room_total": 30,
+          "in_room_pct": 10.0,
+          "other_rooms_docs": 23,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 20.7,
+          "odds_ratio": 0.43,
+          "direction": "depleted",
+          "p_fisher": 0.287282,
+          "q_bh_fdr": 0.554751
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa del Lebete",
+          "feature": "*304",
+          "in_room_docs": 2,
+          "in_room_total": 30,
+          "in_room_pct": 6.7,
+          "other_rooms_docs": 17,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 15.3,
+          "odds_ratio": 0.39,
+          "direction": "depleted",
+          "p_fisher": 0.365045,
+          "q_bh_fdr": 0.681417
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 7",
+          "feature": "KI-RO",
+          "in_room_docs": 3,
+          "in_room_total": 29,
+          "in_room_pct": 10.3,
+          "other_rooms_docs": 6,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 5.4,
+          "odds_ratio": 2.04,
+          "direction": "enriched",
+          "p_fisher": 0.390767,
+          "q_bh_fdr": 0.69881
+        },
+        {
+          "kind": "commodity",
+          "room": "Villa Magazine",
+          "feature": "CYP",
+          "in_room_docs": 5,
+          "in_room_total": 71,
+          "in_room_pct": 7.0,
+          "other_rooms_docs": 8,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 11.4,
+          "odds_ratio": 0.59,
+          "direction": "depleted",
+          "p_fisher": 0.39932,
+          "q_bh_fdr": 0.69881
+        },
+        {
+          "kind": "header",
+          "room": "Villa Magazine",
+          "feature": "KA-PA",
+          "in_room_docs": 2,
+          "in_room_total": 71,
+          "in_room_pct": 2.8,
+          "other_rooms_docs": 4,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 5.7,
+          "odds_ratio": 0.48,
+          "direction": "depleted",
+          "p_fisher": 0.441235,
+          "q_bh_fdr": 0.748762
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa del Lebete",
+          "feature": "GRA",
+          "in_room_docs": 7,
+          "in_room_total": 30,
+          "in_room_pct": 23.3,
+          "other_rooms_docs": 35,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 31.5,
+          "odds_ratio": 0.66,
+          "direction": "depleted",
+          "p_fisher": 0.50107,
+          "q_bh_fdr": 0.802571
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 7",
+          "feature": "KI-RE-TA-NA",
+          "in_room_docs": 1,
+          "in_room_total": 29,
+          "in_room_pct": 3.4,
+          "other_rooms_docs": 2,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 1.8,
+          "odds_ratio": 1.96,
+          "direction": "enriched",
+          "p_fisher": 0.501607,
+          "q_bh_fdr": 0.802571
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 9",
+          "feature": "KI-RO",
+          "in_room_docs": 1,
+          "in_room_total": 11,
+          "in_room_pct": 9.1,
+          "other_rooms_docs": 8,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 6.2,
+          "odds_ratio": 1.52,
+          "direction": "enriched",
+          "p_fisher": 0.529323,
+          "q_bh_fdr": 0.82335
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 7",
+          "feature": "*304",
+          "in_room_docs": 5,
+          "in_room_total": 29,
+          "in_room_pct": 17.2,
+          "other_rooms_docs": 14,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 12.5,
+          "odds_ratio": 1.46,
+          "direction": "enriched",
+          "p_fisher": 0.543999,
+          "q_bh_fdr": 0.82335
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 7",
+          "feature": "OLE",
+          "in_room_docs": 5,
+          "in_room_total": 29,
+          "in_room_pct": 17.2,
+          "other_rooms_docs": 26,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 23.2,
+          "odds_ratio": 0.69,
+          "direction": "depleted",
+          "p_fisher": 0.618367,
+          "q_bh_fdr": 0.877156
+        },
+        {
+          "kind": "header",
+          "room": "Villa Magazine",
+          "feature": "KI-RE-TA-NA",
+          "in_room_docs": 1,
+          "in_room_total": 71,
+          "in_room_pct": 1.4,
+          "other_rooms_docs": 2,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 2.9,
+          "odds_ratio": 0.49,
+          "direction": "depleted",
+          "p_fisher": 0.619623,
+          "q_bh_fdr": 0.877156
+        },
+        {
+          "kind": "commodity",
+          "room": "Villa Magazine",
+          "feature": "VIN",
+          "in_room_docs": 12,
+          "in_room_total": 71,
+          "in_room_pct": 16.9,
+          "other_rooms_docs": 9,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 12.9,
+          "odds_ratio": 1.38,
+          "direction": "enriched",
+          "p_fisher": 0.637203,
+          "q_bh_fdr": 0.877156
+        },
+        {
+          "kind": "commodity",
+          "room": "Villa Magazine",
+          "feature": "VIR",
+          "in_room_docs": 12,
+          "in_room_total": 71,
+          "in_room_pct": 16.9,
+          "other_rooms_docs": 14,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 20.0,
+          "odds_ratio": 0.81,
+          "direction": "depleted",
+          "p_fisher": 0.669434,
+          "q_bh_fdr": 0.877156
+        },
+        {
+          "kind": "header",
+          "room": "Casa del Lebete",
+          "feature": "KI-RO",
+          "in_room_docs": 1,
+          "in_room_total": 30,
+          "in_room_pct": 3.3,
+          "other_rooms_docs": 8,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 7.2,
+          "odds_ratio": 0.44,
+          "direction": "depleted",
+          "p_fisher": 0.684154,
+          "q_bh_fdr": 0.877156
+        },
+        {
+          "kind": "commodity",
+          "room": "Villa Magazine",
+          "feature": "OLE",
+          "in_room_docs": 17,
+          "in_room_total": 71,
+          "in_room_pct": 23.9,
+          "other_rooms_docs": 14,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 20.0,
+          "odds_ratio": 1.26,
+          "direction": "enriched",
+          "p_fisher": 0.684984,
+          "q_bh_fdr": 0.877156
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 9",
+          "feature": "VIR",
+          "in_room_docs": 1,
+          "in_room_total": 11,
+          "in_room_pct": 9.1,
+          "other_rooms_docs": 25,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 19.2,
+          "odds_ratio": 0.42,
+          "direction": "depleted",
+          "p_fisher": 0.689194,
+          "q_bh_fdr": 0.877156
+        },
+        {
+          "kind": "header",
+          "room": "Villa Magazine",
+          "feature": "KI-RO",
+          "in_room_docs": 4,
+          "in_room_total": 71,
+          "in_room_pct": 5.6,
+          "other_rooms_docs": 5,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 7.1,
+          "odds_ratio": 0.78,
+          "direction": "depleted",
+          "p_fisher": 0.744789,
+          "q_bh_fdr": 0.917665
+        },
+        {
+          "kind": "commodity",
+          "room": "Villa Magazine",
+          "feature": "OLIV",
+          "in_room_docs": 5,
+          "in_room_total": 71,
+          "in_room_pct": 7.0,
+          "other_rooms_docs": 6,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 8.6,
+          "odds_ratio": 0.81,
+          "direction": "depleted",
+          "p_fisher": 0.76427,
+          "q_bh_fdr": 0.917665
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 7",
+          "feature": "VIN",
+          "in_room_docs": 5,
+          "in_room_total": 29,
+          "in_room_pct": 17.2,
+          "other_rooms_docs": 16,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 14.3,
+          "odds_ratio": 1.25,
+          "direction": "enriched",
+          "p_fisher": 0.770183,
+          "q_bh_fdr": 0.917665
+        },
+        {
+          "kind": "commodity",
+          "room": "Villa Magazine",
+          "feature": "*304",
+          "in_room_docs": 9,
+          "in_room_total": 71,
+          "in_room_pct": 12.7,
+          "other_rooms_docs": 10,
+          "other_rooms_total": 70,
+          "other_rooms_pct": 14.3,
+          "odds_ratio": 0.87,
+          "direction": "depleted",
+          "p_fisher": 0.809963,
+          "q_bh_fdr": 0.944957
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 7",
+          "feature": "OLIV",
+          "in_room_docs": 2,
+          "in_room_total": 29,
+          "in_room_pct": 6.9,
+          "other_rooms_docs": 9,
+          "other_rooms_total": 112,
+          "other_rooms_pct": 8.0,
+          "odds_ratio": 0.85,
+          "direction": "depleted",
+          "p_fisher": 1.0,
+          "q_bh_fdr": 1.0
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 9",
+          "feature": "A-DU",
+          "in_room_docs": 0,
+          "in_room_total": 11,
+          "in_room_pct": 0.0,
+          "other_rooms_docs": 7,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 5.4,
+          "odds_ratio": 0.0,
+          "direction": "depleted",
+          "p_fisher": 1.0,
+          "q_bh_fdr": 1.0
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa Room 9",
+          "feature": "CYP",
+          "in_room_docs": 1,
+          "in_room_total": 11,
+          "in_room_pct": 9.1,
+          "other_rooms_docs": 12,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 9.2,
+          "odds_ratio": 0.98,
+          "direction": "depleted",
+          "p_fisher": 1.0,
+          "q_bh_fdr": 1.0
+        },
+        {
+          "kind": "header",
+          "room": "Casa Room 9",
+          "feature": "KA-PA",
+          "in_room_docs": 0,
+          "in_room_total": 11,
+          "in_room_pct": 0.0,
+          "other_rooms_docs": 6,
+          "other_rooms_total": 130,
+          "other_rooms_pct": 4.6,
+          "odds_ratio": 0.0,
+          "direction": "depleted",
+          "p_fisher": 1.0,
+          "q_bh_fdr": 1.0
+        },
+        {
+          "kind": "header",
+          "room": "Casa del Lebete",
+          "feature": "A-DU",
+          "in_room_docs": 1,
+          "in_room_total": 30,
+          "in_room_pct": 3.3,
+          "other_rooms_docs": 6,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 5.4,
+          "odds_ratio": 0.6,
+          "direction": "depleted",
+          "p_fisher": 1.0,
+          "q_bh_fdr": 1.0
+        },
+        {
+          "kind": "header",
+          "room": "Casa del Lebete",
+          "feature": "KA-PA",
+          "in_room_docs": 1,
+          "in_room_total": 30,
+          "in_room_pct": 3.3,
+          "other_rooms_docs": 5,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 4.5,
+          "odds_ratio": 0.73,
+          "direction": "depleted",
+          "p_fisher": 1.0,
+          "q_bh_fdr": 1.0
+        },
+        {
+          "kind": "header",
+          "room": "Casa del Lebete",
+          "feature": "KI-RE-TA-NA",
+          "in_room_docs": 0,
+          "in_room_total": 30,
+          "in_room_pct": 0.0,
+          "other_rooms_docs": 3,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 2.7,
+          "odds_ratio": 0.0,
+          "direction": "depleted",
+          "p_fisher": 1.0,
+          "q_bh_fdr": 1.0
+        },
+        {
+          "kind": "commodity",
+          "room": "Casa del Lebete",
+          "feature": "OLIV",
+          "in_room_docs": 2,
+          "in_room_total": 30,
+          "in_room_pct": 6.7,
+          "other_rooms_docs": 9,
+          "other_rooms_total": 111,
+          "other_rooms_pct": 8.1,
+          "odds_ratio": 0.81,
+          "direction": "depleted",
+          "p_fisher": 1.0,
+          "q_bh_fdr": 1.0
+        }
+      ],
+      "n_significant_fdr_lt_0_05": 1,
+      "n_significant_fdr_lt_0_10": 5,
+      "permutation_tests_4_major_rooms": {
+        "n_tablets_with_commodity": 91,
+        "NMI_room_primary_commodity": {
+          "observed": 0.0877,
+          "null_mean": 0.084,
+          "null_sd": 0.022,
+          "z_score": 0.168,
+          "p_perm": 0.39772
+        },
+        "pooled_chi2_commodities": {
+          "observed": 18.1533,
+          "null_mean": 14.9459,
+          "null_sd": 4.8354,
+          "z_score": 0.663,
+          "p_perm": 0.226955
+        },
+        "pooled_chi2_headers": {
+          "observed": 11.5803,
+          "null_mean": 13.451,
+          "null_sd": 4.7752,
+          "z_score": -0.392,
+          "p_perm": 0.617477
+        }
+      }
+    },
+    "multi_room_scribe_experiment": {
+      "n_physical_tablets_with_scribe_and_room": 79,
+      "n_distinct_scribes": 23,
+      "n_multi_room_scribes": 12,
+      "multi_room_scribes": {
+        "HT Scribe 1": {
+          "Villa Magazine": 3,
+          "Portico 11 and Room 13": 1
+        },
+        "HT Scribe 15": {
+          "Casa Room 9": 1,
+          "Casa Room 7": 1
+        },
+        "HT Scribe 19": {
+          "Casa Room 7": 1,
+          "Casa Room 9": 1
+        },
+        "HT Scribe 2": {
+          "Casa Room 7": 6,
+          "Villa Magazine": 2
+        },
+        "HT Scribe 20": {
+          "Casa Room 9": 1,
+          "Villa Magazine": 1
+        },
+        "HT Scribe 21": {
+          "Portico 11 and Room 13": 1,
+          "Villa Magazine": 2
+        },
+        "HT Scribe 22": {
+          "Casa del Lebete": 1,
+          "Villa Magazine": 1
+        },
+        "HT Scribe 3": {
+          "Casa Room 7": 1,
+          "Casa Room 9": 1,
+          "Villa Magazine": 2
+        },
+        "HT Scribe 5": {
+          "Casa Room 7": 3,
+          "Casa del Lebete": 2
+        },
+        "HT Scribe 6": {
+          "Casa Room 9": 1,
+          "Casa del Lebete": 1,
+          "Casa Room 7": 1
+        },
+        "HT Scribe 8": {
+          "Casa Room 9": 1,
+          "Villa Magazine": 3,
+          "Casa del Lebete": 1,
+          "Casa Room 7": 1
+        },
+        "HT Scribe 9": {
+          "Casa Room 7": 4,
+          "Casa Room 9": 2,
+          "Casa del Lebete": 4
+        }
+      },
+      "commodity_profile_vectors": {
+        "n_active_physical_tablets": 57,
+        "strata": {
+          "same_scribe_same_room": {
+            "n_pairs": 36,
+            "mean_cosine": 0.3378,
+            "mean_jaccard": 0.2816
+          },
+          "same_scribe_diff_room": {
+            "n_pairs": 43,
+            "mean_cosine": 0.3603,
+            "mean_jaccard": 0.2764
+          },
+          "diff_scribe_same_room": {
+            "n_pairs": 460,
+            "mean_cosine": 0.2635,
+            "mean_jaccard": 0.1796
+          },
+          "diff_scribe_diff_room": {
+            "n_pairs": 1057,
+            "mean_cosine": 0.275,
+            "mean_jaccard": 0.1978
+          }
+        },
+        "permutation_tests": {
+          "ss_dr_vs_ds_sr_cosine": {
+            "n_a": 43,
+            "n_b": 460,
+            "mean_a": 0.36029,
+            "mean_b": 0.26348,
+            "diff": 0.09681,
+            "z_score": 1.817,
+            "p_two_sided": 0.064987
+          },
+          "ss_dr_vs_ds_sr_jaccard": {
+            "n_a": 43,
+            "n_b": 460,
+            "mean_a": 0.27636,
+            "mean_b": 0.17959,
+            "diff": 0.09677,
+            "z_score": 2.474,
+            "p_two_sided": 0.013397
+          },
+          "ss_dr_vs_baseline_cosine": {
+            "n_a": 43,
+            "n_b": 1057,
+            "mean_a": 0.36029,
+            "mean_b": 0.27499,
+            "diff": 0.0853,
+            "z_score": 1.681,
+            "p_two_sided": 0.10038
+          },
+          "ss_dr_vs_baseline_jaccard": {
+            "n_a": 43,
+            "n_b": 1057,
+            "mean_a": 0.27636,
+            "mean_b": 0.19776,
+            "diff": 0.07859,
+            "z_score": 1.92,
+            "p_two_sided": 0.05159
+          },
+          "ds_sr_vs_baseline_cosine": {
+            "n_a": 460,
+            "n_b": 1057,
+            "mean_a": 0.26348,
+            "mean_b": 0.27499,
+            "diff": -0.01151,
+            "z_score": -0.639,
+            "p_two_sided": 0.533493
+          },
+          "ds_sr_vs_baseline_jaccard": {
+            "n_a": 460,
+            "n_b": 1057,
+            "mean_a": 0.17959,
+            "mean_b": 0.19776,
+            "diff": -0.01818,
+            "z_score": -1.263,
+            "p_two_sided": 0.196761
+          }
+        },
+        "per_multi_room_scribe_paired": [
+          {
+            "scribe": "HT Scribe 15",
+            "n_active_tabs": 2,
+            "own_cross_room_cosine": 0.9015,
+            "other_same_room_cosine": 0.3401,
+            "winner": "scribe"
+          },
+          {
+            "scribe": "HT Scribe 19",
+            "n_active_tabs": 2,
+            "own_cross_room_cosine": 0.5774,
+            "other_same_room_cosine": 0.152,
+            "winner": "scribe"
+          },
+          {
+            "scribe": "HT Scribe 2",
+            "n_active_tabs": 8,
+            "own_cross_room_cosine": 0.3548,
+            "other_same_room_cosine": 0.2946,
+            "winner": "scribe"
+          },
+          {
+            "scribe": "HT Scribe 20",
+            "n_active_tabs": 2,
+            "own_cross_room_cosine": 0.8919,
+            "other_same_room_cosine": 0.4014,
+            "winner": "scribe"
+          },
+          {
+            "scribe": "HT Scribe 22",
+            "n_active_tabs": 2,
+            "own_cross_room_cosine": 0.378,
+            "other_same_room_cosine": 0.3384,
+            "winner": "scribe"
+          },
+          {
+            "scribe": "HT Scribe 3",
+            "n_active_tabs": 3,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.2255,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 5",
+            "n_active_tabs": 3,
+            "own_cross_room_cosine": 0.6296,
+            "other_same_room_cosine": 0.3788,
+            "winner": "scribe"
+          },
+          {
+            "scribe": "HT Scribe 6",
+            "n_active_tabs": 3,
+            "own_cross_room_cosine": 0.3333,
+            "other_same_room_cosine": 0.2905,
+            "winner": "scribe"
+          },
+          {
+            "scribe": "HT Scribe 8",
+            "n_active_tabs": 5,
+            "own_cross_room_cosine": 0.2165,
+            "other_same_room_cosine": 0.2952,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 9",
+            "n_active_tabs": 6,
+            "own_cross_room_cosine": 0.3889,
+            "other_same_room_cosine": 0.2233,
+            "winner": "scribe"
+          }
+        ]
+      },
+      "word_inventory_vectors": {
+        "n_active_physical_tablets": 74,
+        "strata": {
+          "same_scribe_same_room": {
+            "n_pairs": 60,
+            "mean_cosine": 0.0967,
+            "mean_jaccard": 0.0569
+          },
+          "same_scribe_diff_room": {
+            "n_pairs": 65,
+            "mean_cosine": 0.0322,
+            "mean_jaccard": 0.0144
+          },
+          "diff_scribe_same_room": {
+            "n_pairs": 811,
+            "mean_cosine": 0.0272,
+            "mean_jaccard": 0.0132
+          },
+          "diff_scribe_diff_room": {
+            "n_pairs": 1765,
+            "mean_cosine": 0.038,
+            "mean_jaccard": 0.0177
+          }
+        },
+        "permutation_tests": {
+          "ss_dr_vs_ds_sr_cosine": {
+            "n_a": 65,
+            "n_b": 811,
+            "mean_a": 0.03217,
+            "mean_b": 0.0272,
+            "diff": 0.00497,
+            "z_score": 0.426,
+            "p_two_sided": 0.671666
+          },
+          "ss_dr_vs_ds_sr_jaccard": {
+            "n_a": 65,
+            "n_b": 811,
+            "mean_a": 0.01443,
+            "mean_b": 0.01322,
+            "diff": 0.00121,
+            "z_score": 0.185,
+            "p_two_sided": 0.860028
+          },
+          "ss_dr_vs_baseline_cosine": {
+            "n_a": 65,
+            "n_b": 1765,
+            "mean_a": 0.03217,
+            "mean_b": 0.03797,
+            "diff": -0.00581,
+            "z_score": -0.457,
+            "p_two_sided": 0.662468
+          },
+          "ss_dr_vs_baseline_jaccard": {
+            "n_a": 65,
+            "n_b": 1765,
+            "mean_a": 0.01443,
+            "mean_b": 0.01772,
+            "diff": -0.00329,
+            "z_score": -0.437,
+            "p_two_sided": 0.639872
+          },
+          "ds_sr_vs_baseline_cosine": {
+            "n_a": 811,
+            "n_b": 1765,
+            "mean_a": 0.0272,
+            "mean_b": 0.03797,
+            "diff": -0.01078,
+            "z_score": -2.476,
+            "p_two_sided": 0.014397
+          },
+          "ds_sr_vs_baseline_jaccard": {
+            "n_a": 811,
+            "n_b": 1765,
+            "mean_a": 0.01322,
+            "mean_b": 0.01772,
+            "diff": -0.0045,
+            "z_score": -1.849,
+            "p_two_sided": 0.066387
+          }
+        },
+        "per_multi_room_scribe_paired": [
+          {
+            "scribe": "HT Scribe 15",
+            "n_active_tabs": 2,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.0092,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 19",
+            "n_active_tabs": 2,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.0618,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 2",
+            "n_active_tabs": 8,
+            "own_cross_room_cosine": 0.0374,
+            "other_same_room_cosine": 0.0441,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 20",
+            "n_active_tabs": 2,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.0653,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 21",
+            "n_active_tabs": 3,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.0,
+            "winner": "tie"
+          },
+          {
+            "scribe": "HT Scribe 22",
+            "n_active_tabs": 2,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.0,
+            "winner": "tie"
+          },
+          {
+            "scribe": "HT Scribe 3",
+            "n_active_tabs": 3,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.0109,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 5",
+            "n_active_tabs": 4,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.0662,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 6",
+            "n_active_tabs": 3,
+            "own_cross_room_cosine": 0.0561,
+            "other_same_room_cosine": 0.0282,
+            "winner": "scribe"
+          },
+          {
+            "scribe": "HT Scribe 8",
+            "n_active_tabs": 6,
+            "own_cross_room_cosine": 0.0,
+            "other_same_room_cosine": 0.0122,
+            "winner": "room"
+          },
+          {
+            "scribe": "HT Scribe 9",
+            "n_active_tabs": 9,
+            "own_cross_room_cosine": 0.0567,
+            "other_same_room_cosine": 0.0453,
+            "winner": "scribe"
+          }
+        ]
+      }
+    },
+    "cross_support_bridge": {
+      "portico11_nodules_analyzed": 857,
+      "countermark_bridge": [
+        {
+          "sign": "*301",
+          "portico11_nodule_count": 224,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 1,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 1,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 3
+        },
+        {
+          "sign": "KU",
+          "portico11_nodule_count": 151,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 6,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 2,
+            "Casa Room 9": 1,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 4,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 2,
+            "Casa Room 9": 1,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 9
+        },
+        {
+          "sign": "KA",
+          "portico11_nodule_count": 149,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 6,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 2,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 8
+        },
+        {
+          "sign": "SI",
+          "portico11_nodule_count": 92,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 3,
+            "Casa Room 7": 2,
+            "Casa del Lebete": 2,
+            "Casa Room 9": 1,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 3,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 1,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 8
+        },
+        {
+          "sign": "RO",
+          "portico11_nodule_count": 88,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 1
+        },
+        {
+          "sign": "ZE",
+          "portico11_nodule_count": 40,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 1,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 1,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 1
+        },
+        {
+          "sign": "O",
+          "portico11_nodule_count": 3,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 2
+        },
+        {
+          "sign": "TE",
+          "portico11_nodule_count": 25,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 15,
+            "Casa Room 7": 3,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 1,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 15,
+            "Casa Room 7": 3,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 1,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 20
+        },
+        {
+          "sign": "I",
+          "portico11_nodule_count": 25,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 1,
+            "Casa Room 7": 2,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 3,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 1,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 2,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 6
+        },
+        {
+          "sign": "TA",
+          "portico11_nodule_count": 12,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 2,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 2,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 3
+        }
+      ],
+      "nodule_word_bridge": [
+        {
+          "word": "I-RA2",
+          "portico11_nodule_count": 8,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 8
+          }
+        },
+        {
+          "word": "SI-KA",
+          "portico11_nodule_count": 6,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 6
+          }
+        },
+        {
+          "word": "DA-KA",
+          "portico11_nodule_count": 5,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 5
+          }
+        },
+        {
+          "word": "*301-*301",
+          "portico11_nodule_count": 2,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 2
+          }
+        },
+        {
+          "word": "*188-DU",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 1,
+          "corpus_sites": {
+            "Haghia Triada": 3
+          }
+        },
+        {
+          "word": "E-*301",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 1
+          }
+        },
+        {
+          "word": "J-*301",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 1
+          }
+        },
+        {
+          "word": "JE-TA-NA",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 1
+          }
+        },
+        {
+          "word": "KA-SI",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 1
+          }
+        },
+        {
+          "word": "KU-PA",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 1,
+          "corpus_sites": {
+            "Haghia Triada": 2,
+            "Zakros": 2,
+            "Khania": 1
+          }
+        },
+        {
+          "word": "PA-TA-NE",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 1,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 2,
+          "corpus_sites": {
+            "Haghia Triada": 3
+          }
+        },
+        {
+          "word": "SI+SE-RA+KA",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 1
+          }
+        },
+        {
+          "word": "SI-TU",
+          "portico11_nodule_count": 1,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 0,
+            "Casa Room 7": 0,
+            "Casa del Lebete": 0,
+            "Casa Room 9": 0,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 0,
+          "corpus_sites": {
+            "Haghia Triada": 1,
+            "Zakros": 1
+          }
+        },
+        {
+          "word": "SA-RA2",
+          "portico11_nodule_count": 0,
+          "tablet_room_tok_counts": {
+            "Villa Magazine": 7,
+            "Casa Room 7": 9,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 3,
+            "Portico 11 and Room 13": 0
+          },
+          "tablet_room_doc_counts": {
+            "Villa Magazine": 6,
+            "Casa Room 7": 9,
+            "Casa del Lebete": 1,
+            "Casa Room 9": 3,
+            "Portico 11 and Room 13": 0
+          },
+          "total_ht_tablet_occurrences": 20,
+          "corpus_sites": {
+            "Haghia Triada": 20
+          }
+        }
+      ]
+    }
+  },
+  "task_5_3_ergonomics_and_diachronic": {
+    "physical_ergonomics": {
+      "parse_summary": {
+        "sigla_db_total_docs": 802,
+        "docs_with_non_null_dimensions": 634,
+        "docs_successfully_parsed": 634,
+        "parse_rate_all_docs_pct": 79.05,
+        "parse_rate_non_null_pct": 100.0,
+        "parsed_by_support": {
+          "Tablet": 452,
+          "Roundel": 146,
+          "Nodule": 27,
+          "Sealing": 7,
+          "Plaque": 1,
+          "Label": 1
+        },
+        "tablet_faces_with_dims": 452,
+        "unique_physical_tablets_with_dims": 349,
+        "dimension_order_note": "dimensions_cm is stored as [width_cm, height_cm, thickness_cm] (portrait H > W on 192/349 unique tablets, e.g. HT 13 = 6.1 x 10.5 x 0.8 cm)."
+      },
+      "group_stats": {
+        "kuro_totaling": {
+          "n_physical_tablets": 28,
+          "area_median_cm2": 41.87,
+          "area_mean_cm2": 42.85,
+          "aspect_median_h_over_w": 1.361,
+          "aspect_mean_h_over_w": 1.349
+        },
+        "non_kuro": {
+          "n_physical_tablets": 321,
+          "area_median_cm2": 17.0,
+          "area_mean_cm2": 24.39,
+          "aspect_median_h_over_w": 1.041,
+          "aspect_mean_h_over_w": 1.109
+        },
+        "vir_roster": {
+          "n_physical_tablets": 35,
+          "area_median_cm2": 39.96,
+          "area_mean_cm2": 38.89,
+          "aspect_median_h_over_w": 1.207,
+          "aspect_mean_h_over_w": 1.184
+        },
+        "non_vir": {
+          "n_physical_tablets": 314,
+          "area_median_cm2": 17.55,
+          "area_mean_cm2": 24.42,
+          "aspect_median_h_over_w": 1.044,
+          "aspect_mean_h_over_w": 1.122
+        },
+        "commodity_only": {
+          "n_physical_tablets": 120,
+          "area_median_cm2": 21.14,
+          "area_mean_cm2": 28.77,
+          "aspect_median_h_over_w": 1.26,
+          "aspect_mean_h_over_w": 1.199
+        },
+        "multi_face": {
+          "n_physical_tablets": 102,
+          "area_median_cm2": 31.45,
+          "area_mean_cm2": 34.48,
+          "aspect_median_h_over_w": 1.262,
+          "aspect_mean_h_over_w": 1.187
+        },
+        "single_face": {
+          "n_physical_tablets": 247,
+          "area_median_cm2": 14.85,
+          "area_mean_cm2": 22.32,
+          "aspect_median_h_over_w": 1.027,
+          "aspect_mean_h_over_w": 1.104
+        }
+      },
+      "mann_whitney_permutation_tests": {
+        "kuro_vs_non_kuro": {
+          "area_cm2": {
+            "n_x": 28,
+            "n_y": 321,
+            "U": 7083.0,
+            "rank_biserial_r": 0.5761,
+            "p_perm": 0.0002,
+            "median_x": 41.87,
+            "median_y": 17.0,
+            "mean_x": 42.855,
+            "mean_y": 24.391
+          },
+          "aspect_ratio_h_over_w": {
+            "n_x": 28,
+            "n_y": 321,
+            "U": 6160.0,
+            "rank_biserial_r": 0.3707,
+            "p_perm": 0.002,
+            "median_x": 1.361,
+            "median_y": 1.041,
+            "mean_x": 1.349,
+            "mean_y": 1.109
+          }
+        },
+        "vir_vs_non_vir": {
+          "area_cm2": {
+            "n_x": 35,
+            "n_y": 314,
+            "U": 7838.0,
+            "rank_biserial_r": 0.4264,
+            "p_perm": 0.0002,
+            "median_x": 39.96,
+            "median_y": 17.555,
+            "mean_x": 38.886,
+            "mean_y": 24.422
+          },
+          "aspect_ratio_h_over_w": {
+            "n_x": 35,
+            "n_y": 314,
+            "U": 6170.5,
+            "rank_biserial_r": 0.1229,
+            "p_perm": 0.231354,
+            "median_x": 1.207,
+            "median_y": 1.044,
+            "mean_x": 1.184,
+            "mean_y": 1.122
+          }
+        },
+        "kuro_vs_commodity_only": {
+          "area_cm2": {
+            "n_x": 28,
+            "n_y": 120,
+            "U": 2525.0,
+            "rank_biserial_r": 0.503,
+            "p_perm": 0.0002,
+            "median_x": 41.87,
+            "median_y": 21.14,
+            "mean_x": 42.855,
+            "mean_y": 28.77
+          },
+          "aspect_ratio_h_over_w": {
+            "n_x": 28,
+            "n_y": 120,
+            "U": 2090.5,
+            "rank_biserial_r": 0.2443,
+            "p_perm": 0.046591,
+            "median_x": 1.361,
+            "median_y": 1.26,
+            "mean_x": 1.349,
+            "mean_y": 1.199
+          }
+        },
+        "vir_vs_commodity_only": {
+          "area_cm2": {
+            "n_x": 35,
+            "n_y": 120,
+            "U": 2788.0,
+            "rank_biserial_r": 0.3276,
+            "p_perm": 0.002799,
+            "median_x": 39.96,
+            "median_y": 21.14,
+            "mean_x": 38.886,
+            "mean_y": 28.77
+          },
+          "aspect_ratio_h_over_w": {
+            "n_x": 35,
+            "n_y": 120,
+            "U": 2088.0,
+            "rank_biserial_r": -0.0057,
+            "p_perm": 0.959008,
+            "median_x": 1.207,
+            "median_y": 1.26,
+            "mean_x": 1.184,
+            "mean_y": 1.199
+          }
+        },
+        "multi_face_vs_single_face": {
+          "area_cm2": {
+            "n_x": 102,
+            "n_y": 247,
+            "U": 16744.0,
+            "rank_biserial_r": 0.3292,
+            "p_perm": 0.0002,
+            "median_x": 31.445,
+            "median_y": 14.85,
+            "mean_x": 34.481,
+            "mean_y": 22.318
+          },
+          "aspect_ratio_h_over_w": {
+            "n_x": 102,
+            "n_y": 247,
+            "U": 14362.0,
+            "rank_biserial_r": 0.1401,
+            "p_perm": 0.047391,
+            "median_x": 1.262,
+            "median_y": 1.027,
+            "mean_x": 1.187,
+            "mean_y": 1.104
+          }
+        }
+      }
+    },
+    "diachronic_evolution": {
+      "primary_combined_navarre_plus_sigla_fallback": {
+        "raw_period_breakdown": {
+          "Protopalatial": {
+            "MM IIB": 34,
+            "MM IIIB": 28,
+            "MM II": 19,
+            "MM III": 7,
+            "MM IIIA": 2,
+            "Protopalatial": 1
+          },
+          "Neopalatial_Early_LMIA": {
+            "LM IA": 31
+          },
+          "Neopalatial_Peak_LMIB": {
+            "LM IB": 1383
+          }
+        },
+        "full_stratum": {
+          "Protopalatial": {
+            "n_docs": 91,
+            "n_content_tokens": 243,
+            "n_clean_words": 44,
+            "mean_word_length_signs": 3.0227,
+            "fraction_token_rate": 0.0823,
+            "fraction_doc_rate": 0.1648,
+            "ligature_token_rate": 0.1564,
+            "ligature_doc_rate": 0.2198,
+            "kuro_doc_count": 0,
+            "kuro_doc_rate": 0.0,
+            "kiro_doc_count": 0,
+            "kiro_doc_rate": 0.0,
+            "kuro_or_kiro_doc_rate": 0.0,
+            "tablet_count": 61,
+            "tablet_kuro_rate": 0.0,
+            "tablet_kiro_rate": 0.0,
+            "sign_inventory_size": 86,
+            "support_mix_counts": {
+              "tablet": 61,
+              "roundel": 13,
+              "nodule": 9,
+              "clay_vessel": 5,
+              "stone_vessel": 3
+            },
+            "support_mix_pct": {
+              "tablet": 67.0,
+              "roundel": 14.3,
+              "nodule": 9.9,
+              "clay_vessel": 5.5,
+              "stone_vessel": 3.3
+            }
+          },
+          "Neopalatial_Early_LMIA": {
+            "n_docs": 31,
+            "n_content_tokens": 67,
+            "n_clean_words": 22,
+            "mean_word_length_signs": 4.0909,
+            "fraction_token_rate": 0.0,
+            "fraction_doc_rate": 0.0,
+            "ligature_token_rate": 0.0896,
+            "ligature_doc_rate": 0.1935,
+            "kuro_doc_count": 0,
+            "kuro_doc_rate": 0.0,
+            "kiro_doc_count": 0,
+            "kiro_doc_rate": 0.0,
+            "kuro_or_kiro_doc_rate": 0.0,
+            "tablet_count": 14,
+            "tablet_kuro_rate": 0.0,
+            "tablet_kiro_rate": 0.0,
+            "sign_inventory_size": 50,
+            "support_mix_counts": {
+              "tablet": 14,
+              "stone_vessel": 10,
+              "clay_vessel": 7
+            },
+            "support_mix_pct": {
+              "tablet": 45.2,
+              "stone_vessel": 32.3,
+              "clay_vessel": 22.6
+            }
+          },
+          "Neopalatial_Peak_LMIB": {
+            "n_docs": 1383,
+            "n_content_tokens": 4459,
+            "n_clean_words": 796,
+            "mean_word_length_signs": 2.7613,
+            "fraction_token_rate": 0.0747,
+            "fraction_doc_rate": 0.0976,
+            "ligature_token_rate": 0.0893,
+            "ligature_doc_rate": 0.1359,
+            "kuro_doc_count": 33,
+            "kuro_doc_rate": 0.0239,
+            "kiro_doc_count": 11,
+            "kiro_doc_rate": 0.008,
+            "kuro_or_kiro_doc_rate": 0.0282,
+            "tablet_count": 356,
+            "tablet_kuro_rate": 0.0927,
+            "tablet_kiro_rate": 0.0309,
+            "sign_inventory_size": 197,
+            "support_mix_counts": {
+              "nodule": 880,
+              "tablet": 356,
+              "roundel": 119,
+              "clay_vessel": 13,
+              "metal": 8,
+              "stone_vessel": 5,
+              "other": 2
+            },
+            "support_mix_pct": {
+              "nodule": 63.6,
+              "tablet": 25.7,
+              "roundel": 8.6,
+              "clay_vessel": 0.9,
+              "metal": 0.6,
+              "stone_vessel": 0.4,
+              "other": 0.1
+            }
+          }
+        },
+        "full_stratum_sign_jaccard": {
+          "Protopalatial__vs__Neopalatial_Early_LMIA": 0.3737,
+          "Protopalatial__vs__Neopalatial_Peak_LMIB": 0.2805,
+          "Neopalatial_Early_LMIA__vs__Neopalatial_Peak_LMIB": 0.235
+        },
+        "n_matched_subsampling": {
+          "n_per_era": 31,
+          "n_draws": 20,
+          "metrics": {
+            "Protopalatial": {
+              "mean_word_length_signs": {
+                "mean": 2.9919,
+                "sd": 0.1926
+              },
+              "fraction_token_rate": {
+                "mean": 0.0762,
+                "sd": 0.0296
+              },
+              "fraction_doc_rate": {
+                "mean": 0.15,
+                "sd": 0.0552
+              },
+              "ligature_token_rate": {
+                "mean": 0.1554,
+                "sd": 0.0344
+              },
+              "ligature_doc_rate": {
+                "mean": 0.2113,
+                "sd": 0.0544
+              },
+              "kuro_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "kiro_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "sign_inventory_size": {
+                "mean": 48.5,
+                "sd": 5.9119
+              }
+            },
+            "Neopalatial_Early_LMIA": {
+              "mean_word_length_signs": {
+                "mean": 4.0909,
+                "sd": 0.0
+              },
+              "fraction_token_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "fraction_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "ligature_token_rate": {
+                "mean": 0.0896,
+                "sd": 0.0
+              },
+              "ligature_doc_rate": {
+                "mean": 0.1935,
+                "sd": 0.0
+              },
+              "kuro_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "kiro_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "sign_inventory_size": {
+                "mean": 50.0,
+                "sd": 0.0
+              }
+            },
+            "Neopalatial_Peak_LMIB": {
+              "mean_word_length_signs": {
+                "mean": 2.7232,
+                "sd": 0.2944
+              },
+              "fraction_token_rate": {
+                "mean": 0.0767,
+                "sd": 0.0375
+              },
+              "fraction_doc_rate": {
+                "mean": 0.0984,
+                "sd": 0.0414
+              },
+              "ligature_token_rate": {
+                "mean": 0.0757,
+                "sd": 0.0327
+              },
+              "ligature_doc_rate": {
+                "mean": 0.1065,
+                "sd": 0.0434
+              },
+              "kuro_doc_rate": {
+                "mean": 0.0258,
+                "sd": 0.0332
+              },
+              "kiro_doc_rate": {
+                "mean": 0.0065,
+                "sd": 0.0129
+              },
+              "sign_inventory_size": {
+                "mean": 47.95,
+                "sd": 11.2582
+              }
+            }
+          },
+          "sign_jaccard": {
+            "Protopalatial__vs__Neopalatial_Early_LMIA": {
+              "mean": 0.3815,
+              "sd": 0.0523
+            },
+            "Protopalatial__vs__Neopalatial_Peak_LMIB": {
+              "mean": 0.2843,
+              "sd": 0.0748
+            },
+            "Neopalatial_Early_LMIA__vs__Neopalatial_Peak_LMIB": {
+              "mean": 0.4176,
+              "sd": 0.0845
+            }
+          }
+        },
+        "protopalatial_vs_neopalatial_tests": {
+          "mean_word_length_perm": {
+            "n_a": 44,
+            "n_b": 818,
+            "mean_a": 3.02273,
+            "mean_b": 2.79707,
+            "diff": 0.22566,
+            "z_score": 1.562,
+            "p_two_sided": 0.128574
+          },
+          "fraction_token_rate_fisher": {
+            "proto_count": 20,
+            "proto_total": 243,
+            "proto_rate": 0.0823,
+            "neo_count": 333,
+            "neo_total": 4526,
+            "neo_rate": 0.0736,
+            "odds_ratio": 1.129,
+            "p_fisher": 0.614124
+          },
+          "fraction_doc_rate_fisher": {
+            "proto_count": 15,
+            "proto_total": 91,
+            "proto_rate": 0.1648,
+            "neo_count": 135,
+            "neo_total": 1414,
+            "neo_rate": 0.0955,
+            "odds_ratio": 1.87,
+            "p_fisher": 0.044695
+          },
+          "ligature_token_rate_fisher": {
+            "proto_count": 38,
+            "proto_total": 243,
+            "proto_rate": 0.1564,
+            "neo_count": 404,
+            "neo_total": 4526,
+            "neo_rate": 0.0893,
+            "odds_ratio": 1.891,
+            "p_fisher": 0.00131
+          },
+          "ligature_doc_rate_fisher": {
+            "proto_count": 20,
+            "proto_total": 91,
+            "proto_rate": 0.2198,
+            "neo_count": 194,
+            "neo_total": 1414,
+            "neo_rate": 0.1372,
+            "odds_ratio": 1.771,
+            "p_fisher": 0.042303
+          },
+          "kuro_doc_rate_fisher": {
+            "proto_count": 0,
+            "proto_total": 91,
+            "proto_rate": 0.0,
+            "neo_count": 33,
+            "neo_total": 1414,
+            "neo_rate": 0.0233,
+            "odds_ratio": 0.0,
+            "p_fisher": 0.258903
+          },
+          "kiro_doc_rate_fisher": {
+            "proto_count": 0,
+            "proto_total": 91,
+            "proto_rate": 0.0,
+            "neo_count": 11,
+            "neo_total": 1414,
+            "neo_rate": 0.0078,
+            "odds_ratio": 0.0,
+            "p_fisher": 1.0
+          },
+          "tablet_only_kuro_rate_fisher": {
+            "proto_count": 0,
+            "proto_total": 61,
+            "proto_rate": 0.0,
+            "neo_count": 33,
+            "neo_total": 370,
+            "neo_rate": 0.0892,
+            "odds_ratio": 0.0,
+            "p_fisher": 0.008181
+          },
+          "tablet_share_fisher": {
+            "proto_count": 61,
+            "proto_total": 91,
+            "proto_rate": 0.6703,
+            "neo_count": 370,
+            "neo_total": 1414,
+            "neo_rate": 0.2617,
+            "odds_ratio": 5.737,
+            "p_fisher": 0.0
+          }
+        }
+      },
+      "sensitivity_navarre_only": {
+        "raw_period_breakdown": {
+          "Protopalatial": {
+            "MM II": 19,
+            "MM III": 6,
+            "Protopalatial": 1,
+            "MM IIIB": 1,
+            "MM IIIA": 1
+          },
+          "Neopalatial_Early_LMIA": {
+            "LM IA": 24
+          },
+          "Neopalatial_Peak_LMIB": {
+            "LM IB": 1375
+          }
+        },
+        "full_stratum": {
+          "Protopalatial": {
+            "n_docs": 28,
+            "n_content_tokens": 42,
+            "n_clean_words": 10,
+            "mean_word_length_signs": 3.3,
+            "fraction_token_rate": 0.0952,
+            "fraction_doc_rate": 0.1429,
+            "ligature_token_rate": 0.0238,
+            "ligature_doc_rate": 0.0357,
+            "kuro_doc_count": 0,
+            "kuro_doc_rate": 0.0,
+            "kiro_doc_count": 0,
+            "kiro_doc_rate": 0.0,
+            "kuro_or_kiro_doc_rate": 0.0,
+            "tablet_count": 4,
+            "tablet_kuro_rate": 0.0,
+            "tablet_kiro_rate": 0.0,
+            "sign_inventory_size": 35,
+            "support_mix_counts": {
+              "roundel": 9,
+              "nodule": 8,
+              "clay_vessel": 4,
+              "tablet": 4,
+              "stone_vessel": 3
+            },
+            "support_mix_pct": {
+              "roundel": 32.1,
+              "nodule": 28.6,
+              "clay_vessel": 14.3,
+              "tablet": 14.3,
+              "stone_vessel": 10.7
+            }
+          },
+          "Neopalatial_Early_LMIA": {
+            "n_docs": 24,
+            "n_content_tokens": 55,
+            "n_clean_words": 21,
+            "mean_word_length_signs": 4.0952,
+            "fraction_token_rate": 0.0,
+            "fraction_doc_rate": 0.0,
+            "ligature_token_rate": 0.0727,
+            "ligature_doc_rate": 0.1667,
+            "kuro_doc_count": 0,
+            "kuro_doc_rate": 0.0,
+            "kiro_doc_count": 0,
+            "kiro_doc_rate": 0.0,
+            "kuro_or_kiro_doc_rate": 0.0,
+            "tablet_count": 7,
+            "tablet_kuro_rate": 0.0,
+            "tablet_kiro_rate": 0.0,
+            "sign_inventory_size": 45,
+            "support_mix_counts": {
+              "stone_vessel": 10,
+              "tablet": 7,
+              "clay_vessel": 7
+            },
+            "support_mix_pct": {
+              "stone_vessel": 41.7,
+              "tablet": 29.2,
+              "clay_vessel": 29.2
+            }
+          },
+          "Neopalatial_Peak_LMIB": {
+            "n_docs": 1375,
+            "n_content_tokens": 4413,
+            "n_clean_words": 784,
+            "mean_word_length_signs": 2.7615,
+            "fraction_token_rate": 0.0732,
+            "fraction_doc_rate": 0.0953,
+            "ligature_token_rate": 0.0888,
+            "ligature_doc_rate": 0.1353,
+            "kuro_doc_count": 33,
+            "kuro_doc_rate": 0.024,
+            "kiro_doc_count": 11,
+            "kiro_doc_rate": 0.008,
+            "kuro_or_kiro_doc_rate": 0.0284,
+            "tablet_count": 350,
+            "tablet_kuro_rate": 0.0943,
+            "tablet_kiro_rate": 0.0314,
+            "sign_inventory_size": 197,
+            "support_mix_counts": {
+              "nodule": 878,
+              "tablet": 350,
+              "roundel": 119,
+              "clay_vessel": 13,
+              "metal": 8,
+              "stone_vessel": 5,
+              "other": 2
+            },
+            "support_mix_pct": {
+              "nodule": 63.9,
+              "tablet": 25.5,
+              "roundel": 8.7,
+              "clay_vessel": 0.9,
+              "metal": 0.6,
+              "stone_vessel": 0.4,
+              "other": 0.1
+            }
+          }
+        },
+        "full_stratum_sign_jaccard": {
+          "Protopalatial__vs__Neopalatial_Early_LMIA": 0.4035,
+          "Protopalatial__vs__Neopalatial_Peak_LMIB": 0.16,
+          "Neopalatial_Early_LMIA__vs__Neopalatial_Peak_LMIB": 0.2222
+        },
+        "n_matched_subsampling": {
+          "n_per_era": 24,
+          "n_draws": 20,
+          "metrics": {
+            "Protopalatial": {
+              "mean_word_length_signs": {
+                "mean": 3.2975,
+                "sd": 0.1226
+              },
+              "fraction_token_rate": {
+                "mean": 0.0979,
+                "sd": 0.0153
+              },
+              "fraction_doc_rate": {
+                "mean": 0.1417,
+                "sd": 0.0204
+              },
+              "ligature_token_rate": {
+                "mean": 0.0214,
+                "sd": 0.0125
+              },
+              "ligature_doc_rate": {
+                "mean": 0.0313,
+                "sd": 0.0181
+              },
+              "kuro_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "kiro_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "sign_inventory_size": {
+                "mean": 31.3,
+                "sd": 1.9774
+              }
+            },
+            "Neopalatial_Early_LMIA": {
+              "mean_word_length_signs": {
+                "mean": 4.0952,
+                "sd": 0.0
+              },
+              "fraction_token_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "fraction_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "ligature_token_rate": {
+                "mean": 0.0727,
+                "sd": 0.0
+              },
+              "ligature_doc_rate": {
+                "mean": 0.1667,
+                "sd": 0.0
+              },
+              "kuro_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "kiro_doc_rate": {
+                "mean": 0.0,
+                "sd": 0.0
+              },
+              "sign_inventory_size": {
+                "mean": 45.0,
+                "sd": 0.0
+              }
+            },
+            "Neopalatial_Peak_LMIB": {
+              "mean_word_length_signs": {
+                "mean": 2.4325,
+                "sd": 0.6417
+              },
+              "fraction_token_rate": {
+                "mean": 0.0698,
+                "sd": 0.054
+              },
+              "fraction_doc_rate": {
+                "mean": 0.0958,
+                "sd": 0.0633
+              },
+              "ligature_token_rate": {
+                "mean": 0.0782,
+                "sd": 0.05
+              },
+              "ligature_doc_rate": {
+                "mean": 0.1188,
+                "sd": 0.0701
+              },
+              "kuro_doc_rate": {
+                "mean": 0.0208,
+                "sd": 0.0247
+              },
+              "kiro_doc_rate": {
+                "mean": 0.0083,
+                "sd": 0.0167
+              },
+              "sign_inventory_size": {
+                "mean": 36.5,
+                "sd": 11.4521
+              }
+            }
+          },
+          "sign_jaccard": {
+            "Protopalatial__vs__Neopalatial_Early_LMIA": {
+              "mean": 0.3786,
+              "sd": 0.03
+            },
+            "Protopalatial__vs__Neopalatial_Peak_LMIB": {
+              "mean": 0.2671,
+              "sd": 0.0689
+            },
+            "Neopalatial_Early_LMIA__vs__Neopalatial_Peak_LMIB": {
+              "mean": 0.3457,
+              "sd": 0.0964
+            }
+          }
+        },
+        "protopalatial_vs_neopalatial_tests": {
+          "mean_word_length_perm": {
+            "n_a": 10,
+            "n_b": 805,
+            "mean_a": 3.3,
+            "mean_b": 2.79627,
+            "diff": 0.50373,
+            "z_score": 1.721,
+            "p_two_sided": 0.112777
+          },
+          "fraction_token_rate_fisher": {
+            "proto_count": 4,
+            "proto_total": 42,
+            "proto_rate": 0.0952,
+            "neo_count": 323,
+            "neo_total": 4468,
+            "neo_rate": 0.0723,
+            "odds_ratio": 1.351,
+            "p_fisher": 0.543295
+          },
+          "fraction_doc_rate_fisher": {
+            "proto_count": 4,
+            "proto_total": 28,
+            "proto_rate": 0.1429,
+            "neo_count": 131,
+            "neo_total": 1399,
+            "neo_rate": 0.0936,
+            "odds_ratio": 1.613,
+            "p_fisher": 0.329694
+          },
+          "ligature_token_rate_fisher": {
+            "proto_count": 1,
+            "proto_total": 42,
+            "proto_rate": 0.0238,
+            "neo_count": 396,
+            "neo_total": 4468,
+            "neo_rate": 0.0886,
+            "odds_ratio": 0.251,
+            "p_fisher": 0.175566
+          },
+          "ligature_doc_rate_fisher": {
+            "proto_count": 1,
+            "proto_total": 28,
+            "proto_rate": 0.0357,
+            "neo_count": 190,
+            "neo_total": 1399,
+            "neo_rate": 0.1358,
+            "odds_ratio": 0.236,
+            "p_fisher": 0.162401
+          },
+          "kuro_doc_rate_fisher": {
+            "proto_count": 0,
+            "proto_total": 28,
+            "proto_rate": 0.0,
+            "neo_count": 33,
+            "neo_total": 1399,
+            "neo_rate": 0.0236,
+            "odds_ratio": 0.0,
+            "p_fisher": 1.0
+          },
+          "kiro_doc_rate_fisher": {
+            "proto_count": 0,
+            "proto_total": 28,
+            "proto_rate": 0.0,
+            "neo_count": 11,
+            "neo_total": 1399,
+            "neo_rate": 0.0079,
+            "odds_ratio": 0.0,
+            "p_fisher": 1.0
+          },
+          "tablet_only_kuro_rate_fisher": {
+            "proto_count": 0,
+            "proto_total": 4,
+            "proto_rate": 0.0,
+            "neo_count": 33,
+            "neo_total": 357,
+            "neo_rate": 0.0924,
+            "odds_ratio": 0.0,
+            "p_fisher": 1.0
+          },
+          "tablet_share_fisher": {
+            "proto_count": 4,
+            "proto_total": 28,
+            "proto_rate": 0.1429,
+            "neo_count": 357,
+            "neo_total": 1399,
+            "neo_rate": 0.2552,
+            "odds_ratio": 0.486,
+            "p_fisher": 0.270214
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5265 @@
+{
+  "metadata": {
+    "branch": "Branch 6 — Minoan Ligature Anatomy, Acrophony & Metrology",
+    "seed": 20261203,
+    "python_stdlib_only": true,
+    "zero_semantic_leakage": true,
+    "linear_b_control_note": "data/pinned/kaphtor_linear_b_tokens.jsonl contains 13,254 syllabic-only rows (0 ideograms/ligatures), so acrophony calibration uses (a) 200-trial synthetic planted-acrophony Monte Carlo FPR/power calibration on exact Linear A corpus geometry and (b) internal initial vs. medial/final sign-position negative controls.",
+    "corpus_counts": {
+      "kaphtor_docs": 1719,
+      "navarre_faces": 1884,
+      "sigla_docs": 802,
+      "docs_with_ligatures": 229,
+      "total_ligature_occurrences": 464,
+      "distinct_raw_ligature_tokens": 162,
+      "distinct_canonical_ligatures": 130
+    }
+  },
+  "task_6_1_taxonomy_and_crosswalk": {
+    "class_summary": {
+      "Class 1 (Phonetic/Syllabogram-Modified Commodity)": {
+        "occurrences": 202,
+        "share_pct": 43.53,
+        "distinct_canonical_forms": 46,
+        "top_forms": [
+          [
+            "OLE+U",
+            22
+          ],
+          [
+            "GRA+PA",
+            22
+          ],
+          [
+            "OLE+KI",
+            21
+          ],
+          [
+            "OLE+MI",
+            20
+          ],
+          [
+            "OLE+DI",
+            12
+          ],
+          [
+            "VIR+KA",
+            10
+          ],
+          [
+            "*304+PA",
+            9
+          ],
+          [
+            "OLE+TA",
+            8
+          ],
+          [
+            "*401+RU",
+            8
+          ],
+          [
+            "GRA+KU",
+            7
+          ],
+          [
+            "OLE+NE",
+            5
+          ],
+          [
+            "OLE+RI",
+            5
+          ],
+          [
+            "VIN+RA",
+            4
+          ],
+          [
+            "GRA+QE",
+            4
+          ],
+          [
+            "OLIV+TU",
+            3
+          ]
+        ]
+      },
+      "Class 2 (Fraction/Metrological-Modified Commodity)": {
+        "occurrences": 77,
+        "share_pct": 16.59,
+        "distinct_canonical_forms": 24,
+        "top_forms": [
+          [
+            "CYP+D",
+            23
+          ],
+          [
+            "CYP+E",
+            14
+          ],
+          [
+            "GRA+F",
+            4
+          ],
+          [
+            "OLE+E",
+            4
+          ],
+          [
+            "GRA+K+L",
+            3
+          ],
+          [
+            "*418+L2",
+            3
+          ],
+          [
+            "*412+E",
+            3
+          ],
+          [
+            "HIDE+B",
+            3
+          ],
+          [
+            "GRA+B",
+            2
+          ],
+          [
+            "GRA+E",
+            2
+          ],
+          [
+            "*412+F",
+            2
+          ],
+          [
+            "OLE+QIf",
+            2
+          ],
+          [
+            "GRA+H",
+            1
+          ],
+          [
+            "J+L2",
+            1
+          ],
+          [
+            "GRA+L4+L4",
+            1
+          ]
+        ]
+      },
+      "Class 3 (Composite Sign+Sign Monogram/Compound)": {
+        "occurrences": 105,
+        "share_pct": 22.63,
+        "distinct_canonical_forms": 44,
+        "top_forms": [
+          [
+            "*86+*188",
+            11
+          ],
+          [
+            "*301+*311",
+            10
+          ],
+          [
+            "MA+RU",
+            8
+          ],
+          [
+            "MI+JA+RU",
+            8
+          ],
+          [
+            "SI+SE",
+            4
+          ],
+          [
+            "VIR+*313b",
+            4
+          ],
+          [
+            "KI+MU",
+            3
+          ],
+          [
+            "*401+*304",
+            3
+          ],
+          [
+            "MI+JA+I",
+            3
+          ],
+          [
+            "*307+*307",
+            3
+          ],
+          [
+            "VIR+*307",
+            3
+          ],
+          [
+            "QI+SI",
+            3
+          ],
+          [
+            "TI+A",
+            2
+          ],
+          [
+            "VIR+*313a",
+            2
+          ],
+          [
+            "*188+KU",
+            2
+          ]
+        ]
+      },
+      "Class 4 (Damaged/Uncertain)": {
+        "occurrences": 80,
+        "share_pct": 17.24,
+        "distinct_canonical_forms": 16,
+        "top_forms": [
+          [
+            "VIR+[?]",
+            37
+          ],
+          [
+            "HIDE+[?]",
+            10
+          ],
+          [
+            "QA2+[?]+PU",
+            9
+          ],
+          [
+            "QA2+[?]+RE",
+            6
+          ],
+          [
+            "QA2+[?]+RE+PU",
+            3
+          ],
+          [
+            "*304+[ ]",
+            3
+          ],
+          [
+            "*401+[ ]",
+            3
+          ],
+          [
+            "OLE+[ ]",
+            1
+          ],
+          [
+            "QA2+[?]+PU+RE",
+            1
+          ],
+          [
+            "E+[ ]",
+            1
+          ],
+          [
+            "KU+[ ]",
+            1
+          ],
+          [
+            "DU+[ ]",
+            1
+          ],
+          [
+            "MI+JA+[ ]",
+            1
+          ],
+          [
+            "*414+[ ]",
+            1
+          ],
+          [
+            "MA+[?]",
+            1
+          ]
+        ]
+      }
+    },
+    "dual_role_AE_sensitivity": {
+      "total_occurrences": 27,
+      "forms": [
+        [
+          "CYP+E",
+          14
+        ],
+        [
+          "OLE+E",
+          4
+        ],
+        [
+          "*412+E",
+          3
+        ],
+        [
+          "OLE+A",
+          2
+        ],
+        [
+          "GRA+E",
+          2
+        ],
+        [
+          "*407+A",
+          1
+        ],
+        [
+          "*404+A",
+          1
+        ]
+      ]
+    },
+    "navarre_signs_crosscheck": {
+      "category_counts": {
+        "compound_logogram": 6,
+        "ligature": 64
+      },
+      "total_navarre_ligature_entries": 70,
+      "decoded_entries_count": 51,
+      "sample_decoded": {
+        "A1000": {
+          "navarre_category": "compound_logogram",
+          "unicode": null,
+          "decoded_ligature": "SUS+SI+RE",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A1001": {
+          "navarre_category": "compound_logogram",
+          "unicode": null,
+          "decoded_ligature": "SUS+SI",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A600": {
+          "navarre_category": "ligature",
+          "unicode": "𐜃",
+          "decoded_ligature": "HIDE+SA+B",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A601": {
+          "navarre_category": "ligature",
+          "unicode": "𐜄",
+          "decoded_ligature": "HIDE+SA+L",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A602": {
+          "navarre_category": "ligature",
+          "unicode": "𐜅",
+          "decoded_ligature": "HIDE+B",
+          "kaphtor_occs": 2,
+          "navarre_occs": 3
+        },
+        "A603": {
+          "navarre_category": "ligature",
+          "unicode": "𐜆",
+          "decoded_ligature": "HIDE+L",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A604": {
+          "navarre_category": "ligature",
+          "unicode": "𐜇",
+          "decoded_ligature": "*188+KU",
+          "kaphtor_occs": 2,
+          "navarre_occs": 1
+        },
+        "A606": {
+          "navarre_category": "ligature",
+          "unicode": "𐜈",
+          "decoded_ligature": "*301+*311",
+          "kaphtor_occs": 10,
+          "navarre_occs": 10
+        },
+        "A608": {
+          "navarre_category": "ligature",
+          "unicode": "𐜉",
+          "decoded_ligature": "OLE+DI",
+          "kaphtor_occs": 12,
+          "navarre_occs": 12
+        },
+        "A609": {
+          "navarre_category": "ligature",
+          "unicode": "𐜊",
+          "decoded_ligature": "OLE+A",
+          "kaphtor_occs": 2,
+          "navarre_occs": 2
+        },
+        "A610": {
+          "navarre_category": "ligature",
+          "unicode": "𐜋",
+          "decoded_ligature": "OLE+U",
+          "kaphtor_occs": 22,
+          "navarre_occs": 22
+        },
+        "A611": {
+          "navarre_category": "ligature",
+          "unicode": "𐜌",
+          "decoded_ligature": "OLE+QIf",
+          "kaphtor_occs": 2,
+          "navarre_occs": 2
+        },
+        "A612": {
+          "navarre_category": "ligature",
+          "unicode": "𐜍",
+          "decoded_ligature": "OLE+NE",
+          "kaphtor_occs": 5,
+          "navarre_occs": 5
+        },
+        "A613": {
+          "navarre_category": "ligature",
+          "unicode": "𐜎",
+          "decoded_ligature": "OLE+E",
+          "kaphtor_occs": 4,
+          "navarre_occs": 4
+        },
+        "A614": {
+          "navarre_category": "ligature",
+          "unicode": "𐜏",
+          "decoded_ligature": "OLE+RI",
+          "kaphtor_occs": 4,
+          "navarre_occs": 4
+        },
+        "A615": {
+          "navarre_category": "ligature",
+          "unicode": "𐜐",
+          "decoded_ligature": "OLE+TA",
+          "kaphtor_occs": 8,
+          "navarre_occs": 8
+        },
+        "A616": {
+          "navarre_category": "ligature",
+          "unicode": "𐜑",
+          "decoded_ligature": "OLE+RA",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A617": {
+          "navarre_category": "ligature",
+          "unicode": "𐜒",
+          "decoded_ligature": "OLE+KI",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A618": {
+          "navarre_category": "ligature",
+          "unicode": "𐜓",
+          "decoded_ligature": "OLE+KI",
+          "kaphtor_occs": 20,
+          "navarre_occs": 20
+        },
+        "A619": {
+          "navarre_category": "ligature",
+          "unicode": "𐜔",
+          "decoded_ligature": "OLE+KI+U",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A620": {
+          "navarre_category": "ligature",
+          "unicode": "𐜕",
+          "decoded_ligature": "OLE+KI+ME",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A621": {
+          "navarre_category": "ligature",
+          "unicode": "𐜖",
+          "decoded_ligature": "OLE+TU",
+          "kaphtor_occs": 3,
+          "navarre_occs": 3
+        },
+        "A622": {
+          "navarre_category": "ligature",
+          "unicode": "𐜗",
+          "decoded_ligature": "OLE+MI",
+          "kaphtor_occs": 19,
+          "navarre_occs": 19
+        },
+        "A623": {
+          "navarre_category": "ligature",
+          "unicode": "𐜘",
+          "decoded_ligature": "OLE+QE+DI",
+          "kaphtor_occs": 1,
+          "navarre_occs": 1
+        },
+        "A624": {
+          "navarre_category": "ligature",
+          "unicode": "𐜙",
+          "decoded_ligature": "CYP+D",
+          "kaphtor_occs": 23,
+          "navarre_occs": 18
+        }
+      }
+    },
+    "sigla_crosswalk_summary": {
+      "total_A5xx_A6xx_in_sigla_db": 162,
+      "decoded_A5xx_A6xx": 124,
+      "A5xx_A6xx_with_cms_seals": 19,
+      "decoded_A5xx_A6xx_with_cms_seals": 12
+    },
+    "sigla_crosswalk_top": [
+      {
+        "sigla_code": "A303",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 50,
+        "sigla_docs": 39,
+        "unicode_glyph": "𐙗",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 11"
+        ],
+        "top_seal_motifs": [
+          [
+            "men walking left",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3015b",
+            "corpus_id": "HTWc3015b",
+            "cms": "CMS II,6 no. 11",
+            "motif": "men walking left",
+            "impressions": 3
+          }
+        ]
+      },
+      {
+        "sigla_code": "A301",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 48,
+        "sigla_docs": 48,
+        "unicode_glyph": "𐙕",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 32,
+        "cms_ids": [
+          "CMS II,6 no. 101",
+          "CMS II,6 no. 11",
+          "CMS II,6 no. 110",
+          "CMS II,6 no. 134",
+          "CMS II,6 no. 84",
+          "CMS II,6 no. 85",
+          "CMS II,6 no. 99",
+          "CMS V, Supp. 1A no. 151",
+          "CMS V, Supp. 1A no. 169"
+        ],
+        "top_seal_motifs": [
+          [
+            "bird flying right",
+            13
+          ],
+          [
+            "man in kilt and man in robe walking left",
+            4
+          ],
+          [
+            "talismanic fish",
+            4
+          ],
+          [
+            "lion running",
+            2
+          ],
+          [
+            "cut-style griffin",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1025γ",
+            "corpus_id": "HTWa1025γ",
+            "cms": "CMS II,6 no. 110",
+            "motif": "flying bird",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "HT Wa 1029α",
+            "corpus_id": "HTWa1029α",
+            "cms": "CMS II,6 no. 85",
+            "motif": "lion running",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "HT Wa 1029γ",
+            "corpus_id": "HTWa1029γ",
+            "cms": "CMS II,6 no. 85",
+            "motif": "lion running",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A610",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 22,
+        "sigla_docs": 12,
+        "unicode_glyph": "𐜋",
+        "decoded_ligature": "OLE+U",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A618",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 20,
+        "sigla_docs": 15,
+        "unicode_glyph": "𐜓",
+        "decoded_ligature": "OLE+KI",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A622",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 19,
+        "sigla_docs": 13,
+        "unicode_glyph": "𐜗",
+        "decoded_ligature": "OLE+MI",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A574",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 19,
+        "sigla_docs": 12,
+        "unicode_glyph": "𐛭",
+        "decoded_ligature": "GRA+PA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A306",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 18,
+        "sigla_docs": 17,
+        "unicode_glyph": "𐙚",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 21"
+        ],
+        "top_seal_motifs": [
+          [
+            "archer",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3017a",
+            "corpus_id": "HTWc3017a",
+            "cms": "CMS II,6 no. 21",
+            "motif": "archer",
+            "impressions": 5
+          }
+        ]
+      },
+      {
+        "sigla_code": "A624",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 18,
+        "sigla_docs": 9,
+        "unicode_glyph": "𐜙",
+        "decoded_ligature": "CYP+D",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 21"
+        ],
+        "top_seal_motifs": [
+          [
+            "archer",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3016b",
+            "corpus_id": "HTWc3016b",
+            "cms": "CMS II,6 no. 21",
+            "motif": "archer",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A626",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 15,
+        "sigla_docs": 12,
+        "unicode_glyph": "𐜚",
+        "decoded_ligature": "CYP+E",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A608",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 12,
+        "sigla_docs": 8,
+        "unicode_glyph": "𐜉",
+        "decoded_ligature": "OLE+DI",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A516",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 10,
+        "sigla_docs": 10,
+        "unicode_glyph": "𐛀",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 158"
+        ],
+        "top_seal_motifs": [
+          [
+            "2 facing goat heads",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2066",
+            "corpus_id": "KHWc2066",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "2 facing goat heads",
+            "impressions": 2
+          },
+          {
+            "sigla_doc": "KH Wc 2070a",
+            "corpus_id": "KHWc2070a",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "2 facing goat heads",
+            "impressions": 4
+          }
+        ]
+      },
+      {
+        "sigla_code": "A606",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 10,
+        "sigla_docs": 10,
+        "unicode_glyph": "𐜈",
+        "decoded_ligature": "*301+*311",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 10,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 156",
+          "CMS V Supp. 1A no. 160",
+          "CMS V Supp. 1A no. 169"
+        ],
+        "top_seal_motifs": [
+          [
+            "cow licking suckling calf",
+            8
+          ],
+          [
+            "butterfly",
+            1
+          ],
+          [
+            "dog standing up",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2036",
+            "corpus_id": "KHWc2036",
+            "cms": "CMS V Supp. 1A no. 169",
+            "motif": "butterfly",
+            "impressions": 5
+          },
+          {
+            "sigla_doc": "KH Wc 2046",
+            "corpus_id": "KHWc2046",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 7
+          },
+          {
+            "sigla_doc": "KH Wc 2047",
+            "corpus_id": "KHWc2047",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 4
+          }
+        ]
+      },
+      {
+        "sigla_code": "A568",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 9,
+        "sigla_docs": 9,
+        "unicode_glyph": "𐛧",
+        "decoded_ligature": "VIR+KA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 5,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 158",
+          "CMS V Supp. 1A no. 170"
+        ],
+        "top_seal_motifs": [
+          [
+            "two facing goat heads",
+            3
+          ],
+          [
+            "butterfly",
+            1
+          ],
+          [
+            "2 facing goat heads",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2029",
+            "corpus_id": "KHWc2029",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "two facing goat heads",
+            "impressions": 6
+          },
+          {
+            "sigla_doc": "KH Wc 2030",
+            "corpus_id": "KHWc2030",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "two facing goat heads",
+            "impressions": 6
+          },
+          {
+            "sigla_doc": "KH Wc 2031",
+            "corpus_id": "KHWc2031",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "two facing goat heads",
+            "impressions": 4
+          }
+        ]
+      },
+      {
+        "sigla_code": "A550",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 9,
+        "sigla_docs": 9,
+        "unicode_glyph": "𐛚",
+        "decoded_ligature": "MI+JA+RU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A615",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 9,
+        "sigla_docs": 8,
+        "unicode_glyph": "𐜐",
+        "decoded_ligature": "OLE+TA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A510",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 8,
+        "sigla_docs": 8,
+        "unicode_glyph": "𐚻",
+        "decoded_ligature": "QA2+[?]+PU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 4 (Damaged/Uncertain)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A579",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 7,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐛲",
+        "decoded_ligature": "GRA+KU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A651",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 7,
+        "sigla_docs": 6,
+        "unicode_glyph": "𐜩",
+        "decoded_ligature": "*401+RU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A629",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 6,
+        "sigla_docs": 6,
+        "unicode_glyph": "𐜝",
+        "decoded_ligature": "*304+PA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS II,6 no. 21",
+          "CMS II,6 no. 80"
+        ],
+        "top_seal_motifs": [
+          [
+            "dog",
+            1
+          ],
+          [
+            "archer",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1020α",
+            "corpus_id": "HTWa1020α",
+            "cms": "CMS II,6 no. 80",
+            "motif": "dog",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "HT Wc 3016b",
+            "corpus_id": "HTWc3016b",
+            "cms": "CMS II,6 no. 21",
+            "motif": "archer",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A508",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 6,
+        "sigla_docs": 6,
+        "unicode_glyph": "𐚹",
+        "decoded_ligature": "QA2+[?]+RE",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 4 (Damaged/Uncertain)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A314",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 5,
+        "sigla_docs": 5,
+        "unicode_glyph": "𐙦",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 3,
+        "cms_ids": [
+          "CMS II,5 no. 220",
+          "CMS II,6 no. 142",
+          "null"
+        ],
+        "top_seal_motifs": [
+          [
+            "talismanic fly",
+            1
+          ],
+          [
+            "rosette",
+            1
+          ],
+          [
+            "null",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3006b",
+            "corpus_id": "HTWc3006b",
+            "cms": "CMS II,6 no. 142",
+            "motif": "talismanic fly",
+            "impressions": 2
+          },
+          {
+            "sigla_doc": "PH Wc 37a",
+            "corpus_id": "PHWc37a",
+            "cms": "CMS II,5 no. 220",
+            "motif": "rosette",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "PH Wc 38",
+            "corpus_id": "PHWc38",
+            "cms": "null",
+            "motif": "null",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A612",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 5,
+        "sigla_docs": 4,
+        "unicode_glyph": "𐜍",
+        "decoded_ligature": "OLE+NE",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A578",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 5,
+        "sigla_docs": 5,
+        "unicode_glyph": "𐛱",
+        "decoded_ligature": "GRA+QE",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A614",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 5,
+        "sigla_docs": 5,
+        "unicode_glyph": "𐜏",
+        "decoded_ligature": "OLE+RI",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A566",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 5,
+        "sigla_docs": 5,
+        "unicode_glyph": "𐛦",
+        "decoded_ligature": "*86+*188",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 4,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 143",
+          "CMS V Supp. 1A no. 157",
+          "CMS V Supp. 1A no. 174",
+          "CMS V Supp. 1A no. 176"
+        ],
+        "top_seal_motifs": [
+          [
+            "cow licking suckling calf",
+            1
+          ],
+          [
+            "woman at shrine",
+            1
+          ],
+          [
+            "man restraining collared dog",
+            1
+          ],
+          [
+            "woman at oar",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2058",
+            "corpus_id": "KHWc2058",
+            "cms": "CMS V Supp. 1A no. 157",
+            "motif": "cow licking suckling calf",
+            "impressions": 9
+          },
+          {
+            "sigla_doc": "KH Wc 2059",
+            "corpus_id": "KHWc2059",
+            "cms": "CMS V Supp. 1A no. 176",
+            "motif": "woman at shrine",
+            "impressions": 11
+          },
+          {
+            "sigla_doc": "KH Wc 2060",
+            "corpus_id": "KHWc2060",
+            "cms": "CMS V Supp. 1A no. 174",
+            "motif": "man restraining collared dog",
+            "impressions": 3
+          }
+        ]
+      },
+      {
+        "sigla_code": "A320",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 5,
+        "sigla_docs": 4,
+        "unicode_glyph": "𐙬",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS II,5 no. 220",
+          "CMS II,5 no. 8"
+        ],
+        "top_seal_motifs": [
+          [
+            "rosette",
+            1
+          ],
+          [
+            "null",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "PH Wc 37b",
+            "corpus_id": "PHWc37b",
+            "cms": "CMS II,5 no. 220",
+            "motif": "rosette",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "PH Wc 40a",
+            "corpus_id": "PHWc40a",
+            "cms": "CMS II,5 no. 8",
+            "motif": "null",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A529",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 4,
+        "sigla_docs": 4,
+        "unicode_glyph": "𐛉",
+        "decoded_ligature": "SI+SE",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 98"
+        ],
+        "top_seal_motifs": [],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1021γ",
+            "corpus_id": "HTWa1021γ",
+            "cms": "CMS II,6 no. 98",
+            "motif": "",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A322",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 4,
+        "sigla_docs": 4,
+        "unicode_glyph": "𐙮",
+        "decoded_ligature": "VIR+[?]",
+        "decode_method": "doc_coalignment",
+        "taxonomy_class": "Class 4 (Damaged/Uncertain)",
+        "seal_doc_links": 3,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 156",
+          "CMS V Supp. 1A no. 176"
+        ],
+        "top_seal_motifs": [
+          [
+            "cow & calf",
+            1
+          ],
+          [
+            "woman at shrine",
+            1
+          ],
+          [
+            "cow licking suckling calf",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2026",
+            "corpus_id": "KHWc2026",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow & calf",
+            "impressions": 2
+          },
+          {
+            "sigla_doc": "KH Wc 2027",
+            "corpus_id": "KHWc2027",
+            "cms": "CMS V Supp. 1A no. 176",
+            "motif": "woman at shrine",
+            "impressions": 2
+          },
+          {
+            "sigla_doc": "KH Wc 2098",
+            "corpus_id": "KHWc2098",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A517",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 4,
+        "sigla_docs": 3,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A613",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 4,
+        "sigla_docs": 4,
+        "unicode_glyph": "𐜎",
+        "decoded_ligature": "OLE+E",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A571",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 4,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛪",
+        "decoded_ligature": "VIR+*313b",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A587",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐛺",
+        "decoded_ligature": "OLIV+TU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A584",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐛷",
+        "decoded_ligature": "GRA+K+L",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A621",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐜖",
+        "decoded_ligature": "OLE+TU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A561",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 1,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A653",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐜫",
+        "decoded_ligature": "*401+*304",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A509",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐚺",
+        "decoded_ligature": "QA2+[?]+RE+PU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 4 (Damaged/Uncertain)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A638",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐜠",
+        "decoded_ligature": "*307+*307",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A582",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐛵",
+        "decoded_ligature": "GRA+F",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A649",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐜨",
+        "decoded_ligature": "*401+[ ]",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 4 (Damaged/Uncertain)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A652",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐜪",
+        "decoded_ligature": "*401+RA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A605",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 176",
+          "CMS V Supp. 1A no. 182"
+        ],
+        "top_seal_motifs": [
+          [
+            "papyrus/lion mask",
+            1
+          ],
+          [
+            "woman at shrine",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2054",
+            "corpus_id": "KHWc2054",
+            "cms": "CMS V Supp. 1A no. 182",
+            "motif": "papyrus/lion mask",
+            "impressions": 5
+          },
+          {
+            "sigla_doc": "KH Wc 2055",
+            "corpus_id": "KHWc2055",
+            "cms": "CMS V Supp. 1A no. 176",
+            "motif": "woman at shrine",
+            "impressions": 6
+          }
+        ]
+      },
+      {
+        "sigla_code": "A417",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐚱",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A, no. 158"
+        ],
+        "top_seal_motifs": [
+          [
+            "two goat heads",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2006",
+            "corpus_id": "KHWc2006",
+            "cms": "CMS V Supp. 1A, no. 158",
+            "motif": "two goat heads",
+            "impressions": 8
+          },
+          {
+            "sigla_doc": "KH Wc 2007",
+            "corpus_id": "KHWc2007",
+            "cms": "CMS V Supp. 1A, no. 158",
+            "motif": "two goat heads",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A409",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐚩",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A, no. 182, 163",
+          "CMS V, no. 236; V Supp. 1A, nos. 144, 163"
+        ],
+        "top_seal_motifs": [
+          [
+            "two lions",
+            1
+          ],
+          [
+            "talismanic papyrus/lion mask",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2020",
+            "corpus_id": "KHWc2020",
+            "cms": "CMS V, no. 236; V Supp. 1A, nos. 144, 163",
+            "motif": "two lions",
+            "impressions": 12
+          },
+          {
+            "sigla_doc": "KH Wc 2021",
+            "corpus_id": "KHWc2021",
+            "cms": "CMS V Supp. 1A, no. 182, 163",
+            "motif": "talismanic papyrus/lion mask",
+            "impressions": 6
+          }
+        ]
+      },
+      {
+        "sigla_code": "A408",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐚨",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V 236; V Supp. 1A no. 144, 163"
+        ],
+        "top_seal_motifs": [
+          [
+            "2 lions lying down",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2084",
+            "corpus_id": "KHWc2084",
+            "cms": "CMS V 236; V Supp. 1A no. 144, 163",
+            "motif": "2 lions lying down",
+            "impressions": 3
+          },
+          {
+            "sigla_doc": "KH Wc 2103",
+            "corpus_id": "KHWc2103",
+            "cms": "CMS V 236; V Supp. 1A no. 144, 163",
+            "motif": "2 lions lying down",
+            "impressions": 5
+          }
+        ]
+      },
+      {
+        "sigla_code": "A658",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐜰",
+        "decoded_ligature": "*412+E",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A602",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐜅",
+        "decoded_ligature": "HIDE+B",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A328",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐙴",
+        "decoded_ligature": "HIDE+[?]",
+        "decode_method": "doc_coalignment",
+        "taxonomy_class": "Class 4 (Damaged/Uncertain)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A512",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚽",
+        "decoded_ligature": "QI+SI",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A523",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛃",
+        "decoded_ligature": "TI+A",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A570",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛩",
+        "decoded_ligature": "VIR+*313a",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A559",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛢",
+        "decoded_ligature": "MA+RU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A580",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛳",
+        "decoded_ligature": "GRA+B",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A545",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛖",
+        "decoded_ligature": "KI+MU",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A609",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐜊",
+        "decoded_ligature": "OLE+A",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A656",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐜮",
+        "decoded_ligature": "*406VAS+KE",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A597",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 1,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A526",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛆",
+        "decoded_ligature": "E+KA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A552",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛜",
+        "decoded_ligature": "MI+JA+KA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      },
+      {
+        "sigla_code": "A551",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛛",
+        "decoded_ligature": "MI+JA+I",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 0,
+        "cms_ids": [],
+        "top_seal_motifs": [],
+        "sample_seal_records": []
+      }
+    ],
+    "sigla_crosswalk_with_seals": [
+      {
+        "sigla_code": "A303",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 50,
+        "sigla_docs": 39,
+        "unicode_glyph": "𐙗",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 11"
+        ],
+        "top_seal_motifs": [
+          [
+            "men walking left",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3015b",
+            "corpus_id": "HTWc3015b",
+            "cms": "CMS II,6 no. 11",
+            "motif": "men walking left",
+            "impressions": 3
+          }
+        ]
+      },
+      {
+        "sigla_code": "A301",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 48,
+        "sigla_docs": 48,
+        "unicode_glyph": "𐙕",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 32,
+        "cms_ids": [
+          "CMS II,6 no. 101",
+          "CMS II,6 no. 11",
+          "CMS II,6 no. 110",
+          "CMS II,6 no. 134",
+          "CMS II,6 no. 84",
+          "CMS II,6 no. 85",
+          "CMS II,6 no. 99",
+          "CMS V, Supp. 1A no. 151",
+          "CMS V, Supp. 1A no. 169"
+        ],
+        "top_seal_motifs": [
+          [
+            "bird flying right",
+            13
+          ],
+          [
+            "man in kilt and man in robe walking left",
+            4
+          ],
+          [
+            "talismanic fish",
+            4
+          ],
+          [
+            "lion running",
+            2
+          ],
+          [
+            "cut-style griffin",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1025γ",
+            "corpus_id": "HTWa1025γ",
+            "cms": "CMS II,6 no. 110",
+            "motif": "flying bird",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "HT Wa 1029α",
+            "corpus_id": "HTWa1029α",
+            "cms": "CMS II,6 no. 85",
+            "motif": "lion running",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "HT Wa 1029γ",
+            "corpus_id": "HTWa1029γ",
+            "cms": "CMS II,6 no. 85",
+            "motif": "lion running",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A306",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 18,
+        "sigla_docs": 17,
+        "unicode_glyph": "𐙚",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 21"
+        ],
+        "top_seal_motifs": [
+          [
+            "archer",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3017a",
+            "corpus_id": "HTWc3017a",
+            "cms": "CMS II,6 no. 21",
+            "motif": "archer",
+            "impressions": 5
+          }
+        ]
+      },
+      {
+        "sigla_code": "A624",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 18,
+        "sigla_docs": 9,
+        "unicode_glyph": "𐜙",
+        "decoded_ligature": "CYP+D",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 21"
+        ],
+        "top_seal_motifs": [
+          [
+            "archer",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3016b",
+            "corpus_id": "HTWc3016b",
+            "cms": "CMS II,6 no. 21",
+            "motif": "archer",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A516",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 10,
+        "sigla_docs": 10,
+        "unicode_glyph": "𐛀",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 158"
+        ],
+        "top_seal_motifs": [
+          [
+            "2 facing goat heads",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2066",
+            "corpus_id": "KHWc2066",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "2 facing goat heads",
+            "impressions": 2
+          },
+          {
+            "sigla_doc": "KH Wc 2070a",
+            "corpus_id": "KHWc2070a",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "2 facing goat heads",
+            "impressions": 4
+          }
+        ]
+      },
+      {
+        "sigla_code": "A606",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 10,
+        "sigla_docs": 10,
+        "unicode_glyph": "𐜈",
+        "decoded_ligature": "*301+*311",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 10,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 156",
+          "CMS V Supp. 1A no. 160",
+          "CMS V Supp. 1A no. 169"
+        ],
+        "top_seal_motifs": [
+          [
+            "cow licking suckling calf",
+            8
+          ],
+          [
+            "butterfly",
+            1
+          ],
+          [
+            "dog standing up",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2036",
+            "corpus_id": "KHWc2036",
+            "cms": "CMS V Supp. 1A no. 169",
+            "motif": "butterfly",
+            "impressions": 5
+          },
+          {
+            "sigla_doc": "KH Wc 2046",
+            "corpus_id": "KHWc2046",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 7
+          },
+          {
+            "sigla_doc": "KH Wc 2047",
+            "corpus_id": "KHWc2047",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 4
+          }
+        ]
+      },
+      {
+        "sigla_code": "A568",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 9,
+        "sigla_docs": 9,
+        "unicode_glyph": "𐛧",
+        "decoded_ligature": "VIR+KA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 5,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 158",
+          "CMS V Supp. 1A no. 170"
+        ],
+        "top_seal_motifs": [
+          [
+            "two facing goat heads",
+            3
+          ],
+          [
+            "butterfly",
+            1
+          ],
+          [
+            "2 facing goat heads",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2029",
+            "corpus_id": "KHWc2029",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "two facing goat heads",
+            "impressions": 6
+          },
+          {
+            "sigla_doc": "KH Wc 2030",
+            "corpus_id": "KHWc2030",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "two facing goat heads",
+            "impressions": 6
+          },
+          {
+            "sigla_doc": "KH Wc 2031",
+            "corpus_id": "KHWc2031",
+            "cms": "CMS V Supp. 1A no. 158",
+            "motif": "two facing goat heads",
+            "impressions": 4
+          }
+        ]
+      },
+      {
+        "sigla_code": "A629",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 6,
+        "sigla_docs": 6,
+        "unicode_glyph": "𐜝",
+        "decoded_ligature": "*304+PA",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS II,6 no. 21",
+          "CMS II,6 no. 80"
+        ],
+        "top_seal_motifs": [
+          [
+            "dog",
+            1
+          ],
+          [
+            "archer",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1020α",
+            "corpus_id": "HTWa1020α",
+            "cms": "CMS II,6 no. 80",
+            "motif": "dog",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "HT Wc 3016b",
+            "corpus_id": "HTWc3016b",
+            "cms": "CMS II,6 no. 21",
+            "motif": "archer",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A314",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 5,
+        "sigla_docs": 5,
+        "unicode_glyph": "𐙦",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 3,
+        "cms_ids": [
+          "CMS II,5 no. 220",
+          "CMS II,6 no. 142",
+          "null"
+        ],
+        "top_seal_motifs": [
+          [
+            "talismanic fly",
+            1
+          ],
+          [
+            "rosette",
+            1
+          ],
+          [
+            "null",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3006b",
+            "corpus_id": "HTWc3006b",
+            "cms": "CMS II,6 no. 142",
+            "motif": "talismanic fly",
+            "impressions": 2
+          },
+          {
+            "sigla_doc": "PH Wc 37a",
+            "corpus_id": "PHWc37a",
+            "cms": "CMS II,5 no. 220",
+            "motif": "rosette",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "PH Wc 38",
+            "corpus_id": "PHWc38",
+            "cms": "null",
+            "motif": "null",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A566",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 5,
+        "sigla_docs": 5,
+        "unicode_glyph": "𐛦",
+        "decoded_ligature": "*86+*188",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 4,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 143",
+          "CMS V Supp. 1A no. 157",
+          "CMS V Supp. 1A no. 174",
+          "CMS V Supp. 1A no. 176"
+        ],
+        "top_seal_motifs": [
+          [
+            "cow licking suckling calf",
+            1
+          ],
+          [
+            "woman at shrine",
+            1
+          ],
+          [
+            "man restraining collared dog",
+            1
+          ],
+          [
+            "woman at oar",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2058",
+            "corpus_id": "KHWc2058",
+            "cms": "CMS V Supp. 1A no. 157",
+            "motif": "cow licking suckling calf",
+            "impressions": 9
+          },
+          {
+            "sigla_doc": "KH Wc 2059",
+            "corpus_id": "KHWc2059",
+            "cms": "CMS V Supp. 1A no. 176",
+            "motif": "woman at shrine",
+            "impressions": 11
+          },
+          {
+            "sigla_doc": "KH Wc 2060",
+            "corpus_id": "KHWc2060",
+            "cms": "CMS V Supp. 1A no. 174",
+            "motif": "man restraining collared dog",
+            "impressions": 3
+          }
+        ]
+      },
+      {
+        "sigla_code": "A320",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 5,
+        "sigla_docs": 4,
+        "unicode_glyph": "𐙬",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS II,5 no. 220",
+          "CMS II,5 no. 8"
+        ],
+        "top_seal_motifs": [
+          [
+            "rosette",
+            1
+          ],
+          [
+            "null",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "PH Wc 37b",
+            "corpus_id": "PHWc37b",
+            "cms": "CMS II,5 no. 220",
+            "motif": "rosette",
+            "impressions": 1
+          },
+          {
+            "sigla_doc": "PH Wc 40a",
+            "corpus_id": "PHWc40a",
+            "cms": "CMS II,5 no. 8",
+            "motif": "null",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A529",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 4,
+        "sigla_docs": 4,
+        "unicode_glyph": "𐛉",
+        "decoded_ligature": "SI+SE",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 98"
+        ],
+        "top_seal_motifs": [],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1021γ",
+            "corpus_id": "HTWa1021γ",
+            "cms": "CMS II,6 no. 98",
+            "motif": "",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A322",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 4,
+        "sigla_docs": 4,
+        "unicode_glyph": "𐙮",
+        "decoded_ligature": "VIR+[?]",
+        "decode_method": "doc_coalignment",
+        "taxonomy_class": "Class 4 (Damaged/Uncertain)",
+        "seal_doc_links": 3,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 156",
+          "CMS V Supp. 1A no. 176"
+        ],
+        "top_seal_motifs": [
+          [
+            "cow & calf",
+            1
+          ],
+          [
+            "woman at shrine",
+            1
+          ],
+          [
+            "cow licking suckling calf",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2026",
+            "corpus_id": "KHWc2026",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow & calf",
+            "impressions": 2
+          },
+          {
+            "sigla_doc": "KH Wc 2027",
+            "corpus_id": "KHWc2027",
+            "cms": "CMS V Supp. 1A no. 176",
+            "motif": "woman at shrine",
+            "impressions": 2
+          },
+          {
+            "sigla_doc": "KH Wc 2098",
+            "corpus_id": "KHWc2098",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A605",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 176",
+          "CMS V Supp. 1A no. 182"
+        ],
+        "top_seal_motifs": [
+          [
+            "papyrus/lion mask",
+            1
+          ],
+          [
+            "woman at shrine",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2054",
+            "corpus_id": "KHWc2054",
+            "cms": "CMS V Supp. 1A no. 182",
+            "motif": "papyrus/lion mask",
+            "impressions": 5
+          },
+          {
+            "sigla_doc": "KH Wc 2055",
+            "corpus_id": "KHWc2055",
+            "cms": "CMS V Supp. 1A no. 176",
+            "motif": "woman at shrine",
+            "impressions": 6
+          }
+        ]
+      },
+      {
+        "sigla_code": "A417",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐚱",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A, no. 158"
+        ],
+        "top_seal_motifs": [
+          [
+            "two goat heads",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2006",
+            "corpus_id": "KHWc2006",
+            "cms": "CMS V Supp. 1A, no. 158",
+            "motif": "two goat heads",
+            "impressions": 8
+          },
+          {
+            "sigla_doc": "KH Wc 2007",
+            "corpus_id": "KHWc2007",
+            "cms": "CMS V Supp. 1A, no. 158",
+            "motif": "two goat heads",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A409",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐚩",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A, no. 182, 163",
+          "CMS V, no. 236; V Supp. 1A, nos. 144, 163"
+        ],
+        "top_seal_motifs": [
+          [
+            "two lions",
+            1
+          ],
+          [
+            "talismanic papyrus/lion mask",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2020",
+            "corpus_id": "KHWc2020",
+            "cms": "CMS V, no. 236; V Supp. 1A, nos. 144, 163",
+            "motif": "two lions",
+            "impressions": 12
+          },
+          {
+            "sigla_doc": "KH Wc 2021",
+            "corpus_id": "KHWc2021",
+            "cms": "CMS V Supp. 1A, no. 182, 163",
+            "motif": "talismanic papyrus/lion mask",
+            "impressions": 6
+          }
+        ]
+      },
+      {
+        "sigla_code": "A408",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 3,
+        "sigla_docs": 3,
+        "unicode_glyph": "𐚨",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V 236; V Supp. 1A no. 144, 163"
+        ],
+        "top_seal_motifs": [
+          [
+            "2 lions lying down",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2084",
+            "corpus_id": "KHWc2084",
+            "cms": "CMS V 236; V Supp. 1A no. 144, 163",
+            "motif": "2 lions lying down",
+            "impressions": 3
+          },
+          {
+            "sigla_doc": "KH Wc 2103",
+            "corpus_id": "KHWc2103",
+            "cms": "CMS V 236; V Supp. 1A no. 144, 163",
+            "motif": "2 lions lying down",
+            "impressions": 5
+          }
+        ]
+      },
+      {
+        "sigla_code": "A333",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐙹",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS II,6 no. 142"
+        ],
+        "top_seal_motifs": [
+          [
+            "talismanic fly",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3009a",
+            "corpus_id": "HTWc3009a",
+            "cms": "CMS II,6 no. 142",
+            "motif": "talismanic fly",
+            "impressions": 4
+          },
+          {
+            "sigla_doc": "HT Wc 3010",
+            "corpus_id": "HTWc3010",
+            "cms": "CMS II,6 no. 142",
+            "motif": "talismanic fly",
+            "impressions": 4
+          }
+        ]
+      },
+      {
+        "sigla_code": "A352",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐚌",
+        "decoded_ligature": "VIR+[?]",
+        "decode_method": "doc_coalignment",
+        "taxonomy_class": "Class 4 (Damaged/Uncertain)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 166"
+        ],
+        "top_seal_motifs": [
+          [
+            "waterbirds swimming",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2100",
+            "corpus_id": "KHWc2100",
+            "cms": "CMS V Supp. 1A no. 166",
+            "motif": "waterbirds swimming",
+            "impressions": 9
+          }
+        ]
+      },
+      {
+        "sigla_code": "A640",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐜡",
+        "decoded_ligature": "*316+KI",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 1 (Phonetic/Syllabogram-Modified Commodity)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V, Supp. 1A no. 153"
+        ],
+        "top_seal_motifs": [
+          [
+            "bull",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wa 1002α",
+            "corpus_id": "KHWa1002α",
+            "cms": "CMS V, Supp. 1A no. 153",
+            "motif": "bull",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A501",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐚳",
+        "decoded_ligature": "DA+RO",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V, Supp. 1A no. 153"
+        ],
+        "top_seal_motifs": [
+          [
+            "bull",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wa 1002γ",
+            "corpus_id": "KHWa1002γ",
+            "cms": "CMS V, Supp. 1A no. 153",
+            "motif": "bull",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A645",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐜥",
+        "decoded_ligature": "*337+*188",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 162"
+        ],
+        "top_seal_motifs": [
+          [
+            "lion scratching",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2056",
+            "corpus_id": "KHWc2056",
+            "cms": "CMS V Supp. 1A no. 162",
+            "motif": "lion scratching",
+            "impressions": 12
+          },
+          {
+            "sigla_doc": "KH Wc 2057",
+            "corpus_id": "KHWc2057",
+            "cms": "CMS V Supp. 1A no. 162",
+            "motif": "lion scratching",
+            "impressions": 11
+          }
+        ]
+      },
+      {
+        "sigla_code": "A553",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛝",
+        "decoded_ligature": "MI+*301",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 156"
+        ],
+        "top_seal_motifs": [
+          [
+            "cow licking suckling calf",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2064",
+            "corpus_id": "KHWc2064",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 3
+          },
+          {
+            "sigla_doc": "KH Wc 2099",
+            "corpus_id": "KHWc2099",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 5
+          }
+        ]
+      },
+      {
+        "sigla_code": "A338",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐙾",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 2,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 164"
+        ],
+        "top_seal_motifs": [
+          [
+            "griffin lying down",
+            2
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2067",
+            "corpus_id": "KHWc2067",
+            "cms": "CMS V Supp. 1A no. 164",
+            "motif": "griffin lying down",
+            "impressions": 3
+          },
+          {
+            "sigla_doc": "KH Wc 2068",
+            "corpus_id": "KHWc2068",
+            "cms": "CMS V Supp. 1A no. 164",
+            "motif": "griffin lying down",
+            "impressions": 3
+          }
+        ]
+      },
+      {
+        "sigla_code": "A581",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 2,
+        "sigla_docs": 2,
+        "unicode_glyph": "𐛴",
+        "decoded_ligature": "GRA+E",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 2 (Fraction/Metrological-Modified Commodity)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6"
+        ],
+        "top_seal_motifs": [
+          [
+            "two birds",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "MA Wc <5b>",
+            "corpus_id": "MAWc<5b>",
+            "cms": "CMS II,6",
+            "motif": "two birds",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A541",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐛔",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 98"
+        ],
+        "top_seal_motifs": [],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1021γ",
+            "corpus_id": "HTWa1021γ",
+            "cms": "CMS II,6 no. 98",
+            "motif": "",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A520",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐛁",
+        "decoded_ligature": "I+*301",
+        "decode_method": "unicode_glyph_exact",
+        "taxonomy_class": "Class 3 (Composite Sign+Sign Monogram/Compound)",
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 11"
+        ],
+        "top_seal_motifs": [
+          [
+            "man in kilt and man in robe walking left",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1022",
+            "corpus_id": "HTWa1022",
+            "cms": "CMS II,6 no. 11",
+            "motif": "man in kilt and man in robe walking left",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A365",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚙",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 110"
+        ],
+        "top_seal_motifs": [
+          [
+            "bird flying right",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1849",
+            "corpus_id": "HTWa1849",
+            "cms": "CMS II,6 no. 110",
+            "motif": "bird flying right",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A366",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚚",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 28"
+        ],
+        "top_seal_motifs": [
+          [
+            "bird-woman",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1850",
+            "corpus_id": "HTWa1850",
+            "cms": "CMS II,6 no. 28",
+            "motif": "bird-woman",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A367",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚛",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 45"
+        ],
+        "top_seal_motifs": [
+          [
+            "bull walking left",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1851",
+            "corpus_id": "HTWa1851",
+            "cms": "CMS II,6 no. 45",
+            "motif": "bull walking left",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A368",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚜",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 76"
+        ],
+        "top_seal_motifs": [
+          [
+            "dog scratching",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1852",
+            "corpus_id": "HTWa1852",
+            "cms": "CMS II,6 no. 76",
+            "motif": "dog scratching",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A369",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚝",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 106"
+        ],
+        "top_seal_motifs": [
+          [
+            "bird-woman sitting on bench",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1853",
+            "corpus_id": "HTWa1853",
+            "cms": "CMS II,6 no. 106",
+            "motif": "bird-woman sitting on bench",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A370",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚞",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 23"
+        ],
+        "top_seal_motifs": [
+          [
+            "woman standing",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa 1854",
+            "corpus_id": "HTWa1854",
+            "cms": "CMS II,6 no. 23",
+            "motif": "woman standing",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A631",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 21"
+        ],
+        "top_seal_motifs": [
+          [
+            "archer",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wa <1021bis>",
+            "corpus_id": "HTWa<1021bis>",
+            "cms": "CMS II,6 no. 21",
+            "motif": "archer",
+            "impressions": 3
+          }
+        ]
+      },
+      {
+        "sigla_code": "A625",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 21"
+        ],
+        "top_seal_motifs": [
+          [
+            "archer",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3017b",
+            "corpus_id": "HTWc3017b",
+            "cms": "CMS II,6 no. 21",
+            "motif": "archer",
+            "impressions": 5
+          }
+        ]
+      },
+      {
+        "sigla_code": "A630",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS II,6 no. 115"
+        ],
+        "top_seal_motifs": [
+          [
+            "alerion",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "HT Wc 3020b",
+            "corpus_id": "HTWc3020b",
+            "cms": "CMS II,6 no. 115",
+            "motif": "alerion",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A371",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚟",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V, Supp. 1A no. 155"
+        ],
+        "top_seal_motifs": [
+          [
+            "goat with suckling baby",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wa 1018",
+            "corpus_id": "KHWa1018",
+            "cms": "CMS V, Supp. 1A no. 155",
+            "motif": "goat with suckling baby",
+            "impressions": 1
+          }
+        ]
+      },
+      {
+        "sigla_code": "A411",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚫",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V Supp. 1A, no. 158"
+        ],
+        "top_seal_motifs": [
+          [
+            "two goat heads",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2010",
+            "corpus_id": "KHWc2010",
+            "cms": "CMS V Supp. 1A, no. 158",
+            "motif": "two goat heads",
+            "impressions": 9
+          }
+        ]
+      },
+      {
+        "sigla_code": "A311",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐙡",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 156"
+        ],
+        "top_seal_motifs": [
+          [
+            "cow licking suckling calf",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2047",
+            "corpus_id": "KHWc2047",
+            "cms": "CMS V Supp. 1A no. 156",
+            "motif": "cow licking suckling calf",
+            "impressions": 4
+          }
+        ]
+      },
+      {
+        "sigla_code": "A337",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐙽",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 162"
+        ],
+        "top_seal_motifs": [
+          [
+            "lion scratching",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2057",
+            "corpus_id": "KHWc2057",
+            "cms": "CMS V Supp. 1A no. 162",
+            "motif": "lion scratching",
+            "impressions": 11
+          }
+        ]
+      },
+      {
+        "sigla_code": "A607",
+        "is_A5xx_A6xx": true,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": null,
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 159"
+        ],
+        "top_seal_motifs": [
+          [
+            "monkey sitting left",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2065",
+            "corpus_id": "KHWc2065",
+            "cms": "CMS V Supp. 1A no. 159",
+            "motif": "monkey sitting left",
+            "impressions": 2
+          }
+        ]
+      },
+      {
+        "sigla_code": "A351",
+        "is_A5xx_A6xx": false,
+        "sigla_occs": 1,
+        "sigla_docs": 1,
+        "unicode_glyph": "𐚋",
+        "decoded_ligature": null,
+        "decode_method": null,
+        "taxonomy_class": null,
+        "seal_doc_links": 1,
+        "cms_ids": [
+          "CMS V Supp. 1A no. 159"
+        ],
+        "top_seal_motifs": [
+          [
+            "monkey sitting left",
+            1
+          ]
+        ],
+        "sample_seal_records": [
+          {
+            "sigla_doc": "KH Wc 2065",
+            "corpus_id": "KHWc2065",
+            "cms": "CMS V Supp. 1A no. 159",
+            "motif": "monkey sitting left",
+            "impressions": 2
+          }
+        ]
+      }
+    ]
+  },
+  "task_6_2_acrophony": {
+    "monte_carlo_calibration": [
+      {
+        "planted_rate": 0.0,
+        "n_trials": 200,
+        "n_inner_perm": 400,
+        "rejection_rate_hit_alpha05": 0.055,
+        "rejection_rate_pair_alpha05": 0.045,
+        "mean_observed_hit_lift": 0.973
+      },
+      {
+        "planted_rate": 0.15,
+        "n_trials": 200,
+        "n_inner_perm": 400,
+        "rejection_rate_hit_alpha05": 0.875,
+        "rejection_rate_pair_alpha05": 0.825,
+        "mean_observed_hit_lift": 2.385
+      },
+      {
+        "planted_rate": 0.3,
+        "n_trials": 200,
+        "n_inner_perm": 400,
+        "rejection_rate_hit_alpha05": 1.0,
+        "rejection_rate_pair_alpha05": 1.0,
+        "mean_observed_hit_lift": 3.736
+      },
+      {
+        "planted_rate": 0.5,
+        "n_trials": 200,
+        "n_inner_perm": 400,
+        "rejection_rate_hit_alpha05": 1.0,
+        "rejection_rate_pair_alpha05": 1.0,
+        "mean_observed_hit_lift": 5.225
+      }
+    ],
+    "primary_tests": {
+      "window_pm3_initial": {
+        "scope": "window_pm3",
+        "position": "initial",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 74,
+        "obs_hits": 4,
+        "obs_hit_rate": 0.0541,
+        "obs_pair_rate": 0.0476,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0289,
+          "null_hit_sd": 0.0214,
+          "hit_lift": 1.869,
+          "hit_z": 1.175,
+          "p_hit_one_sided": 0.18388,
+          "null_pair_mean": 0.0255,
+          "pair_lift": 1.869,
+          "pair_z": 1.175,
+          "p_pair_one_sided": 0.18388
+        }
+      },
+      "same_tablet_initial": {
+        "scope": "same_tablet",
+        "position": "initial",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 133,
+        "obs_hits": 19,
+        "obs_hit_rate": 0.1429,
+        "obs_pair_rate": 0.0419,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0866,
+          "null_hit_sd": 0.0395,
+          "hit_lift": 1.651,
+          "hit_z": 1.424,
+          "p_hit_one_sided": 0.10439,
+          "null_pair_mean": 0.0249,
+          "pair_lift": 1.684,
+          "pair_z": 1.495,
+          "p_pair_one_sided": 0.09209
+        },
+        "null2_stratified_doc_shuffle": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.1215,
+          "null_hit_sd": 0.0444,
+          "hit_lift": 1.176,
+          "hit_z": 0.481,
+          "p_hit_one_sided": 0.30807,
+          "null_pair_mean": 0.0391,
+          "pair_lift": 1.073,
+          "pair_z": 0.188,
+          "p_pair_one_sided": 0.37996
+        }
+      },
+      "same_ht_room_initial": {
+        "scope": "same_ht_room",
+        "position": "initial",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 111,
+        "obs_hits": 103,
+        "obs_hit_rate": 0.9279,
+        "obs_pair_rate": 0.0333,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.8262,
+          "null_hit_sd": 0.0693,
+          "hit_lift": 1.123,
+          "hit_z": 1.469,
+          "p_hit_one_sided": 0.05899,
+          "null_pair_mean": 0.0334,
+          "pair_lift": 0.996,
+          "pair_z": -0.013,
+          "p_pair_one_sided": 0.46015
+        }
+      }
+    },
+    "internal_positional_controls": {
+      "same_tablet_initial": {
+        "scope": "same_tablet",
+        "position": "initial",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 133,
+        "obs_hits": 19,
+        "obs_hit_rate": 0.1429,
+        "obs_pair_rate": 0.0419,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0866,
+          "null_hit_sd": 0.0395,
+          "hit_lift": 1.651,
+          "hit_z": 1.424,
+          "p_hit_one_sided": 0.10439,
+          "null_pair_mean": 0.0249,
+          "pair_lift": 1.684,
+          "pair_z": 1.495,
+          "p_pair_one_sided": 0.09209
+        },
+        "null2_stratified_doc_shuffle": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.1215,
+          "null_hit_sd": 0.0444,
+          "hit_lift": 1.176,
+          "hit_z": 0.481,
+          "p_hit_one_sided": 0.30807,
+          "null_pair_mean": 0.0391,
+          "pair_lift": 1.073,
+          "pair_z": 0.188,
+          "p_pair_one_sided": 0.37996
+        }
+      },
+      "same_tablet_medial": {
+        "scope": "same_tablet",
+        "position": "medial",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 91,
+        "obs_hits": 11,
+        "obs_hit_rate": 0.1209,
+        "obs_pair_rate": 0.0425,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.1139,
+          "null_hit_sd": 0.0484,
+          "hit_lift": 1.061,
+          "hit_z": 0.143,
+          "p_hit_one_sided": 0.45005,
+          "null_pair_mean": 0.0414,
+          "pair_lift": 1.025,
+          "pair_z": 0.059,
+          "p_pair_one_sided": 0.48175
+        },
+        "null2_stratified_doc_shuffle": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0766,
+          "null_hit_sd": 0.0411,
+          "hit_lift": 1.578,
+          "hit_z": 1.076,
+          "p_hit_one_sided": 0.14079,
+          "null_pair_mean": 0.0285,
+          "pair_lift": 1.491,
+          "pair_z": 0.886,
+          "p_pair_one_sided": 0.15488
+        }
+      },
+      "same_tablet_final": {
+        "scope": "same_tablet",
+        "position": "final",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 133,
+        "obs_hits": 13,
+        "obs_hit_rate": 0.0977,
+        "obs_pair_rate": 0.0343,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0859,
+          "null_hit_sd": 0.0357,
+          "hit_lift": 1.138,
+          "hit_z": 0.333,
+          "p_hit_one_sided": 0.37716,
+          "null_pair_mean": 0.0241,
+          "pair_lift": 1.423,
+          "pair_z": 0.963,
+          "p_pair_one_sided": 0.18618
+        },
+        "null2_stratified_doc_shuffle": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0806,
+          "null_hit_sd": 0.0343,
+          "hit_lift": 1.212,
+          "hit_z": 0.499,
+          "p_hit_one_sided": 0.28947,
+          "null_pair_mean": 0.0231,
+          "pair_lift": 1.484,
+          "pair_z": 1.134,
+          "p_pair_one_sided": 0.13389
+        }
+      },
+      "window_pm3_medial": {
+        "scope": "window_pm3",
+        "position": "medial",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 33,
+        "obs_hits": 2,
+        "obs_hit_rate": 0.0606,
+        "obs_pair_rate": 0.0571,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0531,
+          "null_hit_sd": 0.0409,
+          "hit_lift": 1.142,
+          "hit_z": 0.184,
+          "p_hit_one_sided": 0.51955,
+          "null_pair_mean": 0.0501,
+          "pair_lift": 1.142,
+          "pair_z": 0.184,
+          "p_pair_one_sided": 0.51955
+        }
+      },
+      "window_pm3_final": {
+        "scope": "window_pm3",
+        "position": "final",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 74,
+        "obs_hits": 4,
+        "obs_hit_rate": 0.0541,
+        "obs_pair_rate": 0.0476,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0269,
+          "null_hit_sd": 0.0203,
+          "hit_lift": 2.013,
+          "hit_z": 1.341,
+          "p_hit_one_sided": 0.15978,
+          "null_pair_mean": 0.0237,
+          "pair_lift": 2.013,
+          "pair_z": 1.341,
+          "p_pair_one_sided": 0.15978
+        }
+      }
+    },
+    "sensitivity_checks": {
+      "same_tablet_edge_intact_sigla_words": {
+        "scope": "same_tablet",
+        "position": "initial",
+        "use_intact_sigla_words": true,
+        "n_occs_total": 178,
+        "n_types": 23,
+        "n_eligible_occs": 119,
+        "obs_hits": 11,
+        "obs_hit_rate": 0.0924,
+        "obs_pair_rate": 0.0275,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0802,
+          "null_hit_sd": 0.0389,
+          "hit_lift": 1.153,
+          "hit_z": 0.316,
+          "p_hit_one_sided": 0.38036,
+          "null_pair_mean": 0.0256,
+          "pair_lift": 1.077,
+          "pair_z": 0.153,
+          "p_pair_one_sided": 0.42236
+        },
+        "null2_stratified_doc_shuffle": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.1232,
+          "null_hit_sd": 0.0508,
+          "hit_lift": 0.75,
+          "hit_z": -0.606,
+          "p_hit_one_sided": 0.70843,
+          "null_pair_mean": 0.0391,
+          "pair_lift": 0.704,
+          "pair_z": -0.712,
+          "p_pair_one_sided": 0.74883
+        }
+      },
+      "same_tablet_including_AE_modifiers": {
+        "scope": "same_tablet",
+        "position": "initial",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 203,
+        "n_types": 28,
+        "n_eligible_occs": 147,
+        "obs_hits": 22,
+        "obs_hit_rate": 0.1497,
+        "obs_pair_rate": 0.0449,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0867,
+          "null_hit_sd": 0.0375,
+          "hit_lift": 1.726,
+          "hit_z": 1.677,
+          "p_hit_one_sided": 0.06719,
+          "null_pair_mean": 0.0269,
+          "pair_lift": 1.671,
+          "pair_z": 1.449,
+          "p_pair_one_sided": 0.09439
+        },
+        "null2_stratified_doc_shuffle": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.1146,
+          "null_hit_sd": 0.041,
+          "hit_lift": 1.306,
+          "hit_z": 0.856,
+          "p_hit_one_sided": 0.19758,
+          "null_pair_mean": 0.0375,
+          "pair_lift": 1.197,
+          "pair_z": 0.52,
+          "p_pair_one_sided": 0.27047
+        }
+      },
+      "window_pm3_including_AE_modifiers": {
+        "scope": "window_pm3",
+        "position": "initial",
+        "use_intact_sigla_words": false,
+        "n_occs_total": 203,
+        "n_types": 28,
+        "n_eligible_occs": 84,
+        "obs_hits": 6,
+        "obs_hit_rate": 0.0714,
+        "obs_pair_rate": 0.0619,
+        "null1_modifier_perm": {
+          "n_perm": 10000,
+          "null_hit_mean": 0.0341,
+          "null_hit_sd": 0.0211,
+          "hit_lift": 2.093,
+          "hit_z": 1.768,
+          "p_hit_one_sided": 0.07759,
+          "null_pair_mean": 0.0299,
+          "pair_lift": 2.068,
+          "pair_z": 1.711,
+          "p_pair_one_sided": 0.08479
+        }
+      }
+    },
+    "acrophony_candidate_atlas": [
+      {
+        "ligature": "OLE+U",
+        "modifier": "U",
+        "dual_role_AE": false,
+        "total_occs": 22,
+        "tablets_with_words": 12,
+        "n_distinct_matching_initial_words": 2,
+        "top_cooccurring_words": [
+          {
+            "word": "U-KI",
+            "cooc_tablets": 1,
+            "word_total_tablets": 1,
+            "lift": 30.33,
+            "fisher_p": 0.03297
+          },
+          {
+            "word": "U-MI-NA-SI",
+            "cooc_tablets": 1,
+            "word_total_tablets": 2,
+            "lift": 15.17,
+            "fisher_p": 0.06494
+          }
+        ]
+      },
+      {
+        "ligature": "GRA+PA",
+        "modifier": "PA",
+        "dual_role_AE": false,
+        "total_occs": 22,
+        "tablets_with_words": 10,
+        "n_distinct_matching_initial_words": 3,
+        "top_cooccurring_words": [
+          {
+            "word": "PA-I-TO",
+            "cooc_tablets": 1,
+            "word_total_tablets": 2,
+            "lift": 18.2,
+            "fisher_p": 0.05426
+          },
+          {
+            "word": "PA-RA",
+            "cooc_tablets": 1,
+            "word_total_tablets": 2,
+            "lift": 18.2,
+            "fisher_p": 0.05426
+          },
+          {
+            "word": "PA-SE-JA",
+            "cooc_tablets": 1,
+            "word_total_tablets": 3,
+            "lift": 12.13,
+            "fisher_p": 0.08039
+          }
+        ]
+      },
+      {
+        "ligature": "OLE+KI",
+        "modifier": "KI",
+        "dual_role_AE": false,
+        "total_occs": 21,
+        "tablets_with_words": 12,
+        "n_distinct_matching_initial_words": 3,
+        "top_cooccurring_words": [
+          {
+            "word": "KI-RI-SI",
+            "cooc_tablets": 1,
+            "word_total_tablets": 1,
+            "lift": 30.33,
+            "fisher_p": 0.03297
+          },
+          {
+            "word": "KI-RE-TA2",
+            "cooc_tablets": 1,
+            "word_total_tablets": 2,
+            "lift": 15.17,
+            "fisher_p": 0.06494
+          },
+          {
+            "word": "KI-RE-TA-NA",
+            "cooc_tablets": 1,
+            "word_total_tablets": 4,
+            "lift": 7.58,
+            "fisher_p": 0.12598
+          }
+        ]
+      },
+      {
+        "ligature": "OLE+MI",
+        "modifier": "MI",
+        "dual_role_AE": false,
+        "total_occs": 20,
+        "tablets_with_words": 11,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      },
+      {
+        "ligature": "CYP+E",
+        "modifier": "E",
+        "dual_role_AE": true,
+        "total_occs": 14,
+        "tablets_with_words": 5,
+        "n_distinct_matching_initial_words": 1,
+        "top_cooccurring_words": [
+          {
+            "word": "E-NA-SI",
+            "cooc_tablets": 1,
+            "word_total_tablets": 1,
+            "lift": 72.8,
+            "fisher_p": 0.01374
+          }
+        ]
+      },
+      {
+        "ligature": "OLE+DI",
+        "modifier": "DI",
+        "dual_role_AE": false,
+        "total_occs": 12,
+        "tablets_with_words": 6,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      },
+      {
+        "ligature": "VIR+KA",
+        "modifier": "KA",
+        "dual_role_AE": false,
+        "total_occs": 10,
+        "tablets_with_words": 4,
+        "n_distinct_matching_initial_words": 3,
+        "top_cooccurring_words": [
+          {
+            "word": "KA-JU",
+            "cooc_tablets": 1,
+            "word_total_tablets": 1,
+            "lift": 91.0,
+            "fisher_p": 0.01099
+          },
+          {
+            "word": "KA-NU-TI",
+            "cooc_tablets": 1,
+            "word_total_tablets": 1,
+            "lift": 91.0,
+            "fisher_p": 0.01099
+          },
+          {
+            "word": "KA-RU",
+            "cooc_tablets": 1,
+            "word_total_tablets": 2,
+            "lift": 45.5,
+            "fisher_p": 0.02189
+          }
+        ]
+      },
+      {
+        "ligature": "*304+PA",
+        "modifier": "PA",
+        "dual_role_AE": false,
+        "total_occs": 9,
+        "tablets_with_words": 6,
+        "n_distinct_matching_initial_words": 1,
+        "top_cooccurring_words": [
+          {
+            "word": "PA-NA-TU",
+            "cooc_tablets": 1,
+            "word_total_tablets": 1,
+            "lift": 60.67,
+            "fisher_p": 0.01648
+          }
+        ]
+      },
+      {
+        "ligature": "OLE+TA",
+        "modifier": "TA",
+        "dual_role_AE": false,
+        "total_occs": 8,
+        "tablets_with_words": 2,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      },
+      {
+        "ligature": "*401+RU",
+        "modifier": "RU",
+        "dual_role_AE": false,
+        "total_occs": 8,
+        "tablets_with_words": 1,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      },
+      {
+        "ligature": "GRA+KU",
+        "modifier": "KU",
+        "dual_role_AE": false,
+        "total_occs": 7,
+        "tablets_with_words": 2,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      },
+      {
+        "ligature": "OLE+NE",
+        "modifier": "NE",
+        "dual_role_AE": false,
+        "total_occs": 5,
+        "tablets_with_words": 4,
+        "n_distinct_matching_initial_words": 1,
+        "top_cooccurring_words": [
+          {
+            "word": "NE-KI",
+            "cooc_tablets": 1,
+            "word_total_tablets": 1,
+            "lift": 91.0,
+            "fisher_p": 0.01099
+          }
+        ]
+      },
+      {
+        "ligature": "OLE+RI",
+        "modifier": "RI",
+        "dual_role_AE": false,
+        "total_occs": 5,
+        "tablets_with_words": 2,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      },
+      {
+        "ligature": "VIN+RA",
+        "modifier": "RA",
+        "dual_role_AE": false,
+        "total_occs": 4,
+        "tablets_with_words": 2,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      },
+      {
+        "ligature": "GRA+QE",
+        "modifier": "QE",
+        "dual_role_AE": false,
+        "total_occs": 4,
+        "tablets_with_words": 4,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      },
+      {
+        "ligature": "OLE+E",
+        "modifier": "E",
+        "dual_role_AE": true,
+        "total_occs": 4,
+        "tablets_with_words": 3,
+        "n_distinct_matching_initial_words": 0,
+        "top_cooccurring_words": []
+      }
+    ]
+  },
+  "task_6_3_metrology_bundles_localization": {
+    "quantity_parser": {
+      "fraction_baseline": "Corazza et al. (2020) H16/A24 + exact Unicode vulgar fractions",
+      "quantified_or_attempted_entries": 501,
+      "unparsed_numeric_like_entries": 0,
+      "parse_rate": 1.0
+    },
+    "metrology_by_class": {
+      "Class 1 (Phonetic Ligature)": {
+        "total_occurrences": 202,
+        "quantified_occurrences": 159,
+        "quantified_rate": 0.7871,
+        "fraction_attached_count": 43,
+        "fraction_attachment_rate": 0.2704,
+        "quantity_stats": {
+          "n": 159,
+          "median": 3.0,
+          "q25": 1.0,
+          "q75": 10.0,
+          "mean": 14.0746,
+          "min": 0.05,
+          "max": 220.0
+        }
+      },
+      "Class 2 (Fraction Ligature)": {
+        "total_occurrences": 77,
+        "quantified_occurrences": 63,
+        "quantified_rate": 0.8182,
+        "fraction_attached_count": 25,
+        "fraction_attachment_rate": 0.3968,
+        "quantity_stats": {
+          "n": 63,
+          "median": 3.0,
+          "q25": 0.5,
+          "q75": 7.0,
+          "mean": 23.861,
+          "min": 0.0625,
+          "max": 570.0
+        }
+      },
+      "Bare Core Commodity": {
+        "total_occurrences": 215,
+        "quantified_occurrences": 165,
+        "quantified_rate": 0.7674,
+        "fraction_attached_count": 69,
+        "fraction_attachment_rate": 0.4182,
+        "quantity_stats": {
+          "n": 165,
+          "median": 3.1667,
+          "q25": 0.5,
+          "q75": 15.0,
+          "mean": 27.36,
+          "min": 0.0625,
+          "max": 976.0
+        }
+      },
+      "Class 3 (Composite)": {
+        "total_occurrences": 105,
+        "quantified_occurrences": 57,
+        "quantified_rate": 0.5429,
+        "fraction_attached_count": 20,
+        "fraction_attachment_rate": 0.3509,
+        "quantity_stats": {
+          "n": 57,
+          "median": 4.0,
+          "q25": 0.5,
+          "q75": 13.0,
+          "mean": 31.4842,
+          "min": 0.0333,
+          "max": 1000.0
+        }
+      },
+      "Class 4 (Damaged)": {
+        "total_occurrences": 80,
+        "quantified_occurrences": 57,
+        "quantified_rate": 0.7125,
+        "fraction_attached_count": 19,
+        "fraction_attachment_rate": 0.3333,
+        "quantity_stats": {
+          "n": 57,
+          "median": 5.0,
+          "q25": 1.0,
+          "q75": 60.0,
+          "mean": 61.7678,
+          "min": 0.05,
+          "max": 941.0
+        }
+      }
+    },
+    "pairwise_class_comparisons": {
+      "class1_vs_class2": {
+        "group1": "Class 1 (Phonetic Ligature)",
+        "group2": "Class 2 (Fraction Ligature)",
+        "frac_rate_g1": 0.2704,
+        "frac_rate_g2": 0.3968,
+        "frac_rate_fisher_p_two_sided": 0.07635,
+        "quantity_mwu": {
+          "n1": 159,
+          "n2": 63,
+          "U": 5268.0,
+          "rank_biserial_r": 0.0518,
+          "p_perm_two_sided": 0.54215
+        }
+      },
+      "class1_vs_bare": {
+        "group1": "Class 1 (Phonetic Ligature)",
+        "group2": "Bare Core Commodity",
+        "frac_rate_g1": 0.2704,
+        "frac_rate_g2": 0.4182,
+        "frac_rate_fisher_p_two_sided": 0.00708,
+        "quantity_mwu": {
+          "n1": 159,
+          "n2": 165,
+          "U": 12789.0,
+          "rank_biserial_r": -0.025,
+          "p_perm_two_sided": 0.70103
+        }
+      },
+      "class2_vs_bare": {
+        "group1": "Class 2 (Fraction Ligature)",
+        "group2": "Bare Core Commodity",
+        "frac_rate_g1": 0.3968,
+        "frac_rate_g2": 0.4182,
+        "frac_rate_fisher_p_two_sided": 0.88053,
+        "quantity_mwu": {
+          "n1": 63,
+          "n2": 165,
+          "U": 4939.0,
+          "rank_biserial_r": -0.0497,
+          "p_perm_two_sided": 0.55394
+        }
+      }
+    },
+    "per_commodity_metrology": {
+      "OLE": {
+        "Bare Core Commodity": {
+          "total_occs": 18,
+          "quantified": 13,
+          "frac_attached": 4,
+          "frac_rate": 0.3077,
+          "stats": {
+            "n": 13,
+            "median": 7.0,
+            "q25": 2.0,
+            "q75": 12.5,
+            "mean": 20.4256,
+            "min": 0.3333,
+            "max": 100.0
+          }
+        },
+        "Class 1 (Phonetic Ligature)": {
+          "total_occs": 102,
+          "quantified": 92,
+          "frac_attached": 31,
+          "frac_rate": 0.337,
+          "stats": {
+            "n": 92,
+            "median": 2.0833,
+            "q25": 0.75,
+            "q75": 6.0,
+            "mean": 8.1146,
+            "min": 0.05,
+            "max": 220.0
+          }
+        },
+        "Class 2 (Fraction Ligature)": {
+          "total_occs": 6,
+          "quantified": 6,
+          "frac_attached": 4,
+          "frac_rate": 0.6667,
+          "stats": {
+            "n": 6,
+            "median": 3.25,
+            "q25": 3.0,
+            "q75": 3.5,
+            "mean": 3.0417,
+            "min": 0.5,
+            "max": 4.5
+          }
+        }
+      },
+      "GRA": {
+        "Bare Core Commodity": {
+          "total_occs": 65,
+          "quantified": 52,
+          "frac_attached": 11,
+          "frac_rate": 0.2115,
+          "stats": {
+            "n": 52,
+            "median": 12.5,
+            "q25": 2.0,
+            "q75": 40.75,
+            "mean": 65.1022,
+            "min": 0.0833,
+            "max": 976.0
+          }
+        },
+        "Class 1 (Phonetic Ligature)": {
+          "total_occs": 35,
+          "quantified": 33,
+          "frac_attached": 5,
+          "frac_rate": 0.1515,
+          "stats": {
+            "n": 33,
+            "median": 6.0,
+            "q25": 4.0,
+            "q75": 33.0,
+            "mean": 18.2891,
+            "min": 0.5,
+            "max": 62.5417
+          }
+        },
+        "Class 2 (Fraction Ligature)": {
+          "total_occs": 15,
+          "quantified": 13,
+          "frac_attached": 2,
+          "frac_rate": 0.1538,
+          "stats": {
+            "n": 13,
+            "median": 20.0,
+            "q25": 7.5,
+            "q75": 70.0,
+            "mean": 88.5048,
+            "min": 0.0625,
+            "max": 570.0
+          }
+        }
+      },
+      "CYP": {
+        "Bare Core Commodity": {
+          "total_occs": 52,
+          "quantified": 44,
+          "frac_attached": 35,
+          "frac_rate": 0.7955,
+          "stats": {
+            "n": 44,
+            "median": 0.4708,
+            "q25": 0.25,
+            "q75": 2.75,
+            "mean": 2.0663,
+            "min": 0.0625,
+            "max": 14.5
+          }
+        },
+        "Class 1 (Phonetic Ligature)": {
+          "total_occs": 0,
+          "quantified": 0,
+          "frac_attached": 0,
+          "frac_rate": 0.0,
+          "stats": {
+            "n": 0,
+            "median": null,
+            "q25": null,
+            "q75": null,
+            "mean": null,
+            "min": null,
+            "max": null
+          }
+        },
+        "Class 2 (Fraction Ligature)": {
+          "total_occs": 38,
+          "quantified": 30,
+          "frac_attached": 19,
+          "frac_rate": 0.6333,
+          "stats": {
+            "n": 30,
+            "median": 0.5,
+            "q25": 0.5,
+            "q75": 1.8,
+            "mean": 1.7476,
+            "min": 0.0625,
+            "max": 20.0
+          }
+        }
+      },
+      "VIN": {
+        "Bare Core Commodity": {
+          "total_occs": 54,
+          "quantified": 33,
+          "frac_attached": 12,
+          "frac_rate": 0.3636,
+          "stats": {
+            "n": 33,
+            "median": 3.0,
+            "q25": 1.0,
+            "q75": 8.5,
+            "mean": 13.5004,
+            "min": 0.0625,
+            "max": 104.0
+          }
+        },
+        "Class 1 (Phonetic Ligature)": {
+          "total_occs": 10,
+          "quantified": 4,
+          "frac_attached": 0,
+          "frac_rate": 0.0,
+          "stats": {
+            "n": 4,
+            "median": 28.5,
+            "q25": 10.0,
+            "q75": 40.0,
+            "mean": 46.75,
+            "min": 10.0,
+            "max": 120.0
+          }
+        },
+        "Class 2 (Fraction Ligature)": {
+          "total_occs": 0,
+          "quantified": 0,
+          "frac_attached": 0,
+          "frac_rate": 0.0,
+          "stats": {
+            "n": 0,
+            "median": null,
+            "q25": null,
+            "q75": null,
+            "mean": null,
+            "min": null,
+            "max": null
+          }
+        }
+      },
+      "OLIV": {
+        "Bare Core Commodity": {
+          "total_occs": 26,
+          "quantified": 23,
+          "frac_attached": 7,
+          "frac_rate": 0.3043,
+          "stats": {
+            "n": 23,
+            "median": 4.0,
+            "q25": 1.25,
+            "q75": 15.0,
+            "mean": 14.2225,
+            "min": 0.1667,
+            "max": 93.5
+          }
+        },
+        "Class 1 (Phonetic Ligature)": {
+          "total_occs": 3,
+          "quantified": 3,
+          "frac_attached": 1,
+          "frac_rate": 0.3333,
+          "stats": {
+            "n": 3,
+            "median": 1.0,
+            "q25": 0.375,
+            "q75": 1.0,
+            "mean": 1.125,
+            "min": 0.375,
+            "max": 2.0
+          }
+        },
+        "Class 2 (Fraction Ligature)": {
+          "total_occs": 0,
+          "quantified": 0,
+          "frac_attached": 0,
+          "frac_rate": 0.0,
+          "stats": {
+            "n": 0,
+            "median": null,
+            "q25": null,
+            "q75": null,
+            "mean": null,
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "within_tablet_bundles_and_ratios": [
+      {
+        "lig1": "OLE+MI",
+        "lig2": "OLE+U",
+        "same_commodity": true,
+        "cooc_tablets": 8,
+        "lig1_tablets": 13,
+        "lig2_tablets": 13,
+        "pmi": 6.246,
+        "fisher_p_one_sided": 1.537e-15,
+        "quantified_shared_tablets": 6,
+        "median_ratio_q1_over_q2": 1.092,
+        "l1_gt_l2": 3,
+        "l2_gt_l1": 3,
+        "ties": 0,
+        "sign_test_p_two_sided": 1.0,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 28",
+            "q1": 1.0,
+            "q2": 2.0,
+            "ratio": 0.5
+          },
+          {
+            "tablet": "HT100",
+            "q1": 3.0,
+            "q2": 2.1667,
+            "ratio": 1.385
+          },
+          {
+            "tablet": "HT101",
+            "q1": 8.0,
+            "q2": 10.0,
+            "ratio": 0.8
+          },
+          {
+            "tablet": "HT42+59",
+            "q1": 2.0,
+            "q2": 9.0,
+            "ratio": 0.222
+          },
+          {
+            "tablet": "HT91",
+            "q1": 0.3333,
+            "q2": 0.1667,
+            "ratio": 2.0
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 239.0,
+            "q2": 50.5,
+            "ratio": 4.733
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+KI",
+        "lig2": "OLE+MI",
+        "same_commodity": true,
+        "cooc_tablets": 8,
+        "lig1_tablets": 15,
+        "lig2_tablets": 13,
+        "pmi": 6.039,
+        "fisher_p_one_sided": 7.643e-15,
+        "quantified_shared_tablets": 8,
+        "median_ratio_q1_over_q2": 0.5,
+        "l1_gt_l2": 1,
+        "l2_gt_l1": 7,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.07031,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 116",
+            "q1": 1.0,
+            "q2": 7.0,
+            "ratio": 0.143
+          },
+          {
+            "tablet": "HT 125",
+            "q1": 1.1667,
+            "q2": 1.5,
+            "ratio": 0.778
+          },
+          {
+            "tablet": "HT 28",
+            "q1": 0.5,
+            "q2": 1.0,
+            "ratio": 0.5
+          },
+          {
+            "tablet": "HT 50",
+            "q1": 0.25,
+            "q2": 0.5,
+            "ratio": 0.5
+          },
+          {
+            "tablet": "HT101",
+            "q1": 4.0,
+            "q2": 8.0,
+            "ratio": 0.5
+          },
+          {
+            "tablet": "HT42+59",
+            "q1": 16.75,
+            "q2": 2.0,
+            "ratio": 8.375
+          },
+          {
+            "tablet": "HT91",
+            "q1": 0.1667,
+            "q2": 0.3333,
+            "ratio": 0.5
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 70.25,
+            "q2": 239.0,
+            "ratio": 0.294
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+KI",
+        "lig2": "OLE+U",
+        "same_commodity": true,
+        "cooc_tablets": 8,
+        "lig1_tablets": 15,
+        "lig2_tablets": 13,
+        "pmi": 6.039,
+        "fisher_p_one_sided": 7.643e-15,
+        "quantified_shared_tablets": 7,
+        "median_ratio_q1_over_q2": 0.6,
+        "l1_gt_l2": 2,
+        "l2_gt_l1": 4,
+        "ties": 1,
+        "sign_test_p_two_sided": 0.6875,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 28",
+            "q1": 0.5,
+            "q2": 2.0,
+            "ratio": 0.25
+          },
+          {
+            "tablet": "HT 44",
+            "q1": 3.0,
+            "q2": 5.0,
+            "ratio": 0.6
+          },
+          {
+            "tablet": "HT101",
+            "q1": 4.0,
+            "q2": 10.0,
+            "ratio": 0.4
+          },
+          {
+            "tablet": "HT140",
+            "q1": 1.5,
+            "q2": 12.5,
+            "ratio": 0.12
+          },
+          {
+            "tablet": "HT42+59",
+            "q1": 16.75,
+            "q2": 9.0,
+            "ratio": 1.861
+          },
+          {
+            "tablet": "HT91",
+            "q1": 0.1667,
+            "q2": 0.1667,
+            "ratio": 1.0
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 70.25,
+            "q2": 50.5,
+            "ratio": 1.391
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+DI",
+        "lig2": "OLE+MI",
+        "same_commodity": true,
+        "cooc_tablets": 5,
+        "lig1_tablets": 7,
+        "lig2_tablets": 13,
+        "pmi": 6.461,
+        "fisher_p_one_sided": 3.058e-10,
+        "quantified_shared_tablets": 5,
+        "median_ratio_q1_over_q2": 2.0,
+        "l1_gt_l2": 3,
+        "l2_gt_l1": 2,
+        "ties": 0,
+        "sign_test_p_two_sided": 1.0,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 116",
+            "q1": 5.0,
+            "q2": 7.0,
+            "ratio": 0.714
+          },
+          {
+            "tablet": "HT 28",
+            "q1": 22.0,
+            "q2": 1.0,
+            "ratio": 22.0
+          },
+          {
+            "tablet": "HT 50",
+            "q1": 1.0,
+            "q2": 0.5,
+            "ratio": 2.0
+          },
+          {
+            "tablet": "HT14",
+            "q1": 7.0,
+            "q2": 8.0,
+            "ratio": 0.875
+          },
+          {
+            "tablet": "HT90",
+            "q1": 3.0,
+            "q2": 1.0,
+            "ratio": 3.0
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+DI",
+        "lig2": "OLE+KI",
+        "same_commodity": true,
+        "cooc_tablets": 4,
+        "lig1_tablets": 7,
+        "lig2_tablets": 15,
+        "pmi": 5.932,
+        "fisher_p_one_sided": 1.714e-07,
+        "quantified_shared_tablets": 4,
+        "median_ratio_q1_over_q2": 4.5,
+        "l1_gt_l2": 3,
+        "l2_gt_l1": 1,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.625,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 116",
+            "q1": 5.0,
+            "q2": 1.0,
+            "ratio": 5.0
+          },
+          {
+            "tablet": "HT 28",
+            "q1": 22.0,
+            "q2": 0.5,
+            "ratio": 44.0
+          },
+          {
+            "tablet": "HT 50",
+            "q1": 1.0,
+            "q2": 0.25,
+            "ratio": 4.0
+          },
+          {
+            "tablet": "HT129",
+            "q1": 1.0,
+            "q2": 6.0,
+            "ratio": 0.167
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+E",
+        "lig2": "OLE+U",
+        "same_commodity": true,
+        "cooc_tablets": 3,
+        "lig1_tablets": 4,
+        "lig2_tablets": 13,
+        "pmi": 6.531,
+        "fisher_p_one_sided": 1.662e-06,
+        "quantified_shared_tablets": 3,
+        "median_ratio_q1_over_q2": 0.158,
+        "l1_gt_l2": 0,
+        "l2_gt_l1": 3,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.25,
+        "tablet_quantities": [
+          {
+            "tablet": "HT2",
+            "q1": 3.0,
+            "q2": 74.0,
+            "ratio": 0.041
+          },
+          {
+            "tablet": "HT21",
+            "q1": 3.75,
+            "q2": 11.0,
+            "ratio": 0.341
+          },
+          {
+            "tablet": "HT58",
+            "q1": 3.0,
+            "q2": 19.0,
+            "ratio": 0.158
+          }
+        ]
+      },
+      {
+        "lig1": "GRA+QE",
+        "lig2": "OLE+KI",
+        "same_commodity": false,
+        "cooc_tablets": 3,
+        "lig1_tablets": 4,
+        "lig2_tablets": 15,
+        "pmi": 6.325,
+        "fisher_p_one_sided": 2.641e-06,
+        "quantified_shared_tablets": 3,
+        "median_ratio_q1_over_q2": 10.0,
+        "l1_gt_l2": 3,
+        "l2_gt_l1": 0,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.25,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 28",
+            "q1": 5.0,
+            "q2": 0.5,
+            "ratio": 10.0
+          },
+          {
+            "tablet": "HT101",
+            "q1": 40.0,
+            "q2": 4.0,
+            "ratio": 10.0
+          },
+          {
+            "tablet": "HT18",
+            "q1": 20.0,
+            "q2": 2.0,
+            "ratio": 10.0
+          }
+        ]
+      },
+      {
+        "lig1": "GRA+B",
+        "lig2": "GRA+K+L",
+        "same_commodity": true,
+        "cooc_tablets": 2,
+        "lig1_tablets": 2,
+        "lig2_tablets": 2,
+        "pmi": 9.647,
+        "fisher_p_one_sided": 7.788e-07,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 0.655,
+        "l1_gt_l2": 0,
+        "l2_gt_l1": 2,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 86",
+            "q1": 20.0,
+            "q2": 40.0,
+            "ratio": 0.5
+          },
+          {
+            "tablet": "HT120",
+            "q1": 60.0,
+            "q2": 74.0,
+            "ratio": 0.811
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+NE",
+        "lig2": "OLE+TU",
+        "same_commodity": true,
+        "cooc_tablets": 2,
+        "lig1_tablets": 4,
+        "lig2_tablets": 3,
+        "pmi": 8.062,
+        "fisher_p_one_sided": 1.401e-05,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 1.5,
+        "l1_gt_l2": 1,
+        "l2_gt_l1": 0,
+        "ties": 1,
+        "sign_test_p_two_sided": 1.0,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 23",
+            "q1": 0.1667,
+            "q2": 0.1667,
+            "ratio": 1.0
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 2.0,
+            "q2": 1.0,
+            "ratio": 2.0
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+MI",
+        "lig2": "OLE+TU",
+        "same_commodity": true,
+        "cooc_tablets": 2,
+        "lig1_tablets": 13,
+        "lig2_tablets": 3,
+        "pmi": 6.361,
+        "fisher_p_one_sided": 0.000181,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 129.5,
+        "l1_gt_l2": 2,
+        "l2_gt_l1": 0,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 28",
+            "q1": 1.0,
+            "q2": 0.05,
+            "ratio": 20.0
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 239.0,
+            "q2": 1.0,
+            "ratio": 239.0
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+TU",
+        "lig2": "OLE+U",
+        "same_commodity": true,
+        "cooc_tablets": 2,
+        "lig1_tablets": 3,
+        "lig2_tablets": 13,
+        "pmi": 6.361,
+        "fisher_p_one_sided": 0.000181,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 0.022,
+        "l1_gt_l2": 0,
+        "l2_gt_l1": 2,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 28",
+            "q1": 0.05,
+            "q2": 2.0,
+            "ratio": 0.025
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 1.0,
+            "q2": 50.5,
+            "ratio": 0.02
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+KI",
+        "lig2": "OLE+TU",
+        "same_commodity": true,
+        "cooc_tablets": 2,
+        "lig1_tablets": 15,
+        "lig2_tablets": 3,
+        "pmi": 6.155,
+        "fisher_p_one_sided": 0.000244,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 40.125,
+        "l1_gt_l2": 2,
+        "l2_gt_l1": 0,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 28",
+            "q1": 0.5,
+            "q2": 0.05,
+            "ratio": 10.0
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 70.25,
+            "q2": 1.0,
+            "ratio": 70.25
+          }
+        ]
+      },
+      {
+        "lig1": "GRA+F",
+        "lig2": "OLE+U",
+        "same_commodity": false,
+        "cooc_tablets": 2,
+        "lig1_tablets": 4,
+        "lig2_tablets": 13,
+        "pmi": 5.946,
+        "fisher_p_one_sided": 0.000361,
+        "quantified_shared_tablets": 1,
+        "median_ratio_q1_over_q2": 1.0,
+        "l1_gt_l2": 0,
+        "l2_gt_l1": 0,
+        "ties": 1,
+        "sign_test_p_two_sided": 1.0,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 44",
+            "q1": 5.0,
+            "q2": 5.0,
+            "ratio": 1.0
+          }
+        ]
+      },
+      {
+        "lig1": "GRA+QE",
+        "lig2": "OLE+MI",
+        "same_commodity": false,
+        "cooc_tablets": 2,
+        "lig1_tablets": 4,
+        "lig2_tablets": 13,
+        "pmi": 5.946,
+        "fisher_p_one_sided": 0.000361,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 5.0,
+        "l1_gt_l2": 2,
+        "l2_gt_l1": 0,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 28",
+            "q1": 5.0,
+            "q2": 1.0,
+            "ratio": 5.0
+          },
+          {
+            "tablet": "HT101",
+            "q1": 40.0,
+            "q2": 8.0,
+            "ratio": 5.0
+          }
+        ]
+      },
+      {
+        "lig1": "GRA+QE",
+        "lig2": "OLE+U",
+        "same_commodity": false,
+        "cooc_tablets": 2,
+        "lig1_tablets": 4,
+        "lig2_tablets": 13,
+        "pmi": 5.946,
+        "fisher_p_one_sided": 0.000361,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 3.25,
+        "l1_gt_l2": 2,
+        "l2_gt_l1": 0,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 28",
+            "q1": 5.0,
+            "q2": 2.0,
+            "ratio": 2.5
+          },
+          {
+            "tablet": "HT101",
+            "q1": 40.0,
+            "q2": 10.0,
+            "ratio": 4.0
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+E",
+        "lig2": "OLE+MI",
+        "same_commodity": true,
+        "cooc_tablets": 2,
+        "lig1_tablets": 4,
+        "lig2_tablets": 13,
+        "pmi": 5.946,
+        "fisher_p_one_sided": 0.000361,
+        "quantified_shared_tablets": 1,
+        "median_ratio_q1_over_q2": 1.0,
+        "l1_gt_l2": 0,
+        "l2_gt_l1": 0,
+        "ties": 1,
+        "sign_test_p_two_sided": 1.0,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 50",
+            "q1": 0.5,
+            "q2": 0.5,
+            "ratio": 1.0
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+MI",
+        "lig2": "OLE+NE",
+        "same_commodity": true,
+        "cooc_tablets": 2,
+        "lig1_tablets": 13,
+        "lig2_tablets": 4,
+        "pmi": 5.946,
+        "fisher_p_one_sided": 0.000361,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 61.75,
+        "l1_gt_l2": 2,
+        "l2_gt_l1": 0,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT100",
+            "q1": 3.0,
+            "q2": 0.75,
+            "ratio": 4.0
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 239.0,
+            "q2": 2.0,
+            "ratio": 119.5
+          }
+        ]
+      },
+      {
+        "lig1": "OLE+NE",
+        "lig2": "OLE+U",
+        "same_commodity": true,
+        "cooc_tablets": 2,
+        "lig1_tablets": 4,
+        "lig2_tablets": 13,
+        "pmi": 5.946,
+        "fisher_p_one_sided": 0.000361,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 0.193,
+        "l1_gt_l2": 0,
+        "l2_gt_l1": 2,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT100",
+            "q1": 0.75,
+            "q2": 2.1667,
+            "ratio": 0.346
+          },
+          {
+            "tablet": "TY 3",
+            "q1": 2.0,
+            "q2": 50.5,
+            "ratio": 0.04
+          }
+        ]
+      },
+      {
+        "lig1": "GRA+F",
+        "lig2": "OLE+KI",
+        "same_commodity": false,
+        "cooc_tablets": 2,
+        "lig1_tablets": 4,
+        "lig2_tablets": 15,
+        "pmi": 5.74,
+        "fisher_p_one_sided": 0.000485,
+        "quantified_shared_tablets": 2,
+        "median_ratio_q1_over_q2": 4.048,
+        "l1_gt_l2": 2,
+        "l2_gt_l1": 0,
+        "ties": 0,
+        "sign_test_p_two_sided": 0.5,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 125",
+            "q1": 7.5,
+            "q2": 1.1667,
+            "ratio": 6.429
+          },
+          {
+            "tablet": "HT 44",
+            "q1": 5.0,
+            "q2": 3.0,
+            "ratio": 1.667
+          }
+        ]
+      },
+      {
+        "lig1": "GRA+PA",
+        "lig2": "OLE+KI",
+        "same_commodity": false,
+        "cooc_tablets": 2,
+        "lig1_tablets": 12,
+        "lig2_tablets": 15,
+        "pmi": 4.155,
+        "fisher_p_one_sided": 0.005112,
+        "quantified_shared_tablets": 1,
+        "median_ratio_q1_over_q2": 17.143,
+        "l1_gt_l2": 1,
+        "l2_gt_l1": 0,
+        "ties": 0,
+        "sign_test_p_two_sided": 1.0,
+        "tablet_quantities": [
+          {
+            "tablet": "HT 125",
+            "q1": 20.0,
+            "q2": 1.1667,
+            "ratio": 17.143
+          }
+        ]
+      }
+    ],
+    "site_localization": {
+      "n_clean_ligature_occs": 384,
+      "nmi_ligature_site": 0.438,
+      "nmi_perm_p": 0.0005,
+      "site_totals": {
+        "Haghia Triada": 201,
+        "Khania": 100,
+        "Malia": 17,
+        "Tylissos": 17,
+        "Zakros": 17,
+        "Knossos": 10,
+        "Phaistos": 10,
+        "Thera": 3,
+        "Petras": 2,
+        "Armenoi": 1,
+        "Crete (?)": 1,
+        "Kea": 1,
+        "Kythera": 1,
+        "Milos": 1,
+        "Palaikastro": 1,
+        "Tel Haror": 1
+      },
+      "significant_enrichments_p05": [
+        {
+          "ligature": "GRA+PA",
+          "site": "Zakros",
+          "count": 9,
+          "lig_total": 22,
+          "site_share_of_lig": 0.409,
+          "fisher_p": 2.058e-08
+        },
+        {
+          "ligature": "CYP+D",
+          "site": "Khania",
+          "count": 17,
+          "lig_total": 23,
+          "site_share_of_lig": 0.739,
+          "fisher_p": 9.361e-07
+        },
+        {
+          "ligature": "CYP+E",
+          "site": "Khania",
+          "count": 12,
+          "lig_total": 14,
+          "site_share_of_lig": 0.857,
+          "fisher_p": 3.237e-06
+        },
+        {
+          "ligature": "*86+*188",
+          "site": "Khania",
+          "count": 10,
+          "lig_total": 11,
+          "site_share_of_lig": 0.909,
+          "fisher_p": 8.715e-06
+        },
+        {
+          "ligature": "*301+*311",
+          "site": "Khania",
+          "count": 9,
+          "lig_total": 10,
+          "site_share_of_lig": 0.9,
+          "fisher_p": 3.266e-05
+        },
+        {
+          "ligature": "*412+E",
+          "site": "Malia",
+          "count": 3,
+          "lig_total": 3,
+          "site_share_of_lig": 1.0,
+          "fisher_p": 7.262e-05
+        },
+        {
+          "ligature": "HIDE+B",
+          "site": "Malia",
+          "count": 3,
+          "lig_total": 3,
+          "site_share_of_lig": 1.0,
+          "fisher_p": 7.262e-05
+        },
+        {
+          "ligature": "QI+SI",
+          "site": "Zakros",
+          "count": 3,
+          "lig_total": 3,
+          "site_share_of_lig": 1.0,
+          "fisher_p": 7.262e-05
+        },
+        {
+          "ligature": "OLE+DI",
+          "site": "Haghia Triada",
+          "count": 12,
+          "lig_total": 12,
+          "site_share_of_lig": 1.0,
+          "fisher_p": 0.00036
+        },
+        {
+          "ligature": "*401+RU",
+          "site": "Khania",
+          "count": 7,
+          "lig_total": 8,
+          "site_share_of_lig": 0.875,
+          "fisher_p": 0.000434
+        },
+        {
+          "ligature": "OLE+U",
+          "site": "Haghia Triada",
+          "count": 19,
+          "lig_total": 22,
+          "site_share_of_lig": 0.864,
+          "fisher_p": 0.000668
+        },
+        {
+          "ligature": "OLE+MI",
+          "site": "Tylissos",
+          "count": 5,
+          "lig_total": 20,
+          "site_share_of_lig": 0.25,
+          "fisher_p": 0.000944
+        },
+        {
+          "ligature": "GRA+PA",
+          "site": "Petras",
+          "count": 2,
+          "lig_total": 22,
+          "site_share_of_lig": 0.091,
+          "fisher_p": 0.003141
+        },
+        {
+          "ligature": "OLE+KI",
+          "site": "Haghia Triada",
+          "count": 17,
+          "lig_total": 21,
+          "site_share_of_lig": 0.81,
+          "fisher_p": 0.005475
+        },
+        {
+          "ligature": "GRA+KU",
+          "site": "Haghia Triada",
+          "count": 7,
+          "lig_total": 7,
+          "site_share_of_lig": 1.0,
+          "fisher_p": 0.010235
+        },
+        {
+          "ligature": "VIN+RA",
+          "site": "Zakros",
+          "count": 2,
+          "lig_total": 4,
+          "site_share_of_lig": 0.5,
+          "fisher_p": 0.010524
+        },
+        {
+          "ligature": "VIR+*307",
+          "site": "Khania",
+          "count": 3,
+          "lig_total": 3,
+          "site_share_of_lig": 1.0,
+          "fisher_p": 0.017269
+        },
+        {
+          "ligature": "OLE+MI",
+          "site": "Haghia Triada",
+          "count": 15,
+          "lig_total": 20,
+          "site_share_of_lig": 0.75,
+          "fisher_p": 0.030051
+        },
+        {
+          "ligature": "OLE+TA",
+          "site": "Khania",
+          "count": 5,
+          "lig_total": 8,
+          "site_share_of_lig": 0.625,
+          "fisher_p": 0.030933
+        }
+      ]
+    },
+    "ht_room_localization": {
+      "n_ht_clean_ligature_occs": 193,
+      "nmi_ligature_ht_room": 0.3414,
+      "nmi_perm_p": 0.0005,
+      "room_totals": {
+        "Villa Magazine": 92,
+        "Casa Room 7": 44,
+        "Casa del Lebete": 24,
+        "Casa Room 9": 17,
+        "Portico 11 and Room 13": 10,
+        "Corridor 9 and Vestibule 26": 6
+      },
+      "significant_enrichments_p05": [
+        {
+          "ligature": "MA+RU",
+          "ht_room": "Corridor 9 and Vestibule 26",
+          "count": 5,
+          "ht_lig_total": 6,
+          "room_share_of_lig": 0.833,
+          "fisher_p": 1.692e-08
+        },
+        {
+          "ligature": "GRA+KU",
+          "ht_room": "Casa del Lebete",
+          "count": 6,
+          "ht_lig_total": 7,
+          "room_share_of_lig": 0.857,
+          "fisher_p": 1.303e-05
+        },
+        {
+          "ligature": "*304+PA",
+          "ht_room": "Portico 11 and Room 13",
+          "count": 2,
+          "ht_lig_total": 4,
+          "room_share_of_lig": 0.5,
+          "fisher_p": 0.01377
+        },
+        {
+          "ligature": "MI+JA+RU",
+          "ht_room": "Villa Magazine",
+          "count": 5,
+          "ht_lig_total": 5,
+          "room_share_of_lig": 1.0,
+          "fisher_p": 0.023219
+        },
+        {
+          "ligature": "VIR+KA",
+          "ht_room": "Casa Room 7",
+          "count": 3,
+          "ht_lig_total": 4,
+          "room_share_of_lig": 0.75,
+          "fisher_p": 0.037641
+        },
+        {
+          "ligature": "KI+MU",
+          "ht_room": "Casa del Lebete",
+          "count": 2,
+          "ht_lig_total": 3,
+          "room_share_of_lig": 0.667,
+          "fisher_p": 0.041257
+        },
+        {
+          "ligature": "GRA+PA",
+          "ht_room": "Casa Room 9",
+          "count": 3,
+          "ht_lig_total": 10,
+          "room_share_of_lig": 0.3,
+          "fisher_p": 0.04646
+        },
+        {
+          "ligature": "OLE+DI",
+          "ht_room": "Villa Magazine",
+          "count": 9,
+          "ht_lig_total": 12,
+          "room_share_of_lig": 0.75,
+          "fisher_p": 0.047534
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
-# Linear A Research — V3R1T4S Branches 1–4
+# Linear A Research — V3R1T4S Branches 1–6
 
-Self-contained, reproducible, checkpoint-resumable research workspace covering four structured V3R1T4S Linear A research tracks and their public GitHub release package:
+Self-contained, reproducible, checkpoint-resumable research workspace covering six structured V3R1T4S Linear A research tracks and their public GitHub release package:
 
 - **Branch 1 (`branch1_morphology/`):** [`linear-a-morphology-heldout`](https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/undeciphered-scripts/linear-a-morphology-heldout.md)
   - **1A (`p2`):** Knossos Linear B onomastic cross-prediction on sealed discovery (`0` held-out spent).
@@ -13,6 +13,10 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering f
   - **4A:** Unsupervised 6-cluster functional role induction & first systematic Linear A ↔ CMS Seal Motif Atlas (`305` sealed docs, `NMI = 0.7055`).
   - **4B:** Full votive libation-formula slot grammar (`35/35` unidirectional core), administrative syntax & HT → Zakros transfer, and resolution of Branch 3's Test I mystery.
   - **4C:** Size-equalized Aegean Triad (`CH ↔ LA ↔ LB`) fingerprints, Sukhotin negative control, permutation-validated `CH ↔ LA` positional alignment (`p = 0.0085`), and Cypro-Minoan `p3` blocker audit.
+- **Branch 5 (`branch5_admin_network/`):** The Minoan Administrative Network
+  - Scribe ↔ CMS Seal ↔ Incised Token coupling (`NMI = 0.7714`), Haghia Triada room specialization & multi-room scribe natural experiment (`p = 0.0134`), physical tablet ergonomics (`dimensions_cm`, `349` tablets), and Protopalatial (`MM II–III`) → Neopalatial (`LM IB`) diachronic shifts.
+- **Branch 6 (`branch6_ligatures/`):** Minoan Ligature Anatomy, Acrophony & Metrology
+  - 4-class taxonomy across `464` ligatures, automated `SigLA A5xx/A6xx ↔ Decomposed Ligature ↔ CMS Seal` crosswalk (`124/162` decoded), Monte Carlo–calibrated acrophony test (`10,000` perms), and metrological fraction/bundle/localization analysis.
 - **Public Release (`public_release/`):**
   - `public_release/GITHUB_ISSUE_373_COMMENT.md` — Copy-paste-ready GitHub comment for `elder-plinius/V3R1T4S#373` (Plain-Language BLUF + Technical Summary).
   - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md` — Full nitty-gritty technical monograph for AI research agents and Aegean linguists using AI.
@@ -33,6 +37,8 @@ Self-contained, reproducible, checkpoint-resumable research workspace covering f
 - `branch2_kuro/` — Branch 2 v1/v2 KU-RO extraction, `p1` audit, and `p2`/`p3` exact-rational solver
 - `branch3_kaphtor_audit/` — Kaphtor v1.3.2 vendoring script, `VENDOR_MANIFEST.json`, and Tests D/J/K & I audits
 - `branch4_structural/` — Aegean pinning script and 4A/4B/4C pure-stdlib structural induction scripts
+- `branch5_admin_network/` — Minoan administrative network (Scribe × CMS Seal × Room, ergonomics, diachronic shift)
+- `branch6_ligatures/` — Ligature taxonomy, SigLA A5xx/A6xx crosswalk, acrophony test & metrology
 - `reports/` — Full Markdown and JSON ledgers for every completed branch
 
 ## Resuming or Replicating

@@ -1,8 +1,8 @@
 # Linear A Research — Live Status Dashboard
 
-- **Updated (UTC):** `2026-12-04T04:52:23Z`
-- **Current Phase:** `public_writeup_complete`
-- **Next Command to Resume:** `Post public_release/GITHUB_ISSUE_373_COMMENT.md and attach/link public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md on elder-plinius/V3R1T4S#373`
+- **Updated (UTC):** `2026-12-04T05:34:05Z`
+- **Current Phase:** `branches_5_6_complete`
+- **Next Command to Resume:** `Choose next sprint: Branch 7 (Test I omission-vs-plene benchmark), Branch 8 (CH<->LA LOOCV cognate alignment), Branch 9 (GORILA plate autopsy), or Issue #373 update for Branches 5-6`
 
 ## Completed Steps
 - [x] **phase_0_init** (2026-12-03T08:00:10Z): Initialized workspace, git repo, README, and atomic checkpoint helper
@@ -16,6 +16,7 @@
 - [x] **phase_4_0_pin_aegean** (2026-12-03T18:27:50Z): Pinned 6 epigraphic CH & CM files (AEGEAN_MANIFEST.json): 387 CH records with sign_sequences + 40 CH-LA cognates verified; discovered cypro_minoan_catalogue.json is metadata-only (263 docs: 200 CM1, 8 CM3, 3 CM2) because Kaphtor withholds Valerio 2016 Appendix A sign sequences
 - [x] **branch_4_structural_induction** (2026-12-03T18:38:48Z): Completed Branch 4 (3 parallel subagents, pure Python stdlib, zero semantic leakage): 4A 6-cluster role induction (+8.73 pp CV, p=0.0002) & CMS Seal Atlas (NMI=0.7055, Z=+15.59, p=0.0002); 4B 100% unidirectional 6-slot libation core (35/35, p=0.0002), HT->ZA admin syntax standardization (CE=1.565, JSD=0.064), & Branch 3 Test I pairs resolved as same-site/same-slot variants (p=0.009); 4C CH<->LA positional conservation (pos_r=+0.315, p=0.0085 > CH<->LB p=0.070)
 - [x] **phase_5_public_writeup** (2026-12-04T04:52:23Z): Drafted and QA-verified public GitHub release package for V3R1T4S Issue #373 (plain-language BLUF + technical summary comment and comprehensive 412-line technical dossier for AI agents and linguists) and updated README.md
+- [x] **branches_5_6_admin_and_ligatures** (2026-12-04T05:34:05Z): Completed Branches 5 & 6 in parallel (pure Python stdlib, zero semantic leakage): 5.1 Scribe<->CMS NMI=0.7714 (Z=+14.85, p=0.0002), 58.3% multi-scribe CMS bureaus; 5.2 HT multi-room scribe commodity portfolio beats room findspot (Jaccard 0.2764 vs 0.1796, p=0.0134), Casa Room 7 A-DU OR=28.96 (q=0.0162); 5.3 KU-RO tablets 41.87 cm^2 (p=0.0002), ligature rate drops Proto->LM IB (15.64%->8.93%, p=0.0013) as KU-RO emerges (0%->8.92%, p=0.0082); 6.1 124/162 SigLA A5xx/A6xx codes decoded (A606=*301+*311, A568=VIR+KA, A624=CYP+D); 6.2 high-power acrophony test rules out widespread tablet-local acrophony (p=0.104-0.380); 6.3 Class 1 phonetic ligatures carry fewer fractions than bare commodities (27.0% vs 41.8%, p=0.0071), tight OLE bundles (p=1.54e-15), strong site/room NMI (0.438/0.3414, p=0.0005)
 
 ## Sealed Splits
 - `branch1_splits_sha256`: `"73a84675ec069c06a3f303d8110a571897b687f8a5e3dd57432a6bbdf34597e5"`
@@ -57,6 +58,16 @@
 - **b4c_ch_la_pos_p:** `0.0085`
 - **public_comment_chars:** `12478`
 - **public_dossier_lines:** `412`
+- **b5_scribe_cms_nmi:** `0.7714`
+- **b5_multi_scribe_cms_pct:** `58.33`
+- **b5_ht_scribe_vs_room_p:** `0.0134`
+- **b5_kuro_median_cm2:** `41.87`
+- **b5_proto_to_lmib_lig_p:** `0.00131`
+- **b6_ligature_occs:** `464`
+- **b6_sigla_decoded:** `124`
+- **b6_acrophony_tablet_p:** `0.10439`
+- **b6_class1_vs_bare_frac_p:** `0.00708`
+- **b6_ligature_site_nmi:** `0.438`
 
 ## Generated Artifacts
 - `README.md`
@@ -99,3 +110,10 @@
 - `reports/branch4_structural_synthesis.md`
 - `public_release/GITHUB_ISSUE_373_COMMENT.md`
 - `public_release/V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER.md`
+- `branch5_admin_network/admin_network.py`
+- `branch6_ligatures/ligature_acrophony.py`
+- `reports/branch5_admin_network.md`
+- `reports/branch5_admin_network.json`
+- `reports/branch6_ligatures.md`
+- `reports/branch6_ligatures.json`
+- `reports/branch5_6_synthesis.md`
