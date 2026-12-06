@@ -1,0 +1,7 @@
+PROSPECTIVE_PREDICTIONS_FROZEN.json SHA-256 SEAL
+Frozen UTC: 2026-12-06T21:40:32Z
+File: branch16_qualification_and_prospective/PROSPECTIVE_PREDICTIONS_FROZEN.json
+Bytes: 31969
+SHA-256: 07f0c1ef1b8215b9246856839c8513dad5ef31e66262c12bb91a8f5babe2ffbd
+Predictions Frozen: k = 5
+Blindness Status: ZERO unseen transcriptions read (KN Zg 58 / Kanta et al. 2025 untouched).

@@ -1,0 +1,3618 @@
+{
+  "meta": {
+    "branch": "branch14_fable_hardening",
+    "seed": 20261203,
+    "runtime_sec": 140.18,
+    "stdlib_only": true,
+    "zero_semantic_leakage": true,
+    "prospective_blindness": true
+  },
+  "task_14_1": {
+    "task_14_1a_b4b1_circularity_audit": {
+      "original_with_contextual_fallbacks": {
+        "n_formula_docs": 45,
+        "n_multi_slot_all7": 19,
+        "n_strict_order_docs_all7": 16,
+        "n_multi_slot_core6": 17,
+        "n_strict_order_docs_core6": 17,
+        "all7_pairs_fwd": 37,
+        "all7_pairs_total": 40,
+        "all7_mono_rate": 0.925,
+        "core6_pairs_fwd": 35,
+        "core6_pairs_total": 35,
+        "core6_mono_rate": 1.0,
+        "core6_within_doc_perm_p_5k": 0.0002
+      },
+      "strict_lexical_identity_only": {
+        "n_formula_docs": 45,
+        "n_multi_slot_all7": 17,
+        "n_strict_order_docs_all7": 14,
+        "n_multi_slot_core6": 15,
+        "n_strict_order_docs_core6": 15,
+        "all7_pairs_fwd": 33,
+        "all7_pairs_total": 36,
+        "all7_mono_rate": 0.9167,
+        "core6_pairs_fwd": 31,
+        "core6_pairs_total": 31,
+        "core6_mono_rate": 1.0,
+        "core6_within_doc_perm_p_5k": 0.0002
+      },
+      "n_docs_changed": 3,
+      "changed_docs": [
+        {
+          "doc_id": "APZa2",
+          "site": "Apodoulou",
+          "orig_seq": [
+            "S4",
+            "S5"
+          ],
+          "strict_seq": [
+            "S5"
+          ],
+          "dropped_contextual_tokens": [
+            {
+              "token": "]NA-SI",
+              "orig_slot": "S4"
+            }
+          ]
+        },
+        {
+          "doc_id": "PKZa10",
+          "site": "Palaikastro",
+          "orig_seq": [
+            "S5",
+            "S6"
+          ],
+          "strict_seq": [
+            "S5"
+          ],
+          "dropped_contextual_tokens": [
+            {
+              "token": "SI-[",
+              "orig_slot": "S6"
+            }
+          ]
+        },
+        {
+          "doc_id": "PKZa8",
+          "site": "Palaikastro",
+          "orig_seq": [
+            "S2",
+            "S3",
+            "S4",
+            "S5"
+          ],
+          "strict_seq": [
+            "S2",
+            "S4"
+          ],
+          "dropped_contextual_tokens": [
+            {
+              "token": "JA-SA[",
+              "orig_slot": "S3"
+            },
+            {
+              "token": "I-PI[",
+              "orig_slot": "S5"
+            }
+          ]
+        }
+      ]
+    },
+    "task_14_1b_a_ja_stratification": {
+      "n_raw_witnesses": 37,
+      "edge_class_counts": {
+        "CONFIRMED_INITIAL": 14,
+        "UNKNOWN_LEFT_EDGE": 6,
+        "CONFIRMED_MEDIAL": 17
+      },
+      "n_strict_witnesses": 31,
+      "pooled_raw_fisher": {
+        "table": [
+          [
+            15,
+            6
+          ],
+          [
+            3,
+            13
+          ]
+        ],
+        "n": 37,
+        "p_two_sided": 0.00255,
+        "p_greater": 0.001863,
+        "p_less": 0.999856,
+        "odds_ratio": 10.8333
+      },
+      "pooled_strict_fisher": {
+        "table": [
+          [
+            12,
+            6
+          ],
+          [
+            2,
+            11
+          ]
+        ],
+        "n": 31,
+        "p_two_sided": 0.00944,
+        "p_greater": 0.005892,
+        "p_less": 0.999568,
+        "odds_ratio": 11.0
+      },
+      "cmh_raw_stratified_by_word_family": {
+        "n_strata_total": 3,
+        "n_strata_informative": 3,
+        "S_obs": 15,
+        "S_exp": 14.349,
+        "S_var": 0.8472,
+        "OR_MH": 2.0122,
+        "cmh_chi2": 0.5002,
+        "cmh_chi2_cc": 0.0269,
+        "exact_p_greater": 0.413333,
+        "exact_p_less": 0.894706,
+        "exact_p_two_sided_irwin": 0.59451,
+        "exact_p_two_sided_2min": 0.826667,
+        "per_stratum": [
+          {
+            "stratum": "S1",
+            "table": [
+              [
+                13,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "n": 15,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 0.933333,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S2",
+            "table": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "n": 5,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 0.6,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3",
+            "table": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "n": 17,
+            "p_two_sided": 0.191176,
+            "p_greater": 0.191176,
+            "p_less": 0.985294,
+            "odds_ratio": 7.3333
+          }
+        ]
+      },
+      "cmh_strict_stratified_by_word_family": {
+        "n_strata_total": 3,
+        "n_strata_informative": 2,
+        "S_obs": 12,
+        "S_exp": 11.6484,
+        "S_var": 0.4478,
+        "OR_MH": 2.2075,
+        "cmh_chi2": 0.2762,
+        "cmh_chi2_cc": 0.0,
+        "exact_p_greater": 0.543533,
+        "exact_p_less": 0.900254,
+        "exact_p_two_sided_irwin": 0.543533,
+        "exact_p_two_sided_2min": 1.0,
+        "per_stratum": [
+          {
+            "stratum": "S1",
+            "table": [
+              [
+                11,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "n": 13,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 0.923077,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S2",
+            "table": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "n": 4,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3",
+            "table": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            "n": 14,
+            "p_two_sided": 0.505495,
+            "p_greater": 0.505495,
+            "p_less": 0.934066,
+            "odds_ratio": 3.0
+          }
+        ]
+      },
+      "cmh_strict_position_ctrl_word_family_and_site": {
+        "n_strata_total": 17,
+        "n_strata_informative": 1,
+        "S_obs": 12,
+        "S_exp": 0.5,
+        "S_var": 0.25,
+        "OR_MH": "inf",
+        "cmh_chi2": 529.0,
+        "cmh_chi2_cc": 484.0,
+        "exact_p_greater": 0.5,
+        "exact_p_less": 1.0,
+        "exact_p_two_sided_irwin": 1.0,
+        "exact_p_two_sided_2min": 1.0,
+        "per_stratum": [
+          {
+            "stratum": "S1|Apodoulou",
+            "table": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S1|Iouktas",
+            "table": [
+              [
+                3,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 3,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S1|Kophinas",
+            "table": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S1|Palaikastro",
+            "table": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 2,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S1|Syme",
+            "table": [
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 4,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S1|Troullos",
+            "table": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S1|Zakros",
+            "table": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S2|Iouktas",
+            "table": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S2|Palaikastro",
+            "table": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "n": 3,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3|Iouktas",
+            "table": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "n": 4,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3|Knossos",
+            "table": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3|Palaikastro",
+            "table": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "n": 4,
+            "p_two_sided": 1.0,
+            "p_greater": 0.5,
+            "p_less": 1.0,
+            "odds_ratio": "inf"
+          },
+          {
+            "stratum": "S3|Platanos",
+            "table": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3|Poros Herakleiou",
+            "table": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3|Prassa",
+            "table": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3|Psykhro",
+            "table": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S3|Troullos",
+            "table": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          }
+        ]
+      },
+      "cmh_strict_palaikastro_ctrl_word_family_and_position": {
+        "n_strata_total": 5,
+        "n_strata_informative": 4,
+        "S_obs": 6,
+        "S_exp": 4.5833,
+        "S_var": 1.0991,
+        "OR_MH": 5.25,
+        "cmh_chi2": 1.826,
+        "cmh_chi2_cc": 0.7645,
+        "exact_p_greater": 0.188447,
+        "exact_p_less": 0.971402,
+        "exact_p_two_sided_irwin": 0.336174,
+        "exact_p_two_sided_2min": 0.376894,
+        "per_stratum": [
+          {
+            "stratum": "S1|CONFIRMED_INITIAL",
+            "table": [
+              [
+                2,
+                9
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "n": 12,
+            "p_two_sided": 1.0,
+            "p_greater": 0.833333,
+            "p_less": 1.0,
+            "odds_ratio": "inf"
+          },
+          {
+            "stratum": "S1|CONFIRMED_MEDIAL",
+            "table": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "n": 1,
+            "p_two_sided": 1.0,
+            "p_greater": 1.0,
+            "p_less": 1.0,
+            "odds_ratio": 0.0
+          },
+          {
+            "stratum": "S2|CONFIRMED_MEDIAL",
+            "table": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "n": 4,
+            "p_two_sided": 1.0,
+            "p_greater": 0.5,
+            "p_less": 1.0,
+            "odds_ratio": "inf"
+          },
+          {
+            "stratum": "S3|CONFIRMED_INITIAL",
+            "table": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "n": 2,
+            "p_two_sided": 1.0,
+            "p_greater": 0.5,
+            "p_less": 1.0,
+            "odds_ratio": "inf"
+          },
+          {
+            "stratum": "S3|CONFIRMED_MEDIAL",
+            "table": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                7
+              ]
+            ],
+            "n": 12,
+            "p_two_sided": 1.0,
+            "p_greater": 0.618182,
+            "p_less": 0.872727,
+            "odds_ratio": 1.75
+          }
+        ]
+      },
+      "site_ctrl_word_family_and_position_perm10k": {
+        "obs_chi2": 13.0326,
+        "p_perm": 0.37766,
+        "n_perm": 10000
+      },
+      "per_site_breakdown": {
+        "Apodoulou": {
+          "total": 1,
+          "A_total": 0,
+          "JA_total": 1,
+          "A_confirmed_init": 0,
+          "A_confirmed_med": 0,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 1,
+          "JA_confirmed_med": 0,
+          "JA_unknown_edge": 0
+        },
+        "Iouktas": {
+          "total": 11,
+          "A_total": 5,
+          "JA_total": 6,
+          "A_confirmed_init": 3,
+          "A_confirmed_med": 0,
+          "A_unknown_edge": 2,
+          "JA_confirmed_init": 1,
+          "JA_confirmed_med": 4,
+          "JA_unknown_edge": 1
+        },
+        "Knossos": {
+          "total": 1,
+          "A_total": 0,
+          "JA_total": 1,
+          "A_confirmed_init": 0,
+          "A_confirmed_med": 0,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 1,
+          "JA_unknown_edge": 0
+        },
+        "Kophinas": {
+          "total": 1,
+          "A_total": 1,
+          "JA_total": 0,
+          "A_confirmed_init": 1,
+          "A_confirmed_med": 0,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 0,
+          "JA_unknown_edge": 0
+        },
+        "Palaikastro": {
+          "total": 11,
+          "A_total": 6,
+          "JA_total": 5,
+          "A_confirmed_init": 3,
+          "A_confirmed_med": 3,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 3,
+          "JA_unknown_edge": 2
+        },
+        "Platanos": {
+          "total": 1,
+          "A_total": 0,
+          "JA_total": 1,
+          "A_confirmed_init": 0,
+          "A_confirmed_med": 0,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 1,
+          "JA_unknown_edge": 0
+        },
+        "Poros Herakleiou": {
+          "total": 1,
+          "A_total": 1,
+          "JA_total": 0,
+          "A_confirmed_init": 0,
+          "A_confirmed_med": 1,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 0,
+          "JA_unknown_edge": 0
+        },
+        "Prassa": {
+          "total": 1,
+          "A_total": 1,
+          "JA_total": 0,
+          "A_confirmed_init": 0,
+          "A_confirmed_med": 1,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 0,
+          "JA_unknown_edge": 0
+        },
+        "Psykhro": {
+          "total": 1,
+          "A_total": 0,
+          "JA_total": 1,
+          "A_confirmed_init": 0,
+          "A_confirmed_med": 0,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 1,
+          "JA_unknown_edge": 0
+        },
+        "Syme": {
+          "total": 5,
+          "A_total": 5,
+          "JA_total": 0,
+          "A_confirmed_init": 4,
+          "A_confirmed_med": 0,
+          "A_unknown_edge": 1,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 0,
+          "JA_unknown_edge": 0
+        },
+        "Troullos": {
+          "total": 2,
+          "A_total": 1,
+          "JA_total": 1,
+          "A_confirmed_init": 1,
+          "A_confirmed_med": 0,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 1,
+          "JA_unknown_edge": 0
+        },
+        "Zakros": {
+          "total": 1,
+          "A_total": 1,
+          "JA_total": 0,
+          "A_confirmed_init": 0,
+          "A_confirmed_med": 1,
+          "A_unknown_edge": 0,
+          "JA_confirmed_init": 0,
+          "JA_confirmed_med": 0,
+          "JA_unknown_edge": 0
+        }
+      },
+      "witnesses_37_audited": [
+        {
+          "doc_id": "APZa1",
+          "site": "Apodoulou",
+          "context": "",
+          "slot": "S1",
+          "token": "JA-TA-I-*301-U-JA",
+          "prefix": "JA",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘱𐘳𐘚𐙕𐘉𐘱𐄁𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa12",
+          "site": "Iouktas",
+          "context": "LMI",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": false,
+          "prev_token": "[?]-[?]",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "UNKNOWN_LEFT_EDGE",
+          "edge_reason": "preceded_by_lacuna_or_num:[?]-[?]",
+          "kaphtor_trans_head": "𐝫𐝫𐝫𐄁𐘱𐘞𐘞𐘴𐘋𐄁𐘚𐘠𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa16",
+          "site": "Iouktas",
+          "context": "MM III B–LM I",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "]*123",
+          "prev_last_sign": "*123",
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:]*123",
+          "kaphtor_trans_head": "𐝫𐙌𐄁𐘱𐘞𐘞𐘴\n𐘋𐄁𐘉𐘅𐘘𐘾𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa2",
+          "site": "Iouktas",
+          "context": "MM III – LM I",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘆𐘸𐘹𐄁𐘱𐘞𐘞𐘴𐝫𐘋𐄁𐘉𐘅𐘾𐘅𐝫𐘤𐝫𐄁𐝫𐘚𐘢𐘅𐙁𐄁\n𐘤𐘘",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa2",
+          "site": "Iouktas",
+          "context": "MM III – LM I",
+          "slot": "S2",
+          "token": "JA-DI-KI-TU",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-TA-I-*301-WA-JA",
+          "prev_last_sign": "JA",
+          "prev_vowel": "a",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:A-TA-I-*301-WA-JA",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘆𐘸𐘹𐄁𐘱𐘞𐘞𐘴𐝫𐘋𐄁𐘉𐘅𐘾𐘅𐝫𐘤𐝫𐄁𐝫𐘚𐘢𐘅𐙁𐄁\n𐘤𐘘",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa2",
+          "site": "Iouktas",
+          "context": "MM III – LM I",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "JA-DI-KI-TU",
+          "prev_last_sign": "TU",
+          "prev_vowel": "u",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:JA-DI-KI-TU",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘆𐘸𐘹𐄁𐘱𐘞𐘞𐘴𐝫𐘋𐄁𐘉𐘅𐘾𐘅𐝫𐘤𐝫𐄁𐝫𐘚𐘢𐘅𐙁𐄁\n𐘤𐘘",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa3",
+          "site": "Iouktas",
+          "context": "",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐄁𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐙄𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa6",
+          "site": "Iouktas",
+          "context": "LMIA",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "I-NA-TA-I-ZU-DI-SI-KA",
+          "prev_last_sign": "KA",
+          "prev_vowel": "a",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:I-NA-TA-I-ZU-DI-SI-KA",
+          "kaphtor_trans_head": "𐘳𐘅𐘚𐙕𐘉𐘠𐘯𐄁𐘚𐘅𐘳𐘚𐙀𐘆𐘤𐘾𐄁𐘱𐘞𐘞𐘴𐘋𐄁",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa7",
+          "site": "Iouktas",
+          "context": "LMI",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘠𐙭𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa8",
+          "site": "Iouktas",
+          "context": "LMI",
+          "slot": "S1",
+          "token": "A-NA-TI-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": true,
+          "left_intact": false,
+          "prev_token": "<LACUNA_LEFT>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "UNKNOWN_LEFT_EDGE",
+          "edge_reason": "kaphtor_trans_left_break",
+          "kaphtor_trans_head": "𐝫𐘇𐘅𐘠𐙕𐘮𐘱𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZa9",
+          "site": "Iouktas",
+          "context": "",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘱𐘞𐘞𐝫𐘴𐘋\n𐄁𐘉𐘅𐘾𐝫𐘅𐘤",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "IOZb10",
+          "site": "Iouktas",
+          "context": "LMI",
+          "slot": "S3",
+          "token": "A-SA-SA-RA-ME",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": true,
+          "left_intact": false,
+          "prev_token": "<LACUNA_LEFT>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "UNKNOWN_LEFT_EDGE",
+          "edge_reason": "kaphtor_trans_left_break",
+          "kaphtor_trans_head": "𐝫𐘇𐘞𐘞𐘴𐘋",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "KNZa10",
+          "site": "Knossos",
+          "context": "LMIA",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-MA-NA",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "]TA-NU-MU-TI",
+          "prev_last_sign": "TI",
+          "prev_vowel": "i",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:]TA-NU-MU-TI",
+          "kaphtor_trans_head": "𐝫𐘳𐘯𐘕𐘠𐄁𐘱𐘞𐘞𐘴𐙁\n𐘅𐄁𐘀𐘮𐝫𐘬𐘮𐘄𐄁𐘚𐘱𐝫",
+          "sigla_word_flag": [
+            2,
+            0
+          ],
+          "sigla_first_pos": 1
+        },
+        {
+          "doc_id": "KOZa1",
+          "site": "Kophinas",
+          "context": "LMIB",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱\n𐘹𐘘𐘞𐄁𐘬𐙦𐘙𐄁𐘚𐘀\n𐘇𐄁𐘉𐘅𐘾𐘅𐘤𐄁𐘚\n𐘢𐘅𐙁𐄁𐘤𐘘𐘃",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa11",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-E",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫𐄁\n𐄁𐝫𐘙𐄁𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁𐘇\n𐘞𐘞𐘴𐘋𐄁𐘉",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa11",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S2",
+          "token": "A-DI-KI-TE-TE",
+          "prefix": "A",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-TA-I-*301-WA-E",
+          "prev_last_sign": "E",
+          "prev_vowel": "e",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:A-TA-I-*301-WA-E",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫𐄁\n𐄁𐝫𐘙𐄁𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁𐘇\n𐘞𐘞𐘴𐘋𐄁𐘉",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa11",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S3",
+          "token": "A-SA-SA-RA-ME",
+          "prefix": "A",
+          "token_index": 5,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-KO-A-NE",
+          "prev_last_sign": "NE",
+          "prev_vowel": "e",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:A-KO-A-NE",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫𐄁\n𐄁𐝫𐘙𐄁𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁𐘇\n𐘞𐘞𐘴𐘋𐄁𐘉",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa12",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘇𐘆𐘸𐘃𐝫\n𐝫𐘘𐝫𐝫𐘴𐘋𐝫\n𐝫𐘇𐝫𐝫𐘗𐄁𐘉𐘅𐘘𐘾𐝫𐝫𐘱𐘤\n",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa12",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S2",
+          "token": "A-DI-KI-TE",
+          "prefix": "A",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-TA-I-*301-WA-JA",
+          "prev_last_sign": "JA",
+          "prev_vowel": "a",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:A-TA-I-*301-WA-JA",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘇𐘆𐘸𐘃𐝫\n𐝫𐘘𐝫𐝫𐘴𐘋𐝫\n𐝫𐘇𐝫𐝫𐘗𐄁𐘉𐘅𐘘𐘾𐝫𐝫𐘱𐘤\n",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa14",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S3",
+          "token": "JA-SA-SA",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "]-TU-ME-I",
+          "prev_last_sign": "I",
+          "prev_vowel": "i",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:]-TU-ME-I",
+          "kaphtor_trans_head": "𐝫𐘹𐘋𐘚𐄁𐘱𐘞𐘞𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa15",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S2",
+          "token": "JA-DI-KI-TE-TE-DU-PU₂-RE",
+          "prefix": "JA",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": true,
+          "left_intact": false,
+          "prev_token": "<LACUNA_LEFT>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "UNKNOWN_LEFT_EDGE",
+          "edge_reason": "kaphtor_trans_left_break",
+          "kaphtor_trans_head": "𐝫𐘱𐘆𐘸𐘃𐘃𐘬𐘜𐘙𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa27",
+          "site": "Palaikastro",
+          "context": "Neopalatial",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 1,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": false,
+          "prev_token": "[…]",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "UNKNOWN_LEFT_EDGE",
+          "edge_reason": "preceded_by_lacuna_or_num:[…]",
+          "kaphtor_trans_head": "𐝫𐄁𐘱𐘞𐘞𐘴𐘋𐄁𐘉𐘅𐘾𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa4",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S3",
+          "token": "A-SA-SA-RA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘞𐘞𐘴𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa8",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S2",
+          "token": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+          "prefix": "JA",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "PA₃-E",
+          "prev_last_sign": "E",
+          "prev_vowel": "e",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:PA₃-E",
+          "kaphtor_trans_head": "𐝫𐘯𐄁𐘰𐘡𐄁𐘱𐘆𐘸𐘃𐘃𐙛𐘜𐘙𐄁𐘹𐘋𐘚\n𐘱𐘞𐝫𐘉𐘅𐘾𐘅𐘤𐝫\n𐘚𐘢𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PKZa8",
+          "site": "Palaikastro",
+          "context": "",
+          "slot": "S3",
+          "token": "JA-SA",
+          "prefix": "JA",
+          "token_index": 4,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "TU-ME-I",
+          "prev_last_sign": "I",
+          "prev_vowel": "i",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:TU-ME-I",
+          "kaphtor_trans_head": "𐝫𐘯𐄁𐘰𐘡𐄁𐘱𐘆𐘸𐘃𐘃𐙛𐘜𐘙𐄁𐘹𐘋𐘚\n𐘱𐘞𐝫𐘉𐘅𐘾𐘅𐘤𐝫\n𐘚𐘢𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PLZf1",
+          "site": "Platanos",
+          "context": "LMI",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 3,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "U-QE-TI",
+          "prev_last_sign": "TI",
+          "prev_vowel": "i",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:U-QE-TI",
+          "kaphtor_trans_head": "𐝫𐘳𐄁𐘣𐘃𐘱𐘕𐄁𐘉𐘿𐘠𐄁𐘱𐘞𐘞𐘴𐘋𐄁𐘳𐘯𐘝𐘸𐘅𐄁𐘝𐘯𐘝𐄁𐝫𐘚𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "POZc1",
+          "site": "Poros Herakleiou",
+          "context": "LMIIIA1–2",
+          "slot": "S3",
+          "token": "RI-QE-TI-A-SA-SA-RA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "RI-QE-TI",
+          "prev_last_sign": "TI",
+          "prev_vowel": "i",
+          "is_fused_medial": true,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "fused_compound_after_RI-QE-TI",
+          "kaphtor_trans_head": "𐘭𐘿𐘠𐘇𐘞𐘞𐘴𐝫𐄁",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PRZa1",
+          "site": "Prassa",
+          "context": "LMIA",
+          "slot": "S3",
+          "token": "A-SA-SA-RA-ME",
+          "prefix": "A",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "SE-TO-I-JA",
+          "prev_last_sign": "JA",
+          "prev_vowel": "a",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:SE-TO-I-JA",
+          "kaphtor_trans_head": "𐘳𐘅𐘲𐘃𐝫𐘥\n𐘈𐘄𐘚𐘱\n𐘇𐘞𐘞𐘴𐘋",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "PSZa2",
+          "site": "Psykhro",
+          "context": "MM III–LM I",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 3,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "[…]-JA-(TI/E)",
+          "prev_last_sign": "TI/E",
+          "prev_vowel": "e",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:[…]-JA-(TI/E)",
+          "kaphtor_trans_head": "𐝫𐘙𐘚𐘥\n𐘳𐘅𐘚𐙕𐘠𐄁𐝫𐄌𐝫𐘱𐘠𐄁𐘱𐘞𐘞𐘴𐘋𐄁",
+          "sigla_word_flag": [
+            0,
+            0
+          ],
+          "sigla_first_pos": 9
+        },
+        {
+          "doc_id": "SYZa1",
+          "site": "Syme",
+          "context": "MMIIIB",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": true,
+          "left_intact": false,
+          "prev_token": "<LACUNA_LEFT>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "UNKNOWN_LEFT_EDGE",
+          "edge_reason": "kaphtor_trans_left_break",
+          "kaphtor_trans_head": "𐝫𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘚𐘀𐘻𐄁𐘱𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "SYZa2",
+          "site": "Syme",
+          "context": "LMI",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘲𐙁𐘹𐙋𐄇\n𐘉𐘅𐘾𐘅𐘤𐙖\n𐘇𐘱",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "SYZa3",
+          "site": "Syme",
+          "context": "MM IIIB terminus post quem",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐝫𐘾𐘅𐝫𐘤𐘘𐘃",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "SYZa4",
+          "site": "Syme",
+          "context": "LMIA",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘚𐘩𐘁𐄁𐘰𐘝𐘣",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "SYZa8",
+          "site": "Syme",
+          "context": "LMIA",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐝫𐘚𐙕𐘮𐘱𐄁𐘱𐘱𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "TLZa1",
+          "site": "Troullos",
+          "context": "",
+          "slot": "S1",
+          "token": "A-TA-I-*301-WA-JA",
+          "prefix": "A",
+          "token_index": 0,
+          "is_initial_raw": true,
+          "is_initial_strict": true,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "<START>",
+          "prev_last_sign": null,
+          "prev_vowel": null,
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_INITIAL",
+          "edge_reason": "pos0_intact_left_margin",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘵𐘲𐘌𐘙𐄁\n𐘱𐘞𐘞𐘴𐘋𐘉𐘅𐘾𐘅𐘤𐝫\n𐝫𐘅𐙁𐘤𐘘𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "TLZa1",
+          "site": "Troullos",
+          "context": "",
+          "slot": "S3",
+          "token": "JA-SA-SA-RA-ME",
+          "prefix": "JA",
+          "token_index": 2,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "O-SU-QA-RE",
+          "prev_last_sign": "RE",
+          "prev_vowel": "e",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:O-SU-QA-RE",
+          "kaphtor_trans_head": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘵𐘲𐘌𐘙𐄁\n𐘱𐘞𐘞𐘴𐘋𐘉𐘅𐘾𐘅𐘤𐝫\n𐝫𐘅𐙁𐘤𐘘𐝫",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        },
+        {
+          "doc_id": "ZAZb3",
+          "site": "Zakros",
+          "context": "LMIB",
+          "slot": "S1",
+          "token": "A-TA-I-*301-DE-KA",
+          "prefix": "A",
+          "token_index": 5,
+          "is_initial_raw": false,
+          "is_initial_strict": false,
+          "left_broken_in_transcription": false,
+          "left_intact": true,
+          "prev_token": "A-SE",
+          "prev_last_sign": "SE",
+          "prev_vowel": "e",
+          "is_fused_medial": false,
+          "edge_class": "CONFIRMED_MEDIAL",
+          "edge_reason": "preceded_by_word:A-SE",
+          "kaphtor_trans_head": "𐙍𐄒𐄈𐘆𐘆𐘾𐘈𐄁𐘇𐘞𐘕𐘗𐄁𐘇𐘈\n𐘇𐘳𐘚𐙕𐘦𐘾𐄁𐘇𐘙𐘢𐘙𐘅𐄁𐘠𐘠𐙂",
+          "sigla_word_flag": null,
+          "sigla_first_pos": null
+        }
+      ]
+    }
+  },
+  "task_14_2": {
+    "task_14_2a_kiro_empirical_null": {
+      "ht_integer_distribution": {
+        "n_all_ge1": 786,
+        "mult5_all_pct": 27.23,
+        "mult10_all_pct": 17.68,
+        "n_ge5": 422,
+        "mult5_ge5_pct": 50.71,
+        "mult10_ge5_pct": 32.94,
+        "n_ge10": 294,
+        "mult10_ge10_pct": 47.28
+      },
+      "observed_strict_5_pairs": {
+        "pairs": [
+          {
+            "tablet": "HT 15",
+            "delivered": 570,
+            "kiro": 400,
+            "sum": 970,
+            "mult5": true,
+            "mult10": true
+          },
+          {
+            "tablet": "HT 34",
+            "delivered": 70,
+            "kiro": 30,
+            "sum": 100,
+            "mult5": true,
+            "mult10": true
+          },
+          {
+            "tablet": "HT 88",
+            "delivered": 20,
+            "kiro": 6,
+            "sum": 26,
+            "mult5": false,
+            "mult10": false
+          },
+          {
+            "tablet": "HT 94",
+            "delivered": 110,
+            "kiro": 5,
+            "sum": 115,
+            "mult5": true,
+            "mult10": false
+          },
+          {
+            "tablet": "HT 123+124b",
+            "delivered": 20,
+            "kiro": 5,
+            "sum": 25,
+            "mult5": true,
+            "mult10": false
+          }
+        ],
+        "obs_mult5": 4,
+        "obs_mult10": 2
+      },
+      "uniform_shift_baseline_analytic": {
+        "p_hit_m5": 0.2,
+        "p_ge4_of_5_m5": 0.00672,
+        "p_hit_m10": 0.1,
+        "p_ge2_of_5_m10": 0.08146
+      },
+      "empirical_ht_all_ge1": {
+        "exact_single_pair_p_hit_m5": 0.18194,
+        "exact_analytic_binom_p_ge4_m5": 0.00468,
+        "mc_10k_p_ge4_m5": 0.005,
+        "exact_single_pair_p_hit_m10": 0.07606,
+        "exact_analytic_binom_p_ge2_m10": 0.04954,
+        "mc_10k_p_ge2_m10": 0.0529
+      },
+      "empirical_ht_ge5": {
+        "exact_single_pair_p_hit_m5": 0.31437,
+        "exact_analytic_binom_p_ge4_m5": 0.03655,
+        "mc_10k_p_ge4_m5": 0.035,
+        "exact_single_pair_p_hit_m10": 0.17039,
+        "exact_analytic_binom_p_ge2_m10": 0.20346,
+        "mc_10k_p_ge2_m10": 0.1997
+      },
+      "empirical_ht_size_matched_pm50pct": {
+        "per_pair_pools": [
+          {
+            "tablet": "HT 15",
+            "d_obs": 570,
+            "k_obs": 400,
+            "pool_d_n": 12,
+            "pool_k_n": 17,
+            "pool_d_m5_pct": 66.67,
+            "pool_k_m5_pct": 64.71,
+            "exact_pair_hit_m5": 0.4608,
+            "exact_pair_hit_m10": 0.2941
+          },
+          {
+            "tablet": "HT 34",
+            "d_obs": 70,
+            "k_obs": 30,
+            "pool_d_n": 67,
+            "pool_k_n": 127,
+            "pool_d_m5_pct": 49.25,
+            "pool_k_m5_pct": 55.91,
+            "exact_pair_hit_m5": 0.3321,
+            "exact_pair_hit_m10": 0.2005
+          },
+          {
+            "tablet": "HT 88",
+            "d_obs": 20,
+            "k_obs": 6,
+            "pool_d_n": 183,
+            "pool_k_n": 226,
+            "pool_d_m5_pct": 62.84,
+            "pool_k_m5_pct": 21.24,
+            "exact_pair_hit_m5": 0.2125,
+            "exact_pair_hit_m10": 0.0592
+          },
+          {
+            "tablet": "HT 94",
+            "d_obs": 110,
+            "k_obs": 5,
+            "pool_d_n": 49,
+            "pool_k_n": 202,
+            "pool_d_m5_pct": 46.94,
+            "pool_k_m5_pct": 23.76,
+            "exact_pair_hit_m5": 0.2144,
+            "exact_pair_hit_m10": 0.0837
+          },
+          {
+            "tablet": "HT 123+124b",
+            "d_obs": 20,
+            "k_obs": 5,
+            "pool_d_n": 183,
+            "pool_k_n": 202,
+            "pool_d_m5_pct": 62.84,
+            "pool_k_m5_pct": 23.76,
+            "exact_pair_hit_m5": 0.2244,
+            "exact_pair_hit_m10": 0.0577
+          }
+        ],
+        "mean_pair_p_hit_m5": 0.28884,
+        "exact_poisson_binom_p_ge4_m5": 0.02348,
+        "mc_10k_p_ge4_m5": 0.0238,
+        "mean_pair_p_hit_m10": 0.13904,
+        "exact_poisson_binom_p_ge2_m10": 0.13678,
+        "mc_10k_p_ge2_m10": 0.1341
+      }
+    },
+    "task_14_2b_kuro_attainability_proof": {
+      "partition": {
+        "total_sections": 45,
+        "strictly_preserved": 15,
+        "damaged": 30,
+        "sp_integer_only": 12,
+        "sp_fraction_dependent": 3
+      },
+      "sp_integer_only_verification": {
+        "n_closing": 7,
+        "n_non_closing": 5,
+        "non_closing_sections": [
+          {
+            "section_id": "HT118#col_main",
+            "doc_id": "HT118",
+            "item_sum": 35,
+            "total": 30,
+            "discrepancy_total_minus_sum": -5,
+            "closes": false
+          },
+          {
+            "section_id": "HT119#sec1",
+            "doc_id": "HT119",
+            "item_sum": 159,
+            "total": 160,
+            "discrepancy_total_minus_sum": 1,
+            "closes": false
+          },
+          {
+            "section_id": "HT88#sec1",
+            "doc_id": "HT88",
+            "item_sum": 39,
+            "total": 6,
+            "discrepancy_total_minus_sum": -33,
+            "closes": false
+          },
+          {
+            "section_id": "HT94a#sec1",
+            "doc_id": "HT94a",
+            "item_sum": 111,
+            "total": 110,
+            "discrepancy_total_minus_sum": -1,
+            "closes": false
+          },
+          {
+            "section_id": "ZA15b#sec1",
+            "doc_id": "ZA15b",
+            "item_sum": 3,
+            "total": 78,
+            "discrepancy_total_minus_sum": 75,
+            "closes": false
+          }
+        ]
+      },
+      "sp_fraction_dependent_verification": {
+        "n_closing_all_4_tables": 2,
+        "n_non_closing": 1,
+        "sections": [
+          {
+            "section_id": "HT104#sec1",
+            "unique_fractions": [
+              "J"
+            ],
+            "closes_all_4_standard_tables": true
+          },
+          {
+            "section_id": "HT123+124a#col_OLIV",
+            "unique_fractions": [
+              "J"
+            ],
+            "closes_all_4_standard_tables": true
+          },
+          {
+            "section_id": "HT9a#sec1",
+            "unique_fractions": [
+              "E",
+              "J",
+              "JE"
+            ],
+            "closes_all_4_standard_tables": false
+          }
+        ]
+      },
+      "ht9a_algebraic_impossibility": {
+        "ht9a_equation": "2*J + 1*E = 2",
+        "ht104_equation": "2*J = 1  ==>  J = 1/2",
+        "implied_E_under_ht104": "1",
+        "n_solutions_with_0_lt_E_lt_J_le_half_den_le_60": 0,
+        "n_solutions_with_0_lt_E_lt_J_lt_1_den_le_60_ignoring_ht104": 367,
+        "n_joint_solutions_closing_ht9a_and_ht104_with_0_lt_E_lt_J_lt_1": 0,
+        "proof_summary": "HT 9a#sec1 yields 29 + 3J + 2E = 31 + J + E <=> 2J + E = 2. For any 0 < E < J <= 1/2, 2J + E < 3/2 < 2 (zero solutions). Even relaxing J <= 1/2 to 0 < E < J < 1, SP tablet HT 104#sec1 uniquely forces 2J = 1 => J = 1/2, which implies E = 1 (violating 0 < E < 1). Thus no fraction table can close HT 9a without breaking HT 104."
+      },
+      "p2_ha_preservation_check": {
+        "n_ha_sections": 2,
+        "sections": [
+          {
+            "section_id": "HT123+124a#col_*308",
+            "strictly_preserved": false,
+            "equation": "-1*H + 1*A == -1/4"
+          },
+          {
+            "section_id": "HT123+124b#sec1",
+            "strictly_preserved": false,
+            "equation": "0*H + 1*A == -347/40"
+          }
+        ],
+        "all_ha_sections_damaged": true
+      },
+      "formal_verdict": "PROVED-HERE",
+      "verdict_statement": "Relative to the pinned Kaphtor/Navarre/SigLA corpora, Full Win (>=11/12 or >=15/15 SP), p2 (SP H/A discrimination), and p3 (fraction-value fitting gain on SP sections) on linear-a-kuro-arithmetic are mathematically unattainable by fraction-value fitting."
+    }
+  },
+  "task_14_3": {
+    "task_14_3a_generic_ledger_syntax": {
+      "shared_5class_alphabet": [
+        "WORD",
+        "NUMERAL",
+        "FRACTION",
+        "LOGOGRAM",
+        "DIVIDER"
+      ],
+      "ht_5class_5fold_cv": {
+        "n_docs": 204,
+        "n_tokens": 3525,
+        "bigram_ce_bits": 1.2394,
+        "trigram_ce_bits": 1.2095
+      },
+      "targets_5class": {
+        "Zakros_LA": {
+          "corpus": "Zakros_LA",
+          "n_docs": 37,
+          "n_tokens": 500,
+          "ht_bigram_ce_bits": 1.2274,
+          "ht_trigram_ce_bits": 1.2087,
+          "transition_jsd_vs_ht_bits": 0.0174,
+          "shuffled_5k_bigram_ce_mean": 4.2074,
+          "shuffled_5k_bigram_ce_sd": 0.1472,
+          "ce_reduction_vs_shuffled_bits": 2.98,
+          "z_vs_shuffled": -20.25,
+          "p_vs_shuffled_5k": 0.0002
+        },
+        "CH_Archives_All": {
+          "corpus": "CH_Archives_All",
+          "n_docs": 79,
+          "n_tokens": 599,
+          "ht_bigram_ce_bits": 1.9948,
+          "ht_trigram_ce_bits": 1.927,
+          "transition_jsd_vs_ht_bits": 0.1928,
+          "shuffled_5k_bigram_ce_mean": 4.175,
+          "shuffled_5k_bigram_ce_sd": 0.127,
+          "ce_reduction_vs_shuffled_bits": 2.1802,
+          "z_vs_shuffled": -17.17,
+          "p_vs_shuffled_5k": 0.0002
+        },
+        "CH_Archives_NumeralBearing": {
+          "corpus": "CH_Archives_NumeralBearing",
+          "n_docs": 57,
+          "n_tokens": 520,
+          "ht_bigram_ce_bits": 2.0712,
+          "ht_trigram_ce_bits": 2.0299,
+          "transition_jsd_vs_ht_bits": 0.1874,
+          "shuffled_5k_bigram_ce_mean": 4.2556,
+          "shuffled_5k_bigram_ce_sd": 0.136,
+          "ce_reduction_vs_shuffled_bits": 2.1844,
+          "z_vs_shuffled": -16.06,
+          "p_vs_shuffled_5k": 0.0002
+        },
+        "Generic_Alternating_Ledger_Null": {
+          "corpus": "Generic_Alternating_Ledger_Null",
+          "n_docs": 148,
+          "n_tokens": 1962,
+          "ht_bigram_ce_bits": 0.9977,
+          "ht_trigram_ce_bits": 1.0955,
+          "transition_jsd_vs_ht_bits": 0.1151,
+          "shuffled_5k_bigram_ce_mean": 4.207,
+          "shuffled_5k_bigram_ce_sd": 0.0704,
+          "ce_reduction_vs_shuffled_bits": 3.2093,
+          "z_vs_shuffled": -45.57,
+          "p_vs_shuffled_5k": 0.0002
+        }
+      },
+      "reference_11class_ht_to_za": {
+        "ht_5fold_cv_bigram_ce_bits": 1.6696,
+        "ht_5fold_cv_trigram_ce_bits": 1.6508,
+        "za_ht_bigram_ce_bits": 1.5682,
+        "za_ht_trigram_ce_bits": 1.5666,
+        "za_transition_jsd_vs_ht_bits": 0.068
+      }
+    },
+    "task_14_3b_ch_archival_numerals": {
+      "CH_Archives": {
+        "n_clean_integers": 104,
+        "eq_1_pct": 22.12,
+        "mult5_all_pct": 50.96,
+        "mult10_all_pct": 47.12,
+        "n_ge5": 75,
+        "mult5_ge5_pct": 70.67,
+        "n_ge10": 72,
+        "mult10_ge10_pct": 68.06,
+        "median": 40.0,
+        "max": 7000
+      },
+      "LA_HT_Tablets": {
+        "n_clean_integers": 786,
+        "eq_1_pct": 23.79,
+        "mult5_all_pct": 27.23,
+        "mult10_all_pct": 17.68,
+        "n_ge5": 422,
+        "mult5_ge5_pct": 50.71,
+        "n_ge10": 294,
+        "mult10_ge10_pct": 47.28,
+        "median": 5.0,
+        "max": 3000
+      }
+    },
+    "task_14_3c_lb_syllabic_twins": {
+      "size_equalized_N": 717,
+      "LA_Admin_SigLA": {
+        "n_tokens": 717,
+        "n_types": 492,
+        "full": {
+          "H_sign_raw": 5.7282,
+          "H_sign_MM": 5.7652,
+          "H_init_raw": 5.1456,
+          "H_init_MM": 5.218,
+          "H_final_raw": 5.522,
+          "H_final_MM": 5.6005,
+          "TTR": 0.6862,
+          "n_types": 492.0
+        },
+        "size_equalized_N": 717,
+        "size_equalized_mean": {
+          "H_sign_raw": 5.7282,
+          "H_sign_MM": 5.7652,
+          "H_init_raw": 5.1456,
+          "H_init_MM": 5.218,
+          "H_final_raw": 5.522,
+          "H_final_MM": 5.6005,
+          "TTR": 0.6862,
+          "n_types": 492.0
+        },
+        "size_equalized_sd": {
+          "H_sign_raw": 0.0,
+          "H_sign_MM": 0.0,
+          "H_init_raw": 0.0,
+          "H_init_MM": 0.0,
+          "H_final_raw": 0.0,
+          "H_final_MM": 0.0,
+          "TTR": 0.0,
+          "n_types": 0.0
+        }
+      },
+      "LA_Admin_Kaphtor": {
+        "n_tokens": 875,
+        "n_types": 578,
+        "full": {
+          "H_sign_raw": 5.8235,
+          "H_sign_MM": 5.8577,
+          "H_init_raw": 5.39,
+          "H_init_MM": 5.4626,
+          "H_final_raw": 5.5401,
+          "H_final_MM": 5.606,
+          "TTR": 0.6606,
+          "n_types": 578.0
+        },
+        "size_equalized_N": 717,
+        "size_equalized_mean": {
+          "H_sign_raw": 5.8126,
+          "H_sign_MM": 5.8521,
+          "H_init_raw": 5.3681,
+          "H_init_MM": 5.4519,
+          "H_final_raw": 5.5199,
+          "H_final_MM": 5.5964,
+          "TTR": 0.6867,
+          "n_types": 492.385
+        },
+        "size_equalized_sd": {
+          "H_sign_raw": 0.0142,
+          "H_sign_MM": 0.0148,
+          "H_init_raw": 0.0272,
+          "H_init_MM": 0.0282,
+          "H_final_raw": 0.0236,
+          "H_final_MM": 0.025,
+          "TTR": 0.0074,
+          "n_types": 5.3196
+        }
+      },
+      "LB_Full_DAMOS": {
+        "n_tokens": 7881,
+        "n_types": 2905,
+        "full": {
+          "H_sign_raw": 5.6418,
+          "H_sign_MM": 5.6442,
+          "H_init_raw": 5.0883,
+          "H_init_MM": 5.0948,
+          "H_final_raw": 4.8811,
+          "H_final_MM": 4.8877,
+          "TTR": 0.3686,
+          "n_types": 2905.0
+        },
+        "size_equalized_N": 717,
+        "size_equalized_mean": {
+          "H_sign_raw": 5.6155,
+          "H_sign_MM": 5.6388,
+          "H_init_raw": 5.0203,
+          "H_init_MM": 5.0785,
+          "H_final_raw": 4.8119,
+          "H_final_MM": 4.8639,
+          "TTR": 0.6475,
+          "n_types": 464.28
+        },
+        "size_equalized_sd": {
+          "H_sign_raw": 0.0237,
+          "H_sign_MM": 0.024,
+          "H_init_raw": 0.0563,
+          "H_init_MM": 0.0573,
+          "H_final_raw": 0.0511,
+          "H_final_MM": 0.0523,
+          "TTR": 0.0158,
+          "n_types": 11.3058
+        }
+      },
+      "LB_NameHeavy_KNAs_KNV_PYAn_PYJn_PYCn": {
+        "n_tokens": 1105,
+        "n_types": 633,
+        "full": {
+          "H_sign_raw": 5.4636,
+          "H_sign_MM": 5.4775,
+          "H_init_raw": 4.8585,
+          "H_init_MM": 4.8938,
+          "H_final_raw": 4.4637,
+          "H_final_MM": 4.495,
+          "TTR": 0.5729,
+          "n_types": 633.0
+        },
+        "size_equalized_N": 717,
+        "size_equalized_mean": {
+          "H_sign_raw": 5.4552,
+          "H_sign_MM": 5.476,
+          "H_init_raw": 4.8358,
+          "H_init_MM": 4.8896,
+          "H_final_raw": 4.4417,
+          "H_final_MM": 4.4856,
+          "TTR": 0.6216,
+          "n_types": 445.72
+        },
+        "size_equalized_sd": {
+          "H_sign_raw": 0.0138,
+          "H_sign_MM": 0.0138,
+          "H_init_raw": 0.0377,
+          "H_init_MM": 0.0379,
+          "H_final_raw": 0.0338,
+          "H_final_MM": 0.0347,
+          "TTR": 0.0114,
+          "n_types": 8.2011
+        }
+      },
+      "LB_NonNameHeavy": {
+        "n_tokens": 6776,
+        "n_types": 2432,
+        "full": {
+          "H_sign_raw": 5.6483,
+          "H_sign_MM": 5.6511,
+          "H_init_raw": 5.0742,
+          "H_init_MM": 5.0816,
+          "H_final_raw": 4.885,
+          "H_final_MM": 4.8926,
+          "TTR": 0.3589,
+          "n_types": 2432.0
+        },
+        "size_equalized_N": 717,
+        "size_equalized_mean": {
+          "H_sign_raw": 5.6264,
+          "H_sign_MM": 5.65,
+          "H_init_raw": 5.0083,
+          "H_init_MM": 5.0663,
+          "H_final_raw": 4.8213,
+          "H_final_MM": 4.8737,
+          "TTR": 0.6167,
+          "n_types": 442.14
+        },
+        "size_equalized_sd": {
+          "H_sign_raw": 0.0219,
+          "H_sign_MM": 0.022,
+          "H_init_raw": 0.0602,
+          "H_init_MM": 0.0615,
+          "H_final_raw": 0.0494,
+          "H_final_MM": 0.0508,
+          "TTR": 0.0159,
+          "n_types": 11.3651
+        }
+      }
+    }
+  },
+  "task_14_4": {
+    "task_14_4a_seal_sign_cluster_resampling": {
+      "n_multi_impression_docs": 266,
+      "n_distinct_multi_seals": 45,
+      "obs_within_seal_match_rate": 0.1814,
+      "obs_between_seal_all_match_rate": 0.0275,
+      "obs_between_seal_same_deposit_match_rate": 0.0791,
+      "obs_match_rate_diff_vs_same_deposit": 0.1024,
+      "obs_equal_weight_per_seal_match_rate": 0.25,
+      "obs_mi_nmi_ami": {
+        "mi_bits": 3.658234,
+        "emi_bits": 2.698738,
+        "hx_bits": 4.764007,
+        "hy_bits": 5.605948,
+        "hx_mm_bits": 4.883328,
+        "hy_mm_bits": 5.858148,
+        "nmi": 0.705545,
+        "ami": 0.385923
+      },
+      "whole_seal_cluster_bootstrap_5k": {
+        "within_match_rate_95ci": [
+          0.1093,
+          0.3817
+        ],
+        "match_rate_diff_vs_same_deposit_95ci": [
+          0.0053,
+          0.2478
+        ],
+        "ami_95ci": [
+          0.2435,
+          0.4216
+        ],
+        "ci_excludes_zero_diff": true,
+        "ci_excludes_zero_ami": true
+      },
+      "within_site_support_deposit_perm_5k": {
+        "equal_weight_seal_match_null_mean": 0.0703,
+        "equal_weight_seal_match_p": 0.0002,
+        "match_rate_diff_p": 0.0002,
+        "ami_null_mean": 0.1311,
+        "ami_p": 0.0002
+      }
+    },
+    "task_14_4b_ch_la_delta_r_and_hungarian": {
+      "direct_contrast_delta_r": {
+        "FMV_2022_HIGH_SigLA": {
+          "k_shared_anchors": 16,
+          "pos_r_CH_LA": 0.408,
+          "pos_r_CH_LB": 0.2348,
+          "delta_r": 0.1732,
+          "paired_bootstrap_10k_95ci": [
+            -0.2442,
+            0.5454
+          ],
+          "paired_swap_perm_10k_p_two_sided": 0.42226,
+          "paired_swap_perm_10k_p_one_sided": 0.20978
+        },
+        "Full_1to1_SigLA": {
+          "k_shared_anchors": 27,
+          "pos_r_CH_LA": 0.3515,
+          "pos_r_CH_LB": 0.1302,
+          "delta_r": 0.2213,
+          "paired_bootstrap_10k_95ci": [
+            -0.0711,
+            0.5158
+          ],
+          "paired_swap_perm_10k_p_two_sided": 0.17378,
+          "paired_swap_perm_10k_p_one_sided": 0.08509
+        },
+        "Full_1to1_Kaphtor": {
+          "k_shared_anchors": 28,
+          "pos_r_CH_LA": 0.3641,
+          "pos_r_CH_LB": 0.1565,
+          "delta_r": 0.2076,
+          "paired_bootstrap_10k_95ci": [
+            -0.0871,
+            0.503
+          ],
+          "paired_swap_perm_10k_p_two_sided": 0.20038,
+          "paired_swap_perm_10k_p_one_sided": 0.10049
+        }
+      },
+      "hungarian_1to1_assignment": {
+        "LA_LB_F_joint_cal": {
+          "k": 51,
+          "hungarian_1to1_hits": 6,
+          "hungarian_1to1_acc": 0.1176,
+          "unconstrained_top1_hits": 5,
+          "unconstrained_top1_acc": 0.098,
+          "unconstrained_top5_hits": 15,
+          "unconstrained_top5_acc": 0.2941,
+          "null_mean_hits": 1.006,
+          "p_perm_5k": 0.0008,
+          "surviving_1to1_pairs": [
+            "a->a",
+            "pa->pa",
+            "pu->pu",
+            "pu2->pu2",
+            "ri->ri",
+            "ta2->ta2"
+          ]
+        },
+        "LA_LB_F_joint_equal": {
+          "k": 51,
+          "hungarian_1to1_hits": 6,
+          "hungarian_1to1_acc": 0.1176,
+          "unconstrained_top1_hits": 6,
+          "unconstrained_top1_acc": 0.1176,
+          "unconstrained_top5_hits": 15,
+          "unconstrained_top5_acc": 0.2941,
+          "null_mean_hits": 1.001,
+          "p_perm_5k": 0.001,
+          "surviving_1to1_pairs": [
+            "a->a",
+            "pa->pa",
+            "pu->pu",
+            "pu2->pu2",
+            "ri->ri",
+            "ta2->ta2"
+          ]
+        },
+        "CH_LA_FMV_HIGH_F_joint_cal": {
+          "k": 16,
+          "hungarian_1to1_hits": 3,
+          "hungarian_1to1_acc": 0.1875,
+          "unconstrained_top1_hits": 2,
+          "unconstrained_top1_acc": 0.125,
+          "unconstrained_top5_hits": 6,
+          "unconstrained_top5_acc": 0.375,
+          "null_mean_hits": 0.995,
+          "p_perm_5k": 0.07918,
+          "surviving_1to1_pairs": [
+            "031->AB27",
+            "042->AB08",
+            "043->AB01"
+          ]
+        },
+        "CH_LA_FMV_HIGH_F_joint_cal_plus_sup": {
+          "k": 16,
+          "hungarian_1to1_hits": 3,
+          "hungarian_1to1_acc": 0.1875,
+          "unconstrained_top1_hits": 2,
+          "unconstrained_top1_acc": 0.125,
+          "unconstrained_top5_hits": 6,
+          "unconstrained_top5_acc": 0.375,
+          "null_mean_hits": 1.019,
+          "p_perm_5k": 0.07978,
+          "surviving_1to1_pairs": [
+            "031->AB27",
+            "042->AB08",
+            "043->AB01"
+          ]
+        },
+        "CH_LA_Full_1to1_F_joint_cal": {
+          "k": 29,
+          "hungarian_1to1_hits": 4,
+          "hungarian_1to1_acc": 0.1379,
+          "unconstrained_top1_hits": 3,
+          "unconstrained_top1_acc": 0.1034,
+          "unconstrained_top5_hits": 4,
+          "unconstrained_top5_acc": 0.1379,
+          "null_mean_hits": 0.997,
+          "p_perm_5k": 0.0188,
+          "surviving_1to1_pairs": [
+            "031->AB27",
+            "042->AB08",
+            "043->AB01",
+            "095->AB60"
+          ]
+        },
+        "CH_LA_Full_1to1_F_joint_cal_plus_sup": {
+          "k": 29,
+          "hungarian_1to1_hits": 4,
+          "hungarian_1to1_acc": 0.1379,
+          "unconstrained_top1_hits": 3,
+          "unconstrained_top1_acc": 0.1034,
+          "unconstrained_top5_hits": 5,
+          "unconstrained_top5_acc": 0.1724,
+          "null_mean_hits": 0.996,
+          "p_perm_5k": 0.0152,
+          "surviving_1to1_pairs": [
+            "031->AB27",
+            "042->AB08",
+            "043->AB01",
+            "095->AB60"
+          ]
+        }
+      }
+    },
+    "task_14_4c_b53_site_period_and_area_ols": {
+      "site_period_confounding": {
+        "n_dated_docs": 1427,
+        "n_protopalatial": 28,
+        "pct_protopalatial_is_phaistos": 71.43,
+        "n_kuro_dated_docs": 33,
+        "pct_kuro_dated_is_haghia_triada": 96.97,
+        "site_x_period_table": {
+          "Armenoi": {
+            "Protopalatial": {
+              "n_docs": 1,
+              "lig_docs": 1,
+              "lig_pct": 100.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Gournia": {
+            "LM_IB": {
+              "n_docs": 3,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Haghia Triada": {
+            "LM_IB": {
+              "n_docs": 1109,
+              "lig_docs": 103,
+              "lig_pct": 9.3,
+              "kuro_docs": 32,
+              "kuro_pct": 2.9
+            }
+          },
+          "Iouktas": {
+            "LM_IA": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Kalo Chorafi": {
+            "LM_IB": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Kea": {
+            "Protopalatial": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            },
+            "LM_IB": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Khania": {
+            "Protopalatial": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            },
+            "LM_IB": {
+              "n_docs": 207,
+              "lig_docs": 71,
+              "lig_pct": 34.3,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Knossos": {
+            "Protopalatial": {
+              "n_docs": 2,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            },
+            "LM_IA": {
+              "n_docs": 11,
+              "lig_docs": 4,
+              "lig_pct": 36.4,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Malia": {
+            "LM_IA": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Papourou": {
+            "LM_IB": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Petras": {
+            "LM_IB": {
+              "n_docs": 4,
+              "lig_docs": 1,
+              "lig_pct": 25.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Phaistos": {
+            "Protopalatial": {
+              "n_docs": 20,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Prassa": {
+            "LM_IA": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Pseira": {
+            "LM_IB": {
+              "n_docs": 2,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Samothrace": {
+            "Protopalatial": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Syme": {
+            "Protopalatial": {
+              "n_docs": 2,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            },
+            "LM_IA": {
+              "n_docs": 6,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Thera": {
+            "LM_IA": {
+              "n_docs": 3,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Tylissos": {
+            "LM_IB": {
+              "n_docs": 3,
+              "lig_docs": 3,
+              "lig_pct": 100.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            }
+          },
+          "Zakros": {
+            "LM_IA": {
+              "n_docs": 1,
+              "lig_docs": 0,
+              "lig_pct": 0.0,
+              "kuro_docs": 0,
+              "kuro_pct": 0.0
+            },
+            "LM_IB": {
+              "n_docs": 44,
+              "lig_docs": 8,
+              "lig_pct": 18.2,
+              "kuro_docs": 1,
+              "kuro_pct": 2.3
+            }
+          }
+        },
+        "ligature_proto_vs_neopalatial_all": {
+          "unstratified_fisher": {
+            "table": [
+              [
+                190,
+                1209
+              ],
+              [
+                1,
+                27
+              ]
+            ],
+            "n": 1427,
+            "p_two_sided": 0.162401,
+            "p_greater": 0.093089,
+            "p_less": 0.982836,
+            "odds_ratio": 4.2432
+          },
+          "site_stratified_cmh": {
+            "n_strata_total": 4,
+            "n_strata_informative": 2,
+            "S_obs": 75,
+            "S_exp": 74.0433,
+            "S_var": 0.6154,
+            "OR_MH": "inf",
+            "cmh_chi2": 1.4875,
+            "cmh_chi2_cc": 0.339,
+            "exact_p_greater": 0.303994,
+            "exact_p_less": 1.0,
+            "exact_p_two_sided_irwin": 0.538462,
+            "exact_p_two_sided_2min": 0.607988,
+            "per_stratum": [
+              {
+                "stratum": "Kea",
+                "table": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "n": 2,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              },
+              {
+                "stratum": "Khania",
+                "table": [
+                  [
+                    71,
+                    136
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "n": 208,
+                "p_two_sided": 1.0,
+                "p_greater": 0.658654,
+                "p_less": 1.0,
+                "odds_ratio": "inf"
+              },
+              {
+                "stratum": "Knossos",
+                "table": [
+                  [
+                    4,
+                    7
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "n": 13,
+                "p_two_sided": 1.0,
+                "p_greater": 0.461538,
+                "p_less": 1.0,
+                "odds_ratio": "inf"
+              },
+              {
+                "stratum": "Syme",
+                "table": [
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "n": 8,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              }
+            ]
+          }
+        },
+        "ligature_proto_vs_lm1b": {
+          "unstratified_fisher": {
+            "table": [
+              [
+                186,
+                1189
+              ],
+              [
+                1,
+                27
+              ]
+            ],
+            "n": 1403,
+            "p_two_sided": 0.162387,
+            "p_greater": 0.094399,
+            "p_less": 0.982531,
+            "odds_ratio": 4.2237
+          },
+          "site_stratified_cmh": {
+            "n_strata_total": 2,
+            "n_strata_informative": 1,
+            "S_obs": 71,
+            "S_exp": 70.6587,
+            "S_var": 0.2248,
+            "OR_MH": "inf",
+            "cmh_chi2": 0.5182,
+            "cmh_chi2_cc": 0.0,
+            "exact_p_greater": 0.658654,
+            "exact_p_less": 1.0,
+            "exact_p_two_sided_irwin": 1.0,
+            "exact_p_two_sided_2min": 1.0,
+            "per_stratum": [
+              {
+                "stratum": "Kea",
+                "table": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "n": 2,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              },
+              {
+                "stratum": "Khania",
+                "table": [
+                  [
+                    71,
+                    136
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "n": 208,
+                "p_two_sided": 1.0,
+                "p_greater": 0.658654,
+                "p_less": 1.0,
+                "odds_ratio": "inf"
+              }
+            ]
+          }
+        },
+        "kuro_proto_vs_neopalatial_all": {
+          "unstratified_fisher": {
+            "table": [
+              [
+                33,
+                1366
+              ],
+              [
+                0,
+                28
+              ]
+            ],
+            "n": 1427,
+            "p_two_sided": 1.0,
+            "p_greater": 0.516092,
+            "p_less": 1.0,
+            "odds_ratio": "inf"
+          },
+          "site_stratified_cmh": {
+            "n_strata_total": 4,
+            "n_strata_informative": 0,
+            "S_obs": 0,
+            "S_exp": 0.0,
+            "S_var": 0.0,
+            "OR_MH": null,
+            "cmh_chi2": 0.0,
+            "cmh_chi2_cc": 0.0,
+            "exact_p_greater": 1.0,
+            "exact_p_less": 1.0,
+            "exact_p_two_sided_irwin": 1.0,
+            "exact_p_two_sided_2min": 1.0,
+            "per_stratum": [
+              {
+                "stratum": "Kea",
+                "table": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "n": 2,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              },
+              {
+                "stratum": "Khania",
+                "table": [
+                  [
+                    0,
+                    207
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "n": 208,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              },
+              {
+                "stratum": "Knossos",
+                "table": [
+                  [
+                    0,
+                    11
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "n": 13,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              },
+              {
+                "stratum": "Syme",
+                "table": [
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "n": 8,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              }
+            ]
+          }
+        },
+        "kuro_proto_vs_lm1b": {
+          "unstratified_fisher": {
+            "table": [
+              [
+                33,
+                1342
+              ],
+              [
+                0,
+                28
+              ]
+            ],
+            "n": 1403,
+            "p_two_sided": 1.0,
+            "p_greater": 0.510158,
+            "p_less": 1.0,
+            "odds_ratio": "inf"
+          },
+          "site_stratified_cmh": {
+            "n_strata_total": 2,
+            "n_strata_informative": 0,
+            "S_obs": 0,
+            "S_exp": 0.0,
+            "S_var": 0.0,
+            "OR_MH": null,
+            "cmh_chi2": 0.0,
+            "cmh_chi2_cc": 0.0,
+            "exact_p_greater": 1.0,
+            "exact_p_less": 1.0,
+            "exact_p_two_sided_irwin": 1.0,
+            "exact_p_two_sided_2min": 1.0,
+            "per_stratum": [
+              {
+                "stratum": "Kea",
+                "table": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "n": 2,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              },
+              {
+                "stratum": "Khania",
+                "table": [
+                  [
+                    0,
+                    207
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "n": 208,
+                "p_two_sided": 1.0,
+                "p_greater": 1.0,
+                "p_less": 1.0,
+                "odds_ratio": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "kuro_area_entry_count_ols": {
+        "n_physical_tablets_with_dims": 349,
+        "n_kuro_tablets": 28,
+        "unadjusted_linear_area_on_kuro": {
+          "beta": 18.4636,
+          "se": 4.21234,
+          "t_stat": 4.3832,
+          "r2_full": 0.0525,
+          "adj_r2_full": 0.0497,
+          "r2_reduced": 0.0,
+          "delta_r2": 0.0525,
+          "p_perm_two_sided": 0.0002,
+          "p_perm_one_sided_gt": 0.0002,
+          "n_perm": 5000,
+          "all_betas": [
+            24.3914,
+            18.4636
+          ],
+          "all_t_stats": [
+            20.4431,
+            4.3832
+          ]
+        },
+        "adjusted_linear_area_on_kuro_plus_n_entries": {
+          "beta": -5.18368,
+          "se": 3.60889,
+          "t_stat": -1.4364,
+          "r2_full": 0.4341,
+          "adj_r2_full": 0.4308,
+          "r2_reduced": 0.4307,
+          "delta_r2": 0.0034,
+          "p_perm_two_sided": 0.15157,
+          "p_perm_one_sided_gt": 0.93241,
+          "n_perm": 5000,
+          "all_betas": [
+            13.66307,
+            -5.18368,
+            2.72668
+          ],
+          "all_t_stats": [
+            11.7772,
+            -1.4364,
+            15.2757
+          ]
+        },
+        "unadjusted_log_area_on_kuro": {
+          "beta": 0.8382,
+          "se": 0.17594,
+          "t_stat": 4.7641,
+          "r2_full": 0.0614,
+          "adj_r2_full": 0.0587,
+          "r2_reduced": 0.0,
+          "delta_r2": 0.0614,
+          "p_perm_two_sided": 0.0002,
+          "p_perm_one_sided_gt": 0.0002,
+          "n_perm": 5000,
+          "all_betas": [
+            2.81488,
+            0.8382
+          ],
+          "all_t_stats": [
+            56.4845,
+            4.7641
+          ]
+        },
+        "adjusted_log_area_on_kuro_plus_log_n_entries": {
+          "beta": -0.06171,
+          "se": 0.13219,
+          "t_stat": -0.4668,
+          "r2_full": 0.5397,
+          "adj_r2_full": 0.5371,
+          "r2_reduced": 0.5394,
+          "delta_r2": 0.0003,
+          "p_perm_two_sided": 0.63587,
+          "p_perm_one_sided_gt": 0.67926,
+          "n_perm": 5000,
+          "all_betas": [
+            1.93151,
+            -0.06171,
+            0.73214
+          ],
+          "all_t_stats": [
+            33.1671,
+            -0.4668,
+            18.963
+          ]
+        }
+      }
+    },
+    "task_14_4d_vessel_level_palaikastro_isogloss": {
+      "n_diagnostic_vessels": 17,
+      "n_vessels_with_both_variants": 1,
+      "table_2x2_palaikastro_vs_other_by_pk_vs_central_variant": [
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "fisher_exact": {
+        "table": [
+          [
+            5,
+            2
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "n": 17,
+        "p_two_sided": 0.034502,
+        "p_greater": 0.017534,
+        "p_less": 0.999434,
+        "odds_ratio": 22.5
+      },
+      "vessels": [
+        {
+          "doc_id": "APZa2",
+          "site": "Apodoulou",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S4:U-NA-KA-NA-SI(CENT)",
+            "S5:I-PI-NA-MA(CENT)"
+          ]
+        },
+        {
+          "doc_id": "IOZa15",
+          "site": "Iouktas",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S5:I-PI-NA-MA(CENT)"
+          ]
+        },
+        {
+          "doc_id": "IOZa16",
+          "site": "Iouktas",
+          "is_palaikastro": false,
+          "has_pk_variant": true,
+          "has_central_variant": false,
+          "matched_variants": [
+            "S4:U-NA-RU-KA-...(PK)"
+          ]
+        },
+        {
+          "doc_id": "IOZa2",
+          "site": "Iouktas",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S2:JA-DI-KI-TU(CENT)",
+            "S4:U-NA-KA-NA-SI(CENT)",
+            "S5:I-PI-NA-MA(CENT)"
+          ]
+        },
+        {
+          "doc_id": "IOZa9",
+          "site": "Iouktas",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S4:U-NA-KA-NA-SI(CENT)"
+          ]
+        },
+        {
+          "doc_id": "KOZa1",
+          "site": "Kophinas",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S4:U-NA-KA-NA-SI(CENT)",
+            "S5:I-PI-NA-MA(CENT)"
+          ]
+        },
+        {
+          "doc_id": "PKZa10",
+          "site": "Palaikastro",
+          "is_palaikastro": true,
+          "has_pk_variant": true,
+          "has_central_variant": false,
+          "matched_variants": [
+            "S5:I-PI-NA-MI-NA(PK)"
+          ]
+        },
+        {
+          "doc_id": "PKZa11",
+          "site": "Palaikastro",
+          "is_palaikastro": true,
+          "has_pk_variant": true,
+          "has_central_variant": false,
+          "matched_variants": [
+            "S2:A/JA-DI-KI-TE-TE-...(PK)",
+            "S4:U-NA-RU-KA-...(PK)",
+            "S5:I-PI-NA-MI-NA(PK)"
+          ]
+        },
+        {
+          "doc_id": "PKZa12",
+          "site": "Palaikastro",
+          "is_palaikastro": true,
+          "has_pk_variant": true,
+          "has_central_variant": false,
+          "matched_variants": [
+            "S2:A/JA-DI-KI-TE-TE-...(PK)",
+            "S4:U-NA-RU-KA-...(PK)"
+          ]
+        },
+        {
+          "doc_id": "PKZa15",
+          "site": "Palaikastro",
+          "is_palaikastro": true,
+          "has_pk_variant": true,
+          "has_central_variant": false,
+          "matched_variants": [
+            "S2:A/JA-DI-KI-TE-TE-...(PK)"
+          ]
+        },
+        {
+          "doc_id": "PKZa20",
+          "site": "Palaikastro",
+          "is_palaikastro": true,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S4:U-NA-KA-NA-SI(CENT)"
+          ]
+        },
+        {
+          "doc_id": "PKZa27",
+          "site": "Palaikastro",
+          "is_palaikastro": true,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S4:U-NA-KA-NA-SI(CENT)"
+          ]
+        },
+        {
+          "doc_id": "PKZa8",
+          "site": "Palaikastro",
+          "is_palaikastro": true,
+          "has_pk_variant": true,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S2:A/JA-DI-KI-TE-TE-...(PK)",
+            "S4:U-NA-KA-NA-SI(CENT)"
+          ]
+        },
+        {
+          "doc_id": "SYZa2",
+          "site": "Syme",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S4:U-NA-KA-NA-SI(CENT)"
+          ]
+        },
+        {
+          "doc_id": "SYZa3",
+          "site": "Syme",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S4:U-NA-KA-NA-SI(CENT)"
+          ]
+        },
+        {
+          "doc_id": "TLZa1",
+          "site": "Troullos",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S4:U-NA-KA-NA-SI(CENT)",
+            "S5:I-PI-NA-MA(CENT)"
+          ]
+        },
+        {
+          "doc_id": "VRYZa1",
+          "site": "Vrysinas",
+          "is_palaikastro": false,
+          "has_pk_variant": false,
+          "has_central_variant": true,
+          "matched_variants": [
+            "S5:I-PI-NA-MA(CENT)"
+          ]
+        }
+      ]
+    }
+  },
+  "task_14_5": {
+    "n_nulls": 500,
+    "p_floor": 0.002,
+    "LA_Kaphtor_Votive_202Z": {
+      "label": "LA_Kaphtor_Votive_202Z",
+      "n_types": 146,
+      "s2_alpha": 0.4387,
+      "H_bigram_obs": 2.819,
+      "H_bigram_s2": 2.806,
+      "mdl_vs_S1": {
+        "observed": 1.5438,
+        "null_mean": 0.5322,
+        "null_sd": 0.1571,
+        "Z": 6.439,
+        "best_control_score": 1.1339,
+        "n_controls_beating_obs": 0,
+        "n_nulls": 500,
+        "p_value": 0.002,
+        "p_floor_note": "<= 0.0020"
+      },
+      "mdl_vs_S2": {
+        "observed": 1.5438,
+        "null_mean": 1.04,
+        "null_sd": 0.2311,
+        "Z": 2.181,
+        "best_control_score": 1.721,
+        "n_controls_beating_obs": 14,
+        "n_nulls": 500,
+        "p_value": 0.02994,
+        "p_floor_note": null
+      },
+      "kober_vs_S1": {
+        "observed": 3.0,
+        "null_mean": 0.748,
+        "null_sd": 1.0802,
+        "Z": 2.085,
+        "best_control_score": 9.0,
+        "n_controls_beating_obs": 29,
+        "n_nulls": 500,
+        "p_value": 0.05988,
+        "p_floor_note": null
+      },
+      "kober_vs_S2": {
+        "observed": 3.0,
+        "null_mean": 0.796,
+        "null_sd": 1.1938,
+        "Z": 1.846,
+        "best_control_score": 8.0,
+        "n_controls_beating_obs": 45,
+        "n_nulls": 500,
+        "p_value": 0.09182,
+        "p_floor_note": null
+      }
+    },
+    "Core_Libation_45_DEDUP": {
+      "label": "Core_Libation_45_DEDUP",
+      "n_types": 49,
+      "s2_alpha": 0.2204,
+      "H_bigram_obs": 1.7373,
+      "H_bigram_s2": 1.7148,
+      "mdl_vs_S1": {
+        "observed": 3.3233,
+        "null_mean": 0.3193,
+        "null_sd": 0.1926,
+        "Z": 15.6,
+        "best_control_score": 1.313,
+        "n_controls_beating_obs": 0,
+        "n_nulls": 500,
+        "p_value": 0.002,
+        "p_floor_note": "<= 0.0020"
+      },
+      "mdl_vs_S2": {
+        "observed": 3.3233,
+        "null_mean": 1.5879,
+        "null_sd": 0.4554,
+        "Z": 3.811,
+        "best_control_score": 3.0029,
+        "n_controls_beating_obs": 0,
+        "n_nulls": 500,
+        "p_value": 0.002,
+        "p_floor_note": "<= 0.0020"
+      },
+      "kober_vs_S1": {
+        "observed": 1.0,
+        "null_mean": 0.018,
+        "null_sd": 0.1724,
+        "Z": 5.695,
+        "best_control_score": 3.0,
+        "n_controls_beating_obs": 7,
+        "n_nulls": 500,
+        "p_value": 0.01597,
+        "p_floor_note": null
+      },
+      "kober_vs_S2": {
+        "observed": 1.0,
+        "null_mean": 0.06,
+        "null_sd": 0.254,
+        "Z": 3.7,
+        "best_control_score": 2.0,
+        "n_controls_beating_obs": 28,
+        "n_nulls": 500,
+        "p_value": 0.05788,
+        "p_floor_note": null
+      }
+    },
+    "Core_Libation_45_TOKEN_STREAM": {
+      "label": "Core_Libation_45_TOKEN_STREAM",
+      "n_tokens": 73,
+      "n_types": 49,
+      "mdl_token_weighted_vs_S2_zipf_matched": {
+        "observed": 0.6329,
+        "null_mean": 0.7493,
+        "null_sd": 0.2918,
+        "Z": -0.399,
+        "best_control_score": 1.6546,
+        "n_controls_beating_obs": 316,
+        "n_nulls": 500,
+        "p_value": 0.63273,
+        "p_floor_note": null
+      }
+    },
+    "Core_Libation_45_vs_S3_FixedFormula": {
+      "label": "Core_Libation_45_vs_S3_FixedFormula",
+      "slot_canonical_rates": {
+        "S1": 0.556,
+        "S2": 0.2,
+        "S3": 0.474,
+        "S4": 0.385,
+        "S5": 0.556,
+        "S6": 0.667
+      },
+      "s3_mean_distinct_types": 62.9,
+      "real_distinct_types": 49,
+      "dedup_mdl_vs_S3": {
+        "observed": 3.3233,
+        "null_mean": 4.0549,
+        "null_sd": 0.6251,
+        "Z": -1.17,
+        "best_control_score": 6.2836,
+        "n_controls_beating_obs": 435,
+        "n_nulls": 500,
+        "p_value": 0.87026,
+        "p_floor_note": null
+      },
+      "dedup_kober_vs_S3": {
+        "observed": 1.0,
+        "null_mean": 0.108,
+        "null_sd": 0.3295,
+        "Z": 2.707,
+        "best_control_score": 2.0,
+        "n_controls_beating_obs": 51,
+        "n_nulls": 500,
+        "p_value": 0.10379,
+        "p_floor_note": null
+      },
+      "token_stream_mdl_vs_S3": {
+        "observed": 0.6329,
+        "null_mean": 1.5478,
+        "null_sd": 0.6289,
+        "Z": -1.455,
+        "best_control_score": 3.6772,
+        "n_controls_beating_obs": 467,
+        "n_nulls": 500,
+        "p_value": 0.93413,
+        "p_floor_note": null
+      }
+    },
+    "Admin_vs_LB_NameHeavy_Matched": {
+      "matched_type_count": 492,
+      "LA_Admin_SigLA_Matched": {
+        "label": "LA_Admin_SigLA_Matched_492",
+        "n_types": 492,
+        "s2_alpha": 0.452,
+        "H_bigram_obs": 3.5918,
+        "H_bigram_s2": 3.6017,
+        "mdl_vs_S1": {
+          "observed": 1.7602,
+          "null_mean": 0.9422,
+          "null_sd": 0.1397,
+          "Z": 5.855,
+          "best_control_score": 1.3752,
+          "n_controls_beating_obs": 0,
+          "n_nulls": 500,
+          "p_value": 0.002,
+          "p_floor_note": "<= 0.0020"
+        },
+        "mdl_vs_S2": {
+          "observed": 1.7602,
+          "null_mean": 1.6253,
+          "null_sd": 0.1917,
+          "Z": 0.704,
+          "best_control_score": 2.3202,
+          "n_controls_beating_obs": 123,
+          "n_nulls": 500,
+          "p_value": 0.2475,
+          "p_floor_note": null
+        },
+        "kober_vs_S1": {
+          "observed": 12.0,
+          "null_mean": 19.894,
+          "null_sd": 7.2697,
+          "Z": -1.086,
+          "best_control_score": 47.0,
+          "n_controls_beating_obs": 455,
+          "n_nulls": 500,
+          "p_value": 0.91018,
+          "p_floor_note": null
+        },
+        "kober_vs_S2": {
+          "observed": 12.0,
+          "null_mean": 23.344,
+          "null_sd": 8.0209,
+          "Z": -1.414,
+          "best_control_score": 58.0,
+          "n_controls_beating_obs": 477,
+          "n_nulls": 500,
+          "p_value": 0.95409,
+          "p_floor_note": null
+        }
+      },
+      "LB_NameHeavy_Matched": {
+        "label": "LB_NameHeavy_Matched_492",
+        "n_types": 492,
+        "s2_alpha": 0.2735,
+        "H_bigram_obs": 3.6578,
+        "H_bigram_s2": 3.6522,
+        "mdl_vs_S1": {
+          "observed": 2.073,
+          "null_mean": 0.8164,
+          "null_sd": 0.1428,
+          "Z": 8.8,
+          "best_control_score": 1.3269,
+          "n_controls_beating_obs": 0,
+          "n_nulls": 500,
+          "p_value": 0.002,
+          "p_floor_note": "<= 0.0020"
+        },
+        "mdl_vs_S2": {
+          "observed": 2.073,
+          "null_mean": 1.5562,
+          "null_sd": 0.1953,
+          "Z": 2.646,
+          "best_control_score": 2.1856,
+          "n_controls_beating_obs": 2,
+          "n_nulls": 500,
+          "p_value": 0.00599,
+          "p_floor_note": null
+        },
+        "kober_vs_S1": {
+          "observed": 3.0,
+          "null_mean": 9.154,
+          "null_sd": 5.2533,
+          "Z": -1.171,
+          "best_control_score": 43.0,
+          "n_controls_beating_obs": 473,
+          "n_nulls": 500,
+          "p_value": 0.94611,
+          "p_floor_note": null
+        },
+        "kober_vs_S2": {
+          "observed": 3.0,
+          "null_mean": 5.554,
+          "null_sd": 3.1526,
+          "Z": -0.81,
+          "best_control_score": 19.0,
+          "n_controls_beating_obs": 425,
+          "n_nulls": 500,
+          "p_value": 0.8503,
+          "p_floor_note": null
+        }
+      },
+      "LB_General_Matched": {
+        "label": "LB_General_Matched_492",
+        "n_types": 492,
+        "s2_alpha": 0.3266,
+        "H_bigram_obs": 3.5932,
+        "H_bigram_s2": 3.5901,
+        "mdl_vs_S1": {
+          "observed": 1.8889,
+          "null_mean": 0.9006,
+          "null_sd": 0.1526,
+          "Z": 6.476,
+          "best_control_score": 1.3852,
+          "n_controls_beating_obs": 0,
+          "n_nulls": 500,
+          "p_value": 0.002,
+          "p_floor_note": "<= 0.0020"
+        },
+        "mdl_vs_S2": {
+          "observed": 1.8889,
+          "null_mean": 1.4823,
+          "null_sd": 0.1923,
+          "Z": 2.115,
+          "best_control_score": 2.1158,
+          "n_controls_beating_obs": 13,
+          "n_nulls": 500,
+          "p_value": 0.02794,
+          "p_floor_note": null
+        },
+        "kober_vs_S1": {
+          "observed": 50.0,
+          "null_mean": 25.104,
+          "null_sd": 11.1588,
+          "Z": 2.231,
+          "best_control_score": 74.0,
+          "n_controls_beating_obs": 12,
+          "n_nulls": 500,
+          "p_value": 0.02595,
+          "p_floor_note": null
+        },
+        "kober_vs_S2": {
+          "observed": 50.0,
+          "null_mean": 11.362,
+          "null_sd": 5.0674,
+          "Z": 7.625,
+          "best_control_score": 33.0,
+          "n_controls_beating_obs": 0,
+          "n_nulls": 500,
+          "p_value": 0.002,
+          "p_floor_note": "<= 0.0020"
+        }
+      }
+    }
+  },
+  "task_14_6": {
+    "kaphtor_pin": {
+      "repo": "plasma-ai/kaphtor",
+      "pinned_commit": "4bab6316",
+      "commit_date": "2026-12-03",
+      "tag_status": "Untagged post-v1.3.1 commit (NOT a v1.3.2 release tag)",
+      "upstream_drift_check": "Resolves cleanly; zero .py changes in models/language-id-kernel/ through v1.4.0 (2ab2a62e, 2026-12-06)."
+    },
+    "navarre_pin": {
+      "repo": "Navarre-AI/linear-a",
+      "pinned_commit": "f787aeba",
+      "commit_date": "2026-12-01",
+      "tag_status": "Current master HEAD",
+      "upstream_drift_check": "Supersedes the 2026-10-15 snapshot; zero unpinned drift."
+    }
+  }
+}

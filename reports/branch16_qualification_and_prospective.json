@@ -1,0 +1,5681 @@
+{
+  "timestamp": "2026-12-06T21:34:47Z",
+  "runtime_sec": 83.15,
+  "seed": 20261203,
+  "task16_1_qualification_curve": {
+    "runtime_sec": 16.43,
+    "benchmark_1rep_ms": 3.89,
+    "n_grid": [
+      100,
+      200,
+      300,
+      447,
+      800,
+      1200,
+      2000
+    ],
+    "replicates_per_cell": 20,
+    "n_perm": 250,
+    "la_empirical_damage_rates": {
+      "total_valid_sigla_words": 686,
+      "internal_bad_words": 0,
+      "edge_broken_words": 75,
+      "overall_non_intact_rate": 0.1093,
+      "edge_broken_among_clean_internal": 0.1093
+    },
+    "real_la_reference_447": {
+      "omission": {
+        "n_types": 447,
+        "n_pre": 61,
+        "n_suf": 67,
+        "winner": "semitic",
+        "winner_p_margin": 0.00797,
+        "semitic_margin": 29.924,
+        "semitic_p_margin": 0.00797,
+        "greek_margin": -59.8,
+        "greek_p_margin": 0.17928
+      },
+      "plene": {
+        "n_types": 447,
+        "n_pre": 61,
+        "n_suf": 67,
+        "winner": "latin",
+        "winner_p_margin": 0.3745,
+        "semitic_margin": -0.121,
+        "semitic_p_margin": 0.47012,
+        "greek_margin": -56.804,
+        "greek_p_margin": 0.12351
+      }
+    },
+    "positive_languages": {
+      "lb_full_omission": {
+        "label": "Linear B (Full)",
+        "true_family": "greek",
+        "mode": "omission",
+        "pool_size": 2630,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 10,
+            "win_rate": 0.5,
+            "recall": 0.1,
+            "mean_margin": 0.497,
+            "winner_counts": {
+              "anatolian": 6,
+              "greek": 10,
+              "sumerian": 2,
+              "latin": 1,
+              "hattic": 1
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 12,
+            "win_rate": 0.6,
+            "recall": 0.15,
+            "mean_margin": 1.459,
+            "winner_counts": {
+              "greek": 12,
+              "semitic": 3,
+              "sumerian": 3,
+              "latin": 1,
+              "hurrian": 1
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 13,
+            "win_rate": 0.65,
+            "recall": 0.4,
+            "mean_margin": 3.81,
+            "winner_counts": {
+              "greek": 13,
+              "sumerian": 4,
+              "semitic": 2,
+              "latin": 1
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 17,
+            "win_rate": 0.85,
+            "recall": 0.45,
+            "mean_margin": 12.751,
+            "winner_counts": {
+              "greek": 17,
+              "semitic": 3
+            }
+          },
+          "800": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 800,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.65,
+            "mean_margin": 47.753,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "1200": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 1200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.6,
+            "mean_margin": 100.861,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "2000": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 2000,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.9,
+            "mean_margin": 294.891,
+            "winner_counts": {
+              "greek": 20
+            }
+          }
+        }
+      },
+      "lb_full_plene": {
+        "label": "Linear B (Full)",
+        "true_family": "greek",
+        "mode": "plene",
+        "pool_size": 2630,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 4,
+            "win_rate": 0.2,
+            "recall": 0.1,
+            "mean_margin": -0.607,
+            "winner_counts": {
+              "sumerian": 1,
+              "latin": 3,
+              "hattic": 3,
+              "greek": 4,
+              "anatolian": 6,
+              "semitic": 1,
+              "hurrian": 2
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 10,
+            "win_rate": 0.5,
+            "recall": 0.15,
+            "mean_margin": 0.487,
+            "winner_counts": {
+              "latin": 5,
+              "greek": 10,
+              "semitic": 4,
+              "hattic": 1
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 15,
+            "win_rate": 0.75,
+            "recall": 0.1,
+            "mean_margin": 1.668,
+            "winner_counts": {
+              "greek": 15,
+              "latin": 3,
+              "semitic": 1,
+              "sumerian": 1
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 14,
+            "win_rate": 0.7,
+            "recall": 0.25,
+            "mean_margin": 3.556,
+            "winner_counts": {
+              "greek": 14,
+              "latin": 5,
+              "semitic": 1
+            }
+          },
+          "800": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 800,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 19,
+            "win_rate": 0.95,
+            "recall": 0.25,
+            "mean_margin": 24.417,
+            "winner_counts": {
+              "greek": 19,
+              "latin": 1
+            }
+          },
+          "1200": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 1200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.1,
+            "mean_margin": 44.537,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "2000": {
+            "status": "ok",
+            "pool_size": 2630,
+            "n_types": 2000,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.0,
+            "mean_margin": 117.919,
+            "winner_counts": {
+              "greek": 20
+            }
+          }
+        }
+      },
+      "lb_name_omission": {
+        "label": "Linear B (Name-Heavy)",
+        "true_family": "greek",
+        "mode": "omission",
+        "pool_size": 775,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 775,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 7,
+            "win_rate": 0.35,
+            "recall": 0.05,
+            "mean_margin": -0.691,
+            "winner_counts": {
+              "greek": 7,
+              "sumerian": 6,
+              "latin": 2,
+              "semitic": 2,
+              "anatolian": 3
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 775,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 12,
+            "win_rate": 0.6,
+            "recall": 0.1,
+            "mean_margin": 1.294,
+            "winner_counts": {
+              "semitic": 3,
+              "sumerian": 5,
+              "greek": 12
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 775,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 14,
+            "win_rate": 0.7,
+            "recall": 0.05,
+            "mean_margin": 2.978,
+            "winner_counts": {
+              "sumerian": 5,
+              "greek": 14,
+              "semitic": 1
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 775,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 17,
+            "win_rate": 0.85,
+            "recall": 0.1,
+            "mean_margin": 12.701,
+            "winner_counts": {
+              "greek": 17,
+              "sumerian": 3
+            }
+          },
+          "800": {
+            "status": "insufficient_pool",
+            "pool_size": 775,
+            "n_types": 800,
+            "recall": null
+          },
+          "1200": {
+            "status": "insufficient_pool",
+            "pool_size": 775,
+            "n_types": 1200,
+            "recall": null
+          },
+          "2000": {
+            "status": "insufficient_pool",
+            "pool_size": 775,
+            "n_types": 2000,
+            "recall": null
+          }
+        }
+      },
+      "lb_name_plene": {
+        "label": "Linear B (Name-Heavy)",
+        "true_family": "greek",
+        "mode": "plene",
+        "pool_size": 775,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 775,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 7,
+            "win_rate": 0.35,
+            "recall": 0.1,
+            "mean_margin": 0.246,
+            "winner_counts": {
+              "sumerian": 3,
+              "latin": 9,
+              "greek": 7,
+              "semitic": 1
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 775,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 11,
+            "win_rate": 0.55,
+            "recall": 0.15,
+            "mean_margin": 0.863,
+            "winner_counts": {
+              "greek": 11,
+              "latin": 5,
+              "sumerian": 2,
+              "semitic": 2
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 775,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 7,
+            "win_rate": 0.35,
+            "recall": 0.1,
+            "mean_margin": -0.667,
+            "winner_counts": {
+              "latin": 11,
+              "semitic": 2,
+              "greek": 7
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 775,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 14,
+            "win_rate": 0.7,
+            "recall": 0.0,
+            "mean_margin": 2.778,
+            "winner_counts": {
+              "greek": 14,
+              "latin": 6
+            }
+          },
+          "800": {
+            "status": "insufficient_pool",
+            "pool_size": 775,
+            "n_types": 800,
+            "recall": null
+          },
+          "1200": {
+            "status": "insufficient_pool",
+            "pool_size": 775,
+            "n_types": 1200,
+            "recall": null
+          },
+          "2000": {
+            "status": "insufficient_pool",
+            "pool_size": 775,
+            "n_types": 2000,
+            "recall": null
+          }
+        }
+      },
+      "greek_omission": {
+        "label": "Classical Greek",
+        "true_family": "greek",
+        "mode": "omission",
+        "pool_size": 6362,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 11,
+            "win_rate": 0.55,
+            "recall": 0.2,
+            "mean_margin": 0.403,
+            "winner_counts": {
+              "greek": 11,
+              "sumerian": 2,
+              "anatolian": 3,
+              "latin": 2,
+              "hattic": 1,
+              "semitic": 1
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.75,
+            "mean_margin": 7.708,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.95,
+            "mean_margin": 17.852,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 40.884,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "800": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 800,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 141.875,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "1200": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 1200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 299.287,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "2000": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 2000,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 857.44,
+            "winner_counts": {
+              "greek": 20
+            }
+          }
+        }
+      },
+      "greek_plene": {
+        "label": "Classical Greek",
+        "true_family": "greek",
+        "mode": "plene",
+        "pool_size": 6362,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 9,
+            "win_rate": 0.45,
+            "recall": 0.15,
+            "mean_margin": 1.055,
+            "winner_counts": {
+              "greek": 9,
+              "latin": 4,
+              "anatolian": 5,
+              "sumerian": 1,
+              "hurrian": 1
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 17,
+            "win_rate": 0.85,
+            "recall": 0.45,
+            "mean_margin": 3.5,
+            "winner_counts": {
+              "semitic": 1,
+              "greek": 17,
+              "latin": 2
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 17.914,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 32.938,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "800": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 800,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 112.961,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "1200": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 1200,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 237.53,
+            "winner_counts": {
+              "greek": 20
+            }
+          },
+          "2000": {
+            "status": "ok",
+            "pool_size": 6362,
+            "n_types": 2000,
+            "R": 20,
+            "true_family": "greek",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 680.447,
+            "winner_counts": {
+              "greek": 20
+            }
+          }
+        }
+      },
+      "hebrew_omission": {
+        "label": "Hebrew (Semitic)",
+        "true_family": "semitic",
+        "mode": "omission",
+        "pool_size": 11447,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 11447,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 9,
+            "win_rate": 0.45,
+            "recall": 0.05,
+            "mean_margin": 0.292,
+            "winner_counts": {
+              "anatolian": 8,
+              "semitic": 9,
+              "sumerian": 2,
+              "hurrian": 1
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 11447,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 16,
+            "win_rate": 0.8,
+            "recall": 0.65,
+            "mean_margin": 4.832,
+            "winner_counts": {
+              "semitic": 16,
+              "anatolian": 2,
+              "hurrian": 1,
+              "greek": 1
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 11447,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.85,
+            "mean_margin": 11.321,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 11447,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.9,
+            "mean_margin": 23.416,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "800": {
+            "status": "ok",
+            "pool_size": 11447,
+            "n_types": 800,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 77.207,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "1200": {
+            "status": "ok",
+            "pool_size": 11447,
+            "n_types": 1200,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 191.678,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "2000": {
+            "status": "ok",
+            "pool_size": 11447,
+            "n_types": 2000,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 504.664,
+            "winner_counts": {
+              "semitic": 20
+            }
+          }
+        }
+      },
+      "hebrew_plene": {
+        "label": "Hebrew (Semitic)",
+        "true_family": "semitic",
+        "mode": "plene",
+        "pool_size": 14111,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 14111,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 11,
+            "win_rate": 0.55,
+            "recall": 0.25,
+            "mean_margin": 0.623,
+            "winner_counts": {
+              "semitic": 11,
+              "hattic": 1,
+              "anatolian": 4,
+              "sumerian": 2,
+              "latin": 2
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 14111,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 15,
+            "win_rate": 0.75,
+            "recall": 0.1,
+            "mean_margin": 1.765,
+            "winner_counts": {
+              "semitic": 15,
+              "anatolian": 2,
+              "sumerian": 1,
+              "hattic": 1,
+              "greek": 1
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 14111,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 19,
+            "win_rate": 0.95,
+            "recall": 0.6,
+            "mean_margin": 8.301,
+            "winner_counts": {
+              "hurrian": 1,
+              "semitic": 19
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 14111,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.8,
+            "mean_margin": 17.729,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "800": {
+            "status": "ok",
+            "pool_size": 14111,
+            "n_types": 800,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 66.659,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "1200": {
+            "status": "ok",
+            "pool_size": 14111,
+            "n_types": 1200,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 158.168,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "2000": {
+            "status": "ok",
+            "pool_size": 14111,
+            "n_types": 2000,
+            "R": 20,
+            "true_family": "semitic",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 428.812,
+            "winner_counts": {
+              "semitic": 20
+            }
+          }
+        }
+      },
+      "latin_omission": {
+        "label": "Latin (IE)",
+        "true_family": "latin",
+        "mode": "omission",
+        "pool_size": 57746,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 57746,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 8,
+            "win_rate": 0.4,
+            "recall": 0.15,
+            "mean_margin": 0.366,
+            "winner_counts": {
+              "semitic": 2,
+              "latin": 8,
+              "anatolian": 8,
+              "greek": 1,
+              "sumerian": 1
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 57746,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 15,
+            "win_rate": 0.75,
+            "recall": 0.55,
+            "mean_margin": 2.951,
+            "winner_counts": {
+              "latin": 15,
+              "greek": 2,
+              "hurrian": 1,
+              "sumerian": 1,
+              "semitic": 1
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 57746,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.95,
+            "mean_margin": 9.811,
+            "winner_counts": {
+              "latin": 20
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 57746,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 19.154,
+            "winner_counts": {
+              "latin": 20
+            }
+          },
+          "800": {
+            "status": "ok",
+            "pool_size": 57746,
+            "n_types": 800,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 63.556,
+            "winner_counts": {
+              "latin": 20
+            }
+          },
+          "1200": {
+            "status": "ok",
+            "pool_size": 57746,
+            "n_types": 1200,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 152.932,
+            "winner_counts": {
+              "latin": 20
+            }
+          },
+          "2000": {
+            "status": "ok",
+            "pool_size": 57746,
+            "n_types": 2000,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 1.0,
+            "mean_margin": 417.394,
+            "winner_counts": {
+              "latin": 20
+            }
+          }
+        }
+      },
+      "latin_plene": {
+        "label": "Latin (IE)",
+        "true_family": "latin",
+        "mode": "plene",
+        "pool_size": 105952,
+        "by_n": {
+          "100": {
+            "status": "ok",
+            "pool_size": 105952,
+            "n_types": 100,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 1,
+            "win_rate": 0.05,
+            "recall": 0.0,
+            "mean_margin": -0.312,
+            "winner_counts": {
+              "anatolian": 15,
+              "sumerian": 2,
+              "latin": 1,
+              "greek": 1,
+              "hattic": 1
+            }
+          },
+          "200": {
+            "status": "ok",
+            "pool_size": 105952,
+            "n_types": 200,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 5,
+            "win_rate": 0.25,
+            "recall": 0.0,
+            "mean_margin": -0.233,
+            "winner_counts": {
+              "anatolian": 11,
+              "sumerian": 1,
+              "latin": 5,
+              "hurrian": 2,
+              "hattic": 1
+            }
+          },
+          "300": {
+            "status": "ok",
+            "pool_size": 105952,
+            "n_types": 300,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 8,
+            "win_rate": 0.4,
+            "recall": 0.05,
+            "mean_margin": 0.161,
+            "winner_counts": {
+              "semitic": 1,
+              "anatolian": 6,
+              "latin": 8,
+              "hurrian": 2,
+              "greek": 2,
+              "hattic": 1
+            }
+          },
+          "447": {
+            "status": "ok",
+            "pool_size": 105952,
+            "n_types": 447,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 17,
+            "win_rate": 0.85,
+            "recall": 0.0,
+            "mean_margin": 2.216,
+            "winner_counts": {
+              "latin": 17,
+              "greek": 2,
+              "semitic": 1
+            }
+          },
+          "800": {
+            "status": "ok",
+            "pool_size": 105952,
+            "n_types": 800,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 19,
+            "win_rate": 0.95,
+            "recall": 0.3,
+            "mean_margin": 11.696,
+            "winner_counts": {
+              "latin": 19,
+              "greek": 1
+            }
+          },
+          "1200": {
+            "status": "ok",
+            "pool_size": 105952,
+            "n_types": 1200,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.4,
+            "mean_margin": 26.61,
+            "winner_counts": {
+              "latin": 20
+            }
+          },
+          "2000": {
+            "status": "ok",
+            "pool_size": 105952,
+            "n_types": 2000,
+            "R": 20,
+            "true_family": "latin",
+            "wins": 20,
+            "win_rate": 1.0,
+            "recall": 0.7,
+            "mean_margin": 88.726,
+            "winner_counts": {
+              "latin": 20
+            }
+          }
+        }
+      }
+    },
+    "gibberish_nulls": {
+      "omission": {
+        "S1_positional": {
+          "100": {
+            "n_types": 100,
+            "R": 20,
+            "fp_any_rate": 0.25,
+            "fp_semitic_rate": 0.05,
+            "semitic_win_rate": 0.15,
+            "winner_counts": {
+              "latin": 2,
+              "sumerian": 4,
+              "hattic": 5,
+              "hurrian": 3,
+              "anatolian": 1,
+              "semitic": 3,
+              "greek": 2
+            }
+          },
+          "200": {
+            "n_types": 200,
+            "R": 20,
+            "fp_any_rate": 0.45,
+            "fp_semitic_rate": 0.25,
+            "semitic_win_rate": 0.35,
+            "winner_counts": {
+              "hattic": 3,
+              "semitic": 7,
+              "sumerian": 6,
+              "anatolian": 1,
+              "greek": 1,
+              "latin": 2
+            }
+          },
+          "300": {
+            "n_types": 300,
+            "R": 20,
+            "fp_any_rate": 0.55,
+            "fp_semitic_rate": 0.5,
+            "semitic_win_rate": 0.65,
+            "winner_counts": {
+              "sumerian": 6,
+              "semitic": 13,
+              "hattic": 1
+            }
+          },
+          "447": {
+            "n_types": 447,
+            "R": 20,
+            "fp_any_rate": 0.7,
+            "fp_semitic_rate": 0.6,
+            "semitic_win_rate": 0.7,
+            "winner_counts": {
+              "hattic": 2,
+              "semitic": 14,
+              "sumerian": 4
+            }
+          },
+          "800": {
+            "n_types": 800,
+            "R": 20,
+            "fp_any_rate": 0.7,
+            "fp_semitic_rate": 0.65,
+            "semitic_win_rate": 0.65,
+            "winner_counts": {
+              "semitic": 13,
+              "sumerian": 6,
+              "hattic": 1
+            }
+          },
+          "1200": {
+            "n_types": 1200,
+            "R": 20,
+            "fp_any_rate": 0.85,
+            "fp_semitic_rate": 0.85,
+            "semitic_win_rate": 0.85,
+            "winner_counts": {
+              "semitic": 17,
+              "sumerian": 3
+            }
+          },
+          "2000": {
+            "n_types": 2000,
+            "R": 20,
+            "fp_any_rate": 0.75,
+            "fp_semitic_rate": 0.75,
+            "semitic_win_rate": 0.75,
+            "winner_counts": {
+              "semitic": 15,
+              "sumerian": 5
+            }
+          }
+        },
+        "S2_bigram": {
+          "100": {
+            "n_types": 100,
+            "R": 20,
+            "fp_any_rate": 0.5,
+            "fp_semitic_rate": 0.15,
+            "semitic_win_rate": 0.3,
+            "winner_counts": {
+              "greek": 4,
+              "semitic": 6,
+              "sumerian": 5,
+              "latin": 1,
+              "hurrian": 2,
+              "hattic": 1,
+              "anatolian": 1
+            }
+          },
+          "200": {
+            "n_types": 200,
+            "R": 20,
+            "fp_any_rate": 0.55,
+            "fp_semitic_rate": 0.45,
+            "semitic_win_rate": 0.5,
+            "winner_counts": {
+              "sumerian": 5,
+              "semitic": 10,
+              "anatolian": 1,
+              "hattic": 3,
+              "latin": 1
+            }
+          },
+          "300": {
+            "n_types": 300,
+            "R": 20,
+            "fp_any_rate": 0.5,
+            "fp_semitic_rate": 0.45,
+            "semitic_win_rate": 0.6,
+            "winner_counts": {
+              "semitic": 12,
+              "sumerian": 7,
+              "hattic": 1
+            }
+          },
+          "447": {
+            "n_types": 447,
+            "R": 20,
+            "fp_any_rate": 0.6,
+            "fp_semitic_rate": 0.6,
+            "semitic_win_rate": 0.6,
+            "winner_counts": {
+              "semitic": 12,
+              "sumerian": 8
+            }
+          },
+          "800": {
+            "n_types": 800,
+            "R": 20,
+            "fp_any_rate": 0.75,
+            "fp_semitic_rate": 0.75,
+            "semitic_win_rate": 0.75,
+            "winner_counts": {
+              "semitic": 15,
+              "sumerian": 5
+            }
+          },
+          "1200": {
+            "n_types": 1200,
+            "R": 20,
+            "fp_any_rate": 0.55,
+            "fp_semitic_rate": 0.55,
+            "semitic_win_rate": 0.55,
+            "winner_counts": {
+              "sumerian": 9,
+              "semitic": 11
+            }
+          },
+          "2000": {
+            "n_types": 2000,
+            "R": 20,
+            "fp_any_rate": 0.7,
+            "fp_semitic_rate": 0.7,
+            "semitic_win_rate": 0.7,
+            "winner_counts": {
+              "semitic": 14,
+              "sumerian": 6
+            }
+          }
+        }
+      },
+      "plene": {
+        "S1_positional": {
+          "100": {
+            "n_types": 100,
+            "R": 20,
+            "fp_any_rate": 0.25,
+            "fp_semitic_rate": 0.05,
+            "semitic_win_rate": 0.15,
+            "winner_counts": {
+              "latin": 2,
+              "hurrian": 3,
+              "sumerian": 5,
+              "hattic": 4,
+              "semitic": 3,
+              "anatolian": 2,
+              "greek": 1
+            }
+          },
+          "200": {
+            "n_types": 200,
+            "R": 20,
+            "fp_any_rate": 0.1,
+            "fp_semitic_rate": 0.05,
+            "semitic_win_rate": 0.4,
+            "winner_counts": {
+              "hattic": 3,
+              "semitic": 8,
+              "latin": 7,
+              "hurrian": 1,
+              "sumerian": 1
+            }
+          },
+          "300": {
+            "n_types": 300,
+            "R": 20,
+            "fp_any_rate": 0.25,
+            "fp_semitic_rate": 0.1,
+            "semitic_win_rate": 0.45,
+            "winner_counts": {
+              "sumerian": 1,
+              "semitic": 9,
+              "latin": 7,
+              "anatolian": 2,
+              "hattic": 1
+            }
+          },
+          "447": {
+            "n_types": 447,
+            "R": 20,
+            "fp_any_rate": 0.2,
+            "fp_semitic_rate": 0.15,
+            "semitic_win_rate": 0.65,
+            "winner_counts": {
+              "hattic": 2,
+              "semitic": 13,
+              "latin": 5
+            }
+          },
+          "800": {
+            "n_types": 800,
+            "R": 20,
+            "fp_any_rate": 0.35,
+            "fp_semitic_rate": 0.35,
+            "semitic_win_rate": 0.95,
+            "winner_counts": {
+              "semitic": 19,
+              "latin": 1
+            }
+          },
+          "1200": {
+            "n_types": 1200,
+            "R": 20,
+            "fp_any_rate": 0.3,
+            "fp_semitic_rate": 0.3,
+            "semitic_win_rate": 0.9,
+            "winner_counts": {
+              "semitic": 18,
+              "latin": 2
+            }
+          },
+          "2000": {
+            "n_types": 2000,
+            "R": 20,
+            "fp_any_rate": 0.05,
+            "fp_semitic_rate": 0.05,
+            "semitic_win_rate": 1.0,
+            "winner_counts": {
+              "semitic": 20
+            }
+          }
+        },
+        "S2_bigram": {
+          "100": {
+            "n_types": 100,
+            "R": 20,
+            "fp_any_rate": 0.3,
+            "fp_semitic_rate": 0.1,
+            "semitic_win_rate": 0.4,
+            "winner_counts": {
+              "latin": 7,
+              "semitic": 8,
+              "anatolian": 2,
+              "greek": 1,
+              "sumerian": 1,
+              "hurrian": 1
+            }
+          },
+          "200": {
+            "n_types": 200,
+            "R": 20,
+            "fp_any_rate": 0.3,
+            "fp_semitic_rate": 0.25,
+            "semitic_win_rate": 0.55,
+            "winner_counts": {
+              "hattic": 6,
+              "semitic": 11,
+              "latin": 2,
+              "anatolian": 1
+            }
+          },
+          "300": {
+            "n_types": 300,
+            "R": 20,
+            "fp_any_rate": 0.2,
+            "fp_semitic_rate": 0.15,
+            "semitic_win_rate": 0.75,
+            "winner_counts": {
+              "latin": 2,
+              "anatolian": 1,
+              "semitic": 15,
+              "sumerian": 1,
+              "hattic": 1
+            }
+          },
+          "447": {
+            "n_types": 447,
+            "R": 20,
+            "fp_any_rate": 0.2,
+            "fp_semitic_rate": 0.2,
+            "semitic_win_rate": 0.95,
+            "winner_counts": {
+              "semitic": 19,
+              "sumerian": 1
+            }
+          },
+          "800": {
+            "n_types": 800,
+            "R": 20,
+            "fp_any_rate": 0.5,
+            "fp_semitic_rate": 0.5,
+            "semitic_win_rate": 1.0,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "1200": {
+            "n_types": 1200,
+            "R": 20,
+            "fp_any_rate": 0.65,
+            "fp_semitic_rate": 0.65,
+            "semitic_win_rate": 1.0,
+            "winner_counts": {
+              "semitic": 20
+            }
+          },
+          "2000": {
+            "n_types": 2000,
+            "R": 20,
+            "fp_any_rate": 0.7,
+            "fp_semitic_rate": 0.7,
+            "semitic_win_rate": 1.0,
+            "winner_counts": {
+              "semitic": 20
+            }
+          }
+        }
+      }
+    },
+    "net_qualification_margins": {
+      "omission": {
+        "100": {
+          "gibberish_fp_any_max": 0.5,
+          "gibberish_fp_sem_max": 0.15,
+          "lb_full_omission": -0.4,
+          "lb_name_omission": -0.45,
+          "greek_omission": -0.3,
+          "hebrew_omission": -0.45,
+          "latin_omission": -0.35
+        },
+        "200": {
+          "gibberish_fp_any_max": 0.55,
+          "gibberish_fp_sem_max": 0.45,
+          "lb_full_omission": -0.4,
+          "lb_name_omission": -0.45,
+          "greek_omission": 0.2,
+          "hebrew_omission": 0.1,
+          "latin_omission": 0.0
+        },
+        "300": {
+          "gibberish_fp_any_max": 0.55,
+          "gibberish_fp_sem_max": 0.5,
+          "lb_full_omission": -0.15,
+          "lb_name_omission": -0.5,
+          "greek_omission": 0.4,
+          "hebrew_omission": 0.3,
+          "latin_omission": 0.4
+        },
+        "447": {
+          "gibberish_fp_any_max": 0.7,
+          "gibberish_fp_sem_max": 0.6,
+          "lb_full_omission": -0.25,
+          "lb_name_omission": -0.6,
+          "greek_omission": 0.3,
+          "hebrew_omission": 0.2,
+          "latin_omission": 0.3
+        },
+        "800": {
+          "gibberish_fp_any_max": 0.75,
+          "gibberish_fp_sem_max": 0.75,
+          "lb_full_omission": -0.1,
+          "lb_name_omission": null,
+          "greek_omission": 0.25,
+          "hebrew_omission": 0.25,
+          "latin_omission": 0.25
+        },
+        "1200": {
+          "gibberish_fp_any_max": 0.85,
+          "gibberish_fp_sem_max": 0.85,
+          "lb_full_omission": -0.25,
+          "lb_name_omission": null,
+          "greek_omission": 0.15,
+          "hebrew_omission": 0.15,
+          "latin_omission": 0.15
+        },
+        "2000": {
+          "gibberish_fp_any_max": 0.75,
+          "gibberish_fp_sem_max": 0.75,
+          "lb_full_omission": 0.15,
+          "lb_name_omission": null,
+          "greek_omission": 0.25,
+          "hebrew_omission": 0.25,
+          "latin_omission": 0.25
+        }
+      },
+      "plene": {
+        "100": {
+          "gibberish_fp_any_max": 0.3,
+          "gibberish_fp_sem_max": 0.1,
+          "lb_full_plene": -0.2,
+          "lb_name_plene": -0.2,
+          "greek_plene": -0.15,
+          "hebrew_plene": -0.05,
+          "latin_plene": -0.3
+        },
+        "200": {
+          "gibberish_fp_any_max": 0.3,
+          "gibberish_fp_sem_max": 0.25,
+          "lb_full_plene": -0.15,
+          "lb_name_plene": -0.15,
+          "greek_plene": 0.15,
+          "hebrew_plene": -0.2,
+          "latin_plene": -0.3
+        },
+        "300": {
+          "gibberish_fp_any_max": 0.25,
+          "gibberish_fp_sem_max": 0.15,
+          "lb_full_plene": -0.15,
+          "lb_name_plene": -0.15,
+          "greek_plene": 0.75,
+          "hebrew_plene": 0.35,
+          "latin_plene": -0.2
+        },
+        "447": {
+          "gibberish_fp_any_max": 0.2,
+          "gibberish_fp_sem_max": 0.2,
+          "lb_full_plene": 0.05,
+          "lb_name_plene": -0.2,
+          "greek_plene": 0.8,
+          "hebrew_plene": 0.6,
+          "latin_plene": -0.2
+        },
+        "800": {
+          "gibberish_fp_any_max": 0.5,
+          "gibberish_fp_sem_max": 0.5,
+          "lb_full_plene": -0.25,
+          "lb_name_plene": null,
+          "greek_plene": 0.5,
+          "hebrew_plene": 0.5,
+          "latin_plene": -0.2
+        },
+        "1200": {
+          "gibberish_fp_any_max": 0.65,
+          "gibberish_fp_sem_max": 0.65,
+          "lb_full_plene": -0.55,
+          "lb_name_plene": null,
+          "greek_plene": 0.35,
+          "hebrew_plene": 0.35,
+          "latin_plene": -0.25
+        },
+        "2000": {
+          "gibberish_fp_any_max": 0.7,
+          "gibberish_fp_sem_max": 0.7,
+          "lb_full_plene": -0.7,
+          "lb_name_plene": null,
+          "greek_plene": 0.3,
+          "hebrew_plene": 0.3,
+          "latin_plene": 0.0
+        }
+      }
+    },
+    "broken_edge_stress_447": {
+      "lb_full_omission": {
+        "label": "Linear B (Full)",
+        "true_family": "greek",
+        "mode": "omission",
+        "trunc_rate": 0.3,
+        "mean_effective_types": 443.8,
+        "clean_recall_447": 0.45,
+        "broken_recall_447": 0.4,
+        "delta_recall": -0.05,
+        "broken_win_rate": 0.75,
+        "mean_margin": 7.018,
+        "winner_counts": {
+          "greek": 15,
+          "semitic": 2,
+          "sumerian": 3
+        }
+      },
+      "lb_full_plene": {
+        "label": "Linear B (Full)",
+        "true_family": "greek",
+        "mode": "plene",
+        "trunc_rate": 0.3,
+        "mean_effective_types": 443.4,
+        "clean_recall_447": 0.25,
+        "broken_recall_447": 0.35,
+        "delta_recall": 0.1,
+        "broken_win_rate": 0.6,
+        "mean_margin": 2.992,
+        "winner_counts": {
+          "latin": 8,
+          "greek": 12
+        }
+      },
+      "lb_name_omission": {
+        "label": "Linear B (Name-Heavy)",
+        "true_family": "greek",
+        "mode": "omission",
+        "trunc_rate": 0.3,
+        "mean_effective_types": 442.3,
+        "clean_recall_447": 0.1,
+        "broken_recall_447": 0.15,
+        "delta_recall": 0.05,
+        "broken_win_rate": 0.85,
+        "mean_margin": 11.337,
+        "winner_counts": {
+          "greek": 17,
+          "semitic": 1,
+          "sumerian": 2
+        }
+      },
+      "lb_name_plene": {
+        "label": "Linear B (Name-Heavy)",
+        "true_family": "greek",
+        "mode": "plene",
+        "trunc_rate": 0.3,
+        "mean_effective_types": 441.2,
+        "clean_recall_447": 0.0,
+        "broken_recall_447": 0.1,
+        "delta_recall": 0.1,
+        "broken_win_rate": 0.3,
+        "mean_margin": -4.652,
+        "winner_counts": {
+          "greek": 6,
+          "latin": 14
+        }
+      },
+      "hebrew_omission": {
+        "label": "Hebrew (Semitic)",
+        "true_family": "semitic",
+        "mode": "omission",
+        "trunc_rate": 0.3,
+        "mean_effective_types": 442.9,
+        "clean_recall_447": 0.9,
+        "broken_recall_447": 1.0,
+        "delta_recall": 0.1,
+        "broken_win_rate": 1.0,
+        "mean_margin": 41.915,
+        "winner_counts": {
+          "semitic": 20
+        }
+      },
+      "hebrew_plene": {
+        "label": "Hebrew (Semitic)",
+        "true_family": "semitic",
+        "mode": "plene",
+        "trunc_rate": 0.3,
+        "mean_effective_types": 445.1,
+        "clean_recall_447": 0.8,
+        "broken_recall_447": 0.9,
+        "delta_recall": 0.1,
+        "broken_win_rate": 1.0,
+        "mean_margin": 31.043,
+        "winner_counts": {
+          "semitic": 20
+        }
+      }
+    }
+  },
+  "task16_2_unseen_and_prospective": {
+    "runtime_sec": 0.31,
+    "inventory_summary": {
+      "navarre_unpublished_count": 4,
+      "navarre_unread_count": 3,
+      "js_parse_error_count": 9,
+      "kaphtor_empty_word_layer_count": 13,
+      "js_valid_empty_word_layer_count": 9,
+      "sigla_empty_words_count": 314
+    },
+    "spotlight_unseen_records": [
+      {
+        "id": "KNZg57a",
+        "site": "Knossos",
+        "support": "ivory_object",
+        "navarre_unpublished": true,
+        "navarre_glyph_layer": "lineara-raw",
+        "in_js_parse_errors": true,
+        "in_kaphtor_corpus": true,
+        "in_sigla_db": false,
+        "glyph_layer_empty_or_placeholder": false,
+        "word_layer_empty": false,
+        "image_layer_empty": false
+      },
+      {
+        "id": "KNZg57b",
+        "site": "Knossos",
+        "support": "ivory_object",
+        "navarre_unpublished": true,
+        "navarre_glyph_layer": "lineara-raw",
+        "in_js_parse_errors": true,
+        "in_kaphtor_corpus": true,
+        "in_sigla_db": false,
+        "glyph_layer_empty_or_placeholder": false,
+        "word_layer_empty": false,
+        "image_layer_empty": false
+      },
+      {
+        "id": "KNZg58",
+        "site": "Knossos",
+        "support": "ivory_object",
+        "navarre_unpublished": true,
+        "navarre_glyph_layer": "none",
+        "in_js_parse_errors": true,
+        "in_kaphtor_corpus": true,
+        "in_sigla_db": false,
+        "glyph_layer_empty_or_placeholder": true,
+        "word_layer_empty": true,
+        "image_layer_empty": false
+      },
+      {
+        "id": "THEZg16",
+        "site": "Thera",
+        "support": "other",
+        "navarre_unpublished": true,
+        "navarre_glyph_layer": "lineara-raw+corrections",
+        "in_js_parse_errors": true,
+        "in_kaphtor_corpus": true,
+        "in_sigla_db": false,
+        "glyph_layer_empty_or_placeholder": false,
+        "word_layer_empty": false,
+        "image_layer_empty": false
+      },
+      {
+        "id": "HTWc3023",
+        "site": "Haghia Triada",
+        "support": "roundel",
+        "navarre_unpublished": false,
+        "navarre_glyph_layer": "none",
+        "in_js_parse_errors": false,
+        "in_kaphtor_corpus": true,
+        "in_sigla_db": false,
+        "glyph_layer_empty_or_placeholder": true,
+        "word_layer_empty": true,
+        "image_layer_empty": false
+      },
+      {
+        "id": "ZAZb39",
+        "site": "Zakros",
+        "support": "stone_vessel",
+        "navarre_unpublished": false,
+        "navarre_glyph_layer": "none",
+        "in_js_parse_errors": false,
+        "in_kaphtor_corpus": true,
+        "in_sigla_db": false,
+        "glyph_layer_empty_or_placeholder": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true
+      },
+      {
+        "id": "ZOZa1",
+        "site": "Zominthos",
+        "support": "stone_vessel",
+        "navarre_unpublished": false,
+        "navarre_glyph_layer": "none",
+        "in_js_parse_errors": false,
+        "in_kaphtor_corpus": true,
+        "in_sigla_db": false,
+        "glyph_layer_empty_or_placeholder": true,
+        "word_layer_empty": true,
+        "image_layer_empty": false
+      }
+    ],
+    "navarre_unpublished_records": [
+      {
+        "navarre_id": "KN Zg 57a",
+        "lineara_id": "KNZg57a",
+        "site": "Knossos",
+        "support": "ivory_object",
+        "glyph_layer": "lineara-raw",
+        "has_unicode_text": true,
+        "has_words": false,
+        "rila_note": "KN Zg 57a and KN Zg 57b hold identical placeholder-only glyph layers for one unpublished text. The content must stay marked as unread.",
+        "in_kaphtor_corpus": true,
+        "in_js_parse_errors": true,
+        "in_sigla_db": false
+      },
+      {
+        "navarre_id": "KN Zg 57b",
+        "lineara_id": "KNZg57b",
+        "site": "Knossos",
+        "support": "ivory_object",
+        "glyph_layer": "lineara-raw",
+        "has_unicode_text": true,
+        "has_words": false,
+        "rila_note": "KN Zg 57a and KN Zg 57b hold identical placeholder-only glyph layers for one unpublished text. The content must stay marked as unread.",
+        "in_kaphtor_corpus": true,
+        "in_js_parse_errors": true,
+        "in_sigla_db": false
+      },
+      {
+        "navarre_id": "KN Zg 58",
+        "lineara_id": "KNZg58",
+        "site": "Knossos",
+        "support": "ivory_object",
+        "glyph_layer": "none",
+        "has_unicode_text": false,
+        "has_words": false,
+        "rila_note": "",
+        "in_kaphtor_corpus": true,
+        "in_js_parse_errors": true,
+        "in_sigla_db": false
+      },
+      {
+        "navarre_id": "THE Zg 16",
+        "lineara_id": "THEZg16",
+        "site": "Thera",
+        "support": "other",
+        "glyph_layer": "lineara-raw+corrections",
+        "has_unicode_text": true,
+        "has_words": true,
+        "rila_note": "The record carries a reading, i-ki-ru-qe, for a text RILA-S1 states is still unpublished. The reading is not removed here.",
+        "in_kaphtor_corpus": true,
+        "in_js_parse_errors": true,
+        "in_sigla_db": false
+      }
+    ],
+    "js_parse_error_blocks": [
+      {
+        "id": "KH104",
+        "site": "Khania",
+        "support": "Tablet",
+        "has_glyph_layer": true,
+        "parsed_inscription_len": 8,
+        "has_word_layer": true,
+        "word_count": 5,
+        "has_image": true,
+        "images": [
+          "images/KH104-Inscription.jpg"
+        ],
+        "facsimile_images": [
+          "images/KH104-Facsimile.jpg"
+        ],
+        "in_kaphtor_corpus": true
+      },
+      {
+        "id": "KH105",
+        "site": "Khania",
+        "support": "Tablet",
+        "has_glyph_layer": true,
+        "parsed_inscription_len": 3,
+        "has_word_layer": true,
+        "word_count": 1,
+        "has_image": true,
+        "images": [
+          "images/KH105-Inscription.jpg"
+        ],
+        "facsimile_images": [
+          "images/KH105-Facsimile.jpg"
+        ],
+        "in_kaphtor_corpus": true
+      },
+      {
+        "id": "THEZg15",
+        "site": "Thera",
+        "support": "Loom weight",
+        "has_glyph_layer": true,
+        "parsed_inscription_len": 3,
+        "has_word_layer": true,
+        "word_count": 1,
+        "has_image": true,
+        "images": [
+          "images/THEZg15-Inscription.jpg"
+        ],
+        "facsimile_images": [
+          "images/THEZg15-Facsimile.jpg"
+        ],
+        "in_kaphtor_corpus": true
+      },
+      {
+        "id": "THEZg16",
+        "site": "Thera",
+        "support": "Triton",
+        "has_glyph_layer": true,
+        "parsed_inscription_len": 5,
+        "has_word_layer": true,
+        "word_count": 2,
+        "has_image": true,
+        "images": [
+          "images/THEZg16-Inscription.jpg"
+        ],
+        "facsimile_images": [],
+        "in_kaphtor_corpus": true
+      },
+      {
+        "id": "VRYZb2",
+        "site": "Vrysinas",
+        "support": "clay vessel",
+        "has_glyph_layer": true,
+        "parsed_inscription_len": 2,
+        "has_word_layer": true,
+        "word_count": 1,
+        "has_image": true,
+        "images": [
+          "images/VRYZb2-Inscription.jpg"
+        ],
+        "facsimile_images": [
+          "images/VRYZb2-Facsimile.jpg"
+        ],
+        "in_kaphtor_corpus": true
+      },
+      {
+        "id": "VRYZb3",
+        "site": "Vrysinas",
+        "support": "clay vessel",
+        "has_glyph_layer": true,
+        "parsed_inscription_len": 2,
+        "has_word_layer": true,
+        "word_count": 1,
+        "has_image": true,
+        "images": [
+          "images/VRYZb3-Inscription.jpg"
+        ],
+        "facsimile_images": [
+          "images/VRYZb3-Facsimile.jpg"
+        ],
+        "in_kaphtor_corpus": true
+      },
+      {
+        "id": "KNZg57a",
+        "site": "Knossos",
+        "support": "ivory object",
+        "has_glyph_layer": true,
+        "parsed_inscription_len": 17,
+        "has_word_layer": true,
+        "word_count": 17,
+        "has_image": true,
+        "images": [
+          "images/KNZg57a-Inscription.jpg"
+        ],
+        "facsimile_images": [],
+        "in_kaphtor_corpus": true
+      },
+      {
+        "id": "KNZg57b",
+        "site": "Knossos",
+        "support": "ivory object",
+        "has_glyph_layer": true,
+        "parsed_inscription_len": 17,
+        "has_word_layer": true,
+        "word_count": 0,
+        "has_image": true,
+        "images": [
+          "images/KNZg57b-Inscription.jpg"
+        ],
+        "facsimile_images": [],
+        "in_kaphtor_corpus": true
+      },
+      {
+        "id": "KNZg58",
+        "site": "Knossos",
+        "support": "ivory object",
+        "has_glyph_layer": false,
+        "parsed_inscription_len": 0,
+        "has_word_layer": false,
+        "word_count": 0,
+        "has_image": true,
+        "images": [
+          "images/KNZg58-Inscription.jpg"
+        ],
+        "facsimile_images": [],
+        "in_kaphtor_corpus": true
+      }
+    ],
+    "kaphtor_empty_word_layer_records": [
+      {
+        "id": "HTW231d",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "HTW231e",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "HTW231f",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "HTWc3023",
+        "site": "Haghia Triada",
+        "support": "Roundel",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "KE6",
+        "site": "Kea",
+        "support": "Tablet",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": true,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "KH101",
+        "site": "Khania",
+        "support": "Tablet",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": true,
+        "sigla_word_count": 2,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "KNZg58",
+        "site": "Knossos",
+        "support": "ivory object",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": true
+      },
+      {
+        "id": "KNsceau",
+        "site": "Knossos",
+        "support": "Tablet",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": false,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "MOZb2?",
+        "site": "Mokhlos",
+        "support": "Clay vessel",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "MOZb3?",
+        "site": "Mokhlos",
+        "support": "Clay vessel",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "PETSWc",
+        "site": "Petras",
+        "support": "Roundel",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "ZAZb39",
+        "site": "Zakros",
+        "support": "Clay vessel",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      },
+      {
+        "id": "ZOZa1",
+        "site": "Zominthos",
+        "support": "Stone vessel",
+        "glyph_layer_empty": true,
+        "word_layer_empty": true,
+        "image_layer_empty": true,
+        "in_sigla_db": false,
+        "sigla_word_count": 0,
+        "navarre_unpublished": false
+      }
+    ],
+    "sigla_empty_words_records": [
+      {
+        "sigla_id": "GO Wc 1b",
+        "corpus_key": "GOWc1b",
+        "site": "Gournia",
+        "support": "Roundel",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT 107",
+        "corpus_key": "HT107",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 4,
+        "n_outside_words": 4
+      },
+      {
+        "sigla_id": "HT 114b",
+        "corpus_key": "HT114b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT 126b",
+        "corpus_key": "HT126b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 6,
+        "n_outside_words": 6
+      },
+      {
+        "sigla_id": "HT 136b",
+        "corpus_key": "HT136b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 0,
+        "n_outside_words": 0
+      },
+      {
+        "sigla_id": "HT 154B",
+        "corpus_key": "HT154b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT 154L",
+        "corpus_key": "HT154l",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 0,
+        "n_outside_words": 0
+      },
+      {
+        "sigla_id": "HT 22",
+        "corpus_key": "HT22",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 3,
+        "n_outside_words": 3
+      },
+      {
+        "sigla_id": "HT 24b",
+        "corpus_key": "HT24b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 9,
+        "n_outside_words": 9
+      },
+      {
+        "sigla_id": "HT 46b",
+        "corpus_key": "HT46b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 2,
+        "n_outside_words": 2
+      },
+      {
+        "sigla_id": "HT 56b",
+        "corpus_key": "HT56b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT 57b",
+        "corpus_key": "HT57b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT 60",
+        "corpus_key": "HT60",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 10,
+        "n_outside_words": 10
+      },
+      {
+        "sigla_id": "HT 65",
+        "corpus_key": "HT65",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "n_positions": 2,
+        "n_outside_words": 2
+      },
+      {
+        "sigla_id": "HT Wa 1020β",
+        "corpus_key": "HTWa1020",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1021β",
+        "corpus_key": "HTWa1021",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 2,
+        "n_outside_words": 2
+      },
+      {
+        "sigla_id": "HT Wa 1021γ",
+        "corpus_key": "HTWa1021",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 2,
+        "n_outside_words": 2
+      },
+      {
+        "sigla_id": "HT Wa 1022",
+        "corpus_key": "HTWa1022",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1024",
+        "corpus_key": "HTWa1024",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1025α",
+        "corpus_key": "HTWa1025",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1025γ",
+        "corpus_key": "HTWa1025",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1031",
+        "corpus_key": "HTWa1031",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1032",
+        "corpus_key": "HTWa1032",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1128",
+        "corpus_key": "HTWa1128",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1147",
+        "corpus_key": "HTWa1147",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1148",
+        "corpus_key": "HTWa1148",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1150",
+        "corpus_key": "HTWa1150",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1170",
+        "corpus_key": "HTWa1170",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1172",
+        "corpus_key": "HTWa1172",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 0,
+        "n_outside_words": 0
+      },
+      {
+        "sigla_id": "HT Wa 1176",
+        "corpus_key": "HTWa1176",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1199",
+        "corpus_key": "HTWa1199",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1205",
+        "corpus_key": "HTWa1205",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1206",
+        "corpus_key": "HTWa1206",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1236",
+        "corpus_key": "HTWa1236",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1244",
+        "corpus_key": "HTWa1244",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1252",
+        "corpus_key": "HTWa1252",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1255",
+        "corpus_key": "HTWa1255",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1256",
+        "corpus_key": "HTWa1256",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1268",
+        "corpus_key": "HTWa1268",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1278",
+        "corpus_key": "HTWa1278",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1279",
+        "corpus_key": "HTWa1279",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1280",
+        "corpus_key": "HTWa1280",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1281",
+        "corpus_key": "HTWa1281",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1282",
+        "corpus_key": "HTWa1282",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1283",
+        "corpus_key": "HTWa1283",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1287",
+        "corpus_key": "HTWa1287",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1292",
+        "corpus_key": "HTWa1292",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1293",
+        "corpus_key": "HTWa1293",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1294",
+        "corpus_key": "HTWa1294",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      },
+      {
+        "sigla_id": "HT Wa 1295",
+        "corpus_key": "HTWa1295",
+        "site": "Haghia Triada",
+        "support": "Nodule",
+        "n_positions": 1,
+        "n_outside_words": 1
+      }
+    ],
+    "prospective_baseline_parameters": {
+      "alphabet_size_V": 59,
+      "laplace_alpha": 0.5,
+      "uniform_log_prob": -4.077537,
+      "linear_a_intact_types_pos_table": {
+        "counts_total": {
+          "init": 447,
+          "med": 433,
+          "final": 447
+        },
+        "probs": {
+          "init": {
+            "A": 0.120672,
+            "E": 0.009444,
+            "I": 0.053515,
+            "O": 0.009444,
+            "U": 0.028332,
+            "DA": 0.047219,
+            "DE": 0.007345,
+            "DI": 0.028332,
+            "DO": 0.001049,
+            "DU": 0.03043,
+            "JA": 0.045121,
+            "JE": 0.005247,
+            "JO": 0.001049,
+            "KA": 0.043022,
+            "KE": 0.003148,
+            "KI": 0.032529,
+            "KO": 0.009444,
+            "KU": 0.038825,
+            "MA": 0.032529,
+            "ME": 0.005247,
+            "MI": 0.028332,
+            "MO": 0.001049,
+            "MU": 0.003148,
+            "NA": 0.011542,
+            "NE": 0.003148,
+            "NI": 0.009444,
+            "NO": 0.001049,
+            "NU": 0.005247,
+            "PA": 0.047219,
+            "PE": 0.001049,
+            "PI": 0.01574,
+            "PO": 0.003148,
+            "PU": 0.005247,
+            "QA": 0.017838,
+            "QE": 0.019937,
+            "QI": 0.007345,
+            "QO": 0.001049,
+            "RA": 0.017838,
+            "RE": 0.011542,
+            "RI": 0.01574,
+            "RO": 0.005247,
+            "RU": 0.024134,
+            "SA": 0.03043,
+            "SE": 0.003148,
+            "SI": 0.032529,
+            "SO": 0.001049,
+            "SU": 0.011542,
+            "TA": 0.036726,
+            "TE": 0.01574,
+            "TI": 0.009444,
+            "TO": 0.003148,
+            "TU": 0.019937,
+            "WA": 0.009444,
+            "WE": 0.001049,
+            "WI": 0.013641,
+            "WO": 0.001049,
+            "ZA": 0.001049,
+            "ZE": 0.001049,
+            "ZO": 0.001049
+          },
+          "med": {
+            "A": 0.003243,
+            "E": 0.003243,
+            "I": 0.044324,
+            "O": 0.005405,
+            "U": 0.007568,
+            "DA": 0.050811,
+            "DE": 0.011892,
+            "DI": 0.029189,
+            "DO": 0.001081,
+            "DU": 0.027027,
+            "JA": 0.018378,
+            "JE": 0.001081,
+            "JO": 0.001081,
+            "KA": 0.020541,
+            "KE": 0.003243,
+            "KI": 0.04,
+            "KO": 0.003243,
+            "KU": 0.042162,
+            "MA": 0.044324,
+            "ME": 0.007568,
+            "MI": 0.04,
+            "MO": 0.001081,
+            "MU": 0.005405,
+            "NA": 0.048649,
+            "NE": 0.014054,
+            "NI": 0.024865,
+            "NO": 0.001081,
+            "NU": 0.027027,
+            "PA": 0.022703,
+            "PE": 0.001081,
+            "PI": 0.014054,
+            "PO": 0.003243,
+            "PU": 0.007568,
+            "QA": 0.005405,
+            "QE": 0.007568,
+            "QI": 0.007568,
+            "QO": 0.001081,
+            "RA": 0.037838,
+            "RE": 0.031351,
+            "RI": 0.037838,
+            "RO": 0.014054,
+            "RU": 0.027027,
+            "SA": 0.035676,
+            "SE": 0.016216,
+            "SI": 0.027027,
+            "SO": 0.001081,
+            "SU": 0.018378,
+            "TA": 0.055135,
+            "TE": 0.014054,
+            "TI": 0.029189,
+            "TO": 0.00973,
+            "TU": 0.020541,
+            "WA": 0.001081,
+            "WE": 0.001081,
+            "WI": 0.003243,
+            "WO": 0.001081,
+            "ZA": 0.016216,
+            "ZE": 0.003243,
+            "ZO": 0.001081
+          },
+          "final": {
+            "A": 0.005247,
+            "E": 0.009444,
+            "I": 0.007345,
+            "O": 0.003148,
+            "U": 0.007345,
+            "DA": 0.022036,
+            "DE": 0.013641,
+            "DI": 0.028332,
+            "DO": 0.001049,
+            "DU": 0.013641,
+            "JA": 0.049318,
+            "JE": 0.005247,
+            "JO": 0.001049,
+            "KA": 0.028332,
+            "KE": 0.013641,
+            "KI": 0.026233,
+            "KO": 0.005247,
+            "KU": 0.013641,
+            "MA": 0.028332,
+            "ME": 0.011542,
+            "MI": 0.032529,
+            "MO": 0.001049,
+            "MU": 0.007345,
+            "NA": 0.049318,
+            "NE": 0.034627,
+            "NI": 0.013641,
+            "NO": 0.001049,
+            "NU": 0.01574,
+            "PA": 0.019937,
+            "PE": 0.001049,
+            "PI": 0.013641,
+            "PO": 0.003148,
+            "PU": 0.011542,
+            "QA": 0.005247,
+            "QE": 0.009444,
+            "QI": 0.007345,
+            "QO": 0.001049,
+            "RA": 0.040923,
+            "RE": 0.057712,
+            "RI": 0.022036,
+            "RO": 0.032529,
+            "RU": 0.026233,
+            "SA": 0.009444,
+            "SE": 0.040923,
+            "SI": 0.032529,
+            "SO": 0.001049,
+            "SU": 0.017838,
+            "TA": 0.043022,
+            "TE": 0.034627,
+            "TI": 0.047219,
+            "TO": 0.005247,
+            "TU": 0.022036,
+            "WA": 0.009444,
+            "WE": 0.001049,
+            "WI": 0.011542,
+            "WO": 0.001049,
+            "ZA": 0.019937,
+            "ZE": 0.001049,
+            "ZO": 0.001049
+          }
+        },
+        "log_probs": {
+          "init": {
+            "A": -2.114683,
+            "E": -4.66239,
+            "I": -2.927789,
+            "O": -4.66239,
+            "U": -3.563778,
+            "DA": -3.052952,
+            "DE": -4.913705,
+            "DI": -3.563778,
+            "DO": -6.859615,
+            "DU": -3.492319,
+            "JA": -3.098415,
+            "JE": -5.250177,
+            "JO": -6.859615,
+            "KA": -3.146043,
+            "KE": -5.761003,
+            "KI": -3.425628,
+            "KO": -4.66239,
+            "KU": -3.248697,
+            "MA": -3.425628,
+            "ME": -5.250177,
+            "MI": -3.563778,
+            "MO": -6.859615,
+            "MU": -5.761003,
+            "NA": -4.46172,
+            "NE": -5.761003,
+            "NI": -4.66239,
+            "NO": -6.859615,
+            "NU": -5.250177,
+            "PA": -3.052952,
+            "PE": -6.859615,
+            "PI": -4.151565,
+            "PO": -5.761003,
+            "PU": -5.250177,
+            "QA": -4.026402,
+            "QE": -3.915176,
+            "QI": -4.913705,
+            "QO": -6.859615,
+            "RA": -4.026402,
+            "RE": -4.46172,
+            "RI": -4.151565,
+            "RO": -5.250177,
+            "RU": -3.724121,
+            "SA": -3.492319,
+            "SE": -5.761003,
+            "SI": -3.425628,
+            "SO": -6.859615,
+            "SU": -4.46172,
+            "TA": -3.304267,
+            "TE": -4.151565,
+            "TI": -4.66239,
+            "TO": -5.761003,
+            "TU": -3.915176,
+            "WA": -4.66239,
+            "WE": -6.859615,
+            "WI": -4.294666,
+            "WO": -6.859615,
+            "ZA": -6.859615,
+            "ZE": -6.859615,
+            "ZO": -6.859615
+          },
+          "med": {
+            "A": -5.731181,
+            "E": -5.731181,
+            "I": -3.116222,
+            "O": -5.220356,
+            "U": -4.883884,
+            "DA": -2.979646,
+            "DE": -4.431898,
+            "DI": -3.533957,
+            "DO": -6.829794,
+            "DU": -3.610918,
+            "JA": -3.99658,
+            "JE": -6.829794,
+            "JO": -6.829794,
+            "KA": -3.885355,
+            "KE": -5.731181,
+            "KI": -3.218876,
+            "KO": -5.731181,
+            "KU": -3.166232,
+            "MA": -3.116222,
+            "ME": -4.883884,
+            "MI": -3.218876,
+            "MO": -6.829794,
+            "MU": -5.220356,
+            "NA": -3.023131,
+            "NE": -4.264844,
+            "NI": -3.6943,
+            "NO": -6.829794,
+            "NU": -3.610918,
+            "PA": -3.785271,
+            "PE": -6.829794,
+            "PI": -4.264844,
+            "PO": -5.731181,
+            "PU": -4.883884,
+            "QA": -5.220356,
+            "QE": -4.883884,
+            "QI": -4.883884,
+            "QO": -6.829794,
+            "RA": -3.274446,
+            "RE": -3.462498,
+            "RI": -3.274446,
+            "RO": -4.264844,
+            "RU": -3.610918,
+            "SA": -3.333286,
+            "SE": -4.121744,
+            "SI": -3.610918,
+            "SO": -6.829794,
+            "SU": -3.99658,
+            "TA": -2.897968,
+            "TE": -4.264844,
+            "TI": -3.533957,
+            "TO": -4.632569,
+            "TU": -3.885355,
+            "WA": -6.829794,
+            "WE": -6.829794,
+            "WI": -5.731181,
+            "WO": -6.829794,
+            "ZA": -4.121744,
+            "ZE": -5.731181,
+            "ZO": -6.829794
+          },
+          "final": {
+            "A": -5.250177,
+            "E": -4.66239,
+            "I": -4.913705,
+            "O": -5.761003,
+            "U": -4.913705,
+            "DA": -3.815092,
+            "DE": -4.294666,
+            "DI": -3.563778,
+            "DO": -6.859615,
+            "DU": -4.294666,
+            "JA": -3.009467,
+            "JE": -5.250177,
+            "JO": -6.859615,
+            "KA": -3.563778,
+            "KE": -4.294666,
+            "KI": -3.640739,
+            "KO": -5.250177,
+            "KU": -4.294666,
+            "MA": -3.563778,
+            "ME": -4.46172,
+            "MI": -3.425628,
+            "MO": -6.859615,
+            "MU": -4.913705,
+            "NA": -3.009467,
+            "NE": -3.363107,
+            "NI": -4.294666,
+            "NO": -6.859615,
+            "NU": -4.151565,
+            "PA": -3.915176,
+            "PE": -6.859615,
+            "PI": -4.294666,
+            "PO": -5.761003,
+            "PU": -4.46172,
+            "QA": -5.250177,
+            "QE": -4.66239,
+            "QI": -4.913705,
+            "QO": -6.859615,
+            "RA": -3.196053,
+            "RE": -2.852282,
+            "RI": -3.815092,
+            "RO": -3.425628,
+            "RU": -3.640739,
+            "SA": -4.66239,
+            "SE": -3.196053,
+            "SI": -3.425628,
+            "SO": -6.859615,
+            "SU": -4.026402,
+            "TA": -3.146043,
+            "TE": -3.363107,
+            "TI": -3.052952,
+            "TO": -5.250177,
+            "TU": -3.815092,
+            "WA": -4.66239,
+            "WE": -6.859615,
+            "WI": -4.46172,
+            "WO": -6.859615,
+            "ZA": -3.915176,
+            "ZE": -6.859615,
+            "ZO": -6.859615
+          }
+        }
+      },
+      "linear_a_intact_tokens_pos_table": {
+        "counts_total": {
+          "init": 611,
+          "med": 498,
+          "final": 611
+        },
+        "probs": {
+          "init": {
+            "A": 0.117877,
+            "E": 0.007026,
+            "I": 0.047619,
+            "O": 0.007026,
+            "U": 0.022639,
+            "DA": 0.058548,
+            "DE": 0.005464,
+            "DI": 0.032006,
+            "DO": 0.000781,
+            "DU": 0.0242,
+            "JA": 0.035129,
+            "JE": 0.007026,
+            "JO": 0.000781,
+            "KA": 0.047619,
+            "KE": 0.002342,
+            "KI": 0.050742,
+            "KO": 0.007026,
+            "KU": 0.083528,
+            "MA": 0.032006,
+            "ME": 0.003903,
+            "MI": 0.0242,
+            "MO": 0.000781,
+            "MU": 0.002342,
+            "NA": 0.008587,
+            "NE": 0.002342,
+            "NI": 0.007026,
+            "NO": 0.000781,
+            "NU": 0.003903,
+            "PA": 0.050742,
+            "PE": 0.000781,
+            "PI": 0.01171,
+            "PO": 0.003903,
+            "PU": 0.003903,
+            "QA": 0.017955,
+            "QE": 0.017955,
+            "QI": 0.008587,
+            "QO": 0.000781,
+            "RA": 0.013271,
+            "RE": 0.01171,
+            "RI": 0.01171,
+            "RO": 0.003903,
+            "RU": 0.017955,
+            "SA": 0.03669,
+            "SE": 0.002342,
+            "SI": 0.03669,
+            "SO": 0.000781,
+            "SU": 0.010148,
+            "TA": 0.030445,
+            "TE": 0.016393,
+            "TI": 0.007026,
+            "TO": 0.002342,
+            "TU": 0.014832,
+            "WA": 0.010148,
+            "WE": 0.000781,
+            "WI": 0.010148,
+            "WO": 0.000781,
+            "ZA": 0.000781,
+            "ZE": 0.000781,
+            "ZO": 0.000781
+          },
+          "med": {
+            "A": 0.002844,
+            "E": 0.002844,
+            "I": 0.042654,
+            "O": 0.004739,
+            "U": 0.006635,
+            "DA": 0.046445,
+            "DE": 0.014218,
+            "DI": 0.027488,
+            "DO": 0.000948,
+            "DU": 0.025592,
+            "JA": 0.021801,
+            "JE": 0.000948,
+            "JO": 0.000948,
+            "KA": 0.023697,
+            "KE": 0.002844,
+            "KI": 0.036967,
+            "KO": 0.002844,
+            "KU": 0.042654,
+            "MA": 0.042654,
+            "ME": 0.006635,
+            "MI": 0.038863,
+            "MO": 0.000948,
+            "MU": 0.004739,
+            "NA": 0.054028,
+            "NE": 0.012322,
+            "NI": 0.03128,
+            "NO": 0.000948,
+            "NU": 0.03128,
+            "PA": 0.021801,
+            "PE": 0.000948,
+            "PI": 0.016114,
+            "PO": 0.002844,
+            "PU": 0.006635,
+            "QA": 0.008531,
+            "QE": 0.010427,
+            "QI": 0.006635,
+            "QO": 0.000948,
+            "RA": 0.036967,
+            "RE": 0.035071,
+            "RI": 0.040758,
+            "RO": 0.012322,
+            "RU": 0.023697,
+            "SA": 0.03128,
+            "SE": 0.018009,
+            "SI": 0.025592,
+            "SO": 0.000948,
+            "SU": 0.016114,
+            "TA": 0.05782,
+            "TE": 0.012322,
+            "TI": 0.025592,
+            "TO": 0.010427,
+            "TU": 0.021801,
+            "WA": 0.000948,
+            "WE": 0.000948,
+            "WI": 0.002844,
+            "WO": 0.000948,
+            "ZA": 0.016114,
+            "ZE": 0.002844,
+            "ZO": 0.000948
+          },
+          "final": {
+            "A": 0.003903,
+            "E": 0.007026,
+            "I": 0.005464,
+            "O": 0.002342,
+            "U": 0.01171,
+            "DA": 0.022639,
+            "DE": 0.013271,
+            "DI": 0.032006,
+            "DO": 0.000781,
+            "DU": 0.021077,
+            "JA": 0.039813,
+            "JE": 0.003903,
+            "JO": 0.000781,
+            "KA": 0.03669,
+            "KE": 0.010148,
+            "KI": 0.0242,
+            "KO": 0.003903,
+            "KU": 0.010148,
+            "MA": 0.030445,
+            "ME": 0.01171,
+            "MI": 0.027322,
+            "MO": 0.000781,
+            "MU": 0.005464,
+            "NA": 0.044496,
+            "NE": 0.033568,
+            "NI": 0.01171,
+            "NO": 0.000781,
+            "NU": 0.013271,
+            "PA": 0.028884,
+            "PE": 0.000781,
+            "PI": 0.010148,
+            "PO": 0.002342,
+            "PU": 0.01171,
+            "QA": 0.003903,
+            "QE": 0.007026,
+            "QI": 0.007026,
+            "QO": 0.000781,
+            "RA": 0.035129,
+            "RE": 0.056987,
+            "RI": 0.019516,
+            "RO": 0.096019,
+            "RU": 0.033568,
+            "SA": 0.007026,
+            "SE": 0.038251,
+            "SI": 0.025761,
+            "SO": 0.000781,
+            "SU": 0.017955,
+            "TA": 0.035129,
+            "TE": 0.030445,
+            "TI": 0.038251,
+            "TO": 0.005464,
+            "TU": 0.021077,
+            "WA": 0.007026,
+            "WE": 0.000781,
+            "WI": 0.008587,
+            "WO": 0.000781,
+            "ZA": 0.017955,
+            "ZE": 0.000781,
+            "ZO": 0.000781
+          }
+        },
+        "log_probs": {
+          "init": {
+            "A": -2.138116,
+            "E": -4.958172,
+            "I": -3.044522,
+            "O": -4.958172,
+            "U": -3.7881,
+            "DA": -2.837908,
+            "DE": -5.209486,
+            "DI": -3.441824,
+            "DO": -7.155396,
+            "DU": -3.721409,
+            "JA": -3.348734,
+            "JE": -4.958172,
+            "JO": -7.155396,
+            "KA": -3.044522,
+            "KE": -6.056784,
+            "KI": -2.981009,
+            "KO": -4.958172,
+            "KU": -2.482567,
+            "MA": -3.441824,
+            "ME": -5.545958,
+            "MI": -3.721409,
+            "MO": -7.155396,
+            "MU": -6.056784,
+            "NA": -4.757501,
+            "NE": -6.056784,
+            "NI": -4.958172,
+            "NO": -7.155396,
+            "NU": -5.545958,
+            "PA": -2.981009,
+            "PE": -7.155396,
+            "PI": -4.447346,
+            "PO": -5.545958,
+            "PU": -5.545958,
+            "QA": -4.019902,
+            "QE": -4.019902,
+            "QI": -4.757501,
+            "QO": -7.155396,
+            "RA": -4.322183,
+            "RE": -4.447346,
+            "RI": -4.447346,
+            "RO": -5.545958,
+            "RU": -4.019902,
+            "SA": -3.305249,
+            "SE": -6.056784,
+            "SI": -3.305249,
+            "SO": -7.155396,
+            "SU": -4.590447,
+            "TA": -3.491835,
+            "TE": -4.110874,
+            "TI": -4.958172,
+            "TO": -6.056784,
+            "TU": -4.210957,
+            "WA": -4.590447,
+            "WE": -7.155396,
+            "WI": -4.590447,
+            "WO": -7.155396,
+            "ZA": -7.155396,
+            "ZE": -7.155396,
+            "ZO": -7.155396
+          },
+          "med": {
+            "A": -5.862684,
+            "E": -5.862684,
+            "I": -3.154634,
+            "O": -5.351858,
+            "U": -5.015386,
+            "DA": -3.069476,
+            "DE": -4.253246,
+            "DI": -3.594,
+            "DO": -6.961296,
+            "DU": -3.665459,
+            "JA": -3.825802,
+            "JE": -6.961296,
+            "JO": -6.961296,
+            "KA": -3.74242,
+            "KE": -5.862684,
+            "KI": -3.297734,
+            "KO": -5.862684,
+            "KU": -3.154634,
+            "MA": -3.154634,
+            "ME": -5.015386,
+            "MI": -3.247724,
+            "MO": -6.961296,
+            "MU": -5.351858,
+            "NA": -2.918245,
+            "NE": -4.396347,
+            "NI": -3.464788,
+            "NO": -6.961296,
+            "NU": -3.464788,
+            "PA": -3.825802,
+            "PE": -6.961296,
+            "PI": -4.128083,
+            "PO": -5.862684,
+            "PU": -5.015386,
+            "QA": -4.764071,
+            "QE": -4.563401,
+            "QI": -5.015386,
+            "QO": -6.961296,
+            "RA": -3.297734,
+            "RE": -3.350378,
+            "RI": -3.200096,
+            "RO": -4.396347,
+            "RU": -3.74242,
+            "SA": -3.464788,
+            "SE": -4.016857,
+            "SI": -3.665459,
+            "SO": -6.961296,
+            "SU": -4.128083,
+            "TA": -2.850422,
+            "TE": -4.396347,
+            "TI": -3.665459,
+            "TO": -4.563401,
+            "TU": -3.825802,
+            "WA": -6.961296,
+            "WE": -6.961296,
+            "WI": -5.862684,
+            "WO": -6.961296,
+            "ZA": -4.128083,
+            "ZE": -5.862684,
+            "ZO": -6.961296
+          },
+          "final": {
+            "A": -5.545958,
+            "E": -4.958172,
+            "I": -5.209486,
+            "O": -6.056784,
+            "U": -4.447346,
+            "DA": -3.7881,
+            "DE": -4.322183,
+            "DI": -3.441824,
+            "DO": -7.155396,
+            "DU": -3.859559,
+            "JA": -3.223571,
+            "JE": -5.545958,
+            "JO": -7.155396,
+            "KA": -3.305249,
+            "KE": -4.590447,
+            "KI": -3.721409,
+            "KO": -5.545958,
+            "KU": -4.590447,
+            "MA": -3.491835,
+            "ME": -4.447346,
+            "MI": -3.600048,
+            "MO": -7.155396,
+            "MU": -5.209486,
+            "NA": -3.112345,
+            "NE": -3.394196,
+            "NI": -4.447346,
+            "NO": -7.155396,
+            "NU": -4.322183,
+            "PA": -3.544478,
+            "PE": -7.155396,
+            "PI": -4.590447,
+            "PO": -6.056784,
+            "PU": -4.447346,
+            "QA": -5.545958,
+            "QE": -4.958172,
+            "QI": -4.958172,
+            "QO": -7.155396,
+            "RA": -3.348734,
+            "RE": -2.864937,
+            "RI": -3.93652,
+            "RO": -2.343212,
+            "RU": -3.394196,
+            "SA": -4.958172,
+            "SE": -3.263576,
+            "SI": -3.658889,
+            "SO": -7.155396,
+            "SU": -4.019902,
+            "TA": -3.348734,
+            "TE": -3.491835,
+            "TI": -3.263576,
+            "TO": -5.209486,
+            "TU": -3.859559,
+            "WA": -4.958172,
+            "WE": -7.155396,
+            "WI": -4.757501,
+            "WO": -7.155396,
+            "ZA": -4.019902,
+            "ZE": -7.155396,
+            "ZO": -7.155396
+          }
+        }
+      },
+      "linear_b_types_pos_table": {
+        "counts_total": {
+          "init": 2630,
+          "med": 4436,
+          "final": 2630
+        },
+        "probs": {
+          "init": {
+            "A": 0.137432,
+            "E": 0.096823,
+            "I": 0.025381,
+            "O": 0.053582,
+            "U": 0.01222,
+            "DA": 0.017108,
+            "DE": 0.008084,
+            "DI": 0.015228,
+            "DO": 0.00846,
+            "DU": 0.007332,
+            "JA": 0.003196,
+            "JE": 0.000564,
+            "JO": 0.002444,
+            "KA": 0.037789,
+            "KE": 0.026509,
+            "KI": 0.017484,
+            "KO": 0.029517,
+            "KU": 0.025757,
+            "MA": 0.017861,
+            "ME": 0.022373,
+            "MI": 0.00658,
+            "MO": 0.004324,
+            "MU": 0.003572,
+            "NA": 0.004324,
+            "NE": 0.009588,
+            "NI": 0.000188,
+            "NO": 0.003572,
+            "NU": 0.00094,
+            "PA": 0.030269,
+            "PE": 0.023877,
+            "PI": 0.015604,
+            "PO": 0.035533,
+            "PU": 0.014476,
+            "QA": 0.009964,
+            "QE": 0.013724,
+            "QI": 0.004324,
+            "QO": 0.005076,
+            "RA": 0.018989,
+            "RE": 0.012972,
+            "RI": 0.007708,
+            "RO": 0.004324,
+            "RU": 0.008836,
+            "SA": 0.013348,
+            "SE": 0.003948,
+            "SI": 0.012596,
+            "SO": 0.001316,
+            "SU": 0.009588,
+            "TA": 0.019741,
+            "TE": 0.022373,
+            "TI": 0.01034,
+            "TO": 0.023501,
+            "TU": 0.012596,
+            "WA": 0.014476,
+            "WE": 0.014852,
+            "WI": 0.013348,
+            "WO": 0.016356,
+            "ZA": 0.00282,
+            "ZE": 0.002444,
+            "ZO": 0.002444
+          },
+          "med": {
+            "A": 0.006382,
+            "E": 0.012653,
+            "I": 0.015788,
+            "O": 0.00795,
+            "U": 0.029224,
+            "DA": 0.018699,
+            "DE": 0.008622,
+            "DI": 0.007054,
+            "DO": 0.010861,
+            "DU": 0.004143,
+            "JA": 0.029448,
+            "JE": 0.009741,
+            "JO": 0.016012,
+            "KA": 0.023178,
+            "KE": 0.031016,
+            "KI": 0.018475,
+            "KO": 0.024521,
+            "KU": 0.006382,
+            "MA": 0.019147,
+            "ME": 0.019147,
+            "MI": 0.011981,
+            "MO": 0.00795,
+            "MU": 0.002351,
+            "NA": 0.019371,
+            "NE": 0.016907,
+            "NI": 0.023178,
+            "NO": 0.01534,
+            "NU": 0.009965,
+            "PA": 0.014892,
+            "PE": 0.013772,
+            "PI": 0.020938,
+            "PO": 0.011981,
+            "PU": 0.00683,
+            "QA": 0.004591,
+            "QE": 0.006382,
+            "QI": 0.005263,
+            "QO": 0.012653,
+            "RA": 0.049603,
+            "RE": 0.045796,
+            "RI": 0.049379,
+            "RO": 0.03639,
+            "RU": 0.016907,
+            "SA": 0.014444,
+            "SE": 0.010189,
+            "SI": 0.023402,
+            "SO": 0.010637,
+            "SU": 0.002799,
+            "TA": 0.033255,
+            "TE": 0.039973,
+            "TI": 0.025641,
+            "TO": 0.020266,
+            "TU": 0.007054,
+            "WA": 0.020714,
+            "WE": 0.018475,
+            "WI": 0.021386,
+            "WO": 0.021834,
+            "ZA": 0.002127,
+            "ZE": 0.003471,
+            "ZO": 0.003471
+          },
+          "final": {
+            "A": 0.011092,
+            "E": 0.013724,
+            "I": 0.013724,
+            "O": 0.031397,
+            "U": 0.038917,
+            "DA": 0.003572,
+            "DE": 0.021621,
+            "DI": 0.000564,
+            "DO": 0.003948,
+            "DU": 0.00094,
+            "JA": 0.072006,
+            "JE": 0.00094,
+            "JO": 0.132544,
+            "KA": 0.011092,
+            "KE": 0.009588,
+            "KI": 0.001316,
+            "KO": 0.025757,
+            "KU": 0.001692,
+            "MA": 0.003572,
+            "ME": 0.004324,
+            "MI": 0.00282,
+            "MO": 0.01598,
+            "MU": 0.000188,
+            "NA": 0.017484,
+            "NE": 0.014476,
+            "NI": 0.003196,
+            "NO": 0.045685,
+            "NU": 0.00282,
+            "PA": 0.0047,
+            "PE": 0.001692,
+            "PI": 0.018237,
+            "PO": 0.006204,
+            "PU": 0.001316,
+            "QA": 0.0047,
+            "QE": 0.026885,
+            "QI": 0.000188,
+            "QO": 0.00846,
+            "RA": 0.023125,
+            "RE": 0.013724,
+            "RI": 0.003948,
+            "RO": 0.068622,
+            "RU": 0.002444,
+            "SA": 0.005828,
+            "SE": 0.0047,
+            "SI": 0.012972,
+            "SO": 0.026509,
+            "SU": 0.00094,
+            "TA": 0.059222,
+            "TE": 0.021997,
+            "TI": 0.00658,
+            "TO": 0.057718,
+            "TU": 0.00094,
+            "WA": 0.014852,
+            "WE": 0.041173,
+            "WI": 0.001692,
+            "WO": 0.043053,
+            "ZA": 0.003572,
+            "ZE": 0.002068,
+            "ZO": 0.006956
+          }
+        },
+        "log_probs": {
+          "init": {
+            "A": -1.984627,
+            "E": -2.334874,
+            "I": -3.673766,
+            "O": -2.926551,
+            "U": -4.404653,
+            "DA": -4.068181,
+            "DE": -4.81784,
+            "DI": -4.184591,
+            "DO": -4.772378,
+            "DU": -4.915479,
+            "JA": -5.745827,
+            "JE": -7.480428,
+            "JO": -6.014091,
+            "KA": -3.275736,
+            "KE": -3.630281,
+            "KI": -4.046441,
+            "KO": -3.522795,
+            "KU": -3.65906,
+            "MA": -4.025164,
+            "ME": -3.799917,
+            "MI": -5.023693,
+            "MO": -5.443546,
+            "MU": -5.634602,
+            "NA": -5.443546,
+            "NE": -4.647215,
+            "NI": -8.579041,
+            "NO": -5.634602,
+            "NU": -6.969603,
+            "PA": -3.497636,
+            "PE": -3.734854,
+            "PI": -4.1602,
+            "PO": -3.337294,
+            "PU": -4.235235,
+            "QA": -4.608749,
+            "QE": -4.288581,
+            "QI": -5.443546,
+            "QO": -5.283204,
+            "RA": -3.96392,
+            "RE": -4.344934,
+            "RI": -4.865469,
+            "RO": -5.443546,
+            "RU": -4.728893,
+            "SA": -4.316361,
+            "SE": -5.534518,
+            "SI": -4.374348,
+            "SO": -6.63313,
+            "SU": -4.647215,
+            "TA": -3.92508,
+            "TE": -3.799917,
+            "TI": -4.571707,
+            "TO": -3.750727,
+            "TU": -4.374348,
+            "WA": -4.235235,
+            "WE": -4.209593,
+            "WI": -4.316361,
+            "WO": -4.113132,
+            "ZA": -5.87099,
+            "ZE": -6.014091,
+            "ZO": -6.014091
+          },
+          "med": {
+            "A": -5.054232,
+            "E": -4.369896,
+            "I": -4.148524,
+            "O": -4.834604,
+            "U": -3.532763,
+            "DA": -3.97929,
+            "DE": -4.753478,
+            "DI": -4.954149,
+            "DO": -4.522573,
+            "DU": -5.486366,
+            "JA": -3.52513,
+            "JE": -4.631376,
+            "JO": -4.134439,
+            "KA": -3.764565,
+            "KE": -3.473266,
+            "KI": -3.991338,
+            "KO": -3.708212,
+            "KU": -5.054232,
+            "MA": -3.95562,
+            "ME": -3.95562,
+            "MI": -4.424455,
+            "MO": -4.834604,
+            "MU": -6.052761,
+            "NA": -3.943992,
+            "NE": -4.080004,
+            "NI": -3.764565,
+            "NO": -4.177303,
+            "NU": -4.608647,
+            "PA": -4.206935,
+            "PE": -4.285099,
+            "PI": -3.866175,
+            "PO": -4.424455,
+            "PU": -4.98641,
+            "QA": -5.383712,
+            "QE": -5.054232,
+            "QI": -5.247136,
+            "QO": -4.369896,
+            "RA": -3.003714,
+            "RE": -3.083568,
+            "RI": -3.008239,
+            "RO": -3.313458,
+            "RU": -4.080004,
+            "SA": -4.237471,
+            "SE": -4.586424,
+            "SI": -3.754949,
+            "SO": -4.543407,
+            "SU": -5.878408,
+            "TA": -3.403552,
+            "TE": -3.219548,
+            "TI": -3.663562,
+            "TO": -3.898787,
+            "TU": -4.954149,
+            "WA": -3.876928,
+            "WE": -3.991338,
+            "WI": -3.84501,
+            "WO": -3.824284,
+            "ZA": -6.152845,
+            "ZE": -5.663296,
+            "ZO": -5.663296
+          },
+          "final": {
+            "A": -4.501503,
+            "E": -4.288581,
+            "I": -4.288581,
+            "O": -3.461047,
+            "U": -3.246322,
+            "DA": -5.634602,
+            "DE": -3.834108,
+            "DI": -7.480428,
+            "DO": -5.534518,
+            "DU": -6.969603,
+            "JA": -2.631006,
+            "JE": -6.969603,
+            "JO": -2.020843,
+            "KA": -4.501503,
+            "KE": -4.647215,
+            "KI": -6.63313,
+            "KO": -3.65906,
+            "KU": -6.381816,
+            "MA": -5.634602,
+            "ME": -5.443546,
+            "MI": -5.87099,
+            "MO": -4.136389,
+            "MU": -8.579041,
+            "NA": -4.046441,
+            "NE": -4.235235,
+            "NI": -5.745827,
+            "NO": -3.085979,
+            "NU": -5.87099,
+            "PA": -5.360165,
+            "PE": -6.381816,
+            "PI": -4.00433,
+            "PO": -5.082533,
+            "PU": -6.63313,
+            "QA": -5.360165,
+            "QE": -3.616196,
+            "QI": -8.579041,
+            "QO": -4.772378,
+            "RA": -3.766856,
+            "RE": -4.288581,
+            "RI": -5.534518,
+            "RO": -2.679143,
+            "RU": -6.014091,
+            "SA": -5.145053,
+            "SE": -5.360165,
+            "SI": -4.344934,
+            "SO": -3.630281,
+            "SU": -6.969603,
+            "TA": -2.826468,
+            "TE": -3.816867,
+            "TI": -5.023693,
+            "TO": -2.852193,
+            "TU": -6.969603,
+            "WA": -4.209593,
+            "WE": -3.189969,
+            "WI": -6.381816,
+            "WO": -3.145319,
+            "ZA": -5.634602,
+            "ZE": -6.181145,
+            "ZO": -4.968123
+          }
+        }
+      },
+      "llr_power_simulations": {
+        "10": {
+          "n_words": 10,
+          "n_sims": 1000,
+          "true_LA_LLR_vs_LB": {
+            "mean": 22.772,
+            "sd": 5.42,
+            "p05": 13.818,
+            "p50": 22.749,
+            "p95": 31.49
+          },
+          "true_LB_LLR_vs_LB": {
+            "mean": -32.549,
+            "sd": 10.123,
+            "p05": -49.113,
+            "p50": -32.138,
+            "p95": -16.395
+          },
+          "true_LA_LLR_vs_Uniform": {
+            "mean": 15.751,
+            "sd": 4.275,
+            "p05": 8.615,
+            "p95": 22.766
+          },
+          "threshold_alpha_005_vs_LB": -16.395,
+          "power_alpha_005_LA_vs_LB": 1.0,
+          "threshold_alpha_001_vs_LB": -10.013,
+          "power_alpha_001_LA_vs_LB": 1.0,
+          "zero_threshold_LA_sensitivity": 1.0,
+          "zero_threshold_LB_specificity": 0.999
+        },
+        "20": {
+          "n_words": 20,
+          "n_sims": 1000,
+          "true_LA_LLR_vs_LB": {
+            "mean": 46.176,
+            "sd": 7.831,
+            "p05": 33.108,
+            "p50": 46.224,
+            "p95": 58.995
+          },
+          "true_LB_LLR_vs_LB": {
+            "mean": -65.862,
+            "sd": 13.34,
+            "p05": -87.921,
+            "p50": -65.595,
+            "p95": -43.394
+          },
+          "true_LA_LLR_vs_Uniform": {
+            "mean": 31.483,
+            "sd": 6.09,
+            "p05": 21.424,
+            "p95": 42.128
+          },
+          "threshold_alpha_005_vs_LB": -43.394,
+          "power_alpha_005_LA_vs_LB": 1.0,
+          "threshold_alpha_001_vs_LB": -37.063,
+          "power_alpha_001_LA_vs_LB": 1.0,
+          "zero_threshold_LA_sensitivity": 1.0,
+          "zero_threshold_LB_specificity": 1.0
+        },
+        "30": {
+          "n_words": 30,
+          "n_sims": 1000,
+          "true_LA_LLR_vs_LB": {
+            "mean": 69.549,
+            "sd": 9.348,
+            "p05": 54.002,
+            "p50": 69.398,
+            "p95": 85.555
+          },
+          "true_LB_LLR_vs_LB": {
+            "mean": -98.14,
+            "sd": 16.747,
+            "p05": -126.067,
+            "p50": -97.574,
+            "p95": -70.85
+          },
+          "true_LA_LLR_vs_Uniform": {
+            "mean": 47.097,
+            "sd": 7.145,
+            "p05": 35.132,
+            "p95": 59.065
+          },
+          "threshold_alpha_005_vs_LB": -70.85,
+          "power_alpha_005_LA_vs_LB": 1.0,
+          "threshold_alpha_001_vs_LB": -63.061,
+          "power_alpha_001_LA_vs_LB": 1.0,
+          "zero_threshold_LA_sensitivity": 1.0,
+          "zero_threshold_LB_specificity": 1.0
+        },
+        "50": {
+          "n_words": 50,
+          "n_sims": 1000,
+          "true_LA_LLR_vs_LB": {
+            "mean": 115.585,
+            "sd": 11.715,
+            "p05": 96.684,
+            "p50": 115.328,
+            "p95": 134.624
+          },
+          "true_LB_LLR_vs_LB": {
+            "mean": -163.599,
+            "sd": 21.265,
+            "p05": -199.429,
+            "p50": -163.667,
+            "p95": -128.819
+          },
+          "true_LA_LLR_vs_Uniform": {
+            "mean": 77.939,
+            "sd": 8.999,
+            "p05": 62.945,
+            "p95": 92.396
+          },
+          "threshold_alpha_005_vs_LB": -128.819,
+          "power_alpha_005_LA_vs_LB": 1.0,
+          "threshold_alpha_001_vs_LB": -114.443,
+          "power_alpha_001_LA_vs_LB": 1.0,
+          "zero_threshold_LA_sensitivity": 1.0,
+          "zero_threshold_LB_specificity": 1.0
+        }
+      },
+      "branch13_1_register_log_odds_weights": {
+        "n_admin_docs": 1517,
+        "n_core_libation_docs": 45,
+        "smoothing_alpha": 0.5,
+        "features": {
+          "has_numeral": {
+            "admin_count": 331,
+            "admin_rate_smoothed": 0.218379,
+            "votive_count": 2,
+            "votive_rate_smoothed": 0.054348,
+            "log2_odds_if_present": 2.006543,
+            "log2_odds_if_absent": -0.274841
+          },
+          "has_fraction": {
+            "admin_count": 146,
+            "admin_rate_smoothed": 0.096509,
+            "votive_count": 0,
+            "votive_rate_smoothed": 0.01087,
+            "log2_odds_if_present": 3.150363,
+            "log2_odds_if_absent": -0.13065
+          },
+          "has_logogram": {
+            "admin_count": 245,
+            "admin_rate_smoothed": 0.161726,
+            "votive_count": 4,
+            "votive_rate_smoothed": 0.097826,
+            "log2_odds_if_present": 0.72526,
+            "log2_odds_if_absent": -0.105984
+          }
+        }
+      }
+    }
+  },
+  "task16_3a_reduplication_census": {
+    "n_nulls": 500,
+    "subcorpora": {
+      "All": {
+        "n_types": 447,
+        "adj_xx": {
+          "obs_words": 17,
+          "obs_rate": 0.038,
+          "obs_bigrams": 17,
+          "by_sign": {
+            "SA": 4,
+            "TI": 2,
+            "DI": 2,
+            "KI": 2,
+            "QA": 2,
+            "NA": 1,
+            "KU": 1,
+            "RA": 1,
+            "TA": 1,
+            "TE": 1
+          },
+          "vs_S1": {
+            "null_mean": 23.762,
+            "null_sd": 4.66,
+            "z_score": -1.451,
+            "p_enriched": 0.95609,
+            "p_depleted": 0.06786
+          },
+          "vs_S2": {
+            "null_mean": 16.506,
+            "null_sd": 4.002,
+            "z_score": 0.123,
+            "p_enriched": 0.49701,
+            "p_depleted": 0.60479
+          },
+          "best_control_p_enriched": 0.95609,
+          "vs_LinearB_size_matched": {
+            "null_mean": 11.75,
+            "null_sd": 3.105,
+            "z_score": 1.691,
+            "p_enriched": 0.07186,
+            "p_depleted": 0.96008
+          },
+          "attested_words": [
+            {
+              "word": "I-TI-TI-KU-NI",
+              "length": 5,
+              "docs": [
+                "HT 96a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "U-NA-NA",
+              "length": 3,
+              "docs": [
+                "MA 2c"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "DI-DI",
+              "length": 2,
+              "docs": [
+                "ZA 26a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "DI-DI-ZA-KE",
+              "length": 4,
+              "docs": [
+                "HT 1"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "JA-SA-SA-RA-MA",
+              "length": 5,
+              "docs": [
+                "KN Za 10a"
+              ],
+              "registers": [
+                "Votive_Z"
+              ]
+            },
+            {
+              "word": "JA-SA-SA-RA-ME",
+              "length": 5,
+              "docs": [
+                "PS Za 2"
+              ],
+              "registers": [
+                "Votive_Z"
+              ]
+            },
+            {
+              "word": "KI-KI-NA",
+              "length": 3,
+              "docs": [
+                "HT 88"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "KI-KI-RA-JA",
+              "length": 4,
+              "docs": [
+                "HT 85b"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "KU-KU-DA-RA",
+              "length": 4,
+              "docs": [
+                "HT 117a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "QA-QA-DA",
+              "length": 3,
+              "docs": [
+                "PE 2"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "QA-QA-RU",
+              "length": 3,
+              "docs": [
+                "HT 118",
+                "HT 122b",
+                "HT 93a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "SA-RA-RA",
+              "length": 3,
+              "docs": [
+                "HT 30"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "SA-SA-ME",
+              "length": 3,
+              "docs": [
+                "HT 23a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "TA-TA",
+              "length": 2,
+              "docs": [
+                "KH 7a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "TE-TE",
+              "length": 2,
+              "docs": [
+                "ZA 23"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "TI-TI-KU",
+              "length": 3,
+              "docs": [
+                "HT 35"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "WI-SA-SA-NE",
+              "length": 4,
+              "docs": [
+                "KH 5"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            }
+          ]
+        },
+        "full_xyxy": {
+          "obs_words": 0,
+          "vs_S1": {
+            "null_mean": 0.056,
+            "null_sd": 0.247,
+            "z_score": -0.227,
+            "p_enriched": 1.0,
+            "p_depleted": 0.9481
+          },
+          "vs_S2": {
+            "null_mean": 0.218,
+            "null_sd": 0.481,
+            "z_score": -0.454,
+            "p_enriched": 1.0,
+            "p_depleted": 0.81238
+          },
+          "best_control_p_enriched": 1.0,
+          "vs_LinearB_size_matched": {
+            "null_mean": 0.204,
+            "null_sd": 0.403,
+            "z_score": -0.506,
+            "p_enriched": 1.0,
+            "p_depleted": 0.79641
+          },
+          "attested_words": []
+        }
+      },
+      "Admin": {
+        "n_types": 426,
+        "adj_xx": {
+          "obs_words": 15,
+          "obs_rate": 0.0352,
+          "obs_bigrams": 15,
+          "by_sign": {
+            "TI": 2,
+            "DI": 2,
+            "KI": 2,
+            "QA": 2,
+            "SA": 2,
+            "NA": 1,
+            "KU": 1,
+            "RA": 1,
+            "TA": 1,
+            "TE": 1
+          },
+          "vs_S1": {
+            "null_mean": 22.136,
+            "null_sd": 4.524,
+            "z_score": -1.577,
+            "p_enriched": 0.97206,
+            "p_depleted": 0.0519
+          },
+          "vs_S2": {
+            "null_mean": 15.316,
+            "null_sd": 3.705,
+            "z_score": -0.085,
+            "p_enriched": 0.60479,
+            "p_depleted": 0.51896
+          },
+          "best_control_p_enriched": 0.97206,
+          "vs_LinearB_size_matched": {
+            "null_mean": 11.052,
+            "null_sd": 2.965,
+            "z_score": 1.332,
+            "p_enriched": 0.12575,
+            "p_depleted": 0.93613
+          },
+          "attested_words": [
+            {
+              "word": "I-TI-TI-KU-NI",
+              "length": 5,
+              "docs": [
+                "HT 96a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "U-NA-NA",
+              "length": 3,
+              "docs": [
+                "MA 2c"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "DI-DI",
+              "length": 2,
+              "docs": [
+                "ZA 26a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "DI-DI-ZA-KE",
+              "length": 4,
+              "docs": [
+                "HT 1"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "KI-KI-NA",
+              "length": 3,
+              "docs": [
+                "HT 88"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "KI-KI-RA-JA",
+              "length": 4,
+              "docs": [
+                "HT 85b"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "KU-KU-DA-RA",
+              "length": 4,
+              "docs": [
+                "HT 117a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "QA-QA-DA",
+              "length": 3,
+              "docs": [
+                "PE 2"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "QA-QA-RU",
+              "length": 3,
+              "docs": [
+                "HT 118",
+                "HT 122b",
+                "HT 93a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "SA-RA-RA",
+              "length": 3,
+              "docs": [
+                "HT 30"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "SA-SA-ME",
+              "length": 3,
+              "docs": [
+                "HT 23a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "TA-TA",
+              "length": 2,
+              "docs": [
+                "KH 7a"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "TE-TE",
+              "length": 2,
+              "docs": [
+                "ZA 23"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "TI-TI-KU",
+              "length": 3,
+              "docs": [
+                "HT 35"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            },
+            {
+              "word": "WI-SA-SA-NE",
+              "length": 4,
+              "docs": [
+                "KH 5"
+              ],
+              "registers": [
+                "Admin"
+              ]
+            }
+          ]
+        },
+        "full_xyxy": {
+          "obs_words": 0,
+          "vs_S1": {
+            "null_mean": 0.068,
+            "null_sd": 0.26,
+            "z_score": -0.262,
+            "p_enriched": 1.0,
+            "p_depleted": 0.93413
+          },
+          "vs_S2": {
+            "null_mean": 0.178,
+            "null_sd": 0.408,
+            "z_score": -0.436,
+            "p_enriched": 1.0,
+            "p_depleted": 0.83234
+          },
+          "best_control_p_enriched": 1.0,
+          "vs_LinearB_size_matched": {
+            "null_mean": 0.182,
+            "null_sd": 0.386,
+            "z_score": -0.471,
+            "p_enriched": 1.0,
+            "p_depleted": 0.81836
+          },
+          "attested_words": []
+        }
+      },
+      "Votive": {
+        "n_types": 23,
+        "adj_xx": {
+          "obs_words": 2,
+          "obs_rate": 0.087,
+          "obs_bigrams": 2,
+          "by_sign": {
+            "SA": 2
+          },
+          "vs_S1": {
+            "null_mean": 2.264,
+            "null_sd": 1.454,
+            "z_score": -0.182,
+            "p_enriched": 0.67864,
+            "p_depleted": 0.5988
+          },
+          "vs_S2": {
+            "null_mean": 0.982,
+            "null_sd": 0.953,
+            "z_score": 1.069,
+            "p_enriched": 0.25749,
+            "p_depleted": 0.93613
+          },
+          "best_control_p_enriched": 0.67864,
+          "vs_LinearB_size_matched": {
+            "null_mean": 0.614,
+            "null_sd": 0.781,
+            "z_score": 1.774,
+            "p_enriched": 0.12974,
+            "p_depleted": 0.98004
+          },
+          "attested_words": [
+            {
+              "word": "JA-SA-SA-RA-MA",
+              "length": 5,
+              "docs": [
+                "KN Za 10a"
+              ],
+              "registers": [
+                "Votive_Z"
+              ]
+            },
+            {
+              "word": "JA-SA-SA-RA-ME",
+              "length": 5,
+              "docs": [
+                "PS Za 2"
+              ],
+              "registers": [
+                "Votive_Z"
+              ]
+            }
+          ]
+        },
+        "full_xyxy": {
+          "obs_words": 0,
+          "vs_S1": {
+            "null_mean": 0,
+            "null_sd": 0.0,
+            "z_score": 0.0,
+            "p_enriched": 1.0,
+            "p_depleted": 1.0
+          },
+          "vs_S2": {
+            "null_mean": 0.014,
+            "null_sd": 0.118,
+            "z_score": -0.119,
+            "p_enriched": 1.0,
+            "p_depleted": 0.98603
+          },
+          "best_control_p_enriched": 1.0,
+          "vs_LinearB_size_matched": {
+            "null_mean": 0.006,
+            "null_sd": 0.077,
+            "z_score": -0.078,
+            "p_enriched": 1.0,
+            "p_depleted": 0.99401
+          },
+          "attested_words": []
+        }
+      }
+    }
+  },
+  "task16_3b_cross_line_breaks": {
+    "docs_with_physical_line_breaks": 434,
+    "aligned_docs": 300,
+    "unaligned_docs": 134,
+    "sigla_db_note": "kaphtor_sigla_db.json stores linear 1..N sign positions without line coordinates; cross-referenced by corpus_key.",
+    "mid_word_breaks_in_sigla_docs": 56,
+    "overall": {
+      "total_breaks": 876,
+      "word_boundary": 805,
+      "mid_word": 58,
+      "mid_numeral": 8,
+      "mid_other": 5,
+      "mid_word_rate": 0.0662,
+      "boundary_rate": 0.9189
+    },
+    "by_site": {
+      "Haghia Triada": {
+        "total_breaks": 462,
+        "word_boundary": 408,
+        "mid_word": 43,
+        "mid_numeral": 6,
+        "mid_other": 5,
+        "mid_word_rate": 0.0931,
+        "boundary_rate": 0.8831
+      },
+      "Khania": {
+        "total_breaks": 202,
+        "word_boundary": 198,
+        "mid_word": 4,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0198,
+        "boundary_rate": 0.9802
+      },
+      "Zakros": {
+        "total_breaks": 71,
+        "word_boundary": 65,
+        "mid_word": 6,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0845,
+        "boundary_rate": 0.9155
+      },
+      "Phaistos": {
+        "total_breaks": 53,
+        "word_boundary": 53,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Knossos": {
+        "total_breaks": 30,
+        "word_boundary": 29,
+        "mid_word": 0,
+        "mid_numeral": 1,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 0.9667
+      },
+      "Arkhanes": {
+        "total_breaks": 8,
+        "word_boundary": 8,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Petras": {
+        "total_breaks": 8,
+        "word_boundary": 6,
+        "mid_word": 1,
+        "mid_numeral": 1,
+        "mid_other": 0,
+        "mid_word_rate": 0.125,
+        "boundary_rate": 0.75
+      },
+      "Gournia": {
+        "total_breaks": 7,
+        "word_boundary": 5,
+        "mid_word": 2,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.2857,
+        "boundary_rate": 0.7143
+      },
+      "Milos": {
+        "total_breaks": 6,
+        "word_boundary": 6,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Iouktas": {
+        "total_breaks": 4,
+        "word_boundary": 4,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Kea": {
+        "total_breaks": 3,
+        "word_boundary": 3,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Kophinas": {
+        "total_breaks": 3,
+        "word_boundary": 1,
+        "mid_word": 2,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.6667,
+        "boundary_rate": 0.3333
+      },
+      "Palaikastro": {
+        "total_breaks": 3,
+        "word_boundary": 3,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Kannia": {
+        "total_breaks": 2,
+        "word_boundary": 2,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Malia": {
+        "total_breaks": 2,
+        "word_boundary": 2,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Prassa": {
+        "total_breaks": 2,
+        "word_boundary": 2,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Syme": {
+        "total_breaks": 2,
+        "word_boundary": 2,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Troullos": {
+        "total_breaks": 2,
+        "word_boundary": 2,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Apodoulou": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Crete": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Papourou": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Psykhro": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Pyrgos": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Thera": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      }
+    },
+    "by_support": {
+      "Tablet": {
+        "total_breaks": 825,
+        "word_boundary": 759,
+        "mid_word": 53,
+        "mid_numeral": 8,
+        "mid_other": 5,
+        "mid_word_rate": 0.0642,
+        "boundary_rate": 0.92
+      },
+      "Stone vessel": {
+        "total_breaks": 19,
+        "word_boundary": 17,
+        "mid_word": 2,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.1053,
+        "boundary_rate": 0.8947
+      },
+      "Roundel": {
+        "total_breaks": 9,
+        "word_boundary": 6,
+        "mid_word": 3,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.3333,
+        "boundary_rate": 0.6667
+      },
+      "Nodule": {
+        "total_breaks": 5,
+        "word_boundary": 5,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Lames (short thin tablet)": {
+        "total_breaks": 5,
+        "word_boundary": 5,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Inked inscription": {
+        "total_breaks": 3,
+        "word_boundary": 3,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Stone ladle (HM 1545)": {
+        "total_breaks": 2,
+        "word_boundary": 2,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Serpentine cylindrical jar; HM 2479 + HM 2480": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Stone object": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Metal object": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Square red-orange serpentine libation table (HM 5317)": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Sealing": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Pithoid jar": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "3-sided bar": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      },
+      "Ostracon": {
+        "total_breaks": 1,
+        "word_boundary": 1,
+        "mid_word": 0,
+        "mid_numeral": 0,
+        "mid_other": 0,
+        "mid_word_rate": 0.0,
+        "boundary_rate": 1.0
+      }
+    },
+    "mid_word_examples": [
+      {
+        "doc_id": "GOWc1a",
+        "site": "Gournia",
+        "support": "Roundel",
+        "word": "A-SA-SU-MA-I-SE",
+        "split_after_sign_n": 2,
+        "word_sign_len": 6
+      },
+      {
+        "doc_id": "GOWc1a",
+        "site": "Gournia",
+        "support": "Roundel",
+        "word": "A-SA-SU-MA-I-SE",
+        "split_after_sign_n": 4,
+        "word_sign_len": 6
+      },
+      {
+        "doc_id": "HT1",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "DI-DI-ZA-KE",
+        "split_after_sign_n": 2,
+        "word_sign_len": 4
+      },
+      {
+        "doc_id": "HT10b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "TA-RI-NA",
+        "split_after_sign_n": 1,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT114a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "SA-RA₂",
+        "split_after_sign_n": 1,
+        "word_sign_len": 2
+      },
+      {
+        "doc_id": "HT115a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "NA-*21F-NE-MI-NA",
+        "split_after_sign_n": 2,
+        "word_sign_len": 5
+      },
+      {
+        "doc_id": "HT116a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "SI-KI-NE",
+        "split_after_sign_n": 2,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT117a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "U-MI-NA-SI",
+        "split_after_sign_n": 2,
+        "word_sign_len": 4
+      },
+      {
+        "doc_id": "HT117a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "KU-RA-MU",
+        "split_after_sign_n": 1,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT117a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "TU-JU-MA",
+        "split_after_sign_n": 1,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT117a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "MI-RU-TA-RA-RE",
+        "split_after_sign_n": 3,
+        "word_sign_len": 5
+      },
+      {
+        "doc_id": "HT117a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "KO-SA-I-TI",
+        "split_after_sign_n": 3,
+        "word_sign_len": 4
+      },
+      {
+        "doc_id": "HT117a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "DA-NE-KU-TI",
+        "split_after_sign_n": 3,
+        "word_sign_len": 4
+      },
+      {
+        "doc_id": "HT118",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "QA-QA-RU",
+        "split_after_sign_n": 2,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT120",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "DA-U-*49",
+        "split_after_sign_n": 2,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT13",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "I-DU-NE-SI",
+        "split_after_sign_n": 2,
+        "word_sign_len": 4
+      },
+      {
+        "doc_id": "HT132",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "QA-RE-TO",
+        "split_after_sign_n": 2,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT16",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "DI-NA-U",
+        "split_after_sign_n": 1,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT20",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "KU-MA-JU",
+        "split_after_sign_n": 1,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT20",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "QE-KU-RE",
+        "split_after_sign_n": 2,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT23a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "SA-SA-ME",
+        "split_after_sign_n": 2,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT24b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "SI+ME-KI-*118",
+        "split_after_sign_n": 1,
+        "word_sign_len": 2
+      },
+      {
+        "doc_id": "HT25b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "I-TI",
+        "split_after_sign_n": 1,
+        "word_sign_len": 2
+      },
+      {
+        "doc_id": "HT26a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "MI-KI-SE-NA",
+        "split_after_sign_n": 2,
+        "word_sign_len": 4
+      },
+      {
+        "doc_id": "HT26a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "U-NU-*21F",
+        "split_after_sign_n": 2,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT38",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "*554-*118",
+        "split_after_sign_n": 1,
+        "word_sign_len": 2
+      },
+      {
+        "doc_id": "HT43",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "PA-*342-I",
+        "split_after_sign_n": 1,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT6a",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "KA-PA-QE",
+        "split_after_sign_n": 1,
+        "word_sign_len": 3
+      },
+      {
+        "doc_id": "HT6b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "MA-RI-RE-I",
+        "split_after_sign_n": 1,
+        "word_sign_len": 4
+      },
+      {
+        "doc_id": "HT85b",
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "word": "KI-RE-TA₂",
+        "split_after_sign_n": 2,
+        "word_sign_len": 3
+      }
+    ]
+  },
+  "task16_3c_toponym_header_test": {
+    "canonical_crete_toponyms_checked": [
+      "A-MI-NI-SO",
+      "A-PA-TA-WA",
+      "DA-WO",
+      "DI-KA-TA",
+      "DO-TI-JA",
+      "E-KO-SO",
+      "KA-TA-RA",
+      "KI-RI-TA",
+      "KO-NO-SO",
+      "KU-DO-NI-JA",
+      "KU-TA-TO",
+      "MA-SA",
+      "PA-I-TO",
+      "PA-RA-SO",
+      "PU-NA-SO",
+      "QA-MO",
+      "QA-RA",
+      "RA-SU-TO",
+      "RA-TO",
+      "RU-KI-TO",
+      "SE-TO-I-JA",
+      "SI-JA-DU-WE",
+      "SU-KI-RI-TA",
+      "TI-RI-TO",
+      "TU-RI-SO",
+      "U-TA-NO",
+      "WI-NA-TO"
+    ],
+    "attested_canonical_toponyms_all_la": {
+      "PA-I-TO": [
+        {
+          "doc_id": "HT120",
+          "register": "Admin",
+          "support": "Tablet",
+          "raw_token": "PA-I-TO",
+          "clean": true,
+          "line_no": 7,
+          "word_idx": 5
+        },
+        {
+          "doc_id": "HT97a",
+          "register": "Admin",
+          "support": "Tablet",
+          "raw_token": "PA-I-TO",
+          "clean": true,
+          "line_no": 4,
+          "word_idx": 3
+        }
+      ],
+      "SU-KI-RI-TA": [
+        {
+          "doc_id": "PHWa32",
+          "register": "Admin",
+          "support": "Nodule",
+          "raw_token": "SU-KI-RI-TA",
+          "clean": true,
+          "line_no": 1,
+          "word_idx": 1
+        }
+      ],
+      "SE-TO-I-JA": [
+        {
+          "doc_id": "PRZa1",
+          "register": "Votive_Z",
+          "support": "Stone vessel",
+          "raw_token": "SE-TO-I-JA",
+          "clean": true,
+          "line_no": 2,
+          "word_idx": 1
+        }
+      ]
+    },
+    "shared_words_in_linearb_count": 40,
+    "knossos_lb_clean_vocab_count": 1482,
+    "tests": {
+      "canonical_toponyms_all_admin_line1": {
+        "header_mode": "line1",
+        "n_docs": 343,
+        "target_tokens": 3,
+        "target_in_header": 1,
+        "target_header_rate": 0.3333,
+        "other_tokens": 905,
+        "other_in_header": 274,
+        "other_header_rate": 0.3028,
+        "table_2x2": [
+          [
+            1,
+            2
+          ],
+          [
+            274,
+            631
+          ]
+        ],
+        "fisher": {
+          "p_two_sided": 1.0,
+          "p_greater": 0.661679,
+          "p_less": 0.780658,
+          "odds_ratio": 1.1515
+        },
+        "within_tablet_perm_5000": {
+          "null_mean": 1.366,
+          "null_sd": 0.542,
+          "z_score": -0.676,
+          "p_enriched": 1.0
+        },
+        "top_target_words": [
+          {
+            "word": "PA-I-TO",
+            "total": 2,
+            "in_header": 0
+          },
+          {
+            "word": "SU-KI-RI-TA",
+            "total": 1,
+            "in_header": 1
+          }
+        ]
+      },
+      "canonical_toponyms_all_admin_first_word": {
+        "header_mode": "first_word",
+        "n_docs": 343,
+        "target_tokens": 3,
+        "target_in_header": 1,
+        "target_header_rate": 0.3333,
+        "other_tokens": 905,
+        "other_in_header": 342,
+        "other_header_rate": 0.3779,
+        "table_2x2": [
+          [
+            1,
+            2
+          ],
+          [
+            342,
+            563
+          ]
+        ],
+        "fisher": {
+          "p_two_sided": 1.0,
+          "p_greater": 0.759556,
+          "p_less": 0.679907,
+          "odds_ratio": 0.8231
+        },
+        "within_tablet_perm_5000": {
+          "null_mean": 1.357,
+          "null_sd": 0.544,
+          "z_score": -0.655,
+          "p_enriched": 1.0
+        },
+        "top_target_words": [
+          {
+            "word": "PA-I-TO",
+            "total": 2,
+            "in_header": 0
+          },
+          {
+            "word": "SU-KI-RI-TA",
+            "total": 1,
+            "in_header": 1
+          }
+        ]
+      },
+      "canonical_toponyms_multiword_tablets_first_word": {
+        "header_mode": "first_word",
+        "n_docs": 166,
+        "target_tokens": 2,
+        "target_in_header": 0,
+        "target_header_rate": 0.0,
+        "other_tokens": 729,
+        "other_in_header": 166,
+        "other_header_rate": 0.2277,
+        "table_2x2": [
+          [
+            0,
+            2
+          ],
+          [
+            166,
+            563
+          ]
+        ],
+        "fisher": {
+          "p_two_sided": 1.0,
+          "p_greater": 1.0,
+          "p_less": 0.597155,
+          "odds_ratio": 0.0
+        },
+        "within_tablet_perm_5000": {
+          "null_mean": 0.369,
+          "null_sd": 0.548,
+          "z_score": -0.673,
+          "p_enriched": 1.0
+        },
+        "top_target_words": [
+          {
+            "word": "PA-I-TO",
+            "total": 2,
+            "in_header": 0
+          }
+        ]
+      },
+      "canonical_toponyms_drop_top_word": {
+        "dropped_word": "PA-I-TO",
+        "result": {
+          "header_mode": "first_word",
+          "n_docs": 343,
+          "target_tokens": 1,
+          "target_in_header": 1,
+          "target_header_rate": 1.0,
+          "other_tokens": 907,
+          "other_in_header": 342,
+          "other_header_rate": 0.3771,
+          "table_2x2": [
+            [
+              1,
+              0
+            ],
+            [
+              342,
+              565
+            ]
+          ],
+          "fisher": {
+            "p_two_sided": 0.377753,
+            "p_greater": 0.377753,
+            "p_less": 1.0,
+            "odds_ratio": 999.0
+          },
+          "within_tablet_perm_5000": {
+            "null_mean": 1,
+            "null_sd": 0.0,
+            "z_score": 0.0,
+            "p_enriched": 1.0
+          },
+          "top_target_words": [
+            {
+              "word": "SU-KI-RI-TA",
+              "total": 1,
+              "in_header": 1
+            }
+          ]
+        }
+      },
+      "all_shared_la_lb_multiword_tablets_line1": {
+        "header_mode": "line1",
+        "n_docs": 166,
+        "target_tokens": 33,
+        "target_in_header": 6,
+        "target_header_rate": 0.1818,
+        "other_tokens": 698,
+        "other_in_header": 136,
+        "other_header_rate": 0.1948,
+        "table_2x2": [
+          [
+            6,
+            27
+          ],
+          [
+            136,
+            562
+          ]
+        ],
+        "fisher": {
+          "p_two_sided": 1.0,
+          "p_greater": 0.645311,
+          "p_less": 0.532979,
+          "odds_ratio": 0.9183
+        },
+        "within_tablet_perm_5000": {
+          "null_mean": 4.35,
+          "null_sd": 1.797,
+          "z_score": 0.918,
+          "p_enriched": 0.26115
+        },
+        "top_target_words": [
+          {
+            "word": "KA-PA",
+            "total": 6,
+            "in_header": 4
+          },
+          {
+            "word": "MA-DI",
+            "total": 5,
+            "in_header": 0
+          },
+          {
+            "word": "PA-DE",
+            "total": 3,
+            "in_header": 0
+          },
+          {
+            "word": "PA-RA-NE",
+            "total": 2,
+            "in_header": 1
+          },
+          {
+            "word": "PA-I-TO",
+            "total": 2,
+            "in_header": 0
+          },
+          {
+            "word": "DA-I-PI-TA",
+            "total": 2,
+            "in_header": 0
+          },
+          {
+            "word": "U-SU",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "KI-DA-RO",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "MI-TA",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "MA-RI",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "KO-RU",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "I-TA-JA",
+            "total": 1,
+            "in_header": 0
+          }
+        ]
+      },
+      "all_shared_la_lb_multiword_tablets_first_word": {
+        "header_mode": "first_word",
+        "n_docs": 166,
+        "target_tokens": 33,
+        "target_in_header": 9,
+        "target_header_rate": 0.2727,
+        "other_tokens": 698,
+        "other_in_header": 157,
+        "other_header_rate": 0.2249,
+        "table_2x2": [
+          [
+            9,
+            24
+          ],
+          [
+            157,
+            541
+          ]
+        ],
+        "fisher": {
+          "p_two_sided": 0.525401,
+          "p_greater": 0.324183,
+          "p_less": 0.805994,
+          "odds_ratio": 1.2922
+        },
+        "within_tablet_perm_5000": {
+          "null_mean": 6.497,
+          "null_sd": 2.2,
+          "z_score": 1.138,
+          "p_enriched": 0.18216
+        },
+        "top_target_words": [
+          {
+            "word": "KA-PA",
+            "total": 6,
+            "in_header": 4
+          },
+          {
+            "word": "MA-DI",
+            "total": 5,
+            "in_header": 2
+          },
+          {
+            "word": "PA-DE",
+            "total": 3,
+            "in_header": 0
+          },
+          {
+            "word": "PA-RA-NE",
+            "total": 2,
+            "in_header": 1
+          },
+          {
+            "word": "PA-I-TO",
+            "total": 2,
+            "in_header": 0
+          },
+          {
+            "word": "DA-I-PI-TA",
+            "total": 2,
+            "in_header": 0
+          },
+          {
+            "word": "U-SU",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "KI-DA-RO",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "MI-TA",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "MA-RI",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "KO-RU",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "I-TA-JA",
+            "total": 1,
+            "in_header": 0
+          }
+        ]
+      },
+      "all_shared_la_lb_multiword_drop_top_word_first_word": {
+        "dropped_word": "KA-PA",
+        "result": {
+          "header_mode": "first_word",
+          "n_docs": 166,
+          "target_tokens": 27,
+          "target_in_header": 5,
+          "target_header_rate": 0.1852,
+          "other_tokens": 704,
+          "other_in_header": 161,
+          "other_header_rate": 0.2287,
+          "table_2x2": [
+            [
+              5,
+              22
+            ],
+            [
+              161,
+              543
+            ]
+          ],
+          "fisher": {
+            "p_two_sided": 0.814983,
+            "p_greater": 0.771976,
+            "p_less": 0.398519,
+            "odds_ratio": 0.7665
+          },
+          "within_tablet_perm_5000": {
+            "null_mean": 5.156,
+            "null_sd": 1.917,
+            "z_score": -0.082,
+            "p_enriched": 0.61728
+          },
+          "top_target_words": [
+            {
+              "word": "MA-DI",
+              "total": 5,
+              "in_header": 2
+            },
+            {
+              "word": "PA-DE",
+              "total": 3,
+              "in_header": 0
+            },
+            {
+              "word": "PA-RA-NE",
+              "total": 2,
+              "in_header": 1
+            },
+            {
+              "word": "PA-I-TO",
+              "total": 2,
+              "in_header": 0
+            },
+            {
+              "word": "DA-I-PI-TA",
+              "total": 2,
+              "in_header": 0
+            },
+            {
+              "word": "U-SU",
+              "total": 1,
+              "in_header": 0
+            },
+            {
+              "word": "KI-DA-RO",
+              "total": 1,
+              "in_header": 0
+            },
+            {
+              "word": "MI-TA",
+              "total": 1,
+              "in_header": 0
+            },
+            {
+              "word": "MA-RI",
+              "total": 1,
+              "in_header": 0
+            },
+            {
+              "word": "KO-RU",
+              "total": 1,
+              "in_header": 0
+            },
+            {
+              "word": "I-TA-JA",
+              "total": 1,
+              "in_header": 0
+            },
+            {
+              "word": "PA-RE",
+              "total": 1,
+              "in_header": 0
+            }
+          ]
+        }
+      },
+      "kn_all_clean_overlap_multiword_tablets_first_word": {
+        "header_mode": "first_word",
+        "n_docs": 166,
+        "target_tokens": 28,
+        "target_in_header": 8,
+        "target_header_rate": 0.2857,
+        "other_tokens": 703,
+        "other_in_header": 158,
+        "other_header_rate": 0.2248,
+        "table_2x2": [
+          [
+            8,
+            20
+          ],
+          [
+            158,
+            545
+          ]
+        ],
+        "fisher": {
+          "p_two_sided": 0.489753,
+          "p_greater": 0.290317,
+          "p_less": 0.838492,
+          "odds_ratio": 1.3797
+        },
+        "within_tablet_perm_5000": {
+          "null_mean": 5.242,
+          "null_sd": 1.982,
+          "z_score": 1.391,
+          "p_enriched": 0.12617
+        },
+        "top_target_words": [
+          {
+            "word": "KA-PA",
+            "total": 6,
+            "in_header": 4
+          },
+          {
+            "word": "MA-DI",
+            "total": 5,
+            "in_header": 2
+          },
+          {
+            "word": "PA-DE",
+            "total": 3,
+            "in_header": 0
+          },
+          {
+            "word": "PA-RA-NE",
+            "total": 2,
+            "in_header": 1
+          },
+          {
+            "word": "PA-I-TO",
+            "total": 2,
+            "in_header": 0
+          },
+          {
+            "word": "DA-I-PI-TA",
+            "total": 2,
+            "in_header": 0
+          },
+          {
+            "word": "U-SU",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "KI-DA-RO",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "MA-RI",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "KO-RU",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "I-TA-JA",
+            "total": 1,
+            "in_header": 0
+          },
+          {
+            "word": "PA-RE",
+            "total": 1,
+            "in_header": 0
+          }
+        ]
+      }
+    }
+  }
+}
