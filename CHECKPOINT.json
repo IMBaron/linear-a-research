@@ -1,5 +1,5 @@
 {
-  "phase": "public_release_part2_b5_13_complete",
+  "phase": "Fable Hardening + Branches 14-16 + Release Upgrade",
   "completed_steps": [
     {
       "id": "phase_0_init",
@@ -90,6 +90,11 @@
       "id": "phase_7_public_release_part2_b5_13",
       "summary": "Unified Part 2 public release covering all unposted work (Branches 5-13 + Back-Applicability Addendum) with high-school plain-English BLUF + implications, tight technical summary (12,548 chars), and full 253-line technical dossier; QA passed 100%",
       "utc": "2026-12-04T22:23:38Z"
+    },
+    {
+      "id": "B14_B16_COMPLETE",
+      "summary": "Completed Fable statistical hardening (Branch 14), 4-source concordance & 51-sign LA-LB stability atlas & Kober vowel-tier search (Branch 15), Test I qualification curve & SHA-256 prospective freeze (Branch 16), Master Test Ledger with global BH-FDR, Literature Novelty Pass, run_all.py/REPRODUCE.md, and upgraded Part 2 public release + human drafts.",
+      "utc": "2026-12-06T21:44:51Z"
     }
   ],
   "sealed_splits": {
@@ -173,7 +178,13 @@
     "b13_east_west_dialect_p": 0.00081,
     "b13_a_ja_initial_p": 0.00255,
     "part2_unified_comment_chars": 12548,
-    "part2_unified_dossier_lines": 253
+    "part2_unified_dossier_lines": 253,
+    "master_ledger_tests": 40,
+    "exploratory_bh_q05": 17,
+    "unpanelled_promising_q05": 10,
+    "prospective_freeze_sha256": "07f0c1ef1b8215b9246856839c8513dad5ef31e66262c12bb91a8f5babe2ffbd",
+    "concordance_substantive_diffs": 317,
+    "vowel_row_kw_p": 0.0014
   },
   "artifacts": [
     "README.md",
@@ -254,7 +265,7 @@
     "reports/branch13_votive_and_archanes.json",
     "reports/branch12_13_synthesis.md"
   ],
-  "next_command": "Post public_release/GITHUB_ISSUE_373_COMMENT_PART2.md + attach V3R1T4S_LINEAR_A_TECHNICAL_DOSSIER_PART2.md on elder-plinius/V3R1T4S#373, and optionally file UPSTREAM_ERRATA_HT123_124a.md",
+  "next_command": "python run_all.py --verify-only",
   "notes": [],
-  "updated_utc": "2026-12-04T22:23:38Z"
+  "updated_utc": "2026-12-06T21:44:51Z"
 }
