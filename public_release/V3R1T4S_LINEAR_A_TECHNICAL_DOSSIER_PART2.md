@@ -2,7 +2,8 @@
 
 **Issue:** `elder-plinius/V3R1T4S#373`  
 **Date:** 2026-12-06  
-**Codebase & Reproducibility:** Pure Python 3.13 standard library (`SEED = 20261203`), one-command verification via `run_all.py --verify-only` (see `REPRODUCE.md`).  
+**Public Repository:** https://github.com/IMBaron/linear-a-research  
+**Codebase & Reproducibility:** Pure Python 3.13 standard library (`SEED = 20261203`), one-command verification via [`run_all.py --verify-only`](https://github.com/IMBaron/linear-a-research/blob/master/run_all.py) (see [`REPRODUCE.md`](https://github.com/IMBaron/linear-a-research/blob/master/REPRODUCE.md)).  
 **Epistemic Labels (V3R1T4S Kit):** Every claim is tagged with one of `{PROVED-HERE, SKETCH, NUMERICAL, HEURISTIC, SPECULATION, KNOWN}`. Under Rule 3, all unpanelled positive findings are marked `PROMISING (single-context, unpanelled)`.
 
 ---
@@ -95,7 +96,7 @@ Directly addressing the Steele & Meissner (2017) debate on projecting Linear B s
 - **Clean Paleography & Cross-Line Audit (Branches 6, 11, 16.3b):** `lineara_imagemaps.js` has `70.28%` box overlap across `3,530` plates vs. `0.0%` on `101` SigLA PNGs; SigLA `A311` and `A606` serve identical PNGs from `KH Wc 2047` (`cos = 1.000`); `A606` is identified as `*301+*311` following SigLA; graphic arbitrariness Mantel `p = 0.7595` (`NUMERICAL` null); `91.9%` (`805/876`) of physical line breaks in `kaphtor_corpus.json` occur at word boundaries (`6.6%` mid-word); high-power acrophony test on Class 1 ligatures is null (`p = 0.104..0.380`), while Class 1 ligatures carry fewer fractions than bare ideograms (`27.0%` vs. `41.8%`, `p = 0.0071`).
 
 ### 3.3 Prospective Unseen-Text Inventory & Cryptographic Freeze (Branch 16.2 — `SKETCH` / `NUMERICAL`)
-Strictly without fetching or reading external transcriptions of `KN Zg 58` (Kanta et al. 2025), we cataloged `4` `unpublished: true` records in `navarre_corpus.json` (`KN Zg 57a`, `KN Zg 57b`, `KN Zg 58`, `THE Zg 16`) and `13` empty-word records in `kaphtor_corpus.json`, and froze `5` falsifiable structural predictions in `branch16_qualification_and_prospective/PROSPECTIVE_PREDICTIONS_FROZEN.json` (**SHA-256: `07f0c1ef1b8215b9246856839c8513dad5ef31e66262c12bb91a8f5babe2ffbd`**):
+Strictly without fetching or reading external transcriptions of `KN Zg 58` (Kanta et al. 2025), we cataloged `4` `unpublished: true` records in `navarre_corpus.json` (`KN Zg 57a`, `KN Zg 57b`, `KN Zg 58`, `THE Zg 16`) and `13` empty-word records in `kaphtor_corpus.json` (full report: [`branch16_qualification_and_prospective.md`](https://github.com/IMBaron/linear-a-research/blob/master/reports/branch16_qualification_and_prospective.md)), and froze `5` falsifiable structural predictions in [`branch16_qualification_and_prospective/PROSPECTIVE_PREDICTIONS_FROZEN.json`](https://github.com/IMBaron/linear-a-research/blob/master/branch16_qualification_and_prospective/PROSPECTIVE_PREDICTIONS_FROZEN.json) (**SHA-256: `07f0c1ef1b8215b9246856839c8513dad5ef31e66262c12bb91a8f5babe2ffbd`**):
 1. `P1_SIGN_POSITION_LLR`: Frozen LA-vs.-LB sign-position LLR `> 0` and `p < 0.01` (`100%` simulated power at `>= 10` words).
 2. `P2_LIBATION_SLOT_MONOTONICITY`: `100%` forward order under strict lexical-identity-only matching (`KNOWN` sanity check).
 3. `P3_A_JA_LEXICAL_SLOT_CONDITIONING`: Frozen lexical-slot rule (`S1 -> A-`, `S3 -> JA-`, incorporating Branch 14.1b's Simpson's-paradox correction).
@@ -106,7 +107,7 @@ Strictly without fetching or reading external transcriptions of `KN Zg 58` (Kant
 
 ## 4. Master Test Ledger Summary (Branches 1–16)
 
-Full machine-readable ledger: `reports/master_test_ledger.json` & `reports/master_test_ledger.md`.
+Full machine-readable ledger: [`reports/master_test_ledger.json`](https://github.com/IMBaron/linear-a-research/blob/master/reports/master_test_ledger.json) & [`reports/master_test_ledger.md`](https://github.com/IMBaron/linear-a-research/blob/master/reports/master_test_ledger.md) (detailed Branch 14 hardening report: [`reports/branch14_fable_hardening.md`](https://github.com/IMBaron/linear-a-research/blob/master/reports/branch14_fable_hardening.md); Branch 15 concordance & CV-grid report: [`reports/branch15_concordance_and_grid.md`](https://github.com/IMBaron/linear-a-research/blob/master/reports/branch15_concordance_and_grid.md)).
 - **Total Logged Tests:** `40` (`7` Confirmatory, `4` Positive Controls, `29` Exploratory).
 - **Confirmatory Pass Rate:** `0/5` on Branch 1B held-out; `2` confirmatory negatives/proofs (`KU-RO` attainability, Test I qualification curve).
 - **Global Benjamini-Hochberg FDR Across All `29` Exploratory Tests:** `17/29` survive `q_global < 0.05` (`12/29` at `q_global < 0.01`); excluding `KNOWN` re-measurements and `WEAKENED` confounded results, **`10` unpanelled `PROMISING` leads** survive `q_global < 0.05` (led by Branch 15.2 vowel-row positional shift `H = 15.79, p = 0.0014`, `e vs non-e p = 0.0084`, Branch 8/14.4b Hungarian 1-to-1 `CH <-> LA` `p = 0.0152`, Branch 4A masked-slot CV `p <= 0.0002`, Branch 6 Class 1 fraction contrast `p = 0.0071` & site localization `p <= 0.0005`, Branch 4B same-site stem containment `p = 0.0090`, and Branch 12 `GRA:NI` co-occurrence `p = 0.0004`).
@@ -114,6 +115,8 @@ Full machine-readable ledger: `reports/master_test_ledger.json` & `reports/maste
 ---
 
 ## 5. Sources Verified in This Session (Rule 1)
+
+Full novelty classification table: [`reports/literature_novelty_pass.md`](https://github.com/IMBaron/linear-a-research/blob/master/reports/literature_novelty_pass.md).
 
 1. Davis, B. (2013 [2014]). "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 52(1), 35–52.
 2. Davis, B. (2026). *The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode*, Ch. 5 ("Linear A Syntax and Orthography"). Cambridge University Press. *(Chapter abstract/summary only.)*
