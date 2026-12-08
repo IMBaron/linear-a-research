@@ -4,9 +4,16 @@ All computational experiments across **Branches 1–16** of this Linear A resear
 
 ---
 
-## 1. Quick Verification (No Re-Computation Required)
+## 1. Quick Setup & Verification
 
-To verify every pinned data file's SHA-256 checksum, every cryptographic prediction freeze seal, the zero-semantic-leakage firewall, and the structural validity of all `24` machine-readable JSON reports:
+On a fresh clone, first fetch the SHA-256-pinned upstream corpora and vendored `kaphtor` evaluation suite (which are gitignored to keep the repository lightweight):
+
+```bash
+python scripts/pin_data.py
+python branch3_kaphtor_audit/pin_kaphtor_suite.py
+```
+
+Then verify every pinned data file's SHA-256 checksum, every cryptographic prediction freeze seal, the zero-semantic-leakage firewall, and the structural validity of all `24` machine-readable JSON reports:
 
 ```bash
 python run_all.py --verify-only
